@@ -1,14 +1,13 @@
 {
   "leidos": [
     "brechas.es",
+    "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE-CERT",
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
     {
       "fuente": "BleepingComputer",
