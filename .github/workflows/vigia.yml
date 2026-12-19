@@ -1,0 +1,51 @@
+name: Vigía
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: vigia-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - name: Consultar fuentes y mantener el último archivo disponible
+        run: |
+          tar -xzf marcas.tar.gz -C dist
+          python3 scripts/recopilar.py || echo "::warning::Se mantiene la última lectura guardada"
+          node scripts/inicio.cjs
+          python3 tests/rss.py
+          for test in tests/*.cjs; do node "$test"; done
+      - name: Guardar novedades si cambian
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/novedades.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar referencias públicas de Vigía"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

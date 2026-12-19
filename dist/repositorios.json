@@ -1,0 +1,253 @@
+[
+  {
+    "nombre": "brechas.es",
+    "zona": "España",
+    "tipo": "Registro independiente",
+    "revision": "2 h + diaria",
+    "uso": "Permite buscar por empresa, fecha del aviso y datos afectados. El índice contiene 441 fichas sobre 391 entidades.",
+    "limite": "El RSS devolvió 20 entradas. Revisar también el archivo y contrastar el alcance con la fuente original.",
+    "url": "https://brechas.es/brechas/",
+    "enlaces": {
+      "RSS": "https://brechas.es/rss.xml",
+      "Criterios": "https://brechas.es/criterios/",
+      "Empresas": "https://brechas.es/empresas/"
+    },
+    "grupo": "España"
+  },
+  {
+    "nombre": "INCIBE Ciudadanía",
+    "zona": "España",
+    "tipo": "Avisos oficiales",
+    "revision": "2 h",
+    "uso": "Publica avisos a usuarios, entidades citadas, datos afectados y medidas de protección.",
+    "limite": "El RSS devolvió 10 avisos. Descartar las suplantaciones de marca si no existe evidencia de intrusión.",
+    "url": "https://www.incibe.es/ciudadania/avisos",
+    "enlaces": {
+      "RSS": "https://www.incibe.es/ciudadania/avisos/feed"
+    },
+    "grupo": "España"
+  },
+  {
+    "nombre": "INCIBE-CERT · Bitácora",
+    "zona": "España",
+    "tipo": "Seguimiento técnico",
+    "revision": "2 h",
+    "uso": "Reúne sucesos nacionales e internacionales y referencias para reconstruir la cronología de un incidente.",
+    "limite": "El RSS devolvió 10 entradas. Separar noticias, vulnerabilidades y ataques documentados.",
+    "url": "https://www.incibe.es/incibe-cert/publicaciones/bitacora-ciberseguridad",
+    "enlaces": {
+      "RSS": "https://www.incibe.es/incibe-cert/publicaciones/bitacora-ciberseguridad/feed"
+    },
+    "grupo": "España"
+  },
+  {
+    "nombre": "CNMV",
+    "zona": "España",
+    "tipo": "Comunicados oficiales",
+    "revision": "2 h",
+    "uso": "Permite localizar comunicaciones de emisores españoles. Buscar incidentes de seguridad y cambios en el impacto operativo.",
+    "limite": "En la prueba, el RSS de información privilegiada devolvió 0 entradas y el de otra información relevante, 1. Ambos cubren muchos temas.",
+    "url": "https://www.cnmv.es/portal/gpage?id=RSS&lang=es",
+    "enlaces": {
+      "RSS de IP": "https://www.cnmv.es/portal/informacion-privilegiada/RSS.asmx/GetNoticiasCNMV",
+      "RSS de OIR": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/RSS.asmx/GetNoticiasCNMV"
+    },
+    "grupo": "España"
+  },
+  {
+    "nombre": "European Cyber Incident Observatory",
+    "zona": "Europa",
+    "tipo": "Registro europeo",
+    "revision": "Diaria",
+    "uso": "Distingue alegaciones, anomalías y hechos confirmados. De 718 fichas de 2026, 30 incluyen España y 19 de ellas figuran como confirmadas.",
+    "limite": "Una ficha puede abarcar varios países. Revisar la evidencia y las rectificaciones antes de publicar.",
+    "url": "https://lab.globaltradealert.org/cyber-incidents",
+    "enlaces": {},
+    "grupo": "Archivos"
+  },
+  {
+    "nombre": "KonBriefing",
+    "zona": "Global",
+    "tipo": "Cronología",
+    "revision": "Diaria",
+    "uso": "Organiza noticias por fecha, país y entidad. Es útil para buscar casos locales en sus respectivos idiomas.",
+    "limite": "La cobertura depende de la divulgación pública. Las distintas noticias sobre un ataque pueden describir el mismo hecho.",
+    "url": "https://konbriefing.com/en-topics/cyber-attacks.html",
+    "enlaces": {
+      "España 2023": "https://konbriefing.com/en-topics/cyber-attacks-2023-cny-spain.html"
+    },
+    "grupo": "Archivos"
+  },
+  {
+    "nombre": "EuRepoC",
+    "zona": "Global",
+    "tipo": "Base académica",
+    "revision": "Por versión",
+    "uso": "Ofrece una vista actualizable y versiones estables en CSV, XLSX y JSON. Relaciona incidentes, actores y afectados.",
+    "limite": "Un ID puede repetirse por destinatario o atribución. Verifiqué el catálogo, pero no la descarga automatizada de Zenodo.",
+    "url": "https://eurepoc.eu/database/",
+    "enlaces": {
+      "Versión 1.3": "https://zenodo.org/records/14965395"
+    },
+    "grupo": "Archivos"
+  },
+  {
+    "nombre": "CISSM · Universidad de Maryland",
+    "zona": "Global",
+    "tipo": "Base académica",
+    "revision": "Mensual",
+    "uso": "Registra sucesos públicos desde 2014 y documenta sus categorías. Sirve para contrastar series históricas por sector y efecto.",
+    "limite": "Los datos descriptivos son públicos. El centro establece condiciones de acceso para los registros completos.",
+    "url": "https://www.cpppe.umd.edu/cyber-events-database",
+    "enlaces": {},
+    "grupo": "Archivos"
+  },
+  {
+    "nombre": "Kopexa · DDoS",
+    "zona": "Global",
+    "tipo": "Ataques web",
+    "revision": "Semanal",
+    "uso": "El apartado de denegación de servicio recoge 56 incidentes, 53 organizaciones y 97 fuentes. Permite revisar impacto y evidencia.",
+    "limite": "Verificar qué servicio fue atacado. Un DDoS puede cortar el acceso a una web sin exponer datos personales.",
+    "url": "https://kopexa.com/en/cyberangriff-radar/global/angriffsart/ddos",
+    "enlaces": {
+      "Radar global": "https://kopexa.com/en/cyberangriff-radar/global"
+    },
+    "grupo": "Por ataque"
+  },
+  {
+    "nombre": "Comparitech",
+    "zona": "Global",
+    "tipo": "Ransomware",
+    "revision": "Diaria",
+    "uso": "Sigue ataques de ransomware desde 2018. Separa las reivindicaciones de los casos con verificación independiente.",
+    "limite": "Mantener separados el incidente, la atribución y la eventual extracción de datos. Cada afirmación necesita evidencia.",
+    "url": "https://ransomware.comparitech.com/",
+    "enlaces": {
+      "Método": "https://ransomware.comparitech.com/methodology"
+    },
+    "grupo": "Por ataque"
+  },
+  {
+    "nombre": "Have I Been Pwned",
+    "zona": "Global",
+    "tipo": "Metadatos de brechas",
+    "revision": "2 h",
+    "uso": "La API pública devuelve metadatos de brechas, fechas, categorías y recuentos de cuentas. La consulta de la última alta devolvió JSON.",
+    "limite": "Atribución visible y enlace a HIBP. Revisar la restricción sobre servicios equivalentes. Las cuentas no equivalen a personas.",
+    "url": "https://haveibeenpwned.com/API/v3",
+    "enlaces": {
+      "API pública": "https://haveibeenpwned.com/api/v3/latestbreach",
+      "Condiciones": "https://haveibeenpwned.com/TermsOfUse"
+    },
+    "grupo": "Por ataque"
+  },
+  {
+    "nombre": "Hackmageddon",
+    "zona": "Global",
+    "tipo": "Cronología",
+    "revision": "Semanal",
+    "uso": "Agrupa ataques por técnica, motivación, sector y país. El panel de diciembre permite localizar incidentes web y seguir campañas.",
+    "limite": "Las clasificaciones son editoriales. Verificar cada organización y evitar contar la campaña y sus casos como sucesos adicionales.",
+    "url": "https://www.hackmageddon.com/",
+    "enlaces": {},
+    "grupo": "Por ataque"
+  },
+  {
+    "nombre": "California · DOJ",
+    "zona": "EE. UU.",
+    "tipo": "Notificaciones oficiales",
+    "revision": "Diaria",
+    "uso": "El registro enlaza avisos de brechas a más de 500 residentes. El CSV completo devolvió 5.530 filas con organización y fechas.",
+    "limite": "El CSV completo tiene más filas que el archivo parcial de Vigía. Consultar el aviso para precisar volumen y alcance.",
+    "url": "https://oag.ca.gov/privacy/databreach/list",
+    "enlaces": {
+      "CSV": "https://oag.ca.gov/privacy/databreach/list-export"
+    },
+    "grupo": "EE. UU."
+  },
+  {
+    "nombre": "Washington · AGO",
+    "zona": "EE. UU.",
+    "tipo": "Notificaciones oficiales",
+    "revision": "Diaria",
+    "uso": "La descarga JSON devolvió 1.723 registros. Incluye sector, clase de incidente y personas afectadas en el estado.",
+    "limite": "Un aviso puede aparecer también en California. Conservar ambas referencias y evitar sumar residentes con totales globales.",
+    "url": "https://catalog.data.gov/dataset/data-breach-notifications-affecting-washington-residents",
+    "enlaces": {
+      "JSON": "https://data.wa.gov/api/v3/views/sb4j-ca4h/query.json?accessType=DOWNLOAD"
+    },
+    "grupo": "EE. UU."
+  },
+  {
+    "nombre": "HHS · Oficina de Derechos Civiles",
+    "zona": "EE. UU.",
+    "tipo": "Sector sanitario",
+    "revision": "Diaria",
+    "uso": "Da acceso a informes sobre brechas de información sanitaria protegida con al menos 500 personas afectadas.",
+    "limite": "Distinguir al proveedor de la entidad sanitaria. Comprobar si otra notificación trata el mismo suceso.",
+    "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+    "enlaces": {},
+    "grupo": "EE. UU."
+  },
+  {
+    "nombre": "SEC · EDGAR",
+    "zona": "EE. UU.",
+    "tipo": "Comunicados oficiales",
+    "revision": "2 h",
+    "uso": "Buscar el apartado 1.05 del formulario 8-K para incidentes materiales y el 8.01 para comunicaciones voluntarias.",
+    "limite": "El criterio de materialidad es financiero. Revisar ampliaciones del informe y no inferir el número de afectados.",
+    "url": "https://www.sec.gov/edgar/search/",
+    "enlaces": {
+      "API": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "Criterio SEC": "https://www.sec.gov/newsroom/speeches-statements/gerding-cybersecurity-incidents-05212024"
+    },
+    "grupo": "EE. UU."
+  },
+  {
+    "nombre": "AEPD",
+    "zona": "España",
+    "tipo": "Estadísticas",
+    "revision": "Mensual",
+    "uso": "Los informes mensuales permiten contextualizar la evolución de las notificaciones de brechas de datos personales en España.",
+    "limite": "Un mismo aviso puede incluir varios tipos de brecha. Estas estadísticas no permiten asignar un incidente a una empresa.",
+    "url": "https://www.aepd.es/derechos-y-deberes/cumple-tus-deberes/medidas-de-cumplimiento/brechas-de-datos-personales-notificacion/notificaciones-de-brechas-de-datos-personales",
+    "enlaces": {
+      "Informe de octubre": "https://www.aepd.es/documento/informe-brechas-octubre-2026.pdf"
+    },
+    "grupo": "Estadísticas"
+  },
+  {
+    "nombre": "CNIL · Francia",
+    "zona": "Europa",
+    "tipo": "Datos estadísticos",
+    "revision": "Trimestral",
+    "uso": "Publica ficheros CSV y XLSX de notificaciones. Sirven para comparar clases de incidentes y sectores con definiciones homogéneas.",
+    "limite": "Excluye los tres meses anteriores a la generación del fichero. Usar solo para análisis estadístico. Licencia abierta 2.0.",
+    "url": "https://www.data.gouv.fr/datasets/notifications-a-la-cnil-de-violations-de-donnees-a-caractere-personnel",
+    "enlaces": {},
+    "grupo": "Estadísticas"
+  },
+  {
+    "nombre": "ENISA · CIRAS",
+    "zona": "Europa",
+    "tipo": "Estadísticas",
+    "revision": "Trimestral",
+    "uso": "Su visualización pública agrega incidentes comunicados por países europeos según el ámbito de notificación.",
+    "limite": "La declaración individual requiere acceso autorizado. Comparar únicamente series con igual sector, periodo y definición.",
+    "url": "https://ciras.enisa.europa.eu/",
+    "enlaces": {},
+    "grupo": "Estadísticas"
+  },
+  {
+    "nombre": "Cloudflare Radar",
+    "zona": "Global",
+    "tipo": "Tráfico web",
+    "revision": "Semanal",
+    "uso": "Muestra solicitudes HTTP mitigadas a nivel de aplicación. Permite contextualizar picos de actividad y ataques DDoS de capa 7.",
+    "limite": "Las peticiones bloqueadas no miden empresas comprometidas ni personas afectadas. La cobertura depende de su red.",
+    "url": "https://developers.cloudflare.com/radar/investigate/application-layer-attacks/",
+    "enlaces": {},
+    "grupo": "Estadísticas"
+  }
+]

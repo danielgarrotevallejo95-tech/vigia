@@ -1,0 +1,25 @@
+html{color-scheme:dark}
+body.ligera{margin:0;background:#090c10;color:#fff;font:16px/1.5 system-ui,sans-serif}
+.inicial nav,.inicial #busca,.inicial footer a:first-of-type{display:none}
+.inicial header{position:static;height:72px}
+.inicial .panorama{height:325px;background:linear-gradient(#203549,transparent)}
+.inicial .panorama:before,.inicial .panorama:after{display:none}
+.lectura{margin:auto;max-width:780px;padding:20px 0 42px}
+.lectura h1{font-size:clamp(29px,6vw,48px);font-weight:400;line-height:1.04;letter-spacing:-.05em;margin:12px 0}
+.lectura a{color:#ffcca5;text-underline-offset:4px;text-decoration:underline}
+.lectura p{margin:10px 0}
+.lectura .corte,.lectura small{font-size:14px;color:#cad6e5}
+.lectura .corte{margin-bottom:20px}
+.lectura details{padding:0;border-top:1px solid #ffffff30}
+.lectura details p{line-height:1.5;font-size:16px}
+.lectura details p:last-child{padding-bottom:10px}
+.lectura summary{position:relative;cursor:pointer;list-style:none;padding:15px 26px 15px 0;display:block}
+.lectura summary::-webkit-details-marker{display:none}
+.lectura summary:after{content:"+";position:absolute;right:4px;top:15px;font-size:22px}
+.lectura details[open] summary:after{content:"−"}
+.lectura b{font-size:18px;font-weight:600;letter-spacing:-.025em}
+.lectura small{display:block;margin-top:3px}
+.lectura .etiqueta{color:#ffc99e;font-size:14px;letter-spacing:.015em}
+body.ligera{background:linear-gradient(#203549,transparent 380px) no-repeat,#090c10}
+.ligera .lectura{width:89%;padding-top:32px}
+.ligera .volver{display:inline-block;font-size:15px;margin-bottom:24px}
