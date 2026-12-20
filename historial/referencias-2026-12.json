@@ -1,0 +1,172 @@
+{
+ "https://brechas.es/brecha/add4u-2026-07-15/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ataque a Add4u, proveedor informático de ayuntamientos"
+ },
+ "https://brechas.es/brecha/aquaservice-2026-12-18/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso al nombre y el DNI de clientes de Aquaservice"
+ },
+ "https://brechas.es/brecha/atib-2026-12-15/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a las bases de datos de la agencia tributaria balear"
+ },
+ "https://brechas.es/brecha/chollometro-2026-12-18/": {
+  "fecha": "2026-12-19T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a la base de datos de usuarios de Chollometro"
+ },
+ "https://brechas.es/brecha/clickrent-2026-04-02/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos y documentos de clientes de ClickRent"
+ },
+ "https://brechas.es/brecha/diputacioncadiz-2026-11-23/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "DNI y patologías de opositores, en la web de la Diputación de Cádiz"
+ },
+ "https://brechas.es/brecha/domoblock-2026-10-16/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos bancarios de inversores de Domoblock"
+ },
+ "https://brechas.es/brecha/eurail-2026-01-13/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de viajeros de Interrail y DiscoverEU"
+ },
+ "https://brechas.es/brecha/forus-2026-12-18/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso al DNI y la cuenta bancaria de clientes de Forus"
+ },
+ "https://brechas.es/brecha/gls-2026-12-18/": {
+  "fecha": "2026-12-19T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de destinatarios de envíos de GLS en España"
+ },
+ "https://brechas.es/brecha/grifols-2026-12-17/": {
+  "fecha": "2026-12-19T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ataque a Grifols con una exposición limitada de datos"
+ },
+ "https://brechas.es/brecha/hostelworld-2026-12-16/": {
+  "fecha": "2026-12-19T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de reservas de Hostelworld, ya usados en estafas"
+ },
+ "https://brechas.es/brecha/juntaandalucia-2026-11-23/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Notas de una oposición que revelaban la discapacidad"
+ },
+ "https://brechas.es/brecha/laliga-2026-11-23/": {
+  "fecha": "2026-12-19T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Extracción de datos de aficionados de LaLiga y de varios clubes"
+ },
+ "https://brechas.es/brecha/mgs-2026-03-09/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de clientes y accionistas de MGS Seguros"
+ },
+ "https://brechas.es/brecha/orange-2022-11-07/": {
+  "fecha": "2026-12-19T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Datos de clientes expuestos en un proveedor de recobro"
+ },
+ "https://brechas.es/brecha/redes-2026-12-19/": {
+  "fecha": "2026-12-19T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Intrusión en Red.es publicada por El Mundo, sin confirmación oficial"
+ },
+ "https://brechas.es/brecha/renfe-2026-12-18/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de usuarios registrados en la web de Renfe"
+ },
+ "https://brechas.es/brecha/uma-2026-07-22/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Un Excel con datos de 934 personas con discapacidad, por correo"
+ },
+ "https://brechas.es/brecha/universidadeuropea-2026-05-06/": {
+  "fecha": "2026-12-18T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Datos del aula virtual Canvas de la Universidad Europea"
+ },
+ "https://therecord.media/british-brands-report-wave-of-christmas-breaches": {
+  "fecha": "2026-12-18T11:26:00+00:00",
+  "fuente": "The Record",
+  "titulo": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads"
+ },
+ "https://therecord.media/british-tax-agency-hacked-and-never-told-victims": {
+  "fecha": "2026-12-18T15:22:00+00:00",
+  "fuente": "The Record",
+  "titulo": "British tax agency was hacked and never told 8.5 million people their data was stolen"
+ },
+ "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions": {
+  "fecha": "2026-12-18T15:21:00+00:00",
+  "fuente": "The Record",
+  "titulo": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft"
+ },
+ "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": {
+  "fecha": "2026-12-18T08:13:51+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "1Password links November security breach to fake job interview"
+ },
+ "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": {
+  "fecha": "2026-12-17T20:19:23+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Booking.com warns of third-party breach exposing ID verification data"
+ },
+ "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": {
+  "fecha": "2026-12-18T10:20:40+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Deloitte data breach exposed info of nearly 390,000 employees"
+ },
+ "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": {
+  "fecha": "2026-12-19T15:17:34+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
+ },
+ "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/": {
+  "fecha": "2026-12-18T20:12:09+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Polish energy giants hit by cyberattacks disrupting gas station sales"
+ },
+ "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/": {
+  "fecha": "2026-12-18T22:41:27+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Quest Diagnostics breach exposes health data of 2.45 million patients"
+ },
+ "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": {
+  "fecha": "2026-12-17T19:24:00+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Redis suffers security breach exposing customer database backups"
+ },
+ "https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/filtracion-de-datos-personales-de-usuarios-de-eu-academy": {
+  "fecha": "2026-12-03T17:46:30+00:00",
+  "fuente": "INCIBE-CERT",
+  "titulo": "Filtración de datos personales de usuarios de EU Academy"
+ },
+ "https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/ionos-confirma-accesos-no-autorizados-su-plataforma-y-sistemas-de": {
+  "fecha": "2026-12-17T14:46:41+00:00",
+  "fuente": "INCIBE-CERT",
+  "titulo": "IONOS confirma accesos no autorizados a su plataforma y a sistemas de algunos clientes"
+ },
+ "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/": {
+  "fecha": "2026-12-18T14:31:09+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Fake Job Interview Led to 1Password Data Breach"
+ },
+ "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/": {
+  "fecha": "2026-12-18T14:36:17+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft"
+ }
+}

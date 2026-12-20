@@ -1,0 +1,12 @@
+{
+ "https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/acceso-no-autorizado-informacion-clinica-del-servicio-extremeno-de-salud": {
+  "fecha": "2026-11-12T11:06:17+00:00",
+  "fuente": "INCIBE-CERT",
+  "titulo": "Acceso no autorizado a información clínica del Servicio Extremeño de Salud"
+ },
+ "https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/acceso-no-autorizado-una-plataforma-de-smartbox-con-posible-afectacion": {
+  "fecha": "2026-11-19T12:33:35+00:00",
+  "fuente": "INCIBE-CERT",
+  "titulo": "Acceso no autorizado a una plataforma de Smartbox con posible afectación a datos personales"
+ }
+}
