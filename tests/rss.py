@@ -14,6 +14,8 @@ from recopilar import grupo
 assert grupo('Fake job interview led to 1Password breach','2027-01-03')==grupo('1Password links breach to fake job interview','2027-01-03')
 assert grupo('x','2027-01-03')!=grupo('x','2027-01-04')
 def unavailable(n): raise ConnectionError()
-try: update(p,unavailable)
+import io,contextlib
+try:
+ with contextlib.redirect_stdout(io.StringIO()): update(p,unavailable)
 except RuntimeError: pass
 else: raise AssertionError('No se detectó la caída total')
