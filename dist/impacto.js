@@ -9,9 +9,11 @@ const VigiaImpacto=(()=>{
   function volumen(v,corto=true){
     if(!v)return 'Sin cifra publicada';
     const grande=corto&&v.cantidad>=1e6;
-    const cifra=nf.format(grande?v.cantidad/1e6:v.cantidad)+(grande?' M':'');
-    const mod=v.signo?(corto?v.signo:prefijos[v.signo])+' ':'';
-    return mod+cifra+' '+v.unidad;
+    const lang=typeof idioma==='undefined'?'es':idioma;
+    const translate=typeof local==='function'?local:x=>x;
+    const cifra=(lang==='es'?nf:new Intl.NumberFormat(lang,{useGrouping:'always',maximumFractionDigits:3})).format(grande?v.cantidad/1e6:v.cantidad)+(grande?' M':'');
+    const mod=v.signo?(corto?v.signo:translate(prefijos[v.signo]))+' ':'';
+    return mod+cifra+' '+translate(v.unidad);
   }
   function evidencia(datos,id,ref){
     return datos.evidencias.find(x=>x.incidente===id&&x.id===ref);

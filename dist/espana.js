@@ -15,12 +15,12 @@ function espana(anio,indicador){
  const suma=ls=>ls.reduce((a,b)=>a+b[k],0);
  const total=suma(actual),antes=suma(previo),dif=antes?(total/antes-1)*100:null;
  const max=Math.max(...actual.concat(previo).map(o=>o[k]),1)*1.18;
- const ed=actual.at(-1),fin=meses[actual.length-1],rango='enero a '+fin;
+ const ed=actual.at(-1),fin=meses[actual.length-1],rango=meses[0]+(idioma==='es'?' a ':' – ')+fin;
  const multiple=['acceso_no_autorizado','phishing','cifrado_secuestro'].includes(k);
  const contexto=global?'La AEPD registra notificaciones de brechas de datos personales. Un expediente puede generar varios trámites.':multiple?'Formularios presentados en la sede electrónica de la AEPD que mencionan este medio. Un mismo formulario puede indicar varios medios.':'Desglose de los formularios recibidos en la sede electrónica de la AEPD. No incluye los trámites presentados por otros canales.';
  main.innerHTML='<section class="aviso-area"><div class="analisis-top"><h1>España <em>en cifras</em></h1>'+tabsSerie(false)+'</div><p class="contexto-us">'+contexto+'</p>'+
  '<div class="sel-espana">'+eleccionEspecial('indicador-es','Indicador',Object.entries(indicadoresES),k)+eleccionEspecial('anio','Año de la serie',years.map(a=>[a,a]),y)+'<a href="#pais/ES" class="texto-btn">Ver casos en España</a></div>'+
- '<section class="grafico"><div><div class="estadistica"><div><strong>'+fmt(total)+'</strong><p>'+titulo+' · '+rango+' de '+y+'</p></div>'+
+ '<section class="grafico"><div><div class="estadistica"><div><strong>'+fmt(total)+'</strong><p>'+titulo+' · '+rango+(idioma==='en'?' ':' de ')+y+'</p></div>'+
  (previo.length&&antes?'<div><b class="delta">'+(dif>0?'+':'')+dif.toFixed(1).replace('.',',')+' %</b><p>Frente a '+fmt(antes)+' en '+(+y-1)+'</p></div>':'')+
  '</div><div class="leyenda">'+(previo.length?'<span class="anterior">'+(+y-1)+'</span>':'')+'<span>'+y+'</span></div>'+
  '<div class="barras" style="--meses:'+actual.length+'" role="group" aria-label="Notificaciones mensuales. Selecciona un mes para ver los detalles.">'+actual.map((m,i)=>{
@@ -40,7 +40,7 @@ function espana(anio,indicador){
   (detalle?'<p class="meta">Según el informe del mes</p><dl>'+field('Trámites recibidos',fmt(detalle.total))+field('Por sede electrónica',fmt(detalle.sede))+field('Nuevas en sede',fmt(detalle.nuevas))+field('Modificaciones en sede',fmt(detalle.modificaciones))+field('Por otros canales',fmt(detalle.otros))+'</dl>'+(global&&m.notificaciones!==detalle.total?'<p class="info">El total cambió en una edición posterior.</p>':'')+fuenteMes(detalle.url,'Informe del mes'):'<p class="info">Este mes se incluye sin desglose por canal.</p>')+
   (global&&m.url!==detalle?.url?fuenteMes(ed.url,'Informe de la serie'):'');
  }
- document.querySelectorAll('.col').forEach(b=>b.onclick=()=>elegir(+b.dataset.m));
+ document.querySelectorAll('.col').forEach(b=>b.onclick=()=>{elegir(+b.dataset.m);traducir($('#mes'))});
  elegir(actual.length-1);
 }
 function eleccionEspecial(id,etiqueta,lista,valor){

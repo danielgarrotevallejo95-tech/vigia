@@ -8,9 +8,9 @@ const icono=n=>'<svg class="icono" width="18" height="18" viewBox="0 0 24 24" fi
  tiempo:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18"/>',
  ultima:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'
 })[n]+'</svg>';
-const fmt=n=>Intl.NumberFormat('es-ES',{useGrouping:'always'}).format(n);
-const meses='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
-const dia=(d,largo=false)=>{if(!d)return 'Sin precisar';if(d.length===4)return d;const [y,m,a]=d.split('-');return [a?+a:'',largo?meses[m-1]:meses[m-1].slice(0,3),y].filter(Boolean).join(largo?' de ':' ')};
+const fmt=n=>Intl.NumberFormat(idioma==='es'?'es-ES':idioma,{useGrouping:'always'}).format(n);
+const meses=idioma!=='es'?Array.from({length:12},(_,i)=>new Intl.DateTimeFormat(idioma,{month:'long'}).format(new Date(2026,i,1))):'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
+const dia=(d,largo=false)=>{if(!d)return 'Sin precisar';if(d.length===4)return d;const [y,m,a]=d.split('-');if(idioma!=='es')return new Intl.DateTimeFormat(idioma,{year:'numeric',month:largo?'long':'short',...(a?{day:'numeric'}:{})}).format(new Date(+y,m-1,+a||1));return [a?+a:'',largo?meses[m-1]:meses[m-1].slice(0,3),y].filter(Boolean).join(largo?' de ':' ')};
 const ext=(url,label,clase='enlace')=>/^https:\/\//.test(url)?'<a href="'+e(url)+'" target="_blank" rel="noopener noreferrer" class="'+clase+'">'+e(label)+'</a>':'';
 const uniq=a=>Array.from(new Set(a));
 const orden=(a,b)=>a.localeCompare(b,'es');
@@ -153,7 +153,7 @@ function marcadores(canvas,ls,t,z,cam){
   let p=document.createElement('a');p.href=url('pais/'+key,'',t);
   const eu=d.regiones[key]==='Europa';
   p.className='pin'+(!zoom&&eu&&keys.filter(k=>d.regiones[k]==='Europa').length>1?' peq':'')+(key==='ES'?' principal':'');
-  p.style.left=x+'%';p.style.top=y+'%';p.setAttribute('aria-label',d.paises[key]+', '+plural(n,'incidente','incidentes'));host.append(p);
+  p.style.left=x+'%';p.style.top=y+'%';p.setAttribute('aria-label',local(d.paises[key]+', '+plural(n,'incidente','incidentes')));host.append(p);
   pins.push({key,x,y,n,p});
  }
  if(!pins.length)return;
@@ -167,7 +167,7 @@ function marcadores(canvas,ls,t,z,cam){
   if(z==='Europa'&&key==='PT')tip.className='marca-pais invert';
   if(z==='ES'&&canvas.clientWidth>455)tip.className='marca-pais exterior';
   tip.style.left=x+'%';tip.style.top=y+'%';tip.href=p.href;
-  tip.innerHTML=e(d.paises[key])+'<span>'+n+'</span>';
+  tip.innerHTML=e(local(d.paises[key]))+'<span>'+n+'</span>';
   const box=canvas.getBoundingClientRect(),lbl=tip.getBoundingClientRect();
   if(lbl.right>box.right+3||lbl.left<box.left-3){
    const dx=lbl.left<box.left?box.left-lbl.left:box.right-lbl.right;
@@ -236,7 +236,7 @@ function pestanas(c){
  const consejo='<section class="consejo"><h3>Qué hacer si te afecta</h3>'+(c.consejo.general?'<small>Orientación general</small>':'')+'<p>'+e(c.consejo.texto)+'</p>'+fuente(c.consejo)+'</section>';
  const ultima='<div class="doc-nota"><strong>'+e(estado.fase)+'</strong>'+(estado.fecha?' · '+e(fechaHito(estado.fecha)):'')+'<p>'+e(estado.texto)+'</p>'+fuente(estado)+'</div>';
  const gravedad='<div class="doc-nota"><strong>Gravedad estimada por Vigía · '+e(niv.nombre.toLowerCase())+'</strong><p>'+e(niv.motivo)+'</p><details><summary>Cómo se calcula</summary><p>'+e(seg.criterio)+'</p></details></div>';
- const tipo=s.datos.map(t=>'<div class="dato-caso"><p class="meta">'+t.categorias.map(k=>({financiero:'▣',salud:'✚',contacto:'✉',credenciales:'⚿',identidad:'◉'}[k]||'◇')+' '+e(seg.tipos[k])).join(' · ')+'</p><strong>'+e(seg.etiquetas[t.tipo])+'</strong><p>'+e(t.texto)+'</p>'+fuente(t)+'</div>').join('');
+ const tipo=s.datos.map(t=>'<div class="dato-caso"><p class="meta">'+t.categorias.map(k=>({financiero:'▣',salud:'✚',contacto:'✉',credenciales:'⚿',identidad:'◉'}[k]||'◇')+' '+e(local(seg.tipos[k]))).join(' · ')+'</p><strong>'+e(seg.etiquetas[t.tipo])+'</strong><p>'+e(t.texto)+'</p>'+fuente(t)+'</div>').join('');
  const op='<h3>Impacto en el servicio</h3><div class="dato-caso"><p>'+e(s.servicio?.texto||'Las fuentes de esta ficha no precisan el efecto en el servicio.')+'</p>'+(s.servicio?fuente(s.servicio):'')+'</div>';
  const timeline='<ol class="linea-tiempo">'+s.cronologia.map(h=>'<li><span>'+e(fechaHito(h.fecha))+'</span><strong>'+e(h.titulo)+'</strong><p>'+e(h.texto)+'</p>'+fuente(h)+'</li>').join('')+'</ol>';
  return title+barra+bloque(0,'<p class="cuerpo">'+e(c.resumen)+'</p>'+detalleImpacto(c)+'<h3>Último estado documentado</h3>'+ultima+consejo)+
@@ -296,7 +296,7 @@ function ficha(id){
  let html='<h2 class="titulo-marca" id="modal-titulo">'+logoCaso(c)+'<span>'+e(c.entidad)+'</span></h2><span class="tipo">'+e(c.tipo)+' · '+e(c.sector)+'</span>'+pestanas(c)+'<dl>'+
  field('País de referencia','<a href="#pais/'+c.pais+'">'+e(d.paises[c.pais])+'</a>')+
  (geos.length?field('Otras áreas afectadas',geos.join(', ')):'')+
- field('Inicio',dia(c.inicio,true)+(c.precision&&c.precision!=='Día'?' · '+e(c.precision):''))+
+ field('Inicio del incidente',dia(c.inicio,true)+(c.precision&&c.precision!=='Día'?' · '+e(c.precision):''))+
  (c.deteccion?field('Detección',dia(c.deteccion,true)):'')+
  field('Publicación de referencia',dia(c.referencia,true))+
  '</dl>'+
@@ -311,9 +311,9 @@ function buscar(){
  const input=$('#consulta'),res=$('.resultados');
  function run(){
  const v=plain(input.value);
- const ps=countries.filter(iso=>v&&plain(d.paises[iso]).includes(v)).map(k=>'<a class="sr" href="#pais/'+k+'">'+d.paises[k]+' <small>País</small></a>');
- const os=orgs.filter(o=>v&&plain(o.entidad+' '+o.sector).includes(v)).map(o=>'<a class="sr" href="#entidad/'+o.id+'">'+logoOrg(o)+e(o.entidad)+' <small>Entidad</small></a>');
- const cs=cases.filter(c=>plain([c.entidad,c.tipo,c.sector,...zonasCaso(c).map(k=>d.paises[k]),c.resumen,c.referencia,c.id,c.seguimiento.estado.fase,...seg.relevantes(c.seguimiento).flatMap(x=>[x.texto,...x.categorias.map(k=>seg.tipos[k])])].join(' ')).includes(v)).slice(0,v?cases.length:5).map(c=>'<button class="sr" data-case="'+c.id+'">'+logoCaso(c)+'<span>'+e(c.entidad)+'<br><small>'+dia(c.referencia)+' · '+e(c.tipo)+'</small></span></button>');
+ const ps=countries.filter(iso=>v&&plain(d.paises[iso]+' '+local(d.paises[iso])).includes(v)).map(k=>'<a class="sr" href="#pais/'+k+'">'+d.paises[k]+' <small>País</small></a>');
+ const os=orgs.filter(o=>v&&plain(o.entidad+' '+o.sector+' '+local(o.sector)).includes(v)).map(o=>'<a class="sr" href="#entidad/'+o.id+'">'+logoOrg(o)+e(o.entidad)+' <small>Entidad</small></a>');
+ const cs=cases.filter(c=>plain([c.entidad,c.tipo,c.sector,local(c.tipo),local(c.sector),...zonasCaso(c).flatMap(k=>[d.paises[k],local(d.paises[k])]),c.resumen,c.referencia,c.id,c.seguimiento.estado.fase,...seg.relevantes(c.seguimiento).flatMap(x=>[x.texto,...x.categorias.map(k=>seg.tipos[k])])].join(' ')).includes(v)).slice(0,v?cases.length:5).map(c=>'<button class="sr" data-case="'+c.id+'">'+logoCaso(c)+'<span>'+e(c.entidad)+'<br><small>'+dia(c.referencia)+' · '+e(c.tipo)+'</small></span></button>');
  res.innerHTML=(!v?'<p class="meta">Últimos casos</p>':'')+[...ps,...os,...cs,...(v?novedades.avisos.filter(i=>plain(i.titulo+' '+i.url+' '+i.fuente).includes(v)).map(i=>ext(i.url,'Alerta · '+i.fuente+' · '+i.titulo+' ↗','sr')):[])].join('')||'<p class="meta">No hay resultados para esa búsqueda.</p>';
  $('#ampliar-busqueda').hidden=true;$('#ampliar-busqueda').href=enlaceConsulta(input.value);
  $('#ampliar-busqueda').textContent=v?'Buscar «'+input.value.trim().slice(0,40)+'» en los avisos de EE. UU.':'Explorar los avisos de EE. UU.';
@@ -354,7 +354,7 @@ function fuentesPage(){
    '<p>'+e(r.uso)+'</p><p class="meta">'+e(r.limite)+'</p>'+
    '<div class="vinculos">'+ext(r.url,'Abrir fuente ↗')+Object.entries(r.enlaces).map(([label,link])=>ext(link,label+' ↗')).join('')+'</div></details>').join('');
  }
- for(const boton of botones)boton.onclick=()=>listar(+boton.dataset.tipo);
+ for(const boton of botones)boton.onclick=()=>{listar(+boton.dataset.tipo);traducir(main)};
  listar(0);
 }
 function metodoPage(){
@@ -387,8 +387,9 @@ function render(){
  }
  document.body.classList.toggle('portada',!!main.querySelector('.hero'));
  window.dispatchEvent(new Event('vigia:vista'));
+ traducir(document.body);
  document.title=(main.querySelector('h1')?.innerText.replace(/\s+/g,' ')||'Observatorio de ciberincidentes')+' · Vigía';
- traducir(document.body);window.scrollTo(0,0);
+ window.scrollTo(0,0);
 }
 async function init(){
  const datos=$('#datos-iniciales');

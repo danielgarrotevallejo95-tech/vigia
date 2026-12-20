@@ -7,6 +7,7 @@ const read=f=>fs.readFileSync(path.resolve(dist,f),'utf8');
 const uri=(file,mime)=>'data:'+mime+';base64,'+fs.readFileSync(path.join(dist,file)).toString('base64');
 const data=['casos','espana','fuentes','atlas','repositorios','novedades'].map(k=>JSON.parse(read(k+'.json')));
 const [db]=data;
+require('./canales.cjs')(dist,db,data[5],process.argv.includes('--check'));
 const imp=require('../dist/impacto.js');
 const escapar=v=>String(v??'').replace(/[<>"'&]/g,k=>({'<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','&':'&amp;'}[k]));
 const mes='ene feb mar abr may jun jul ago sep oct nov dic'.split(' ');

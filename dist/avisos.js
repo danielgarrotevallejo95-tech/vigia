@@ -30,12 +30,13 @@ function datosAviso(r,indice){
  '<p class="cuerpo">'+(ca?'El nombre corresponde a quien envió el aviso. La organización que sufrió la brecha puede ser otra. El listado de California no incluye el volumen afectado.':'Las fechas y la clasificación corresponden al registro estatal. La cifra de residentes se limita a Washington.')+'</p>'+
  '<h3>Fechas documentadas</h3><dl>'+field('Fecha del aviso',dia(r.fecha,true))+(ca?
  field('Fechas de la brecha según el registro',r.fechas.length?r.fechas.map(x=>dia(x)).join('<br>'):'Sin precisar'):
- field('Inicio',dia(r.inicio,true))+field('Fin',dia(r.fin,true))+field('Causa',e(causas[r.causa]||'Sin precisar'))+field('Tipo',e(tipos[r.tipo]||'Sin precisar'))+field('Sector',e(sectores[r.sector]||'Sin precisar'))+field('Residentes de Washington',r.residentes==null?'Sin precisar':fmt(r.residentes))+field('ID del registro',e(r.id.replace('WA-',''))))+'</dl>'+
+ field('Inicio del incidente',dia(r.inicio,true))+field('Fin',dia(r.fin,true))+field('Causa',e(causas[r.causa]||'Sin precisar'))+field('Tipo',e(tipos[r.tipo]||'Sin precisar'))+field('Sector',e(sectores[r.sector]||'Sin precisar'))+field('Residentes de Washington',r.residentes==null?'Sin precisar':fmt(r.residentes))+field('ID del registro',e(r.id.replace('WA-',''))))+'</dl>'+
  (r.nota?'<p class="meta">'+r.nota.split(',').map(n=>e(notas[n]||'Revisar el registro de origen.')).join(' ')+'</p>':'')+
  '<p class="meta">El registro estatal no basta para determinar la gravedad, los datos concretos expuestos ni el estado de la investigación. Consulta el aviso original.</p><section class="consejo"><h3>Qué hacer si te afecta</h3><small>Orientación general</small><p>Confirma el aviso en la web oficial de la entidad antes de compartir datos o seguir enlaces.</p>'+ext('https://consumidor.ftc.gov/alertas-para-consumidores/2025/04/protegete-de-las-estafas-de-phishing','FTC · prevención del fraude','doc-impacto')+'</section><div class="enlaces-aviso">'+fuenteAviso(r.z)+'</div>'+
  (r.rel.length?'<h3>Posibles coincidencias</h3><p class="meta nota-cruce">Coinciden el nombre y una fecha de la brecha en ambos registros. La coincidencia no basta para confirmar que sea el mismo suceso.</p>'+
  r.rel.map(id=>{const otro=indice.d.get(id);return '<button class="ficha-link cruce" data-aviso="'+id+'">'+estados[otro.z]+'<span>Aviso del '+dia(otro.fecha)+'</span></button>'}).join(''):'');
  abrir('Aviso oficial · '+estados[r.z],html);
+ traducir(dialog);
  dialog.querySelectorAll('[data-aviso]').forEach(b=>b.onclick=()=>datosAviso(indice.d.get(b.dataset.aviso),indice));
 }
 function eleccion(id,etiqueta,lista,valor,titulo){
@@ -124,7 +125,7 @@ async function avisos(params){
   $('#filas-us').querySelectorAll('[data-aviso]').forEach(btn=>btn.onclick=()=>datosAviso(idx.d.get(btn.dataset.aviso),idx));
   $('#paginador').innerHTML=(num>1)?'<button id="prev-us" '+(pagina===1?'disabled':'')+'>Anterior</button><span>Página '+pagina+' de '+num+'</span><button id="next-us" '+(pagina===num?'disabled':'')+'>Siguiente</button>':'';
   if(num>1){
-   function mover(n){pagina+=n;pintarTabla();$('#total-us').focus({preventScroll:true});$('#total-us').scrollIntoView({block:'start'})}
+   function mover(n){pagina+=n;pintarTabla();traducir(main);$('#total-us').focus({preventScroll:true});$('#total-us').scrollIntoView({block:'start'})}
    $('#prev-us').onclick=()=>mover(-1);$('#next-us').onclick=()=>mover(1);
   }
  }
@@ -146,7 +147,7 @@ async function avisos(params){
       const objetivo=f.anio&&v.length===2?$('#grafica-us [data-periodo="'+v+'"]'):$('#periodo-us');
       objetivo?.focus({preventScroll:true});
    });
-   pintarTabla();
+   pintarTabla();traducir(main);
  }
  $('#registro').onchange=ev=>{f.zona=ev.target.value;limpiar();filtrosExtra();refresh()};
  input.oninput=()=>{f.buscar=input.value;refresh()};

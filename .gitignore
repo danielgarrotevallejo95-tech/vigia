@@ -3,3 +3,6 @@ dist/marcas/
 dist/index.html
 dist/lectura.html
 dist/casos.json
+
+dist/casos.xml
+dist/alertas.xml

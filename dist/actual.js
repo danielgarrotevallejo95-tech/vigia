@@ -13,7 +13,7 @@ const familia=sector=>({
 function leer(k,f){try{return JSON.parse(localStorage.getItem('vg-'+k))??f}catch{return f}}
 function guardar(k,v){try{localStorage.setItem('vg-'+k,JSON.stringify(v));return true}catch{return false}}
 const guardados=new Set(leer('seguidas',[]));
-const fechaSync=x=>x?new Date(x).toLocaleString('es-ES',{timeZone:'Europe/Madrid',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' · Madrid':'Pendiente';
+const fechaSync=x=>x?new Date(x).toLocaleString(idioma==='es'?'es-ES':idioma,{timeZone:'Europe/Madrid',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' · Madrid':'Pendiente';
 function sync(){
  const old=!novedades.sincronizado||Date.now()-Date.parse(novedades.sincronizado)>4*3600000;
  return '<a href="#alertas" class="sync '+(old||novedades.fallos.length?'lento':'')+'"><i></i>'+(old?'Revisar conexión':novedades.fallos.length?'Lectura parcial':'Alertas')+' · '+fechaSync(novedades.sincronizado)+'</a>';
@@ -38,14 +38,21 @@ function alertas(){
  main.innerHTML=head('Alertas','Titulares de fuentes externas. El mapa incluye solo casos revisados.', 'Seguimiento · Cada dos horas',sync())+
  '<div class="acciones"><a class="accion" aria-pressed="'+!solo+'" href="#alertas">Todas</a><a class="accion" aria-pressed="'+solo+'" href="#alertas/favoritas">★ Favoritas</a><button class="accion" id="notificar"></button></div>'+
  '<p class="meta" id="aviso-pref"></p><div id="mis-empresas" class="acciones">'+orgs.filter(o=>guardados.has(o.id)).map(seguir).join('')+'<a class="accion" href="#entidades">Elegir empresas</a></div>'+
+ '<details class="rss"><summary>Suscribirse por RSS</summary><p class="meta">Copia un enlace en tu lector RSS. El lector puede avisarte con Vigía cerrada.</p>'+
+ ['casos','alertas'].map((k,i)=>'<div class="acciones"><a href="./'+k+'.xml">'+(i?'Alertas externas':'Casos revisados')+' ↗</a><button type="button" class="accion" data-rss="'+k+'">Copiar enlace</button></div>').join('')+'</details>'+
  '<div class="herr-alertas"><input id="texto-alerta" type="search" aria-label="Buscar alertas" placeholder="Buscar alertas"><select id="canal" aria-label="Fuente">'+option('','Todas las fuentes','')+uniq(novedades.avisos.map(i=>i.fuente)).map(n=>option(n,n,'')).join('')+'</select></div><div id="boletin"></div>'+
  '<details class="salud"><summary>Estado de los canales</summary>'+[...novedades.leidos,...novedades.fallos].map(n=>'<p>'+e(n)+' · '+(novedades.fallos.includes(n)?'Sin respuesta · ':'')+fechaSync(novedades.ultimaLectura?.[n])+'</p>').join('')+'</details>';
+ main.querySelectorAll('[data-rss]').forEach(btn=>btn.onclick=async()=>{
+  const url=btn.previousElementSibling.href;
+  try{await navigator.clipboard.writeText(url);btn.textContent=local('Enlace copiado')}
+  catch{window.prompt(local('Copiar enlace'),url)}
+ });
  function mostrar(){
   const q=plain($('#texto-alerta').value),canal=$('#canal').value;
   const items=novedades.avisos.filter(i=>(!solo||relevante(i))&&(!canal||i.fuente===canal)&&plain(i.titulo+' '+i.fuente+' '+i.url).includes(q));
   const grupos=unir(items);
   $('#boletin').innerHTML=(solo&&!guardados.size?'<p>Abre una empresa y pulsa «Seguir» para recibir sus novedades aquí.</p>':'')+'<p class="meta">'+plural(grupos.length,'alerta','alertas')+' · '+plural(items.length,'referencia','referencias')+'</p>'+grupos.map(g=>{
-   const i=g[0],id=asociado(i);
+   const i=g[0],id=g.map(asociado).find(Boolean);
    return '<article><div class="meta">'+dia(i.fecha.slice(0,10))+' · '+e(i.categoria||'Otros')+' · '+(id?'Documentado':i.pendiente?'Sin confirmar':'Pendiente de revisión')+'</div><h3>'+e(i.titulo)+'</h3><div class="acciones">'+g.map(x=>ext(x.url,x.fuente+' ↗')).join('')+(id?'<a class="accion" href="#caso/'+id+'">Ver ficha</a>':'')+'</div></article>'
   }).join('');
   traducir($('#boletin'));
@@ -53,16 +60,16 @@ function alertas(){
  $('#texto-alerta').oninput=$('#canal').onchange=mostrar;mostrar();
  const b=$('#notificar'),info=$('#aviso-pref');
  const refresh=()=>{
-  b.textContent=leer('avisos',false)?'Desactivar avisos':'Activar avisos';
-  info.textContent='Preferencias locales. Los avisos del sistema requieren permiso y la web abierta. En iPhone, añade Vigía a la pantalla de inicio.';
+  b.textContent=local(leer('avisos',false)?'Desactivar avisos':'Activar avisos');
+  info.textContent=local('Preferencias locales. Los avisos del sistema requieren permiso y la web abierta. En iPhone, añade Vigía a la pantalla de inicio.');
  };
  refresh();b.onclick=async()=>{
   if(leer('avisos',false)){guardar('avisos',false);refresh();return}
-  if(!('Notification' in window)||!navigator.serviceWorker){info.textContent='Avisos del sistema no disponibles. Consulta Favoritas.';return}
+  if(!('Notification' in window)||!navigator.serviceWorker){info.textContent=local('Avisos del sistema no disponibles. Consulta Favoritas.');return}
   try{
    if(await Notification.requestPermission()!=='granted')throw Error();
    guardar('vistas',novedades.avisos.map(x=>x.url));guardar('avisos',true);refresh();
-  }catch{info.textContent='No hay permiso para notificaciones.'}
+  }catch{info.textContent=local('No hay permiso para notificaciones.')}
  }
 }
 async function actualizarAlertas(){
@@ -82,7 +89,7 @@ async function actualizarAlertas(){
    const q=$('#texto-alerta').value,v=$('#canal').value;
    alertas();$('#texto-alerta').value=q;$('#canal').value=v;$('#texto-alerta').oninput();traducir(main);
   }
-  if($('.sync'))$('.sync').outerHTML=sync();
+  if($('.sync')){$('.sync').outerHTML=sync();traducir($('.sync'))}
  }catch{}
 }
 document.addEventListener('click',ev=>{
@@ -115,7 +122,7 @@ function estadisticas(){
 function compartir(c){
  const b=$('#compartir');b.onclick=async()=>{
   const link=new URL('#caso/'+c.id,location.href).href;
-  try{if(navigator.share)await navigator.share({title:c.entidad+' · Vigía',url:link});else{await navigator.clipboard.writeText(link);b.textContent='Enlace copiado'}}catch(err){if(err.name!=='AbortError')window.prompt('Enlace',link)}
+  try{if(navigator.share)await navigator.share({title:c.entidad+' · Vigía',url:link});else{await navigator.clipboard.writeText(link);b.textContent=local('Enlace copiado')}}catch(err){if(err.name!=='AbortError')window.prompt('Enlace',link)}
  };
 }
 function configurar(){

@@ -67,3 +67,8 @@ html[data-tema=claro]{color-scheme:light;--bg:#f4f7fb;--ink:#172839;--strong:#0d
 #aviso-pref{margin:14px 0}
 #boletin .meta{margin-block:8px}
 dialog .acciones{margin:14px 0}
+.rss{border-block:1px solid var(--rule);margin-top:22px;padding:14px 0}
+.rss summary{cursor:pointer;color:var(--accent)}
+.rss p{margin:12px 0}
+.rss .acciones{max-width:480px;justify-content:space-between;margin:9px 0}
+html[lang=en] .hero .selector:nth-child(2){min-width:151px}

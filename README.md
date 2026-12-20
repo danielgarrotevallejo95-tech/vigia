@@ -25,3 +25,8 @@ La web se instala desde el navegador por HTTPS. La caché permite consultar la �
 La compilación combina src/base.json con src/revisados.json y genera dist/casos.json. Para añadir un caso, contrastar las fuentes, buscar posibles duplicados y añadir a revisados una ficha con identificador estable, fechas, entidad, evidencia y alcance. Omitir la cifra cuando se desconoce. Las alertas de terceros se agrupan por fecha y titular o coincidencias temáticas concretas. Revisar cada enlace antes de incorporarlo. El historial conserva metadatos de los enlaces y el resultado de cada ciclo publicado.
 
 Las preferencias y empresas seguidas se guardan en el navegador. Los avisos requieren permiso, un navegador compatible y la página visible. La traducción al catalán e inglés cubre los controles principales.
+
+## Canales RSS y enlaces de idioma
+Cada compilación genera dos RSS 2.0 públicos. El canal [casos.xml](https://danielgarrotevallejo95-tech.github.io/vigia/casos.xml) contiene fichas revisadas ordenadas por fecha de referencia. El canal [alertas.xml](https://danielgarrotevallejo95-tech.github.io/vigia/alertas.xml) contiene titulares agrupados, con enlace a la primera fuente de cada grupo. Un lector externo decide la frecuencia de lectura y las notificaciones. Ningún canal incluye preferencias personales.
+
+Los enlaces aceptan `?lang=es`, `?lang=ca` o `?lang=en` antes de la ruta con almohadilla. El parámetro no cambia la preferencia del dispositivo. La selección manual del pie de página sí se guarda en el navegador.
