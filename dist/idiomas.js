@@ -2,6 +2,16 @@
 const idiomaURL=new URLSearchParams(location.search).get('lang');
 const idioma=['es','en','ca'].includes(idiomaURL)?idiomaURL:['ca','en'].includes(leer('lang','es'))?leer('lang','es'):'es';
 const lex=new Map(`Inicio|Inici|Home
+Análisis|Anàlisi|Analysis
+Última lectura|Última lectura|Last check
+Cobertura por país|Cobertura per país|Coverage by country
+Fecha de publicación · M millones · ≈ estimación|Data de publicació · M milions · ≈ estimació|Publication date · M millions · ≈ estimate
+estaciones de servicio|estacions de servei|fuel stations
+Sin cifra|Sense xifra|Undisclosed
+Detección no publicada|Detecció no publicada|Detection date undisclosed
+Proveedor o tercero|Proveïdor o tercer|Supplier or third party
+Fecha de publicación|Data de publicació|Publication date
+Aviso automático|Avís automàtic|Automatic notice
 Ciberataque|Ciberatac|Cyberattack
 Robo o error|Robatori o error|Theft or mistake
 Malware|Malware|Malware
@@ -342,11 +352,11 @@ Elegir empresas|Tria empreses|Choose companies
 Activar avisos|Activa els avisos|Enable notifications
 Desactivar avisos|Desactiva els avisos|Disable notifications
 Preferencias locales. Los avisos del sistema requieren permiso y la web abierta. En iPhone, añade Vigía a la pantalla de inicio.|Preferències locals. Els avisos requereixen permís i el web obert. A l’iPhone, afegeix Vigía a la pantalla d’inici.|Local settings. Notifications require permission and an open page. On iPhone, add Vigía to your home screen.
-Titulares de fuentes externas. El mapa incluye solo casos revisados.|Titulars de fonts externes. El mapa només inclou casos revisats.|External headlines. Only reviewed cases appear on the map.
+Titulares de fuentes externas. Las alertas pendientes quedan fuera del mapa.|Titulars de fonts externes. Els avisos pendents queden fora del mapa.|External headlines. Pending alerts are excluded from the map.
 Seguimiento · Cada dos horas|Seguiment · Cada dues hores|Monitoring · Every two hours
 Estado de los canales|Estat dels canals|Feed status
 Todas las fuentes|Totes les fonts|All sources
-Casos revisados según la fecha de publicación. Un mismo incidente puede afectar a varios países.|Casos revisats per data de publicació. Un mateix incident pot afectar diversos països.|Reviewed cases by publication date. A single incident may affect multiple countries.
+Casos por fecha de publicación. Un mismo incidente puede afectar a varios países.|Casos per data de publicació. Un mateix incident pot afectar diversos països.|Reviewed cases by publication date. A single incident may affect multiple countries.
 Cobertura de Vigía|Cobertura de Vigía|Vigía coverage
 Sectores · Global|Sectors · Global|Sectors · Global
 Países afectados|Països afectats|Affected countries

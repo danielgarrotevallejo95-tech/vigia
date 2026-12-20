@@ -16,7 +16,7 @@ const guardados=new Set(leer('seguidas',[]));
 const fechaSync=x=>x?new Date(x).toLocaleString(idioma==='es'?'es-ES':idioma,{timeZone:'Europe/Madrid',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' · Madrid':'Pendiente';
 function sync(){
  const old=!novedades.sincronizado||Date.now()-Date.parse(novedades.sincronizado)>4*3600000;
- return '<a href="#alertas" class="sync '+(old||novedades.fallos.length?'lento':'')+'"><i></i>'+(old?'Revisar conexión':novedades.fallos.length?'Lectura parcial':'Alertas')+' · '+fechaSync(novedades.sincronizado)+'</a>';
+ return '<a href="#alertas" class="sync '+(old||novedades.fallos.length?'lento':'')+'"><i></i>'+(old?'Revisar conexión':novedades.fallos.length?'Lectura parcial':local('Última lectura'))+' · '+fechaSync(novedades.sincronizado)+'</a>';
 }
 function zonasCaso(c){return uniq([c.pais,...d.geografia.filter(g=>g.incidente===c.id).map(g=>g.iso)])}
 function territorios(ls){return uniq(ls.flatMap(zonasCaso)).sort((a,b)=>orden(d.paises[a],d.paises[b]))}
@@ -24,18 +24,22 @@ function enZona(c,z){return !z||zonasCaso(c).some(k=>k===z||d.regiones[k]===z)}
 function seguir(o){return '<button class="accion" data-seguir="'+e(o.id)+'" aria-pressed="'+guardados.has(o.id)+'">'+(guardados.has(o.id)?'★ Siguiendo':'☆ Seguir')+' '+e(o.entidad)+'</button>'}
 function unir(items){
  const grupos=new Map();
- for(const x of items){const k=x.grupo||x.url;if(!grupos.has(k))grupos.set(k,[]);grupos.get(k).push(x)}
+ for(const x of items){const ids=x.url&&typeof d!=='undefined'&&d?.indiceFuentes?asociados(x):[];const k=ids.length?'caso-'+ids.join('|'):x.grupo||x.url;if(!grupos.has(k))grupos.set(k,[]);grupos.get(k).push(x)}
  return [...grupos.values()];
 }
-const vinculos={'grifols-2026-12-17':'VG-059','gls-2026-12-18':'VG-001','renfe-2026-12-18':'VG-002','chollometro-2026-12-18':'VG-038','laliga-2026-11-23':'VG-033'};
-function asociado(item){return vinculos[item.url.split('/').filter(Boolean).at(-1)]}
+const vinculos={'grifols-2026-12-17':'VG-059','gls-2026-12-18':'VG-001','renfe-2026-12-18':'VG-002','chollometro-2026-12-18':'VG-038','laliga-2026-11-23':'VG-033','milanuncios-2026-12-16':'VG-032','bookingcom-warns-of-third-party-breach-exposing-id-verification-data':'VG-037','polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales':'VG-071','poland-orlen-tauron-cyber-incidents-disruptions':'VG-071'};
+function asociados(item){
+ const k=item.url.split('/').filter(Boolean).at(-1),id=Object.hasOwn(vinculos,k)?vinculos[k]:null;
+ if(id==='VG-071')return ['VG-071','VG-076'];
+ return id?[id]:d.indiceFuentes[item.url]||[];
+}
 function relevante(i){
  const s=plain(i.titulo+' '+i.url);
- return orgs.some(o=>guardados.has(o.id)&&(s.includes(plain(o.entidad.split(' (')[0]))||s.includes('/'+o.id+'-')||related(asociado(i)).includes(o.id)));
+ return orgs.some(o=>guardados.has(o.id)&&(s.includes(plain(o.entidad.split(' (')[0]))||s.includes('/'+o.id+'-')||asociados(i).some(id=>related(id).includes(o.id))));
 }
 function alertas(){
  const solo=location.hash.includes('favoritas');
- main.innerHTML=head('Alertas','Titulares de fuentes externas. El mapa incluye solo casos revisados.', 'Seguimiento · Cada dos horas',sync())+
+ main.innerHTML=head('Alertas','Titulares de fuentes externas. Las alertas pendientes quedan fuera del mapa.', 'Seguimiento · Cada dos horas',sync())+
  '<div class="acciones"><a class="accion" aria-pressed="'+!solo+'" href="#alertas">Todas</a><a class="accion" aria-pressed="'+solo+'" href="#alertas/favoritas">★ Favoritas</a><button class="accion" id="notificar"></button></div>'+
  '<p class="meta" id="aviso-pref"></p><div id="mis-empresas" class="acciones">'+orgs.filter(o=>guardados.has(o.id)).map(seguir).join('')+'<a class="accion" href="#entidades">Elegir empresas</a></div>'+
  '<details class="rss"><summary>Suscribirse por RSS</summary><p class="meta">Copia un enlace en tu lector RSS. El lector puede avisarte con Vigía cerrada.</p>'+
@@ -52,8 +56,8 @@ function alertas(){
   const items=novedades.avisos.filter(i=>(!solo||relevante(i))&&(!canal||i.fuente===canal)&&plain(i.titulo+' '+i.fuente+' '+i.url).includes(q));
   const grupos=unir(items);
   $('#boletin').innerHTML=(solo&&!guardados.size?'<p>Abre una empresa y pulsa «Seguir» para recibir sus novedades aquí.</p>':'')+'<p class="meta">'+plural(grupos.length,'alerta','alertas')+' · '+plural(items.length,'referencia','referencias')+'</p>'+grupos.map(g=>{
-   const i=g[0],id=g.map(asociado).find(Boolean);
-   return '<article><div class="meta">'+dia(i.fecha.slice(0,10))+' · '+e(i.categoria||'Otros')+' · '+(id?'Documentado':i.pendiente?'Sin confirmar':'Pendiente de revisión')+'</div><h3>'+e(i.titulo)+'</h3><div class="acciones">'+g.map(x=>ext(x.url,x.fuente+' ↗')).join('')+(id?'<a class="accion" href="#caso/'+id+'">Ver ficha</a>':'')+'</div></article>'
+   const i=g[0],ids=uniq(g.flatMap(asociados)),id=ids.length;
+   return '<article><div class="meta">'+dia(i.fecha.slice(0,10))+' · '+e(i.categoria||'Otros')+' · '+(id?'Documentado':i.pendiente?'Sin confirmar':'Pendiente de revisión')+'</div><h3>'+e(i.titulo)+'</h3><div class="acciones">'+g.map(x=>ext(x.url,x.fuente+' ↗')).join('')+ids.map(k=>'<a class="accion" href="#caso/'+k+'">'+(ids.length>1?e(linked(k,cases).entidad):'Ver ficha')+'</a>').join('')+'</div></article>'
   }).join('');
   traducir($('#boletin'));
  }
@@ -101,8 +105,8 @@ document.addEventListener('click',ev=>{
  traducir(document.body);
 });
 function estadisticas(){
- main.innerHTML=head('Estadísticas','Casos revisados según la fecha de publicación. Un mismo incidente puede afectar a varios países.','Cobertura de Vigía')+
- '<div class="acciones"><a class="accion" href="#espana">España · AEPD</a><a class="accion" href="#avisos">EE. UU. · Registros oficiales</a></div>'+
+ main.innerHTML=head('Análisis','Casos por fecha de publicación. Un mismo incidente puede afectar a varios países.','Cobertura de Vigía')+
+ '<div class="acciones"><a class="accion" href="#espana">España · AEPD</a></div>'+
  '<div class="comparador">'+['ES','US'].map((k,i)=>'<label>País '+(i+1)+'<select id="comparar'+i+'">'+countries.map(c=>option(c,d.paises[c],k)).join('')+'</select></label>').join('')+
  '<label>Periodo<select id="periodo-comp">'+periods.map(([k,n])=>option(k,n,'')).join('')+'</select></label></div><div id="comparacion"></div>';
  function contar(){
@@ -114,7 +118,7 @@ function estadisticas(){
   const anos=uniq(list.map(c=>c.referencia.slice(0,4))).sort();
   $('#comparacion').innerHTML='<div class="dos">'+ambos.map(k=>'<a href="'+url('pais/'+k,'',t)+'"><b>'+pais(k).length+'</b>'+e(d.paises[k])+' · '+plural(totalOrgs(pais(k)),'entidad','entidades')+' ↗</a>').join('')+'</div>'+
   '<div class="dos">'+ambos.map(k=>barras('Evolución · '+d.paises[k],anos.map(y=>[y,pais(k).filter(c=>c.referencia.startsWith(y)).length]))).join('')+'</div>'+
-  barras('Sectores · Global',sectores)+barras('Países afectados',countries.map(k=>[d.paises[k],pais(k).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]))+'<p class="meta">Los recuentos reflejan la muestra de Vigía. No indican la probabilidad de sufrir un ataque.</p>';
+  barras('Sectores · Global',sectores)+barras('Cobertura por país',countries.map(k=>[d.paises[k],pais(k).length]).filter(x=>x[1]))+'<p class="meta">Los recuentos reflejan la muestra de Vigía. No indican la probabilidad de sufrir un ataque.</p><a class="enlace" href="#avisos">EE. UU. · Registros oficiales</a>';
   traducir($('#comparacion'))
  }
  main.querySelectorAll('select').forEach(el=>el.onchange=contar);contar();

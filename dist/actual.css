@@ -72,3 +72,41 @@ dialog .acciones{margin:14px 0}
 .rss p{margin:12px 0}
 .rss .acciones{max-width:480px;justify-content:space-between;margin:9px 0}
 html[lang=en] .hero .selector:nth-child(2){min-width:151px}
+/* Resumen por fecha de publicación */
+:root{--glass:linear-gradient(124deg,#eff9ff16,#ffffff07),#182e4457;--borde:inset 0 1px #ffffff38,inset 0 0 0 1px #e2eeff1a,0 5px 16px #020d1910}
+#balance{margin:0 auto clamp(36px,4.1vw,64px)}
+.corte{font-size:.865rem;color:var(--muted);margin:0 0 12px 3px}
+.metricas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-radius:26px;border:1px solid var(--rule);background:linear-gradient(118deg,#adcfff0c,transparent),var(--faint);padding:22px 0}
+.metrica{display:grid;grid-template-rows:auto 1fr auto;align-items:center;padding:0 clamp(16px,2.1vw,34px);gap:10px;overflow-wrap:anywhere}
+.metrica+.metrica{border-left:1px solid var(--rule)}
+.metrica span,.metrica small,.empate{color:var(--muted);font-size:.9rem;line-height:1.35}
+.metrica small{font-size:.82rem}
+.metrica strong{font-size:clamp(1.9rem,2.7vw,2.8rem);font-weight:400;letter-spacing:-.05em;line-height:1.1;font-variant-numeric:tabular-nums}
+.metrica.criticos strong:before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:#df6358;margin-right:10px;vertical-align:middle}
+.metrica.sector strong{font-size:clamp(1.17rem,1.66vw,1.85rem);line-height:1.16;letter-spacing:-.035em;text-wrap:balance}
+.empate{margin-top:10px}.empate summary{cursor:pointer}
+.union{position:absolute;height:1px;background:#ffe5c491;transform-origin:left center;pointer-events:none}
+#pines .marca-pais{pointer-events:none}
+#pines .pin:focus-visible{outline:2px solid #fff}
+.auto-label,.sin-cifra{font-size:.85rem;color:var(--muted)}
+.auto-label{display:block}
+.fechas{border-radius:18px;background:var(--faint);padding:6px 16px;margin:18px 0}
+.fechas>div:last-child{border-bottom:0}
+.listado .fila .par{font-weight:400}
+.listado .fila{padding-block:20px}
+@media(min-width:731px){.listado .fila .par{font-size:clamp(1rem,1.23vw,1.25rem)}}
+@media(max-width:850px){
+ .metricas{grid-template-columns:repeat(2,minmax(0,1fr));padding:0;border-radius:21px}
+ .metrica{padding:16px;gap:6px}.metrica:nth-child(3){border-left:0}.metrica:nth-child(n+3){border-top:1px solid var(--rule)}
+ .metrica span{font-size:.82rem}.metrica small{font-size:.78rem}
+ .metrica strong{font-size:1.85rem}.metrica.sector strong{font-size:1.1rem}
+ .corte{font-size:.795rem}.listado .fila{padding-block:16px}
+}
+@media(max-width:375px){.metrica{padding:12px}.metrica span,.metrica small{font-size:.75rem}}
+@media(prefers-reduced-motion:no-preference){
+ .metrica strong,main>.bloque,main>.directorio,main>.aviso-area,main>.comparador{animation:subir .26s var(--ease) both}
+ @keyframes subir{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}
+}
+[data-tema=claro] .inicial .panorama{background:linear-gradient(#263f58 0 70px,#e6eef7 72px,transparent)}
+[data-tema=claro] .lectura :is(small,.corte,.etiqueta){color:var(--muted)}
+#balance .corte{color:var(--muted)}

@@ -21,7 +21,7 @@ jobs:
         run: |
           tar -xzf marcas.tar.gz -C dist
           python3 scripts/recopilar.py
-          node scripts/inicio.cjs
+          node scripts/inicio.cjs --incorporar
           python3 scripts/enlaces.py
           python3 tests/rss.py
           for test in tests/*.cjs; do node "$test"; done

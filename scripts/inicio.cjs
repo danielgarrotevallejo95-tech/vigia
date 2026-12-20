@@ -28,14 +28,14 @@ function seccion(rapida){
   return '<details id="'+escapar(c.id)+'"><summary><b>'+escapar(c.entidad)+'</b><small>'+dia(c.referencia)+' · '+escapar(db.paises[c.pais])+' · '+escapar(c.tipo)+'</small></summary><p>'+escapar(c.resumen)+'</p><p>'+volumen+'</p><p>'+enlaces+'</p></details>';
  }).join('\n');
  return '<section class="lectura">'+(rapida?'<a class="volver" href="./">Abrir el mapa interactivo</a>':'')+
- '<div class="etiqueta">Vigía · Versión de lectura</div><h1>Ciberincidentes en el mundo</h1><p>'+lista.length+' incidentes · '+db.organizaciones.length+' entidades · '+new Set(lista.map(c=>c.pais)).size+' países</p><p class="corte">Consulta documental por incidente. Toca cada entidad para consultar el caso y las fuentes.</p>'+casos+'</section>';
+ '<div class="etiqueta">Vigía · Versión de lectura</div><h1>Ciberincidentes en el mundo</h1><p>'+lista.length+' incidentes · '+db.organizaciones.length+' entidades · '+new Set(db.geografia.map(g=>g.iso)).size+' países</p><p class="corte">Consulta documental por incidente. Toca cada entidad para consultar el caso y las fuentes.</p>'+casos+'</section>';
 }
 const cssLigera=read('../src/lectura.css');
 const simple='<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#203549"><title>Vigía · Versión ligera</title><link rel="icon" href="data:,"><style>'+cssLigera+'</style></head><body class="ligera"><main>'+seccion(true)+'</main></body></html>\n';
 const css=['estilo','tendencias','impacto','fichas','cristal','actual'].map(k=>read(k+'.css')).join('\n');
 const tipos=(css.match(/^@font-face.*$/gm)||[]).map(line=>line.replace(/url\(([^)]+)\)/,(_,f)=>'url('+uri(f,'font/ttf')+')')).join('\n');
 const estilos=css.replace(/^@font-face.*$/gm,'').replace('url(cumbre.webp)','url('+uri('cumbre.webp','image/webp')+')')+'\n'+cssLigera;
-const nombres=['impacto','archivo','avisos','espana','seguimiento','navegacion','mapa','movil','actual','idiomas','panel'];
+const nombres=['impacto','archivo','avisos','espana','seguimiento','navegacion','mapa','movil','actual','idiomas','resumen','panel'];
 const js=nombres.map(n=>{
  const source=read(n+'.js').split('\n').map(line=>line.trimEnd()).join('\n');
  if(/<\/script/i.test(source))throw Error('Cierre script en '+n);

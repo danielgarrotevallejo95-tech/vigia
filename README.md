@@ -30,3 +30,6 @@ Las preferencias y empresas seguidas se guardan en el navegador. Los avisos requ
 Cada compilación genera dos RSS 2.0 públicos. El canal [casos.xml](https://danielgarrotevallejo95-tech.github.io/vigia/casos.xml) contiene fichas revisadas ordenadas por fecha de referencia. El canal [alertas.xml](https://danielgarrotevallejo95-tech.github.io/vigia/alertas.xml) contiene titulares agrupados, con enlace a la primera fuente de cada grupo. Un lector externo decide la frecuencia de lectura y las notificaciones. Ningún canal incluye preferencias personales.
 
 Los enlaces aceptan `?lang=es`, `?lang=ca` o `?lang=en` antes de la ruta con almohadilla. El parámetro no cambia la preferencia del dispositivo. La selección manual del pie de página sí se guarda en el navegador.
+
+## Criterios de incorporación
+El flujo con --incorporar conserva en historial/oficiales.json las confirmaciones explícitas de INCIBE-CERT de los últimos siete días que identifican a una única entidad del catálogo y superan las comprobaciones de URL y duplicidad (90 días por entidad). Estas fichas llevan una etiqueta automática. El resto de titulares queda en Alertas para revisión editorial. Las comparativas de portada utilizan la fecha de publicación, con ventanas fijas de 7 y 30 días. Los recuentos geográficos pueden solaparse en casos internacionales.

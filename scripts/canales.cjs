@@ -18,7 +18,7 @@ module.exports=(dist,db,feed,check)=>{
   fs.writeFileSync(file,channel);
  }
  build('casos','Casos revisados','Fichas por fecha de referencia. La revisión documental no implica que se confirme cada alegación.','#incidentes',
-  [...db.incidentes].sort((a,b)=>b.referencia.localeCompare(a.referencia)).map(c=>[c.id,c.entidad+' · '+c.tipo,base+'#caso/'+c.id,c.referencia,c.verificacion+' · '+c.seguimiento.estado.fase+'. '+c.resumen]));
+  db.incidentes.filter(c=>!c.automatico).sort((a,b)=>b.referencia.localeCompare(a.referencia)).map(c=>[c.id,c.entidad+' · '+c.tipo,base+'#caso/'+c.id,c.referencia,c.verificacion+' · '+c.seguimiento.estado.fase+'. '+c.resumen]));
  const grupos=new Map();
  for(const item of feed.avisos){
   const key=item.grupo||item.url;

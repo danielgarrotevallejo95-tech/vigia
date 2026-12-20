@@ -14,7 +14,7 @@ feeds={
  'BleepingComputer':'https://www.bleepingcomputer.com/feed/',
  'SecurityWeek':'https://www.securityweek.com/feed/'
 }
-pat=re.compile(r'filtraci|robo de datos|ciberataque|brecha|acceso.{0,12}no autoriz|intrusi[oó]n|ransomware|denegaci[oó]n de servicio|ddos|breach|data theft|cyber.?attack|data leak|data exposure|data stolen|stole.{0,20}data|hacked|cybersecurity incident',re.I)
+pat=re.compile(r'filtraci|robo de datos|ciberataque|brecha|accesos?.{0,12}no autoriz|intrusi[oó]n|ransomware|denegaci[oó]n de servicio|ddos|breach|data theft|cyber.?attack|data leak|data exposure|data stolen|stole.{0,20}data|hacked|cybersecurity incident',re.I)
 def parse(name,raw):
  if not raw or len(raw)>3000000 or b'<!DOCTYPE' in raw.upper():raise ValueError('XML no admitido')
  items=ET.fromstring(raw).findall('.//item')

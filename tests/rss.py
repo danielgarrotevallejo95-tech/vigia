@@ -22,6 +22,7 @@ else: raise AssertionError('No se detectó la caída total')
 from xml.etree import ElementTree as ET
 from email.utils import parsedate_to_datetime
 db=json.loads((dest.parent/'casos.json').read_text())
+db['incidentes']=[c for c in db['incidentes'] if not c.get('automatico')]
 for canal,total in [('alertas',len({a.get('grupo') or a['url'] for a in p['avisos']})),('casos',len(db['incidentes']))]:
  items=ET.parse(dest.parent/(canal+'.xml')).findall('channel/item')
  assert len(items)==len({i.findtext('guid') for i in items})==total

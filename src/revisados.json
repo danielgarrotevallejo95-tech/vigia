@@ -53,7 +53,7 @@
       ]
     ],
     "cifra": null,
-    "dominio": null
+    "dominio": "dkv.es"
   },
   {
     "id": "VG-061",
@@ -86,7 +86,7 @@
       "Alcance parcial",
       "Personas con datos publicados según INCIBE-CERT. El alcance potencial es mayor."
     ],
-    "dominio": null,
+    "dominio": "phonehouse.es",
     "hito": {
       "fecha": "2021-04-11",
       "titulo": "Ataque atribuido",
@@ -192,5 +192,537 @@
     },
     "inicio": "2022-11-25",
     "precision": "Fecha estimada"
+  },
+  {
+    "id": "VG-064",
+    "revision": "2026-12-20",
+    "entidad": "Ayuntamiento de Murcia",
+    "slug": "ayto-murcia",
+    "pais": "ES",
+    "sector": "Administración pública",
+    "referencia": "2026-12-20",
+    "tipo": "Incidente de seguridad",
+    "resumen": "El Ayuntamiento de Murcia comunicó que había contenido un ataque sin interrupción de los servicios municipales.",
+    "fase": "Contenido",
+    "estado": "El Ayuntamiento informó de que los servicios municipales seguían operativos.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "Servicios municipales operativos según el Ayuntamiento. No consta un volumen de datos expuestos.",
+    "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
+    "fuentes": [
+      [
+        "cadenaser.com",
+        "Prensa",
+        "https://cadenaser.com/murcia/2026/12/20/el-ayuntamiento-de-murcia-contiene-un-ciberataque-sin-afectar-a-los-servicios-municipales-radio-murcia/"
+      ]
+    ],
+    "dominio": "murcia.es"
+  },
+  {
+    "id": "VG-065",
+    "revision": "2026-12-20",
+    "entidad": "Ayuntamiento de El Ejido",
+    "slug": "ayto-el-ejido",
+    "pais": "ES",
+    "sector": "Administración pública",
+    "referencia": "2026-12-19",
+    "tipo": "Acceso no autorizado",
+    "resumen": "El acceso afectó al sistema de prevención de riesgos del personal municipal. No se ha confirmado la extracción de información.",
+    "fase": "Contenido",
+    "estado": "El acceso se eliminó el 22 de noviembre. La extracción de datos sigue sin confirmarse.",
+    "grado": "posible",
+    "categorias": [
+      "laboral",
+      "identidad",
+      "salud"
+    ],
+    "datos": "Sistema de prevención laboral. Posible exposición de datos de empleados y fechas de revisiones. Acceso eliminado el 22 de noviembre.",
+    "consejo": "Si trabajas en el Ayuntamiento, valida los avisos sobre revisiones médicas con personal.",
+    "fuentes": [
+      [
+        "lavozdealmeria.com",
+        "Prensa",
+        "https://www.lavozdealmeria.com/provincia/el-ejido/734636/ciberataque-ayuntamiento-ejido-pone-riesgo-datos-personales-plantilla.html"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/elejido-2026-12-19/"
+      ]
+    ],
+    "dominio": "elejido.es",
+    "inicio": "2026-10-18",
+    "precision": "Día",
+    "hito": {
+      "fecha": "2026-10-18",
+      "titulo": "Inicio documentado",
+      "texto": "El acceso afectó al sistema de prevención de riesgos del personal municipal. No se ha confirmado la extracción de información."
+    },
+    "deteccion": "2026-11-19",
+    "hitos": [
+      {
+        "fecha": "2026-11-22",
+        "titulo": "Contención",
+        "texto": "Se eliminó el acceso no autorizado."
+      }
+    ]
+  },
+  {
+    "id": "VG-066",
+    "revision": "2026-12-20",
+    "entidad": "Red.es",
+    "slug": "red-es",
+    "pais": "ES",
+    "sector": "Administración pública",
+    "referencia": "2026-12-19",
+    "tipo": "Acceso no autorizado",
+    "resumen": "Red.es contuvo una intrusión. En su comunicación inicial no había detectado indicios de fuga de datos personales.",
+    "fase": "Contenido",
+    "estado": "El acceso quedó contenido.",
+    "grado": "descartado",
+    "categorias": [],
+    "datos": "Sin indicios comunicados de filtración de datos personales en el momento del aviso.",
+    "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
+    "fuentes": [
+      [
+        "cadenaser.com",
+        "Prensa",
+        "https://cadenaser.com/nacional/2026/12/19/la-entidad-publica-redes-detecta-un-acceso-no-autorizado-a-sus-sistemas-aunque-descarta-una-filtracion-de-datos-personales-cadena-ser/"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/redes-2026-12-19/"
+      ]
+    ],
+    "dominio": "red.es"
+  },
+  {
+    "id": "VG-067",
+    "revision": "2026-12-20",
+    "entidad": "TRESC",
+    "slug": "tresc",
+    "pais": "ES",
+    "sector": "Entretenimiento",
+    "referencia": "2026-12-19",
+    "tipo": "Incidente de seguridad",
+    "resumen": "TRESC informó a sus socios de un incidente en los servidores de la web. No consta extracción de datos personales.",
+    "fase": "Aviso",
+    "estado": "El aviso se refiere a los servidores web de los días 9 y 10 de diciembre.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "Afectación de los servidores web el 9 y 10 de diciembre. Sin evidencia de extracción de datos de socios.",
+    "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
+    "fuentes": [
+      [
+        "acn.cat",
+        "Prensa",
+        "https://www.acn.cat/new/tresc-informa-dun-incident-de-seguretat-als-servidors-del-seu-web-tot-i-que-no-te-evidencia-que-shagin-extret-dades/texts"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/tresc-2026-12-19/"
+      ]
+    ],
+    "dominio": "tresc.cat",
+    "inicio": "2026-12-09",
+    "precision": "Día",
+    "hito": {
+      "fecha": "2026-12-09",
+      "titulo": "Inicio documentado",
+      "texto": "TRESC informó a sus socios de un incidente en los servidores de la web. No consta extracción de datos personales."
+    }
+  },
+  {
+    "id": "VG-068",
+    "revision": "2026-12-20",
+    "entidad": "Aquaservice",
+    "slug": "aquaservice",
+    "pais": "ES",
+    "sector": "Comercio",
+    "referencia": "2026-12-18",
+    "tipo": "Acceso no autorizado",
+    "resumen": "Aquaservice avisó a parte de sus clientes de un acceso a datos de identificación. No se ha publicado una cifra.",
+    "fase": "Aviso a clientes",
+    "estado": "La empresa avisó a sus clientes. La fecha del acceso sigue sin precisarse.",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad"
+    ],
+    "datos": "Clientes avisados sobre exposición de nombre, apellidos y DNI. Fecha de acceso sin concretar.",
+    "consejo": "Desconfía de llamadas que utilicen tu DNI para solicitar pagos.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/aquaservice-2026-12-18/"
+      ]
+    ],
+    "dominio": "aquaservice.com"
+  },
+  {
+    "id": "VG-069",
+    "revision": "2026-12-20",
+    "entidad": "Forus",
+    "slug": "forus",
+    "pais": "ES",
+    "sector": "Deporte",
+    "referencia": "2026-12-18",
+    "tipo": "Acceso no autorizado",
+    "resumen": "Forus avisó de un posible acceso a información personal y bancaria en una de sus plataformas.",
+    "fase": "En investigación",
+    "estado": "Se investiga el alcance de la posible exposición.",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "financiero",
+      "identidad"
+    ],
+    "datos": "La notificación menciona identificación, contacto e IBAN. Detección en noviembre.",
+    "consejo": "Revisa tus recibos y comunica al banco cualquier domiciliación desconocida.",
+    "fuentes": [
+      [
+        "lavozdelsur.es",
+        "Prensa",
+        "https://www.lavozdelsur.es/ediciones/jerez/comprometidos-los-datos-de-clientes-de-los-gimnasios-forus-con-centros-en-cadiz-y-jerez-dni-iban-y-correo.html"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/forus-2026-12-18/"
+      ]
+    ],
+    "dominio": "forus.es",
+    "deteccion": "2026-11-11"
+  },
+  {
+    "id": "VG-070",
+    "revision": "2026-12-20",
+    "entidad": "Agència Tributària de les Illes Balears",
+    "slug": "atib",
+    "pais": "ES",
+    "sector": "Administración pública",
+    "referencia": "2026-12-15",
+    "tipo": "Acceso no autorizado",
+    "resumen": "La agencia tributaria balear comunicó el acceso a un conjunto limitado de registros. Es un episodio distinto del de la AEAT.",
+    "fase": "Notificado",
+    "estado": "La notificación corresponde a los días 9 y 10 de diciembre.",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad",
+      "financiero"
+    ],
+    "datos": "Incidente del 9 al 10. Algunos registros incluían domiciliación bancaria. Distinto del caso estatal.",
+    "consejo": "Verifica las notificaciones tributarias desde la sede oficial.",
+    "fuentes": [
+      [
+        "ultimahora.es",
+        "Prensa",
+        "https://www.ultimahora.es/noticias/local/2026/12/16/2770899/ciberataque-sustrae-claves-acceso-bases-datos-agencia-tributaria-balear.html"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/atib-2026-12-15/"
+      ]
+    ],
+    "dominio": "atib.es",
+    "inicio": "2026-12-09",
+    "precision": "Día",
+    "hito": {
+      "fecha": "2026-12-09",
+      "titulo": "Inicio documentado",
+      "texto": "La agencia tributaria balear comunicó el acceso a un conjunto limitado de registros. Es un episodio distinto del de la AEAT."
+    }
+  },
+  {
+    "id": "VG-071",
+    "revision": "2026-12-20",
+    "entidad": "ORLEN",
+    "slug": "orlen",
+    "pais": "PL",
+    "sector": "Energía",
+    "referencia": "2026-12-18",
+    "tipo": "Interrupción operativa",
+    "resumen": "Un ataque contra ORLEN afectó a la venta y distribución de combustible en cuatro países europeos.",
+    "fase": "Recuperación",
+    "estado": "La producción se mantuvo mientras se recuperaban los pagos y los pedidos.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "Incidente comunicado el día 17. Pagos y pedidos afectados también en Chequia, Lituania y Eslovaquia. Producción mantenida.",
+    "consejo": "Comprueba con la estación la disponibilidad de los medios de pago.",
+    "fuentes": [
+      [
+        "therecord.media",
+        "Prensa",
+        "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+      ],
+      [
+        "reuters.com",
+        "Prensa",
+        "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/"
+      ]
+    ],
+    "dominio": "orlen.pl",
+    "areas": [
+      "CZ",
+      "SK",
+      "LT"
+    ],
+    "hito": {
+      "fecha": "2026-12-17",
+      "titulo": "Aviso inicial",
+      "texto": "ORLEN informó del incidente y mantuvo la producción."
+    },
+    "servicio": {
+      "nivel": 2,
+      "texto": "Interrupciones en pagos, estaciones de servicio y pedidos mayoristas.",
+      "evidencia": "VG-071-1"
+    },
+    "cifra": [
+      30,
+      "estaciones de servicio",
+      "Alcance parcial",
+      "Cierres temporales en Lituania. La cifra se refiere solo a ese país."
+    ]
+  },
+  {
+    "id": "VG-072",
+    "revision": "2026-12-20",
+    "entidad": "T. M. Lewin, Liverpool FC y Wimbledon",
+    "slug": "tm-lewin",
+    "pais": "GB",
+    "sector": "Comercio",
+    "referencia": "2026-12-18",
+    "tipo": "Incidente en un proveedor",
+    "resumen": "Varias marcas notificaron un posible acceso a datos a través de Yotpo, proveedor de marketing. Se registra un solo episodio compartido.",
+    "fase": "Aviso a clientes",
+    "estado": "Varias marcas avisaron a sus clientes por un mismo incidente en Yotpo.",
+    "grado": "posible",
+    "categorias": [
+      "contacto"
+    ],
+    "datos": "Avisos relacionados con el proveedor Yotpo. Se agrupan las marcas y no se presume una intrusión distinta por marca.",
+    "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
+    "fuentes": [
+      [
+        "therecord.media",
+        "Prensa",
+        "https://therecord.media/british-brands-report-wave-of-christmas-breaches"
+      ]
+    ],
+    "dominio": "tmlewin.co.uk",
+    "rol": "Cliente de Yotpo",
+    "otros": [
+      [
+        "liverpool-fc",
+        "Liverpool FC",
+        "liverpoolfc.com",
+        "Deporte",
+        "GB",
+        "Cliente de Yotpo"
+      ],
+      [
+        "wimbledon",
+        "Wimbledon",
+        "wimbledon.com",
+        "Deporte",
+        "GB",
+        "Cliente de Yotpo"
+      ],
+      [
+        "yotpo",
+        "Yotpo",
+        "yotpo.com",
+        "Tecnología",
+        "US",
+        "Proveedor implicado"
+      ]
+    ]
+  },
+  {
+    "id": "VG-073",
+    "revision": "2026-12-20",
+    "entidad": "Brunello Cucinelli",
+    "slug": "brunello-cucinelli",
+    "pais": "IT",
+    "sector": "Moda",
+    "referencia": "2026-12-17",
+    "tipo": "Incidente de seguridad",
+    "resumen": "Brunello Cucinelli investigaba un incidente en el servidor de su web de inversores. No confirmó el volumen alegado.",
+    "fase": "En investigación",
+    "estado": "La actividad comercial continuó según la información publicada.",
+    "grado": "posible",
+    "categorias": [
+      "personal"
+    ],
+    "datos": "Indicios en un servidor de relaciones con inversores. Sin interrupción comercial comunicada. Extracción sin cuantificar.",
+    "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
+    "fuentes": [
+      [
+        "therecord.media",
+        "Prensa",
+        "https://therecord.media/italy-fashion-ransomware-cyberattacks"
+      ]
+    ],
+    "dominio": "brunellocucinelli.com",
+    "deteccion": "2026-12-15"
+  },
+  {
+    "id": "VG-074",
+    "revision": "2026-12-20",
+    "entidad": "IONOS",
+    "slug": "ionos",
+    "pais": "DE",
+    "sector": "Tecnología",
+    "referencia": "2026-12-17",
+    "tipo": "Acceso no autorizado",
+    "resumen": "INCIBE informó de accesos no autorizados a la plataforma de IONOS y a sistemas de algunos clientes. El alcance sobre datos personales no está precisado.",
+    "fase": "Aviso",
+    "estado": "INCIBE informó de accesos a la plataforma y a sistemas de algunos clientes.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "Accesos a la plataforma y a sistemas de algunos clientes según INCIBE.",
+    "consejo": "Revisa los avisos de seguridad desde tu panel oficial de cliente.",
+    "fuentes": [
+      [
+        "incibe.es",
+        "Autoridad",
+        "https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/ionos-confirma-accesos-no-autorizados-su-plataforma-y-sistemas-de"
+      ],
+      [
+        "incibe.es",
+        "Autoridad",
+        "https://www.incibe.es/incibe-cert/publicaciones/bitacora-ciberseguridad"
+      ]
+    ],
+    "dominio": "ionos.de"
+  },
+  {
+    "id": "VG-075",
+    "revision": "2026-12-20",
+    "entidad": "Loro Piana",
+    "slug": "loro-piana",
+    "pais": "IT",
+    "sector": "Moda",
+    "referencia": "2026-12-17",
+    "tipo": "Incidente de seguridad",
+    "resumen": "Loro Piana investigaba una alegación de ataque. La existencia de datos sustraídos seguía sin confirmar.",
+    "fase": "En investigación",
+    "estado": "La marca investiga la alegación. El robo de datos sigue sin confirmarse.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "La marca investiga una alegación de ataque. No se da por acreditado un robo.",
+    "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
+    "fuentes": [
+      [
+        "therecord.media",
+        "Prensa",
+        "https://therecord.media/italy-fashion-ransomware-cyberattacks"
+      ]
+    ],
+    "dominio": "loropiana.com",
+    "rol": "Entidad en investigación"
+  },
+  {
+    "id": "VG-076",
+    "revision": "2026-12-20",
+    "entidad": "TAURON Sprzedaż y TAURON Sprzedaż GZE",
+    "slug": "tauron",
+    "pais": "PL",
+    "sector": "Energía",
+    "referencia": "2026-12-17",
+    "tipo": "Incidente de seguridad",
+    "resumen": "TAURON comunicó un posible acceso a información de clientes de dos comercializadoras. La compañía seguía analizando el alcance.",
+    "fase": "En investigación",
+    "estado": "Las dos filiales investigan una posible extracción de datos. No hay vínculo acreditado con ORLEN.",
+    "grado": "posible",
+    "categorias": [
+      "personal"
+    ],
+    "datos": "Dos filiales estudian si se obtuvieron datos de clientes. Sin conexión probada con ORLEN.",
+    "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
+    "fuentes": [
+      [
+        "media.tauron.pl",
+        "Entidad",
+        "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze"
+      ],
+      [
+        "therecord.media",
+        "Prensa",
+        "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+      ]
+    ],
+    "dominio": "tauron.pl",
+    "rol": "Entidad en investigación"
+  },
+  {
+    "id": "VG-077",
+    "revision": "2026-12-20",
+    "entidad": "Hostelworld",
+    "slug": "hostelworld",
+    "pais": "IE",
+    "sector": "Viajes",
+    "referencia": "2026-12-16",
+    "tipo": "Acceso a reservas",
+    "resumen": "Hostelworld comunicó un acceso a datos de huéspedes. Se detectaron mensajes fraudulentos con detalles de reservas.",
+    "fase": "Aviso a clientes",
+    "estado": "Se notificaron intentos de fraude con datos de reservas.",
+    "grado": "confirmado",
+    "categorias": [
+      "viajes",
+      "contacto"
+    ],
+    "datos": "Datos de reservas y contacto utilizados en intentos de fraude.",
+    "consejo": "Confirma los pagos con el alojamiento desde la aplicación oficial.",
+    "fuentes": [
+      [
+        "bleepingcomputer.com",
+        "Prensa",
+        "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/hostelworld-2026-12-16/"
+      ]
+    ],
+    "dominio": "hostelworld.com",
+    "inicio": "2026-12-10",
+    "precision": "Día",
+    "hito": {
+      "fecha": "2026-12-10",
+      "titulo": "Inicio documentado",
+      "texto": "Hostelworld comunicó un acceso a datos de huéspedes. Se detectaron mensajes fraudulentos con detalles de reservas."
+    }
+  },
+  {
+    "id": "VG-078",
+    "revision": "2026-12-20",
+    "entidad": "Sainsbury’s · Food to Order",
+    "slug": "sainsburys",
+    "pais": "GB",
+    "sector": "Comercio",
+    "referencia": "2026-12-15",
+    "tipo": "Acceso no autorizado",
+    "resumen": "Sainsbury’s comunicó la exposición de datos de contacto de clientes de Food to Order. El aviso no se extiende a toda su tienda digital.",
+    "fase": "Contenido",
+    "estado": "La empresa acotó la exposición al servicio de encargos.",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto"
+    ],
+    "datos": "Afectación acotada al servicio de encargos. La empresa descarta exposición de contraseñas y tarjetas de pago.",
+    "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
+    "fuentes": [
+      [
+        "itpro.com",
+        "Prensa",
+        "https://www.itpro.com/cyber-resilience/cyber-attacks/sainsburys-cyber-attack-supermarket-chain-confirms-customer-data-stolen-in-cyber-attack-heres-what-we-know-so-far"
+      ]
+    ],
+    "dominio": "sainsburys.co.uk"
   }
 ]
