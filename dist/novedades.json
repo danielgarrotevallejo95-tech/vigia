@@ -20,6 +20,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/turismogalicia-2026-12-18/",
+      "titulo": "Posible acceso a cuentas de Turespazo, la web de Turismo de Galicia para alojamientos",
+      "fecha": "2026-12-20T00:00:00+00:00",
+      "categoria": "Acceso",
+      "grupo": "posible acceso a cuentas de turespazo la web de turismo de galicia para alojamientos-2026-12-20",
+      "pendiente": false
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/tresc-2026-12-19/",
       "titulo": "Robo de claves de la base de datos de TRESC, sin acceso a datos confirmado",
       "fecha": "2026-12-20T00:00:00+00:00",
@@ -70,6 +79,15 @@
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
       "grupo": "descarga de datos de canjes de reciclaya el servicio de reciclaje de carrefour-2026-12-20",
+      "pendiente": false
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/mondoconvenienza-2026-12-15/",
+      "titulo": "Copia de datos de pedidos de la cadena de muebles Mondo Convenienza",
+      "fecha": "2026-12-20T00:00:00+00:00",
+      "categoria": "Datos",
+      "grupo": "copia de datos de pedidos de la cadena de muebles mondo convenienza-2026-12-20",
       "pendiente": false
     },
     {
@@ -496,13 +514,13 @@
       "pendiente": false
     }
   ],
-  "sincronizado": "2026-12-20T10:43:13+00:00",
+  "sincronizado": "2026-12-20T12:59:16+00:00",
   "ultimaLectura": {
-    "brechas.es": "2026-12-20T10:43:13+00:00",
-    "INCIBE-CERT": "2026-12-20T10:43:13+00:00",
-    "INCIBE Ciudadanía": "2026-12-20T10:43:13+00:00",
-    "The Record": "2026-12-20T10:43:13+00:00",
-    "BleepingComputer": "2026-12-20T10:43:13+00:00",
-    "SecurityWeek": "2026-12-20T10:43:13+00:00"
+    "brechas.es": "2026-12-20T12:59:16+00:00",
+    "INCIBE-CERT": "2026-12-20T12:59:16+00:00",
+    "INCIBE Ciudadanía": "2026-12-20T12:59:16+00:00",
+    "The Record": "2026-12-20T12:59:16+00:00",
+    "BleepingComputer": "2026-12-20T12:59:16+00:00",
+    "SecurityWeek": "2026-12-20T12:59:16+00:00"
   }
 }

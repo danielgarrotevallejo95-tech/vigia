@@ -134,6 +134,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso no autorizado a datos de usuarios de Milanuncios"
  },
+ "https://brechas.es/brecha/mondoconvenienza-2026-12-15/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Copia de datos de pedidos de la cadena de muebles Mondo Convenienza"
+ },
  "https://brechas.es/brecha/orange-2022-11-07/": {
   "fecha": "2026-12-19T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -173,6 +178,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de claves de la base de datos de TRESC, sin acceso a datos confirmado"
+ },
+ "https://brechas.es/brecha/turismogalicia-2026-12-18/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Posible acceso a cuentas de Turespazo, la web de Turismo de Galicia para alojamientos"
  },
  "https://brechas.es/brecha/uma-2026-07-22/": {
   "fecha": "2026-12-18T00:00:00+00:00",
