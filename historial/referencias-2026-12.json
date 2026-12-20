@@ -199,6 +199,36 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de reservas de Vértice Hoteles en un proveedor"
  },
+ "https://haveibeenpwned.com/Breach/ARTE": {
+  "fecha": "2026-12-02T05:03:09+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · ARTE"
+ },
+ "https://haveibeenpwned.com/Breach/BreachForums2026": {
+  "fecha": "2026-12-02T06:50:23+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · BreachForums (2026)"
+ },
+ "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt": {
+  "fecha": "2026-12-10T22:12:44+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · BreachForums (breached.st)"
+ },
+ "https://haveibeenpwned.com/Breach/DoorDash2026": {
+  "fecha": "2026-12-07T06:46:10+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · DoorDash (2026)"
+ },
+ "https://haveibeenpwned.com/Breach/Fnatic": {
+  "fecha": "2026-12-12T15:59:56+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · Fnatic"
+ },
+ "https://haveibeenpwned.com/Breach/Nestle": {
+  "fecha": "2026-12-20T07:18:08+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · Nestlé"
+ },
  "https://therecord.media/british-brands-report-wave-of-christmas-breaches": {
   "fecha": "2026-12-18T11:26:00+00:00",
   "fuente": "The Record",
@@ -259,6 +289,166 @@
   "fuente": "INCIBE-CERT",
   "titulo": "IONOS confirma accesos no autorizados a su plataforma y a sistemas de algunos clientes"
  },
+ "https://www.infosecurity-magazine.com/news/australia-post-breach/": {
+  "fecha": "2026-12-08T14:30:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Australia Post Breach Hits Five Million Customers and Staff"
+ },
+ "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/": {
+  "fecha": "2026-12-01T15:00:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks"
+ },
+ "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/": {
+  "fecha": "2026-12-02T15:00:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Canada Says Export Permit Breach Affected 125,000 Documents"
+ },
+ "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/": {
+  "fecha": "2026-12-04T15:00:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "DoorDash Hit by AI Attack, Customer Data Breached"
+ },
+ "https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/": {
+  "fecha": "2026-12-15T13:45:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe"
+ },
+ "https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/": {
+  "fecha": "2026-12-01T16:15:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools"
+ },
+ "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/": {
+  "fecha": "2026-12-07T16:04:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault"
+ },
+ "https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/": {
+  "fecha": "2026-12-17T08:23:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft"
+ },
+ "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/": {
+  "fecha": "2026-12-01T11:00:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Japanese Power Generation Giant JERA Reveals Breach"
+ },
+ "https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/": {
+  "fecha": "2026-12-14T11:35:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "International Law Enforcement Dismantles Kazu Ransomware Operation"
+ },
+ "https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/": {
+  "fecha": "2026-12-14T15:43:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Global Law Enforcement Operation Targets Akira Ransomware Gang"
+ },
+ "https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/": {
+  "fecha": "2026-12-08T10:30:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "LG Energy Recovers After Cyber-Attack Forced Global Shutdown"
+ },
+ "https://www.infosecurity-magazine.com/news/monash-ivf-data-published/": {
+  "fecha": "2026-12-14T13:45:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Monash IVF Patient Data Published Online Following Cyber-Attack"
+ },
+ "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/": {
+  "fecha": "2026-12-17T11:20:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "N0n Group Makes Up Quarter of Ransomware Attacks in November"
+ },
+ "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/": {
+  "fecha": "2026-12-03T14:00:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Ransomware Attacks Hit Record Monthly High in November"
+ },
+ "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/": {
+  "fecha": "2026-12-10T11:45:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments"
+ },
+ "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/": {
+  "fecha": "2026-12-16T12:16:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked"
+ },
+ "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/": {
+  "fecha": "2026-12-10T12:45:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Data Breaches Drive Price Hikes at 44% of Small Businesses"
+ },
+ "https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/": {
+  "fecha": "2026-12-14T14:30:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "UK Blames Russia's FSB For June Cyber-Attack on Energy Sector"
+ },
+ "https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/": {
+  "fecha": "2026-12-14T10:15:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "UK Holds Largest Ever Cyber-Attack Exercise"
+ },
+ "https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/": {
+  "fecha": "2026-12-03T11:30:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms"
+ },
+ "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/": {
+  "fecha": "2026-12-04T11:00:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians"
+ },
+ "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server": {
+  "fecha": "2026-12-16T10:36:00+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server"
+ },
+ "https://www.security.nl/posting/966090/Zweedse+privacytoezichthouder+meldt+explosieve+stijging+van+datalekken": {
+  "fecha": "2026-12-16T13:07:36+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Zweedse privacytoezichthouder meldt explosieve stijging van datalekken"
+ },
+ "https://www.security.nl/posting/966137/VodafoneZiggo+meldt+datalek+met+persoonlijke+gegevens+148_000+klanten": {
+  "fecha": "2026-12-16T13:57:00+00:00",
+  "fuente": "Security.NL",
+  "titulo": "VodafoneZiggo meldt datalek met persoonlijke gegevens 148.000 klanten"
+ },
+ "https://www.security.nl/posting/966172/Gemeente+Almelo+waarschuwt+voor+datalek+met+gegevens+inwoners": {
+  "fecha": "2026-12-16T16:15:57+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Gemeente Almelo waarschuwt voor datalek met gegevens inwoners"
+ },
+ "https://www.security.nl/posting/966225/AP+ziet+sterke+toename+van+het+aantal+datalekken+in+Nederland": {
+  "fecha": "2026-12-17T08:26:00+00:00",
+  "fuente": "Security.NL",
+  "titulo": "AP ziet sterke toename van het aantal datalekken in Nederland"
+ },
+ "https://www.security.nl/posting/966274/Kabinet%3A+aanpassen+BSN+bij+datalek+heeft+grote+impact+op+burger+en+overheid": {
+  "fecha": "2026-12-17T11:59:25+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Kabinet: aanpassen BSN bij datalek heeft grote impact op burger en overheid"
+ },
+ "https://www.security.nl/posting/966296/Gemeente+Stichtse+Vecht+haalt+Microsoft-servers+wegens+cyberaanval+offline": {
+  "fecha": "2026-12-17T12:18:07+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Gemeente Stichtse Vecht haalt Microsoft-servers wegens cyberaanval offline"
+ },
+ "https://www.security.nl/posting/966307/Booking_com+meldt+datalek+met+identiteitsbewijzen+van+gebruikers": {
+  "fecha": "2026-12-17T12:37:00+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Booking.com meldt datalek met identiteitsbewijzen van gebruikers"
+ },
+ "https://www.security.nl/posting/966469/Servers+TU+Delft+gehackt%3A+%27Combinatie+van+technische+en+menselijke+factoren%27": {
+  "fecha": "2026-12-18T08:28:29+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Servers TU Delft gehackt: 'Combinatie van technische en menselijke factoren'"
+ },
+ "https://www.security.nl/posting/966483/1Password+noemt+nepsollicitatie+oorzaak+van+recent+datalek": {
+  "fecha": "2026-12-18T09:43:00+00:00",
+  "fuente": "Security.NL",
+  "titulo": "1Password noemt nepsollicitatie oorzaak van recent datalek"
+ },
  "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/": {
   "fecha": "2026-12-18T14:31:09+00:00",
   "fuente": "SecurityWeek",
@@ -268,5 +458,10 @@
   "fecha": "2026-12-18T14:36:17+00:00",
   "fuente": "SecurityWeek",
   "titulo": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft"
+ },
+ "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado": {
+  "fecha": "2026-12-20T07:02:00+00:00",
+  "fuente": "Xataka",
+  "titulo": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado"
  }
 }

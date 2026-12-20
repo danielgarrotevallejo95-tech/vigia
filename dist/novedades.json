@@ -1,5 +1,11 @@
 {
   "leidos": [
+    "Xataka",
+    "RedesZone",
+    "Infosecurity Magazine",
+    "Security.NL",
+    "CCB Bélgica",
+    "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
     "INCIBE Ciudadanía",
@@ -10,13 +16,34 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/Nestle",
+      "titulo": "Brecha incorporada a Have I Been Pwned · Nestlé",
+      "fecha": "2026-12-20T07:18:08+00:00",
+      "dominio": "nestle.com",
+      "nombre": "Nestlé",
+      "incidente": "2026-12-07",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-Nestle"
+    },
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
+      "titulo": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
+      "fecha": "2026-12-20T07:02:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "siguen los ciberataques a la administración española red es que gestiona los dominios es confirma un acceso no autorizado-2026-12-20"
+    },
+    {
       "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/vertice-2026-12-15/",
       "titulo": "Robo de datos de reservas de Vértice Hoteles en un proveedor",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "robo de datos de reservas de vértice hoteles en un proveedor-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "robo de datos de reservas de vértice hoteles en un proveedor-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -24,8 +51,8 @@
       "titulo": "Posible acceso a cuentas de Turespazo, la web de Turismo de Galicia para alojamientos",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Acceso",
-      "grupo": "posible acceso a cuentas de turespazo la web de turismo de galicia para alojamientos-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "posible acceso a cuentas de turespazo la web de turismo de galicia para alojamientos-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -33,8 +60,8 @@
       "titulo": "Robo de claves de la base de datos de TRESC, sin acceso a datos confirmado",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "robo de claves de la base de datos de tresc sin acceso a datos confirmado-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "robo de claves de la base de datos de tresc sin acceso a datos confirmado-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -42,8 +69,8 @@
       "titulo": "Copia de datos de alquileres de Toyota y Kinto en un proveedor",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "copia de datos de alquileres de toyota y kinto en un proveedor-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "copia de datos de alquileres de toyota y kinto en un proveedor-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -51,8 +78,8 @@
       "titulo": "Correos con una oferta falsa enviados en nombre de That’s English!",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Otros",
-      "grupo": "correos con una oferta falsa enviados en nombre de that s english-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "correos con una oferta falsa enviados en nombre de that s english-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -69,8 +96,8 @@
       "titulo": "Acceso no autorizado a sistemas de Red.es, sin robo de datos detectado",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "acceso no autorizado a sistemas de red es sin robo de datos detectado-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "acceso no autorizado a sistemas de red es sin robo de datos detectado-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -78,8 +105,8 @@
       "titulo": "Descarga de datos de canjes de ReciclaYa, el servicio de reciclaje de Carrefour",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "descarga de datos de canjes de reciclaya el servicio de reciclaje de carrefour-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "descarga de datos de canjes de reciclaya el servicio de reciclaje de carrefour-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -87,8 +114,8 @@
       "titulo": "Copia de datos de pedidos de la cadena de muebles Mondo Convenienza",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "copia de datos de pedidos de la cadena de muebles mondo convenienza-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "copia de datos de pedidos de la cadena de muebles mondo convenienza-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -96,8 +123,8 @@
       "titulo": "Acceso no autorizado a datos de usuarios de Milanuncios",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "acceso no autorizado a datos de usuarios de milanuncios-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "acceso no autorizado a datos de usuarios de milanuncios-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -105,8 +132,8 @@
       "titulo": "Ciberataque a Institut Marquès en octubre de 2026, con alcance sin aclarar",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Otros",
-      "grupo": "ciberataque a institut marquès en octubre de 2026 con alcance sin aclarar-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "ciberataque a institut marquès en octubre de 2026 con alcance sin aclarar-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -114,8 +141,8 @@
       "titulo": "Datos de clientes de Hoteles Poseidón afectados por un ataque a un proveedor",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "datos de clientes de hoteles poseidón afectados por un ataque a un proveedor-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "datos de clientes de hoteles poseidón afectados por un ataque a un proveedor-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -123,8 +150,8 @@
       "titulo": "Acceso a una base de datos de la tienda online de Hispanitas",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "acceso a una base de datos de la tienda online de hispanitas-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "acceso a una base de datos de la tienda online de hispanitas-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -132,8 +159,8 @@
       "titulo": "Ataque con robo de archivos a Grupo Marcos Automoción",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Otros",
-      "grupo": "ataque con robo de archivos a grupo marcos automoción-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "ataque con robo de archivos a grupo marcos automoción-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -141,8 +168,8 @@
       "titulo": "Posible acceso a datos de la plantilla del Ayuntamiento de El Ejido",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "posible acceso a datos de la plantilla del ayuntamiento de el ejido-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "posible acceso a datos de la plantilla del ayuntamiento de el ejido-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -150,8 +177,8 @@
       "titulo": "Descarga de datos de clientes de Dosfarma a través de un proveedor",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "descarga de datos de clientes de dosfarma a través de un proveedor-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "descarga de datos de clientes de dosfarma a través de un proveedor-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -159,8 +186,8 @@
       "titulo": "Acceso al servidor de Cultura Jove, sin robo de datos confirmado",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "acceso al servidor de cultura jove sin robo de datos confirmado-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "acceso al servidor de cultura jove sin robo de datos confirmado-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -177,8 +204,8 @@
       "titulo": "Robo de datos de reservas de Barceló, usados en mensajes falsos",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "robo de datos de reservas de barceló usados en mensajes falsos-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "robo de datos de reservas de barceló usados en mensajes falsos-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -186,8 +213,8 @@
       "titulo": "Acceso a datos de contribuyentes de la agencia tributaria balear",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "acceso a datos de contribuyentes de la agencia tributaria balear-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "acceso a datos de contribuyentes de la agencia tributaria balear-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -195,8 +222,8 @@
       "titulo": "Acceso a datos de citas de pacientes de la Clínica Asensio de Valencia",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "acceso a datos de citas de pacientes de la clínica asensio de valencia-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "acceso a datos de citas de pacientes de la clínica asensio de valencia-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -204,8 +231,8 @@
       "titulo": "Datos de reservas de Alda Hotels, usados para estafar por WhatsApp",
       "fecha": "2026-12-20T00:00:00+00:00",
       "categoria": "Datos",
-      "grupo": "datos de reservas de alda hotels usados para estafar por whatsapp-2026-12-20",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "datos de reservas de alda hotels usados para estafar por whatsapp-2026-12-20"
     },
     {
       "fuente": "BleepingComputer",
@@ -213,8 +240,8 @@
       "titulo": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
       "fecha": "2026-12-19T15:17:34+00:00",
       "categoria": "Datos",
-      "grupo": "konami breach impacts up to 2 24 million accounts dating back to 2003-2026-12-19",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "konami breach impacts up to 2 24 million accounts dating back to 2003-2026-12-19"
     },
     {
       "fuente": "brechas.es",
@@ -276,8 +303,8 @@
       "titulo": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "fecha": "2026-12-18T22:41:27+00:00",
       "categoria": "Datos",
-      "grupo": "quest diagnostics breach exposes health data of 2 45 million patients-2026-12-18",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "quest diagnostics breach exposes health data of 2 45 million patients-2026-12-18"
     },
     {
       "fuente": "BleepingComputer",
@@ -285,8 +312,8 @@
       "titulo": "Polish energy giants hit by cyberattacks disrupting gas station sales",
       "fecha": "2026-12-18T20:12:09+00:00",
       "categoria": "Otros",
-      "grupo": "polish energy giants-2026-12-18",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "polish energy giants-2026-12-18"
     },
     {
       "fuente": "The Record",
@@ -294,8 +321,8 @@
       "titulo": "British tax agency was hacked and never told 8.5 million people their data was stolen",
       "fecha": "2026-12-18T15:22:00+00:00",
       "categoria": "Datos",
-      "grupo": "british tax agency was hacked and never told 8 5 million people their data was stolen-2026-12-18",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "british tax agency was hacked and never told 8 5 million people their data was stolen-2026-12-18"
     },
     {
       "fuente": "The Record",
@@ -303,8 +330,8 @@
       "titulo": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
       "fecha": "2026-12-18T15:21:00+00:00",
       "categoria": "Datos",
-      "grupo": "polish energy giants-2026-12-18",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "polish energy giants-2026-12-18"
     },
     {
       "fuente": "SecurityWeek",
@@ -312,8 +339,8 @@
       "titulo": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
       "fecha": "2026-12-18T14:36:17+00:00",
       "categoria": "Datos",
-      "grupo": "in other news deloitte breach affects 390k google s gemini titanium record crypto theft-2026-12-18",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "in other news deloitte breach affects 390k google s gemini titanium record crypto theft-2026-12-18"
     },
     {
       "fuente": "SecurityWeek",
@@ -321,8 +348,8 @@
       "titulo": "Fake Job Interview Led to 1Password Data Breach",
       "fecha": "2026-12-18T14:31:09+00:00",
       "categoria": "Datos",
-      "grupo": "fake job interview 1password-2026-12-18",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "fake job interview 1password-2026-12-18"
     },
     {
       "fuente": "The Record",
@@ -339,8 +366,26 @@
       "titulo": "Deloitte data breach exposed info of nearly 390,000 employees",
       "fecha": "2026-12-18T10:20:40+00:00",
       "categoria": "Datos",
-      "grupo": "deloitte breach 390-2026-12-18",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "deloitte breach 390-2026-12-18"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/966483/1Password+noemt+nepsollicitatie+oorzaak+van+recent+datalek",
+      "titulo": "1Password noemt nepsollicitatie oorzaak van recent datalek",
+      "fecha": "2026-12-18T09:43:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "1password noemt nepsollicitatie oorzaak van recent datalek-2026-12-18"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/966469/Servers+TU+Delft+gehackt%3A+%27Combinatie+van+technische+en+menselijke+factoren%27",
+      "titulo": "Servers TU Delft gehackt: 'Combinatie van technische en menselijke factoren'",
+      "fecha": "2026-12-18T08:28:29+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "servers tu delft gehackt combinatie van technische en menselijke factoren-2026-12-18"
     },
     {
       "fuente": "BleepingComputer",
@@ -348,8 +393,8 @@
       "titulo": "1Password links November security breach to fake job interview",
       "fecha": "2026-12-18T08:13:51+00:00",
       "categoria": "Datos",
-      "grupo": "fake job interview 1password-2026-12-18",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "fake job interview 1password-2026-12-18"
     },
     {
       "fuente": "brechas.es",
@@ -465,8 +510,8 @@
       "titulo": "Booking.com warns of third-party breach exposing ID verification data",
       "fecha": "2026-12-17T20:19:23+00:00",
       "categoria": "Datos",
-      "grupo": "booking com warns of third party breach exposing id verification data-2026-12-17",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "booking com warns of third party breach exposing id verification data-2026-12-17"
     },
     {
       "fuente": "BleepingComputer",
@@ -474,8 +519,8 @@
       "titulo": "Redis suffers security breach exposing customer database backups",
       "fecha": "2026-12-17T19:24:00+00:00",
       "categoria": "Datos",
-      "grupo": "redis suffers security breach exposing customer database backups-2026-12-17",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "redis suffers security breach exposing customer database backups-2026-12-17"
     },
     {
       "fuente": "INCIBE-CERT",
@@ -483,8 +528,260 @@
       "titulo": "IONOS confirma accesos no autorizados a su plataforma y a sistemas de algunos clientes",
       "fecha": "2026-12-17T14:46:41+00:00",
       "categoria": "Acceso",
-      "grupo": "ionos confirma accesos no autorizados a su plataforma y a sistemas de algunos clientes-2026-12-17",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "ionos confirma accesos no autorizados a su plataforma y a sistemas de algunos clientes-2026-12-17"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/966307/Booking_com+meldt+datalek+met+identiteitsbewijzen+van+gebruikers",
+      "titulo": "Booking.com meldt datalek met identiteitsbewijzen van gebruikers",
+      "fecha": "2026-12-17T12:37:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "booking com meldt datalek met identiteitsbewijzen van gebruikers-2026-12-17"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/966296/Gemeente+Stichtse+Vecht+haalt+Microsoft-servers+wegens+cyberaanval+offline",
+      "titulo": "Gemeente Stichtse Vecht haalt Microsoft-servers wegens cyberaanval offline",
+      "fecha": "2026-12-17T12:18:07+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "gemeente stichtse vecht haalt microsoft servers wegens cyberaanval offline-2026-12-17"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/966274/Kabinet%3A+aanpassen+BSN+bij+datalek+heeft+grote+impact+op+burger+en+overheid",
+      "titulo": "Kabinet: aanpassen BSN bij datalek heeft grote impact op burger en overheid",
+      "fecha": "2026-12-17T11:59:25+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "kabinet aanpassen bsn bij datalek heeft grote impact op burger en overheid-2026-12-17"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
+      "titulo": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+      "fecha": "2026-12-17T11:20:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "n0n group makes up quarter of ransomware attacks in november-2026-12-17"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/966225/AP+ziet+sterke+toename+van+het+aantal+datalekken+in+Nederland",
+      "titulo": "AP ziet sterke toename van het aantal datalekken in Nederland",
+      "fecha": "2026-12-17T08:26:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ap ziet sterke toename van het aantal datalekken in nederland-2026-12-17"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/",
+      "titulo": "ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft",
+      "fecha": "2026-12-17T08:23:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "ico fines nhs dumfries galloway after 4 7tb data theft-2026-12-17"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/966172/Gemeente+Almelo+waarschuwt+voor+datalek+met+gegevens+inwoners",
+      "titulo": "Gemeente Almelo waarschuwt voor datalek met gegevens inwoners",
+      "fecha": "2026-12-16T16:15:57+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "gemeente almelo waarschuwt voor datalek met gegevens inwoners-2026-12-16"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/966137/VodafoneZiggo+meldt+datalek+met+persoonlijke+gegevens+148_000+klanten",
+      "titulo": "VodafoneZiggo meldt datalek met persoonlijke gegevens 148.000 klanten",
+      "fecha": "2026-12-16T13:57:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "vodafoneziggo meldt datalek met persoonlijke gegevens 148 000 klanten-2026-12-16"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/966090/Zweedse+privacytoezichthouder+meldt+explosieve+stijging+van+datalekken",
+      "titulo": "Zweedse privacytoezichthouder meldt explosieve stijging van datalekken",
+      "fecha": "2026-12-16T13:07:36+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "zweedse privacytoezichthouder meldt explosieve stijging van datalekken-2026-12-16"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+      "titulo": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+      "fecha": "2026-12-16T12:16:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "trend micro confirms hack via nemesiis exploit customer data leaked-2026-12-16"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server",
+      "titulo": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
+      "fecha": "2026-12-16T10:36:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "antivirusbedrijf trend micro getroffen door datalek na hack van iis server-2026-12-16"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/",
+      "titulo": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe",
+      "fecha": "2026-12-15T13:45:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "eu sanctions iranian hacking group over fridge cyber attacks in france and europe-2026-12-15"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/",
+      "titulo": "Global Law Enforcement Operation Targets Akira Ransomware Gang",
+      "fecha": "2026-12-14T15:43:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "global law enforcement operation targets akira ransomware gang-2026-12-14"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/",
+      "titulo": "UK Blames Russia's FSB For June Cyber-Attack on Energy Sector",
+      "fecha": "2026-12-14T14:30:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "uk blames russia s fsb for june cyber attack on energy sector-2026-12-14"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/monash-ivf-data-published/",
+      "titulo": "Monash IVF Patient Data Published Online Following Cyber-Attack",
+      "fecha": "2026-12-14T13:45:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "monash ivf patient data published online following cyber attack-2026-12-14"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/",
+      "titulo": "International Law Enforcement Dismantles Kazu Ransomware Operation",
+      "fecha": "2026-12-14T11:35:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "international law enforcement dismantles kazu ransomware operation-2026-12-14"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/",
+      "titulo": "UK Holds Largest Ever Cyber-Attack Exercise",
+      "fecha": "2026-12-14T10:15:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "uk holds largest ever cyber attack exercise-2026-12-14"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/Fnatic",
+      "titulo": "Brecha incorporada a Have I Been Pwned · Fnatic",
+      "fecha": "2026-12-12T15:59:56+00:00",
+      "dominio": "fnatic.com",
+      "nombre": "Fnatic",
+      "incidente": "2026-12-11",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-Fnatic"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt",
+      "titulo": "Brecha incorporada a Have I Been Pwned · BreachForums (breached.st)",
+      "fecha": "2026-12-10T22:12:44+00:00",
+      "dominio": "breached.st",
+      "nombre": "BreachForums (breached.st)",
+      "incidente": "2026-12-03",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-BreachForumsBreachedSt"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
+      "titulo": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
+      "fecha": "2026-12-10T12:45:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "data breaches drive price hikes at 44 of small businesses-2026-12-10"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
+      "titulo": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
+      "fecha": "2026-12-10T11:45:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "ransomware attacks up 60 despite sharp drop in payments-2026-12-10"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+      "titulo": "Australia Post Breach Hits Five Million Customers and Staff",
+      "fecha": "2026-12-08T14:30:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "australia post breach hits five million customers and staff-2026-12-08"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/",
+      "titulo": "LG Energy Recovers After Cyber-Attack Forced Global Shutdown",
+      "fecha": "2026-12-08T10:30:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "lg energy recovers after cyber attack forced global shutdown-2026-12-08"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+      "titulo": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+      "fecha": "2026-12-07T16:04:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hashicorp ci breach exposes signing keys for terraform and vault-2026-12-07"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+      "titulo": "Brecha incorporada a Have I Been Pwned · DoorDash (2026)",
+      "fecha": "2026-12-07T06:46:10+00:00",
+      "dominio": "doordash.com",
+      "nombre": "DoorDash (2026)",
+      "incidente": "2026-10-22",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-DoorDash2026"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+      "titulo": "DoorDash Hit by AI Attack, Customer Data Breached",
+      "fecha": "2026-12-04T15:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "doordash hit by ai attack customer data breached-2026-12-04"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/",
+      "titulo": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
+      "fecha": "2026-12-04T11:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "woolworths cyber attack exposes personal information of 14 million australians-2026-12-04"
     },
     {
       "fuente": "INCIBE-CERT",
@@ -492,8 +789,242 @@
       "titulo": "Filtración de datos personales de usuarios de EU Academy",
       "fecha": "2026-12-03T17:46:30+00:00",
       "categoria": "Datos",
-      "grupo": "filtración de datos personales de usuarios de eu academy-2026-12-03",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "filtración de datos personales de usuarios de eu academy-2026-12-03"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/",
+      "titulo": "Ransomware Attacks Hit Record Monthly High in November",
+      "fecha": "2026-12-03T14:00:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "ransomware attacks hit record monthly high in november-2026-12-03"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/",
+      "titulo": "UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms",
+      "fecha": "2026-12-03T11:30:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "uk plans ransomware payment ban and mandatory reporting for firms-2026-12-03"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
+      "titulo": "Canada Says Export Permit Breach Affected 125,000 Documents",
+      "fecha": "2026-12-02T15:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "canada says export permit breach affected 125 000 documents-2026-12-02"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/BreachForums2026",
+      "titulo": "Brecha incorporada a Have I Been Pwned · BreachForums (2026)",
+      "fecha": "2026-12-02T06:50:23+00:00",
+      "dominio": "bf.st",
+      "nombre": "BreachForums (2026)",
+      "incidente": "2026-12-01",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-BreachForums2026"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/ARTE",
+      "titulo": "Brecha incorporada a Have I Been Pwned · ARTE",
+      "fecha": "2026-12-02T05:03:09+00:00",
+      "dominio": "arte.tv",
+      "nombre": "ARTE",
+      "incidente": "2026-11-11",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-ARTE"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/",
+      "titulo": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools",
+      "fecha": "2026-12-01T16:15:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "fbi launches countershift to combat ai cyber attacks using artex like tools-2026-12-01"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
+      "titulo": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks",
+      "fecha": "2026-12-01T15:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "canada detects suspected ai enabled intrusions in government networks-2026-12-01"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
+      "titulo": "Japanese Power Generation Giant JERA Reveals Breach",
+      "fecha": "2026-12-01T11:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "japanese power generation giant jera reveals breach-2026-12-01"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/",
+      "titulo": "Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks",
+      "fecha": "2026-11-30T15:15:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "exposed server reveals rhysida affiliate s ai use in cyber attacks-2026-11-30"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/",
+      "titulo": "RuneScape Developer Jagex Urges Password Changes After Breach",
+      "fecha": "2026-11-30T14:30:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "runescape developer jagex urges password changes after breach-2026-11-30"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
+      "titulo": "Boston Scientific Notifies Customers About Personal Data Breach",
+      "fecha": "2026-11-30T10:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "boston scientific notifies customers about personal data breach-2026-11-30"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/Decathlon",
+      "titulo": "Brecha incorporada a Have I Been Pwned · Decathlon",
+      "fecha": "2026-11-29T23:50:14+00:00",
+      "dominio": "decathlon.fr",
+      "nombre": "Decathlon",
+      "incidente": "2026-11-22",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-Decathlon"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/",
+      "titulo": "FIFA Confirms Cyber-Attack, Personal and Business Information Compromised",
+      "fecha": "2026-11-27T10:30:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "fifa confirms cyber attack personal and business information compromised-2026-11-27"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/1password-github-account-backend/",
+      "titulo": "1Password Hit by Backend Breach via Hijacked Employee GitHub Account",
+      "fecha": "2026-11-26T09:32:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "1password hit by backend breach via hijacked employee github account-2026-11-26"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/us-treasury-cyber-incident/",
+      "titulo": "US Treasury Investigates Cyber Incident Amid Reported Federal Agency Breaches",
+      "fecha": "2026-11-25T11:45:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "us treasury investigates cyber incident amid reported federal agency breaches-2026-11-25"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/ransomware-surge-october-record/",
+      "titulo": "Ransomware Attacks Surge 23% in October Following Record Quarter",
+      "fecha": "2026-11-25T10:45:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "ransomware attacks surge 23 in october following record quarter-2026-11-25"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/la-liga-says-football-fans/",
+      "titulo": "LaLiga Says Football Fans’ Personal Data Stolen",
+      "fecha": "2026-11-24T10:30:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "laliga says football fans personal data stolen-2026-11-24"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/",
+      "titulo": "Cleverbridge Confirms Customers’ Payment Card Data Breached",
+      "fecha": "2026-11-23T10:45:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "cleverbridge confirms customers payment card data breached-2026-11-23"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/Bromcom",
+      "titulo": "Brecha incorporada a Have I Been Pwned · Bromcom",
+      "fecha": "2026-11-23T06:36:04+00:00",
+      "dominio": "bromcom.com",
+      "nombre": "Bromcom",
+      "incidente": "2026-09-06",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-Bromcom"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/TooLost",
+      "titulo": "Brecha incorporada a Have I Been Pwned · Too Lost",
+      "fecha": "2026-11-20T19:17:16+00:00",
+      "dominio": "toolost.com",
+      "nombre": "Too Lost",
+      "incidente": "2026-11-02",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-TooLost"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/jpmorgan-data-breach-third-party/",
+      "titulo": "JPMorgan Confirms Customer Data Breach Following Third-Party Compromise",
+      "fecha": "2026-11-20T16:15:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "jpmorgan confirms customer data breach following third party compromise-2026-11-20"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/ransomware-recovery-20-days/",
+      "titulo": "Ransomware Recovery Takes 20 Days for the Typical Victim, Report Finds",
+      "fecha": "2026-11-20T14:15:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "ransomware recovery takes 20 days for the typical victim report finds-2026-11-20"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/Careers360",
+      "titulo": "Brecha incorporada a Have I Been Pwned · Careers360",
+      "fecha": "2026-11-20T03:44:54+00:00",
+      "dominio": "careers360.com",
+      "nombre": "Careers360",
+      "incidente": "2026-11-14",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-Careers360"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/commission-ai-attack-systems/",
+      "titulo": "European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline",
+      "fecha": "2026-11-19T14:45:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "european commission confirms ai driven cyber attack took systems offline-2026-11-19"
     },
     {
       "fuente": "INCIBE-CERT",
@@ -501,8 +1032,62 @@
       "titulo": "Acceso no autorizado a una plataforma de Smartbox con posible afectación a datos personales",
       "fecha": "2026-11-19T12:33:35+00:00",
       "categoria": "Datos",
-      "grupo": "acceso no autorizado a una plataforma de smartbox con posible afectación a datos personales-2026-11-19",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "acceso no autorizado a una plataforma de smartbox con posible afectación a datos personales-2026-11-19"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/rakuten-securities-breach-15/",
+      "titulo": "Rakuten Securities Breach Could Impact 15 Million Customers",
+      "fecha": "2026-11-19T09:20:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "rakuten securities breach could impact 15 million customers-2026-11-19"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/russian-star-blizzard-cloud-data/",
+      "titulo": "Russian Espionage Actor Star Blizzard Focuses on Cloud Identities for Mass Data Theft",
+      "fecha": "2026-11-18T11:45:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "russian espionage actor star blizzard focuses on cloud identities for mass data theft-2026-11-18"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/maileva-docaposte-22-million-breach/",
+      "titulo": "La Poste Subsidiary Maileva Breach Exposes 22 Million People",
+      "fecha": "2026-11-16T15:25:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "la poste subsidiary maileva breach exposes 22 million people-2026-11-16"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/hackers-ai-weaker-cyber-attacks/",
+      "titulo": "Hackers' Overreliance on AI Can Result in Weaker Cyber-Attacks, Proofpoint Researcher Says",
+      "fecha": "2026-11-13T13:45:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "hackers overreliance on ai can result in weaker cyber attacks proofpoint researcher says-2026-11-13"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/ai-revolutionize-ransomware/",
+      "titulo": "AI Set to Revolutionize Ransomware Following “Stagnant” Few Years",
+      "fecha": "2026-11-13T09:15:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "ai set to revolutionize ransomware following stagnant few years-2026-11-13"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/silentair-liminal-panda-telco/",
+      "titulo": "Hacked Asian Telcos Used to Intercept Taiwanese Calls and Texts",
+      "fecha": "2026-11-12T14:30:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "hacked asian telcos used to intercept taiwanese calls and texts-2026-11-12"
     },
     {
       "fuente": "INCIBE-CERT",
@@ -510,17 +1095,56 @@
       "titulo": "Acceso no autorizado a información clínica del Servicio Extremeño de Salud",
       "fecha": "2026-11-12T11:06:17+00:00",
       "categoria": "Acceso",
-      "grupo": "acceso no autorizado a información clínica del servicio extremeño de salud-2026-11-12",
-      "pendiente": false
+      "pendiente": false,
+      "grupo": "acceso no autorizado a información clínica del servicio extremeño de salud-2026-11-12"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/maersk-data-breach-extortion-group/",
+      "titulo": "Maersk Reveals Data Breach as Extortion Group Demands $5m",
+      "fecha": "2026-11-12T08:49:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "maersk reveals data breach as extortion group demands 5m-2026-11-12"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/YouHack",
+      "titulo": "Brecha incorporada a Have I Been Pwned · YouHack",
+      "fecha": "2026-11-11T07:29:19+00:00",
+      "dominio": "youhack.ru",
+      "nombre": "YouHack",
+      "incidente": "2013-05-29",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-YouHack"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/SberSpasibo",
+      "titulo": "Brecha incorporada a Have I Been Pwned · СберСпасибо (SberSpasibo)",
+      "fecha": "2026-11-11T01:44:58+00:00",
+      "dominio": "spasibosberbank.ru",
+      "nombre": "СберСпасибо (SberSpasibo)",
+      "incidente": "2023-03-09",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-20T18:57:02+00:00",
+  "sincronizado": "2026-12-20T20:32:20+00:00",
   "ultimaLectura": {
-    "brechas.es": "2026-12-20T18:57:02+00:00",
-    "INCIBE-CERT": "2026-12-20T18:57:02+00:00",
-    "INCIBE Ciudadanía": "2026-12-20T18:57:02+00:00",
-    "The Record": "2026-12-20T18:57:02+00:00",
-    "BleepingComputer": "2026-12-20T18:57:02+00:00",
-    "SecurityWeek": "2026-12-20T18:57:02+00:00"
+    "Xataka": "2026-12-20T20:32:20+00:00",
+    "RedesZone": "2026-12-20T20:32:20+00:00",
+    "Infosecurity Magazine": "2026-12-20T20:32:20+00:00",
+    "Security.NL": "2026-12-20T20:32:20+00:00",
+    "CCB Bélgica": "2026-12-20T20:32:20+00:00",
+    "Have I Been Pwned": "2026-12-20T20:32:20+00:00",
+    "brechas.es": "2026-12-20T20:32:20+00:00",
+    "INCIBE-CERT": "2026-12-20T20:32:20+00:00",
+    "INCIBE Ciudadanía": "2026-12-20T20:32:20+00:00",
+    "The Record": "2026-12-20T20:32:20+00:00",
+    "BleepingComputer": "2026-12-20T20:32:20+00:00",
+    "SecurityWeek": "2026-12-20T20:32:20+00:00"
   }
 }

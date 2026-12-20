@@ -1,4 +1,34 @@
 {
+ "https://haveibeenpwned.com/Breach/Bromcom": {
+  "fecha": "2026-11-23T06:36:04+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · Bromcom"
+ },
+ "https://haveibeenpwned.com/Breach/Careers360": {
+  "fecha": "2026-11-20T03:44:54+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · Careers360"
+ },
+ "https://haveibeenpwned.com/Breach/Decathlon": {
+  "fecha": "2026-11-29T23:50:14+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · Decathlon"
+ },
+ "https://haveibeenpwned.com/Breach/SberSpasibo": {
+  "fecha": "2026-11-11T01:44:58+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · СберСпасибо (SberSpasibo)"
+ },
+ "https://haveibeenpwned.com/Breach/TooLost": {
+  "fecha": "2026-11-20T19:17:16+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · Too Lost"
+ },
+ "https://haveibeenpwned.com/Breach/YouHack": {
+  "fecha": "2026-11-11T07:29:19+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · YouHack"
+ },
  "https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/acceso-no-autorizado-informacion-clinica-del-servicio-extremeno-de-salud": {
   "fecha": "2026-11-12T11:06:17+00:00",
   "fuente": "INCIBE-CERT",
@@ -8,5 +38,100 @@
   "fecha": "2026-11-19T12:33:35+00:00",
   "fuente": "INCIBE-CERT",
   "titulo": "Acceso no autorizado a una plataforma de Smartbox con posible afectación a datos personales"
+ },
+ "https://www.infosecurity-magazine.com/news/1password-github-account-backend/": {
+  "fecha": "2026-11-26T09:32:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "1Password Hit by Backend Breach via Hijacked Employee GitHub Account"
+ },
+ "https://www.infosecurity-magazine.com/news/ai-revolutionize-ransomware/": {
+  "fecha": "2026-11-13T09:15:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "AI Set to Revolutionize Ransomware Following “Stagnant” Few Years"
+ },
+ "https://www.infosecurity-magazine.com/news/boston-scientific-customers/": {
+  "fecha": "2026-11-30T10:00:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Boston Scientific Notifies Customers About Personal Data Breach"
+ },
+ "https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/": {
+  "fecha": "2026-11-23T10:45:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Cleverbridge Confirms Customers’ Payment Card Data Breached"
+ },
+ "https://www.infosecurity-magazine.com/news/commission-ai-attack-systems/": {
+  "fecha": "2026-11-19T14:45:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline"
+ },
+ "https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/": {
+  "fecha": "2026-11-30T15:15:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks"
+ },
+ "https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/": {
+  "fecha": "2026-11-27T10:30:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "FIFA Confirms Cyber-Attack, Personal and Business Information Compromised"
+ },
+ "https://www.infosecurity-magazine.com/news/hackers-ai-weaker-cyber-attacks/": {
+  "fecha": "2026-11-13T13:45:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Hackers' Overreliance on AI Can Result in Weaker Cyber-Attacks, Proofpoint Researcher Says"
+ },
+ "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/": {
+  "fecha": "2026-11-30T14:30:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "RuneScape Developer Jagex Urges Password Changes After Breach"
+ },
+ "https://www.infosecurity-magazine.com/news/jpmorgan-data-breach-third-party/": {
+  "fecha": "2026-11-20T16:15:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "JPMorgan Confirms Customer Data Breach Following Third-Party Compromise"
+ },
+ "https://www.infosecurity-magazine.com/news/la-liga-says-football-fans/": {
+  "fecha": "2026-11-24T10:30:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "LaLiga Says Football Fans’ Personal Data Stolen"
+ },
+ "https://www.infosecurity-magazine.com/news/maersk-data-breach-extortion-group/": {
+  "fecha": "2026-11-12T08:49:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Maersk Reveals Data Breach as Extortion Group Demands $5m"
+ },
+ "https://www.infosecurity-magazine.com/news/maileva-docaposte-22-million-breach/": {
+  "fecha": "2026-11-16T15:25:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "La Poste Subsidiary Maileva Breach Exposes 22 Million People"
+ },
+ "https://www.infosecurity-magazine.com/news/rakuten-securities-breach-15/": {
+  "fecha": "2026-11-19T09:20:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Rakuten Securities Breach Could Impact 15 Million Customers"
+ },
+ "https://www.infosecurity-magazine.com/news/ransomware-recovery-20-days/": {
+  "fecha": "2026-11-20T14:15:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Ransomware Recovery Takes 20 Days for the Typical Victim, Report Finds"
+ },
+ "https://www.infosecurity-magazine.com/news/ransomware-surge-october-record/": {
+  "fecha": "2026-11-25T10:45:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Ransomware Attacks Surge 23% in October Following Record Quarter"
+ },
+ "https://www.infosecurity-magazine.com/news/russian-star-blizzard-cloud-data/": {
+  "fecha": "2026-11-18T11:45:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Russian Espionage Actor Star Blizzard Focuses on Cloud Identities for Mass Data Theft"
+ },
+ "https://www.infosecurity-magazine.com/news/silentair-liminal-panda-telco/": {
+  "fecha": "2026-11-12T14:30:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Hacked Asian Telcos Used to Intercept Taiwanese Calls and Texts"
+ },
+ "https://www.infosecurity-magazine.com/news/us-treasury-cyber-incident/": {
+  "fecha": "2026-11-25T11:45:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "US Treasury Investigates Cyber Incident Amid Reported Federal Agency Breaches"
  }
 }

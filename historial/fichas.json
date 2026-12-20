@@ -1,0 +1,1932 @@
+{
+ "VG-001": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "GLS confirmó que terceros extrajeron nombres, direcciones y datos de contacto de algunos proveedores y destinatarios de envíos. La compañía comunicó que había contenido el incidente.",
+    "estado": "GLS bloqueó el acceso y avisó a la AEPD.",
+    "oficial": "GLS bloqueó el acceso y avisó a la AEPD.",
+    "fuentes": [
+     "https://gls-group.com/ES/es/gls-informa/avisos/aviso.html/",
+     "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes/amp"
+    ],
+    "fechaEstado": "2026-12-19",
+    "exposicion": [
+     "Nombres, direcciones, teléfonos y correos de proveedores y destinatarios.",
+     "GLS excluye contraseñas y datos bancarios."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-002": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Renfe detectó un acceso no autorizado el 14 de diciembre. Confirmó la extracción de correos, teléfonos, contraseñas protegidas mediante hash y números de la tarjeta Más Renfe de usuarios registrados. El alcance seguía en estudio.",
+    "estado": "Renfe investigaba el alcance y notificó el incidente.",
+    "oficial": "Renfe limitó el acceso y confirmó la extracción de datos de usuarios registrados el 13 de diciembre. La investigación continuaba al publicarse el aviso.",
+    "fuentes": [
+     "https://www.renfe.com/es/es/ayuda/notificacion-personas-afectadas",
+     "https://amp.rtve.es/noticias/20261218/renfe-ciberataque-robo-datos-usuarios/17366761.shtml"
+    ],
+    "fechaEstado": "2026-12-18",
+    "exposicion": [
+     "Correo, teléfono, número Más Renfe y contraseñas protegidas mediante hash."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-003": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Aena informó de un acceso no autorizado y de una posible filtración de información de varios repositorios documentales. Los aeropuertos siguieron funcionando con normalidad. La prensa también informó de datos de clientes de los aparcamientos.",
+    "estado": "Aena estaba determinando el volumen y los colectivos afectados.",
+    "oficial": "Aena mantenía los aeropuertos operativos y seguía evaluando a qué personas y a cuántos registros afectó el acceso.",
+    "fuentes": [
+     "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html",
+     "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
+     "https://facua.org/noticias/facua-alerta-de-una-brecha-de-seguridad-en-aena-que-expone-datos-personales-de-clientes-de-su-servicio-de-parking/"
+    ],
+    "fechaEstado": "2026-12-16",
+    "exposicion": [
+     "La comunicación inicial hablaba de una posible fuga documental.",
+     "Nombre, apellidos, correo, teléfono y matrícula según la notificación a usuarios de aparcamientos recogida por FACUA."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-004": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "International Bancshares informó a la SEC de un acceso a datos de clientes bancarios alojados por un tercero. La entidad evaluó el impacto el 2 de diciembre y firmó el informe el día 8.",
+    "estado": "El banco evaluó el impacto el 2 de diciembre e informó a la SEC.",
+    "oficial": "El banco evaluó el impacto el 2 de diciembre e informó a la SEC.",
+    "fuentes": [
+     "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm"
+    ],
+    "fechaEstado": "2026-12-08",
+    "exposicion": [
+     "Información de clientes bancarios alojada por un tercero. La fuente no individualiza los campos por cliente."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-005": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El ministerio canadiense detectó una brecha en NEXCOL, su sistema de control de exportaciones. La estimación incluye personas y organizaciones.",
+    "estado": "El ministerio actualizó la estimación de afectados en diciembre.",
+    "oficial": "El ministerio actualizó la estimación de afectados en diciembre.",
+    "fuentes": [
+     "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+     "https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html"
+    ],
+    "fechaEstado": "2026-12",
+    "exposicion": [
+     "Información del sistema de control de exportaciones NEXCOL."
+    ],
+    "volumen": [
+     [
+      4600,
+      "personas o entidades"
+     ],
+     [
+      125000,
+      "documentos"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-006": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "En septiembre, Renfe advirtió de la posible exposición de identificadores y datos de viaje vinculados a la venta de billetes. Este aviso es anterior al incidente de diciembre.",
+    "estado": "Renfe amplió la información de septiembre sobre datos de viajeros. El aviso de diciembre corresponde a otro episodio.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.railin.net/es/noticias/renfe-amplia-el-alcance-del-ciberataque/",
+     "https://roams.es/actualidad/alarmas-seguridad/ciberataque-renfe-datos-pudieron-exponerse-como-proteger-cuenta/",
+     "https://maldita.es/desinfo/20261123/renfe-viajeros-informo-publicamente-de-un-incidente-de-ciberseguridad-el-28-de-septiembre-de-2026-y-advierte-de-posibles-estafas-a-sus-clientes/",
+     "https://www.ocu.org/tecnologia/ciberseguridad/noticias/filtracion-de-datos-renfe",
+     "https://www.rtve.es/noticias/20260926/renfe-desvela-ciberataque-con-origen-adif-filtro-nombres-mails-clientes/17241666.shtml"
+    ],
+    "fechaEstado": "2026-09-28",
+    "exposicion": [
+     "Identificadores y datos vinculados a los viajes.",
+     "Nombres y direcciones de correo, según el aviso inicial."
+    ],
+    "volumen": [
+     [
+      500,
+      "GB de información"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-007": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La empresa documentó una interrupción de sistemas con efectos en fabricación y pedidos. El informe del tercer trimestre remite a la comunicación de agosto.",
+    "estado": "El informe trimestral describe el impacto en la actividad.",
+    "oficial": "El informe trimestral describe el impacto en la actividad.",
+    "fuentes": [
+     "https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/bsx-20260907.htm",
+     "https://www.sec.gov/Archives/edgar/data/885725/000088572526000070/bsx-20260930.htm"
+    ],
+    "fechaEstado": null,
+    "exposicion": [
+     "La interrupción operativa por sí sola no acredita una filtración."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-008": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La operadora comunicó el acceso a un sistema de atención al cliente. Los servicios de telefonía, televisión e internet siguieron funcionando.",
+    "estado": "La operadora revisó el alcance para clientes y antiguos clientes de Odido y Ben.",
+    "oficial": "La operadora revisó el alcance para clientes y antiguos clientes de Odido y Ben.",
+    "fuentes": [
+     "https://newsroom.odido.nl/odido-informeert-klanten-over-cyberaanval/",
+     "https://www.odido.nl/veiligheid-eng",
+     "https://www.odido.nl/veiligheid/cyberaanval"
+    ],
+    "fechaEstado": null,
+    "exposicion": [
+     "Datos personales y de contacto de clientes de la operadora.",
+     "Los campos varían por cliente y pueden incluir identificación o cuenta bancaria."
+    ],
+    "volumen": [
+     [
+      6390000,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-009": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El incidente afectó a Endesa Energía y a Energía XXI. Quedaron expuestos datos identificativos, de contacto y de contrato. En algunos casos, también pudo quedar expuesto el IBAN.",
+    "estado": "Endesa y Energía XXI comunicaron el incidente a sus clientes.",
+    "oficial": "Endesa y Energía XXI comunicaron el incidente a sus clientes.",
+    "fuentes": [
+     "https://www.incibe.es/ciudadania/avisos/endesa-notifica-sus-clientes-una-filtracion-de-datos-personales",
+     "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B97d364a5-65a5-4888-81af-7b2e8d5dd8b7%7D#page=21",
+     "https://www.aragonhoy.es/vicepresidencia-presidencia-economia-justicia/consejos-direccion-general-consumidores-incidente-seguridad-endesa-103532"
+    ],
+    "fechaEstado": "2026-01-13",
+    "exposicion": [
+     "Identificación, contacto y datos del contrato de suministro.",
+     "El IBAN pudo quedar expuesto en algunos contratos."
+    ],
+    "volumen": [
+     [
+      16000000,
+      "clientes avisados"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-010": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La CNIL documentó el incidente de octubre de 2024 en ambas compañías. Se accedió a datos de abonados, incluidos los IBAN de clientes de ambos servicios. La fecha corresponde a la publicación de la sanción.",
+    "estado": "La CNIL publicó la sanción relativa al incidente de 2024.",
+    "oficial": "La CNIL publicó la sanción relativa al incidente de 2024.",
+    "fuentes": [
+     "https://www.cnil.fr/en/sanction-free-2026"
+    ],
+    "fechaEstado": "2026-01-14",
+    "exposicion": [
+     "Se accedió a fichas de abonados, incluidos IBAN."
+    ],
+    "volumen": [
+     [
+      24000000,
+      "contratos"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-011": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Se accedió a datos de cuentas y direcciones de entrega de Coupang. La autoridad de protección de datos de Corea del Sur distingue a los usuarios de los terceros que aparecían en sus pedidos.",
+    "estado": "La PIPC publicó conclusiones y diferenció a usuarios y terceros.",
+    "oficial": "La PIPC publicó conclusiones y diferenció a usuarios y terceros.",
+    "fuentes": [
+     "https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/cpng-20251215.htm",
+     "https://pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=null&nttId=3071"
+    ],
+    "fechaEstado": "2026-06-11",
+    "exposicion": [
+     "Nombre, correo e información del destinatario de la entrega."
+    ],
+    "volumen": [
+     [
+      33220000,
+      "usuarios"
+     ],
+     [
+      4330000,
+      "terceros en los envíos"
+     ],
+     [
+      33000000,
+      "cuentas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-012": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Coinbase comunicó la sustracción de datos de clientes y documentos internos. Entre los datos constaban imágenes de documentos de identidad e información de cuentas. La compañía descartó que las claves privadas hubieran quedado expuestas.",
+    "estado": "Coinbase informó a los clientes y comunicó los hechos al regulador.",
+    "oficial": "Coinbase informó a los clientes y comunicó los hechos al regulador.",
+    "fuentes": [
+     "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm",
+     "https://secure.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/files/DB-Year-to-Date-Report-2025.pdf#page=10",
+     "https://www.coinbase.com/blog/protecting-our-customers-standing-up-to-extortionists"
+    ],
+    "fechaEstado": "2025-05-15",
+    "exposicion": [
+     "Imágenes de documentos de identidad, información de cuentas y documentos internos.",
+     "La compañía excluyó las claves privadas."
+    ],
+    "volumen": [
+     [
+      69461,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-013": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La cadena comunicó el incidente al mercado en abril. En una actualización informó de que se habían sustraído datos personales de clientes, entre ellos información de contacto e historial de pedidos.",
+    "estado": "La cadena confirmó posteriormente la sustracción de datos.",
+    "oficial": "La cadena confirmó posteriormente la sustracción de datos.",
+    "fuentes": [
+     "https://www.londonstockexchange.com/en/news/article/MKS/cyber-incident-update/16999905",
+     "https://corporate.marksandspencer.com/cyber-update"
+    ],
+    "fechaEstado": null,
+    "exposicion": [
+     "Datos de contacto e historial de pedidos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-014": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Tras detectar fallos y accesos no autorizados, Casio confirmó el 11 de octubre que había sufrido ransomware y una fuga parcial de información.",
+    "estado": "Casio publicó los resultados de la investigación.",
+    "oficial": "Casio publicó los resultados de la investigación.",
+    "fuentes": [
+     "https://www.casio.co.jp/release/2024/1008-incident/",
+     "https://www.casio.co.jp/release/2024/1011-incident/",
+     "https://world.casio.com/news/2025/0107-incident/"
+    ],
+    "fechaEstado": "2025-01-07",
+    "exposicion": [
+     "Datos de personal, socios comerciales y clientes."
+    ],
+    "volumen": [
+     [
+      8478,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-015": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "INCIBE recogió la comunicación a clientes de esta comercializadora del grupo Endesa. Se expusieron datos personales y bancarios. Este aviso corresponde a una brecha anterior a la de enero de 2026.",
+    "estado": "INCIBE difundió el aviso de la comercializadora.",
+    "oficial": "INCIBE difundió el aviso de la comercializadora.",
+    "fuentes": [
+     "https://www.incibe.es/ciudadania/avisos/filtracion-de-datos-en-la-empresa-energia-xxi-la-comercializadora-de-referencia"
+    ],
+    "fechaEstado": "2024-06-28",
+    "exposicion": [
+     "Información personal y bancaria vinculada al suministro."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-016": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Banco Santander confirmó el acceso a una base de datos alojada por un proveedor. Afectó a información de clientes de España, Chile y Uruguay, además de personal del grupo. Se cuenta una vez en el total mundial.",
+    "estado": "Santander comunicó el incidente y los mercados implicados.",
+    "oficial": "Santander comunicó el incidente y los mercados implicados.",
+    "fuentes": [
+     "https://www.santander.com/en/stories/statement",
+     "https://www.sernac.cl/portal/609/articles-88510_archivo_01.pdf#page=1"
+    ],
+    "fechaEstado": "2024-05-14",
+    "exposicion": [
+     "Datos de clientes en tres países y personal del grupo.",
+     "El banco excluyó las credenciales de banca electrónica."
+    ],
+    "volumen": [
+     [
+      4900000,
+      "consumidores en Chile"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-017": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El uso de cuentas suplantadas de asesores de Cap emploi permitió acceder a datos de personas registradas en France Travail. Se vieron expuestos números de la seguridad social y datos de contacto.",
+    "estado": "La CNIL fijó un alcance superior a 36,8 millones de personas.",
+    "oficial": "La CNIL fijó un alcance superior a 36,8 millones de personas.",
+    "fuentes": [
+     "https://www.cnil.fr/fr/france-travail-la-cnil-enquete-sur-la-fuite-de-donnees-et-donne-des-conseils-pour-se-proteger",
+     "https://www.cnil.fr/fr/violation-de-donnees-sanction-5millions-france-travail",
+     "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000053408671"
+    ],
+    "fechaEstado": "2026-01-22",
+    "exposicion": [
+     "Números de seguridad social e información de contacto de personas registradas."
+    ],
+    "volumen": [
+     [
+      36800000,
+      "personas"
+     ],
+     [
+      43000000,
+      "personas potencialmente afectadas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-018": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Microsoft informó de la extracción de información de cuentas de correo corporativo. La modificación presentada en marzo amplió la descripción del alcance de este mismo incidente.",
+    "estado": "Microsoft amplió la información de su primer informe a la SEC.",
+    "oficial": "Microsoft amplió la información de su primer informe a la SEC.",
+    "fuentes": [
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312524011295/d708866d8k.htm",
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312524062997/d808756d8ka.htm"
+    ],
+    "fechaEstado": "2024-03-08",
+    "exposicion": [
+     "Mensajes y adjuntos de cuentas corporativas.",
+     "Acceso posterior a repositorios de código y sistemas internos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-019": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El ataque afectó a sistemas compartidos por el hospital y la fundación. El hospital comunicó después la publicación de datos robados. Las sucesivas comunicaciones corresponden al mismo ataque.",
+    "estado": "El hospital confirmó la publicación de información sustraída.",
+    "oficial": "El hospital confirmó la publicación de información sustraída.",
+    "fuentes": [
+     "https://www.clinicbarcelona.org/noticias/el-incidente-de-filtracion-de-datos-no-ha-supuesto-la-perdida-de-datos-y-por-tanto-el-hospital-clinic-de-barcelona-no-pedira-informacion-a-los-pacientes",
+     "https://www.clinicbarcelona.org/noticias/comunciado-ciberataque-hospital-clinic-barcelona",
+     "https://www.clinicbarcelona.org/noticias/ataque-informatico-a-la-frcb-idibaps",
+     "https://www.clinicbarcelona.org/prensa/ultima-hora/ciberataque-al-hospital-clinic-de-barcelona"
+    ],
+    "fechaEstado": "2023-07-05",
+    "exposicion": [
+     "Identificación y datos de salud de pacientes, así como datos de trabajadores y proveedores."
+    ],
+    "volumen": [
+     [
+      4.5,
+      "TB de datos"
+     ],
+     [
+      11000,
+      "visitas no realizadas"
+     ],
+     [
+      300,
+      "intervenciones quirúrgicas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-020": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Ferrari informó de una exigencia de pago vinculada a datos de contacto de clientes y avisó a los afectados. La petición de rescate por sí sola no acredita un cifrado de sistemas.",
+    "estado": "Ferrari investigaba el incidente con especialistas externos.",
+    "oficial": "Ferrari investigaba el incidente con especialistas externos.",
+    "fuentes": [
+     "https://www.sec.gov/Archives/edgar/data/1648416/000164841623000064/fnvcyber2032023prex.htm"
+    ],
+    "fechaEstado": "2023-03-20",
+    "exposicion": [
+     "Posible exposición de información de contacto de clientes."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-021": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un proveedor que realizaba tareas de gestión de clientes sufrió un incidente. Orange comunicó la posible exposición de datos personales y bancarios de clientes.",
+    "estado": "El expediente de la AEPD identifica a Marktel como proveedor. La sanción de 200.000 euros se impuso a Orange Bank, sucursal en España, entidad distinta de la operadora.",
+    "oficial": "El expediente de la AEPD identifica a Marktel como proveedor. La sanción de 200.000 euros se impuso a Orange Bank, sucursal en España, entidad distinta de la operadora.",
+    "fuentes": [
+     "https://clientes.orange.es/emailing/nov22/DPDinfo.html",
+     "https://amp.rtve.es/noticias/20221107/orange-sufre-ciberataque-expone-informacion-clientes/2408267.shtml",
+     "https://www.aepd.es/documento/ps-00089-2024.pdf",
+     "https://bandaancha.eu/articulos/filtracion-datos-bancarios-clientes-11324"
+    ],
+    "fechaEstado": null,
+    "exposicion": [
+     "Acceso a información de clientes gestionada por un proveedor.",
+     "El aviso contempla datos de contacto, identidad e IBAN."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-022": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La autoridad australiana investigó la brecha de octubre de 2022 y en 2024 informó de actuaciones judiciales. Atribuyó al incidente la exposición de información personal de clientes actuales y anteriores.",
+    "estado": "La autoridad australiana anunció una acción civil ante el tribunal federal.",
+    "oficial": "La autoridad australiana anunció una acción civil ante el tribunal federal.",
+    "fuentes": [
+     "https://www.oaic.gov.au/news/media-centre/oaic-making-inquiries-with-medibank",
+     "https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank",
+     "https://www.medibank.com.au/livebetter/newsroom/post/updating-our-customers-about-the-cybercrime",
+     "https://www.medibank.com.au/livebetter/newsroom/post/medibank-cybercrime-update1Dec"
+    ],
+    "fechaEstado": "2024-06-05",
+    "exposicion": [
+     "Información personal y, para parte de los afectados, datos de prestaciones médicas."
+    ],
+    "volumen": [
+     [
+      9700000,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-023": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La operadora informó de una interrupción de su red desde la noche anterior y atribuyó el problema a un ataque deliberado.",
+    "estado": "La operadora informó de la recuperación de la voz móvil.",
+    "oficial": "La operadora informó de la recuperación de la voz móvil.",
+    "fuentes": [
+     "https://www.vodafone.pt/press-releases/2022/2/vodafone-portugal-alvo-de-ciberataque.html"
+    ],
+    "fechaEstado": "2022-02-08",
+    "exposicion": [
+     "El aviso inicial no detectó indicios de exposición de datos personales."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-024": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El incidente del 11 de octubre paralizó, entre otros procesos, el cobro de matrículas por domiciliación. La fecha de referencia corresponde al anuncio de reanudación del cobro.",
+    "estado": "El rector informó de una recuperación casi completa.",
+    "oficial": "El rector informó de una recuperación casi completa.",
+    "fuentes": [
+     "https://www.uab.cat/web/sala-de-prensa/detalle-noticia/se-reanuda-el-cobro-de-la-matricula-1345830290069.html?detid=1345852372077",
+     "https://www.uab.cat/doc/informe-ciberatac-claustre-des21",
+     "https://es.ara.cat/sociedad/ataque-informatico-uab-habria-afectado-650-000-archivos-delincuentes-reclaman-3-m_1_4149340.amp.html",
+     "https://www.uab.cat/web/sala-de-prensa/detalle-noticia/el-claustro-debate-el-informe-del-rector-1345830290069.html?detid=1345859827037"
+    ],
+    "fechaEstado": "2022-05-12",
+    "exposicion": [
+     "El cifrado de máquinas virtuales no permite concluir que se extrajeran datos."
+    ],
+    "volumen": [
+     [
+      650000,
+      "archivos y carpetas"
+     ],
+     [
+      3500,
+      "ordenadores reinstalados"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-025": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El incidente interrumpió servicios digitales del Ministerio de Salud de Brasil y dificultó la publicación de boletines de salud.",
+    "estado": "Se restableció el acceso a ConecteSUS.",
+    "oficial": "La Secretaría de Salud comunicó la recuperación de la notificación de casos y defunciones. En ese aviso, ConecteSUS seguía sin servicio.",
+    "fuentes": [
+     "https://agenciabrasil.ebc.com.br/saude/noticia/2021-12/sites-e-aplicativo-do-ministerio-da-saude-sofrem-ataque-cibernetico",
+     "https://www.saude.ms.gov.br/ses-informa-a-volta-de-notificacao-de-casos-e-obitos-por-covid-19-mas-conectesus-segue-fora-do-ar/",
+     "https://veja.abril.com.br/saude/conectesus-volta-a-funcionar-apos-13-dias-diz-ministerio-da-saude/"
+    ],
+    "fechaEstado": "2021-12-23",
+    "exposicion": [
+     "La indisponibilidad no permite cuantificar una exposición de datos personales."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-026": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El Gobierno de Sudáfrica comunicó el restablecimiento de operaciones portuarias tras el incidente de julio. La evaluación preliminar no estableció una exposición de datos de clientes.",
+    "estado": "El Gobierno comunicó la recuperación del sistema de terminales.",
+    "oficial": "El Gobierno comunicó la recuperación del sistema de terminales.",
+    "fuentes": [
+     "https://www.gov.za/news/media-statements/minister-pravin-gordhan-commends-transnet-restoring-full-ports-operations-29"
+    ],
+    "fechaEstado": "2021-07-29",
+    "exposicion": [
+     "La evaluación preliminar no acreditó exposición de datos de clientes."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-027": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El servicio de salud irlandés sufrió una interrupción de servicios el 14 de mayo. El organismo de salud notificó después a las personas afectadas por la extracción de documentación.",
+    "estado": "El HSE documentó la campaña de notificación individual.",
+    "oficial": "El HSE documentó la campaña de notificación individual.",
+    "fuentes": [
+     "https://www.ncsc.gov.ie/pdfs/HSE_Conti_140521_UPDATE.pdf",
+     "https://www2.hse.ie/services/cyber-attack/what-happened/",
+     "https://www2.hse.ie/services/cyber-attack/received-letter/"
+    ],
+    "fechaEstado": "2025-12-01",
+    "exposicion": [
+     "Información personal y médica. En menos de mil casos notificados también se copiaron datos financieros."
+    ],
+    "volumen": [
+     [
+      90000,
+      "personas avisadas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-028": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El ataque afectó a la atención al cliente en España. MAPFRE recurrió a procedimientos alternativos y comunicó que los sistemas de atención volvían a funcionar con normalidad el 28 de agosto.",
+    "estado": "MAPFRE comunicó la normalización de la atención.",
+    "oficial": "MAPFRE comunicó la normalización de la atención.",
+    "fuentes": [
+     "https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/mapfre-sufre-ciberataque-ransomware",
+     "https://www.mapfre.com/comunicacion/corporativo-comunicacion/compensara-100-euros-clientes-afectados-ciberataque/",
+     "https://www.mapfre.com/media/accionistas/2020/informe-financiero-4t-2020.pdf#page=8"
+    ],
+    "fechaEstado": "2020-08-28",
+    "exposicion": [
+     "Las fuentes de esta ficha documentan interrupción sin precisar una fuga de datos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-029": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Redsys detectó y neutralizó el 30 de noviembre un ataque que pudo capturar datos introducidos manualmente en determinadas compras por internet.",
+    "estado": "El Banco de España pidió a los emisores identificar las tarjetas y valorar el riesgo caso por caso.",
+    "oficial": "El Banco de España pidió a los emisores identificar las tarjetas y valorar el riesgo caso por caso.",
+    "fuentes": [
+     "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+     "https://www.reuters.com/legal/litigation/spains-redsys-says-cyberattack-affected-500000-bank-cards-2026-12-15/",
+     "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-120.pdf#page=1",
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
+     "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html"
+    ],
+    "fechaEstado": "2026-12-16",
+    "exposicion": [
+     "Número completo, caducidad y CVV de tarjetas introducidas manualmente.",
+     "El alcance comunicado excluye Bizum y pagos presenciales."
+    ],
+    "volumen": [
+     [
+      500000,
+      "tarjetas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-030": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "HM Hospitales comunicó la publicación no autorizada de información de pacientes, incluidos datos procedentes de historias clínicas.",
+    "estado": "El grupo abrió una investigación para determinar el origen y alcance.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.publico.es/sociedad/sanidad/grupo-privado-hm-hospitales-alerta-robo-datos-pacientes-pide-extremar-precaucion.amp.html",
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html"
+    ],
+    "fechaEstado": "2026-12-12",
+    "exposicion": [
+     "Información personal y datos de historias clínicas de pacientes."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-031": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un incidente en un proveedor permitió descargar información vinculada a envíos. Entre los servicios afectados figura SEUR Pro.",
+    "estado": "SEUR bloqueó el acceso y reforzó sus controles.",
+    "oficial": null,
+    "fuentes": [
+     "https://cadenaser.com/euskadi/2026/12/17/seur-confirma-una-filtracion-de-datos-de-clientes-y-alerta-del-riesgo-de-estafas-con-falsos-mensajes-de-entrega-radio-bilbao/",
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html"
+    ],
+    "fechaEstado": "2026-12-17",
+    "exposicion": [
+     "Datos de contacto y direcciones de recogida y entrega.",
+     "Según el envío pueden figurar nombre, teléfono o correo."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-032": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El portal avisó de un acceso que pudo exponer datos de usuarios asociados a anuncios y envíos.",
+    "estado": "Milanuncios comunicó el incidente a sus usuarios.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
+     "https://www.escudodigital.com/ciberseguridad/milanuncios-brecha-datos.html"
+    ],
+    "fechaEstado": "2026-12-17",
+    "exposicion": [
+     "Correo electrónico y dirección postal de envío."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-033": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Entre el 13 y el 16 de noviembre se extrajeron datos de aficionados registrados en servicios digitales de LALIGA y de algunos clubes.",
+    "estado": "LALIGA indicó que había contenido el ataque y presentado denuncia ante la Policía Nacional.",
+    "oficial": "LALIGA indicó que había contenido el ataque y presentado denuncia ante la Policía Nacional.",
+    "fuentes": [
+     "https://www.laliga.com/noticias/laliga-ha-sido-victima-de-un-ciberataque-que-ha-afectado-a-datos-personales-de-aficionados?trk=public_post_comment-text",
+     "https://assets.laliga.com/assets/2026/12/11/originals/2bc4486b3f4129521227e5b8ea1ad0ad.pdf#page=1",
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-laliga-robo-datos-dni-aficionados_7074573_0.html"
+    ],
+    "fechaEstado": "2026-12-11",
+    "exposicion": [
+     "Identificadores de usuario y correos electrónicos.",
+     "DNI, teléfono, dirección, nombre y fecha de nacimiento según los datos de registro."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-034": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Entre el 4 y el 9 de diciembre, terceros consultaron nombres y apellidos a partir del NIF en un formulario de Hacienda. La AEAT descartó una intrusión en sus sistemas.",
+    "estado": "La Agencia Tributaria bloqueó los accesos implicados.",
+    "oficial": "La Agencia Tributaria bloqueó los accesos y cerró el formulario del modelo 289 que permitía las consultas masivas.",
+    "fuentes": [
+     "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
+     "https://www3.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html"
+    ],
+    "fechaEstado": "2026-12-17",
+    "exposicion": [
+     "Se consultaron nombres y apellidos asociados a NIF ya conocidos.",
+     "La AEAT descartó acceso a cuentas, declaraciones fiscales y contraseñas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-035": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La plataforma comunicó una intrusión con posible exposición de datos de registro. La empresa descartó el acceso a los documentos procesados.",
+    "estado": "La empresa confirmó el incidente a Xataka.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios?render=menu",
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html"
+    ],
+    "fechaEstado": "2026-12-14",
+    "exposicion": [
+     "Nombre, apellidos y correo de usuario.",
+     "La empresa excluye los archivos tratados con la herramienta."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-036": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Una brecha del proveedor de pagos APEXX afectó a viajeros de Ryanair, Jet2 y Virgin Atlantic. Se agrupan las comunicaciones en un único caso.",
+    "estado": "Ryanair empezó a avisar a los afectados y a proteger sus reservas.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+     "https://cincodias.elpais.com/companias/2026-12-12/wizz-air-y-jet2-se-suman-a-ryanair-y-alertan-de-una-filtracion-de-datos-de-pasajeros.html",
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html"
+    ],
+    "fechaEstado": "2026-12-11",
+    "exposicion": [
+     "Nombres, datos de contacto y localizadores de reserva de Ryanair. Virgin Atlantic informó también de clientes afectados.",
+     "Acceso a datos de pago de 23 clientes de Jet2. Ryanair y Virgin Atlantic excluyeron esos datos para sus pasajeros."
+    ],
+    "volumen": [
+     [
+      500000,
+      "pasajeros de Ryanair"
+     ],
+     [
+      75000,
+      "clientes de Jet2"
+     ],
+     [
+      100,
+      "clientes de Virgin Atlantic"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-037": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Booking confirmó un incidente en su proveedor de verificación de identidad. La información disponible no identifica los países de los usuarios afectados.",
+    "estado": "La plataforma empezó a advertir a los usuarios. Se usa Países Bajos como referencia de la entidad.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.01net.com/actualites/passeports-cartes-didentite-et-selfies-booking-com-alerte-ses-utilisateurs-apres-un-piratage.html",
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html"
+    ],
+    "fechaEstado": "2026-12-17",
+    "exposicion": [
+     "Pasaportes, documentos de identidad y fotografías enviadas para verificar la identidad."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-038": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Una auditoría descubrió que un tercero había accedido a sistemas internos y copiado datos de usuarios. El acceso comenzó la noche del 3 al 4 de diciembre.",
+    "estado": "Chollometro bloqueó el acceso y avisó a la autoridad de protección de datos.",
+    "oficial": "Chollometro bloqueó el acceso y avisó a la autoridad de protección de datos.",
+    "fuentes": [
+     "https://www.chollometro.com/temas/aviso-importante-de-seguridad-por-un-acceso-no-autorizado-a-datos-de-usuarios-de-chollometro-2122111"
+    ],
+    "fechaEstado": "2026-12-18",
+    "exposicion": [
+     "Usuario, correo, identificador interno y hash de la contraseña. En algunos casos también la fecha de registro."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-039": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La eléctrica informó de una exposición de datos de clientes del mercado libre y regulado en España.",
+    "estado": "Iberdrola comunicó la brecha a la AEPD y denunció los hechos.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.europapress.es/economia/noticia-iberdrola-sufre-ciberataque-afecta-datos-mas-600000-clientes-espana-20240529180901.html",
+     "https://www.lavanguardia.com/dinero/20240529/9687774/iberdrola-sufre-ciberataque-expone-datos-600-000-clientes.amp.html"
+    ],
+    "fechaEstado": "2024-05-29",
+    "exposicion": [
+     "Nombre, apellidos, DNI y datos de contacto.",
+     "No se comunicó acceso a datos bancarios."
+    ],
+    "volumen": [
+     [
+      850000,
+      "clientes"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-040": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un proveedor externo detectó un acceso indebido a datos personales y números de tarjetas de compra de El Corte Inglés.",
+    "estado": "La empresa informó de que el proveedor subsanó la incidencia.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.elespanol.com/invertia/empresas/distribucion/20250303/corte-ingles-informa-acceso-no-autorizado-datos-clientes-sin-riesgo-fraude/928407229_0.html"
+    ],
+    "fechaEstado": "2025-03-03",
+    "exposicion": [
+     "Identificación, contacto y numeración de tarjetas de compra. Según la compañía, esos datos no permitían operar con ellas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-041": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Air Europa avisó a viajeros de un posible acceso a datos de tarjetas utilizadas en su plataforma de pago.",
+    "estado": "La aerolínea envió recomendaciones a los afectados.",
+    "oficial": "INCIBE recogió la recomendación de la aerolínea de cancelar las tarjetas afectadas por el incidente de octubre de 2023.",
+    "fuentes": [
+     "https://www.rtve.es/noticias/20231010/air-europa-sufre-ciberataque-supuesto-robo-informacion-bancaria-algunos-usuarios/2458010.shtml",
+     "https://www.europapress.es/economia/noticia-air-europa-sufre-ciberataque-expone-datos-bancarios-clientes-20231010101627.html",
+     "https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/air-europa-sufre-un-ciberataque-y-pide-sus-clientes-que-cancelen-su"
+    ],
+    "fechaEstado": "2023-10-10",
+    "exposicion": [
+     "Número de tarjeta, fecha de caducidad y CVV."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-042": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Iberia denunció un acceso a un repositorio de comunicaciones gestionado por una empresa externa.",
+    "estado": "La aerolínea informó a las autoridades y contactó con los clientes.",
+    "oficial": "El centro de ciberseguridad de Castilla-La Mancha recogió la confirmación de Iberia de un acceso a un repositorio gestionado por un proveedor.",
+    "fuentes": [
+     "https://www.europapress.es/economia/transportes-00343/noticia-iberia-sufre-acceso-no-autorizado-sistemas-compromete-datos-personales-clientes-20251123115931.html",
+     "https://ciberseguridad.castillalamancha.es/noticias/iberia-denuncia-haber-sufrido-un-ciberataque-y-confirma-la-exposicion-de-datos-de-clientes"
+    ],
+    "fechaEstado": "2025-11-23",
+    "exposicion": [
+     "Datos personales de clientes en el repositorio.",
+     "Posibles nombres, teléfonos, correos y número de Iberia Club."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-043": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Movistar informó por SMS a clientes de un acceso irregular a información personal y comercial.",
+    "estado": "La empresa avisó a los clientes identificados.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.eldiario.es/tecnologia/movistar-sufre-brecha-seguridad-afecta-datos-personales-miles-clientes_1_8484730.html",
+     "https://www.escudodigital.com/ciberseguridad/movistar-confirma-ha-sufrido-fallo-seguridad-ya-ha-sido-subsanado.html"
+    ],
+    "fechaEstado": "2021-11-12",
+    "exposicion": [
+     "Identificación, contacto y servicios contratados.",
+     "Sin indicios de acceso a datos bancarios, claves o detalle de llamadas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-044": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un acceso a la base de clientes de electricidad y gas de un proveedor afectó a consumidores en España.",
+    "estado": "La compañía indicó que había subsanado la incidencia y empezó a avisar a clientes.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.rtve.es/noticias/20240919/repsol-sufre-ciberataque-base-datos-clientes-electricidad-gas-espana/16255555.shtml"
+    ],
+    "fechaEstado": "2024-09-19",
+    "exposicion": [
+     "Nombre, DNI, domicilio, datos de contacto y código del punto de suministro (CUPS)."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-045": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La UCM comunicó un ataque a la aplicación de gestión de prácticas de empresa con posible impacto en datos de usuarios.",
+    "estado": "La UCM informó de su colaboración con expertos y autoridades.",
+    "oficial": "La UCM informó de su colaboración con expertos y autoridades.",
+    "fuentes": [
+     "https://www.ucm.es/comunicado-filtraci%C3%B3n-datos-estudiantes/",
+     "https://www.europapress.es/madrid/noticia-ucm-sufre-ciberataque-aplicacion-gestiona-practicas-empresa-podido-exponer-datos-usuarios-20240510155422.html"
+    ],
+    "fechaEstado": "2024-05-10",
+    "exposicion": [
+     "El aviso contempla posible exposición de información personal de algunos usuarios."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-046": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un ciberataque alteró el servicio de pagos de algunos clientes de Nuek. Se trata de un episodio independiente del de Redsys.",
+    "estado": "Nuek informó de la recuperación de la plataforma después de las comprobaciones.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.rtve.es/noticias/20261215/nuek-filial-pagos-indra-restablece-plataforma-ciberataque-sin-indicios-robo-datos/17359353.shtml",
+     "https://efe.com/economia/2026-12-15/division-medios-pago-nuek-indra-sufre-ciberataque-afecta-servicios/"
+    ],
+    "fechaEstado": "2026-12-15",
+    "exposicion": [
+     "Al anunciar la recuperación no había indicios de robo de información."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-047": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Mango avisó de un acceso a información de contacto utilizada en sus campañas de marketing.",
+    "estado": "Mango informó a la autoridad de protección de datos.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.lavanguardia.com/economia/20251014/11159240/mango-avisa-clientes-acceso-autorizado-datos-personales.html",
+     "https://www.malwarebytes.com/blog/news/2025/10/mango-discloses-data-breach-at-third-party-provider"
+    ],
+    "fechaEstado": "2025-10-14",
+    "exposicion": [
+     "Nombre, país, código postal, correo y teléfono.",
+     "La compañía excluyó DNI, tarjetas, datos bancarios y credenciales."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-048": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La financiera comunicó a sus clientes una sustracción de datos personales. La información disponible no aclara el alcance sobre la tarjeta PASS.",
+    "estado": "La financiera remitió una comunicación a los afectados.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.eldiario.es/tecnologia/financiera-carrefour-sufre-ciberataque-roba-informacion-dni-clientes-datos_1_10820210.html",
+     "https://cybersecuritynews.es/la-financiera-de-carrefour-sufre-un-ciberataque-que-roba-informacion-personal-de-sus-clientes/"
+    ],
+    "fechaEstado": "2024-01-08",
+    "exposicion": [
+     "Información básica, datos de contacto y DNI.",
+     "La entidad descartó exposición de las claves de acceso."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-049": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El ataque a un distribuidor de Vodafone afectó a empresas, autónomos y particulares. La AEPD documentó la publicación de ficheros y archivó el procedimiento contra Vodafone.",
+    "estado": "La AEPD archivó el procedimiento sancionador contra Vodafone. El archivo se refiere a la responsabilidad de la operadora.",
+    "oficial": "La AEPD archivó el procedimiento sancionador contra Vodafone. El archivo se refiere a la responsabilidad de la operadora.",
+    "fuentes": [
+     "https://www.europapress.es/economia/noticia-hackeo-expone-datos-personales-bancarios-numero-limitado-clientes-vodafone-espana-20231122142438.html",
+     "https://www.aepd.es/documento/ps-00258-2025.pdf"
+    ],
+    "fechaEstado": "2026",
+    "exposicion": [
+     "Cuenta bancaria y CIF de empresas, contactos y copias del DNI de autorizados.",
+     "La AEPD recoge también datos de particulares. Las cantidades figuran ocultas en la resolución."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-050": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La FTC y otras autoridades de Estados Unidos anunciaron un acuerdo tras la exposición de información personal en 2017.",
+    "estado": "Las autoridades estadounidenses anunciaron un acuerdo con Equifax.",
+    "oficial": "Las autoridades estadounidenses anunciaron un acuerdo con Equifax.",
+    "fuentes": [
+     "https://www.ftc.gov/news-events/news/press-releases/2019/07/equifax-pay-575-million-part-settlement-ftc-cfpb-states-related-2017-data-breach?src_trk=em67b3d4b2f0e517.34971636127999325",
+     "https://consumer.ftc.gov/consumer-alerts/2019/07/equifax-data-breach-settlement-what-you-should-know"
+    ],
+    "fechaEstado": "2019-07-22",
+    "exposicion": [
+     "Nombre, fecha de nacimiento, dirección y número de seguridad social."
+    ],
+    "volumen": [
+     [
+      147000000,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-051": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La FTC documentó un acceso prolongado a registros de huéspedes de Starwood. Esta ficha cubre el segundo de los tres incidentes examinados.",
+    "estado": "La FTC aprobó una orden definitiva que cubre tres brechas.",
+    "oficial": "La FTC aprobó una orden definitiva que cubre tres brechas.",
+    "fuentes": [
+     "https://www.ftc.gov/news-events/news/press-releases/2024/10/ftc-takes-action-against-marriott-starwood-over-multiple-data-breaches",
+     "https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-finalizes-order-marriott-starwood-requiring-them-implement-robust-data-security-program-address"
+    ],
+    "fechaEstado": "2024-12-20",
+    "exposicion": [
+     "Registros de huéspedes y números de pasaporte sin cifrar."
+    ],
+    "volumen": [
+     [
+      339000000,
+      "registros"
+     ],
+     [
+      5250000,
+      "números de pasaporte"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-052": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La aerolínea identificó un acceso a información de clientes en una plataforma externa utilizada por su centro de atención.",
+    "estado": "Qantas investigaba qué parte de los datos sustraídos se había publicado.",
+    "oficial": "Qantas investigaba qué parte de los datos sustraídos se había publicado.",
+    "fuentes": [
+     "https://news.qantas.com/media-releases/2025/update-on-qantas-cyber-incident-wednesday-9-july-2025",
+     "https://news.qantas.com/qantas-responds/2025/update-on-july-cyber-incident"
+    ],
+    "fechaEstado": "2025-10-12",
+    "exposicion": [
+     "Nombres, correos y datos de viajero frecuente, según el cliente.",
+     "La plataforma no almacenaba datos de tarjetas ni pasaportes."
+    ],
+    "volumen": [
+     [
+      5700000,
+      "clientes"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-053": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Live Nation comunicó a la SEC un acceso en una base externa con información principalmente de Ticketmaster. La empresa sitúa el alcance en Norteamérica.",
+    "estado": "Live Nation informó de la investigación en su comunicación a la SEC.",
+    "oficial": "Live Nation informó de la investigación en su comunicación a la SEC.",
+    "fuentes": [
+     "https://www.sec.gov/Archives/edgar/data/1335258/000133525824000081/lyv-20240520.htm",
+     "https://help.ticketmaster.com/hc/en-us/articles/26110487861137-Ticketmaster-Data-Security-Incident"
+    ],
+    "fechaEstado": "2024-05-31",
+    "exposicion": [
+     "Base con información de compradores de entradas en Norteamérica.",
+     "Podían constar teléfono, correo y datos cifrados de tarjeta."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-054": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El regulador británico documentó una intrusión entre junio y septiembre de 2018 con exposición de datos de pasajeros y pagos.",
+    "estado": "El regulador de privacidad británico publicó su resolución sancionadora.",
+    "oficial": "El regulador de privacidad británico publicó su resolución sancionadora.",
+    "fuentes": [
+     "https://ico.org.uk/media2/migrated/2618421/ba-penalty-20201016.pdf",
+     "https://ico.org.uk/media/action-weve-taken/mpns/2618421/ba-penalty-20201016.pdf#page=24"
+    ],
+    "fechaEstado": "2020-10-16",
+    "exposicion": [
+     "Nombre, dirección y, para parte de los afectados, numeración de tarjeta y CVV."
+    ],
+    "volumen": [
+     [
+      429612,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-055": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un tercero accedió a información de clientes actuales, anteriores y potenciales. Una parte se publicó posteriormente.",
+    "estado": "La autoridad australiana anunció el inicio de una acción civil.",
+    "oficial": "La autoridad australiana anunció el inicio de una acción civil.",
+    "fuentes": [
+     "https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus",
+     "https://www.oaic.gov.au/news/media-centre/oaic-updated-statement-on-optus-data-breach"
+    ],
+    "fechaEstado": "2025-08-08",
+    "exposicion": [
+     "Información de clientes y documentos identificativos, incluidos números de pasaporte y permiso de conducir según el caso."
+    ],
+    "volumen": [
+     [
+      9500000,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-056": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La operadora informó de una descarga ilícita de registros de llamadas y mensajes alojados en una plataforma externa.",
+    "estado": "AT&T informó de que cerró el acceso y colaboraba con las autoridades.",
+    "oficial": "AT&T informó de que cerró el acceso y colaboraba con las autoridades.",
+    "fuentes": [
+     "https://about.att.com/ecms/dam/snrdocs/pdf/2024/addressing-illegal-download.pdf"
+    ],
+    "fechaEstado": "2024-07-12",
+    "exposicion": [
+     "Registros de llamadas y SMS. Esta categoría describe datos de tráfico y no acredita acceso al contenido."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-057": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Inditex informó del acceso a bases con información comercial de varios mercados a raíz de un incidente en un antiguo proveedor tecnológico.",
+    "estado": "El grupo delimitó la información afectada en su comunicación.",
+    "oficial": null,
+    "fuentes": [
+     "https://elpais.com/economia/2026-04-15/inditex-sufre-un-ataque-informatico-con-acceso-a-bases-de-datos-de-sus-filiales.html"
+    ],
+    "fechaEstado": "2026-04-15",
+    "exposicion": [
+     "Información de la relación comercial con clientes.",
+     "Inditex excluyó nombre y apellidos, teléfono, domicilio, claves y medios de pago."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-058": [
+  {
+   "fecha": "2026-12-19",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El incidente de 2018 afectó a información de tarjetas de clientes de la aerolínea. La fecha de referencia corresponde a la noticia sobre el fallo judicial. El incidente de octubre de 2023 figura aparte.",
+    "estado": "La Audiencia Nacional confirmó la sanción de la AEPD, según la información publicada sobre el fallo.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.eldiario.es/tecnologia/audiencia-nacional-confirma-multa-air-europa-grave-robo-datos-personales-similar-2023_1_11562773.html",
+     "https://facua.org/noticias/la-audiencia-nacional-confirma-la-multa-de-600-000-euros-de-la-aepd-a-air-europa-por-el-robo-de-datos-personales-ocurrido-en-2018/"
+    ],
+    "fechaEstado": "2024-08-01",
+    "exposicion": [
+     "Al menos 2.651 números de tarjeta únicos incluían CVV, caducidad y nombre del titular. Esa cifra es un subconjunto."
+    ],
+    "volumen": [
+     [
+      500000,
+      "tarjetas"
+     ],
+     [
+      1500000,
+      "registros"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-059": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Grifols comunicó un incidente y una posible exposición limitada. Su evaluación inicial no apuntaba a datos sensibles.",
+    "estado": "La empresa activó medidas de contención y seguía delimitando el alcance.",
+    "oficial": "La empresa activó medidas de contención y seguía delimitando el alcance.",
+    "fuentes": [
+     "https://www.grifols.com/en/view-news/-/news/cybersecurity-incident"
+    ],
+    "fechaEstado": "2026-12-17",
+    "exposicion": [
+     "La empresa no detalló categorías ni cantidad de afectados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-060": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "INCIBE publicó un aviso tras la comunicación de DKV Seguros a sus clientes sobre una posible filtración de información personal.",
+    "estado": "La aseguradora informó del incidente a sus clientes.",
+    "oficial": "La aseguradora informó del incidente a sus clientes.",
+    "fuentes": [
+     "https://www.incibe.es/ciudadania/avisos/dkv-seguros-notifica-sus-clientes-una-posible-filtracion-de-datos-personales"
+    ],
+    "fechaEstado": "2025-02-11",
+    "exposicion": [
+     "La posible exposición se refiere a datos de clientes. No se presupone que incluya información clínica."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-061": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "INCIBE-CERT documentó el robo de datos de clientes y trabajadores de Phone House y la posterior publicación de parte de ellos.",
+    "estado": "INCIBE-CERT distingue entre personas con datos publicados y el alcance potencial del ataque.",
+    "oficial": "INCIBE-CERT distingue entre personas con datos publicados y el alcance potencial del ataque.",
+    "fuentes": [
+     "https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/brecha-datos-afectaria-3-millones-personas"
+    ],
+    "fechaEstado": "2021-04-22",
+    "exposicion": [
+     "Se publicaron datos identificativos de parte de las personas afectadas."
+    ],
+    "volumen": [
+     [
+      1048575,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-062": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "UnitedHealth comunicó una intrusión en Change Healthcare que interrumpió servicios de farmacia, facturación y pagos. La autoridad sanitaria actualizó el alcance en 2025.",
+    "estado": "Change Healthcare comunicó a la autoridad estadounidense una estimación revisada el 31 de julio de 2025.",
+    "oficial": "Change Healthcare comunicó a la autoridad estadounidense una estimación revisada el 31 de julio de 2025.",
+    "fuentes": [
+     "https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html",
+     "https://www.sec.gov/Archives/edgar/data/731766/000073176624000085/unh-20240221.htm",
+     "https://www.unitedhealthgroup.com/newsroom/2024/2024-04-22-uhg-updates-on-change-healthcare-cyberattack.html"
+    ],
+    "fechaEstado": "2025-08-13",
+    "exposicion": [
+     "La organización identificó información sanitaria y personal en los datos afectados. El contenido varía por persona."
+    ],
+    "volumen": [
+     [
+      192700000,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-063": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "T-Mobile informó a la SEC del acceso indebido a datos de cuentas a través de una API. La empresa sitúa el inicio aproximado en noviembre de 2022.",
+    "estado": "La empresa excluyó contraseñas y datos de tarjetas del alcance comunicado.",
+    "oficial": "La empresa excluyó contraseñas y datos de tarjetas del alcance comunicado.",
+    "fuentes": [
+     "https://www.sec.gov/Archives/edgar/data/1283699/000119312523010949/d641142d8k.htm"
+    ],
+    "fechaEstado": "2023-01-19",
+    "exposicion": [
+     "Entre los datos accesibles había nombres, teléfonos y direcciones de facturación. Los campos varían por cuenta."
+    ],
+    "volumen": [
+     [
+      37000000,
+      "cuentas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-064": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El Ayuntamiento de Murcia comunicó que había contenido un ataque sin interrupción de los servicios municipales.",
+    "estado": "El Ayuntamiento informó de que los servicios municipales seguían operativos.",
+    "oficial": null,
+    "fuentes": [
+     "https://cadenaser.com/murcia/2026/12/20/el-ayuntamiento-de-murcia-contiene-un-ciberataque-sin-afectar-a-los-servicios-municipales-radio-murcia/"
+    ],
+    "fechaEstado": "2026-12-20",
+    "exposicion": [
+     "Servicios municipales operativos según el Ayuntamiento. No consta un volumen de datos expuestos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-065": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El acceso afectó al sistema de prevención de riesgos del personal municipal. No se ha confirmado la extracción de información.",
+    "estado": "El acceso se eliminó el 22 de noviembre. La extracción de datos sigue sin confirmarse.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.lavozdealmeria.com/provincia/el-ejido/734636/ciberataque-ayuntamiento-ejido-pone-riesgo-datos-personales-plantilla.html",
+     "https://brechas.es/brecha/elejido-2026-12-19/"
+    ],
+    "fechaEstado": "2026-12-19",
+    "exposicion": [
+     "Sistema de prevención laboral. Posible exposición de datos de empleados y fechas de revisiones. Acceso eliminado el 22 de noviembre."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-066": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Red.es contuvo una intrusión. En su comunicación inicial no había detectado indicios de fuga de datos personales.",
+    "estado": "El acceso quedó contenido.",
+    "oficial": "Red.es detuvo el acceso e informó a la Policía, la AEPD y el CCN-CERT. Seguía recuperando los servicios y no había detectado extracción de datos personales.",
+    "fuentes": [
+     "https://cadenaser.com/nacional/2026/12/19/la-entidad-publica-redes-detecta-un-acceso-no-autorizado-a-sus-sistemas-aunque-descarta-una-filtracion-de-datos-personales-cadena-ser/",
+     "https://brechas.es/brecha/redes-2026-12-19/",
+     "https://www.red.es/es/actualidad/noticias/comunicado_institucional"
+    ],
+    "fechaEstado": "2026-12-19",
+    "exposicion": [
+     "Sin indicios comunicados de filtración de datos personales en el momento del aviso."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-067": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "TRESC informó a sus socios de un incidente en los servidores de la web. No consta extracción de datos personales.",
+    "estado": "El aviso se refiere a los servidores web de los días 9 y 10 de diciembre.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.acn.cat/new/tresc-informa-dun-incident-de-seguretat-als-servidors-del-seu-web-tot-i-que-no-te-evidencia-que-shagin-extret-dades/texts",
+     "https://brechas.es/brecha/tresc-2026-12-19/"
+    ],
+    "fechaEstado": "2026-12-19",
+    "exposicion": [
+     "Afectación de los servidores web el 9 y 10 de diciembre. Sin evidencia de extracción de datos de socios."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-068": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Aquaservice avisó a parte de sus clientes de un acceso a datos de identificación. No se ha publicado una cifra.",
+    "estado": "La empresa avisó a sus clientes. La fecha del acceso sigue sin precisarse.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/aquaservice-2026-12-18/"
+    ],
+    "fechaEstado": "2026-12-18",
+    "exposicion": [
+     "Clientes avisados sobre exposición de nombre, apellidos y DNI. Fecha de acceso sin concretar."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-069": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Forus avisó de un posible acceso a información personal y bancaria en una de sus plataformas.",
+    "estado": "Se investiga el alcance de la posible exposición.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.lavozdelsur.es/ediciones/jerez/comprometidos-los-datos-de-clientes-de-los-gimnasios-forus-con-centros-en-cadiz-y-jerez-dni-iban-y-correo.html",
+     "https://brechas.es/brecha/forus-2026-12-18/"
+    ],
+    "fechaEstado": "2026-12-18",
+    "exposicion": [
+     "La notificación menciona identificación, contacto e IBAN. Detección en noviembre."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-070": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La agencia tributaria balear comunicó el acceso a un conjunto limitado de registros. Es un episodio distinto del de la AEAT.",
+    "estado": "La notificación corresponde a los días 9 y 10 de diciembre.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.ultimahora.es/noticias/local/2026/12/16/2770899/ciberataque-sustrae-claves-acceso-bases-datos-agencia-tributaria-balear.html",
+     "https://brechas.es/brecha/atib-2026-12-15/"
+    ],
+    "fechaEstado": "2026-12-15",
+    "exposicion": [
+     "Incidente del 9 al 10. Algunos registros incluían domiciliación bancaria. Distinto del caso estatal."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-071": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un ataque contra ORLEN afectó a la venta y distribución de combustible en cuatro países europeos.",
+    "estado": "La producción se mantuvo mientras se recuperaban los pagos y los pedidos.",
+    "oficial": null,
+    "fuentes": [
+     "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+     "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/"
+    ],
+    "fechaEstado": "2026-12-18",
+    "exposicion": [
+     "Incidente comunicado el día 17. Pagos y pedidos afectados también en Chequia, Lituania y Eslovaquia. Producción mantenida."
+    ],
+    "volumen": [
+     [
+      30,
+      "estaciones de servicio"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-072": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Varias marcas notificaron un posible acceso a datos a través de Yotpo, proveedor de marketing. Se registra un solo episodio compartido.",
+    "estado": "Varias marcas avisaron a sus clientes por un mismo incidente en Yotpo.",
+    "oficial": "Liverpool FC confirmó una brecha en Yotpo, proveedor de su servicio de reseñas. Este aviso solo describe la relación del club con el proveedor.",
+    "fuentes": [
+     "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+     "https://store.liverpoolfc.com/customer-services/yotpo-data-security-notice"
+    ],
+    "fechaEstado": "2026-12-18",
+    "exposicion": [
+     "Avisos relacionados con el proveedor Yotpo. Se agrupan las marcas y no se presume una intrusión distinta por marca."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-073": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Brunello Cucinelli investigaba un incidente en el servidor de su web de inversores. No confirmó el volumen alegado.",
+    "estado": "La actividad comercial continuó según la información publicada.",
+    "oficial": null,
+    "fuentes": [
+     "https://therecord.media/italy-fashion-ransomware-cyberattacks"
+    ],
+    "fechaEstado": "2026-12-17",
+    "exposicion": [
+     "Indicios en un servidor de relaciones con inversores. Sin interrupción comercial comunicada. Extracción sin cuantificar."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-074": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "INCIBE informó de accesos no autorizados a la plataforma de IONOS y a sistemas de algunos clientes. El alcance sobre datos personales no está precisado.",
+    "estado": "INCIBE informó de accesos a la plataforma y a sistemas de algunos clientes.",
+    "oficial": "Según INCIBE, IONOS detectó accesos no autorizados en la segunda mitad de noviembre, incluidos sistemas de algunos clientes.",
+    "fuentes": [
+     "https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/ionos-confirma-accesos-no-autorizados-su-plataforma-y-sistemas-de",
+     "https://www.incibe.es/incibe-cert/publicaciones/bitacora-ciberseguridad"
+    ],
+    "fechaEstado": "2026-12-17",
+    "exposicion": [
+     "Accesos a la plataforma y a sistemas de algunos clientes según INCIBE."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-075": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Loro Piana investigaba una alegación de ataque. La existencia de datos sustraídos seguía sin confirmar.",
+    "estado": "La marca investiga la alegación. El robo de datos sigue sin confirmarse.",
+    "oficial": null,
+    "fuentes": [
+     "https://therecord.media/italy-fashion-ransomware-cyberattacks"
+    ],
+    "fechaEstado": "2026-12-17",
+    "exposicion": [
+     "La marca investiga una alegación de ataque. No se da por acreditado un robo."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-076": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "TAURON comunicó un posible acceso a información de clientes de dos comercializadoras. La compañía seguía analizando el alcance.",
+    "estado": "Las dos filiales investigan una posible extracción de datos. No hay vínculo acreditado con ORLEN.",
+    "oficial": "Las dos filiales investigan una posible extracción de datos. No hay vínculo acreditado con ORLEN.",
+    "fuentes": [
+     "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze",
+     "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+    ],
+    "fechaEstado": "2026-12-17",
+    "exposicion": [
+     "Dos filiales estudian si se obtuvieron datos de clientes. Sin conexión probada con ORLEN."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-077": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Hostelworld comunicó un acceso a datos de huéspedes. Se detectaron mensajes fraudulentos con detalles de reservas.",
+    "estado": "Se notificaron intentos de fraude con datos de reservas.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+     "https://brechas.es/brecha/hostelworld-2026-12-16/"
+    ],
+    "fechaEstado": "2026-12-16",
+    "exposicion": [
+     "Datos de reservas y contacto utilizados en intentos de fraude."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-078": [
+  {
+   "fecha": "2026-12-20",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Sainsbury’s comunicó la exposición de datos de contacto de clientes de Food to Order. El aviso no se extiende a toda su tienda digital.",
+    "estado": "La empresa acotó la exposición al servicio de encargos.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.itpro.com/cyber-resilience/cyber-attacks/sainsburys-cyber-attack-supermarket-chain-confirms-customer-data-stolen-in-cyber-attack-heres-what-we-know-so-far"
+    ],
+    "fechaEstado": "2026-12-15",
+    "exposicion": [
+     "Afectación acotada al servicio de encargos. La empresa descarta exposición de contraseñas y tarjetas de pago."
+    ],
+    "volumen": []
+   }
+  }
+ ]
+}
