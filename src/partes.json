@@ -1,0 +1,11 @@
+{
+ "VG-002":{"fecha":"2026-12-18","texto":"Renfe limitó el acceso y confirmó la extracción de datos de usuarios registrados el 13 de diciembre. La investigación continuaba al publicarse el aviso.","evidencia":"VG-002-1"},
+ "VG-003":{"fecha":"2026-12-16","texto":"Aena mantenía los aeropuertos operativos y seguía evaluando a qué personas y a cuántos registros afectó el acceso.","evidencia":"VG-003-1"},
+ "VG-025":{"fecha":null,"texto":"La Secretaría de Salud comunicó la recuperación de la notificación de casos y defunciones. En ese aviso, ConecteSUS seguía sin servicio.","evidencia":"VG-025-2"},
+ "VG-034":{"fecha":"2026-12-17","texto":"La Agencia Tributaria bloqueó los accesos y cerró el formulario del modelo 289 que permitía las consultas masivas.","fuente":"Agencia Tributaria","url":"https://www3.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html"},
+ "VG-041":{"fecha":"2023-10-30","texto":"INCIBE recogió la recomendación de la aerolínea de cancelar las tarjetas afectadas por el incidente de octubre de 2023.","fuente":"INCIBE-CERT","url":"https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/air-europa-sufre-un-ciberataque-y-pide-sus-clientes-que-cancelen-su","clase":"Autoridad"},
+ "VG-042":{"fecha":"2025-11-23","texto":"El centro de ciberseguridad de Castilla-La Mancha recogió la confirmación de Iberia de un acceso a un repositorio gestionado por un proveedor.","evidencia":"VG-042-2"},
+ "VG-066":{"fecha":"2026-12-19","texto":"Red.es detuvo el acceso e informó a la Policía, la AEPD y el CCN-CERT. Seguía recuperando los servicios y no había detectado extracción de datos personales.","fuente":"Red.es","url":"https://www.red.es/es/actualidad/noticias/comunicado_institucional"},
+ "VG-072":{"fecha":"2026-12-16","texto":"Liverpool FC confirmó una brecha en Yotpo, proveedor de su servicio de reseñas. Este aviso solo describe la relación del club con el proveedor.","fuente":"Liverpool FC","url":"https://store.liverpoolfc.com/customer-services/yotpo-data-security-notice"},
+ "VG-074":{"fecha":"2026-12-17","texto":"Según INCIBE, IONOS detectó accesos no autorizados en la segunda mitad de noviembre, incluidos sistemas de algunos clientes.","evidencia":"VG-074-1"}
+}

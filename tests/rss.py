@@ -29,3 +29,13 @@ for canal,total in [('alertas',len({a.get('grupo') or a['url'] for a in p['aviso
  assert all(i.findtext('link').startswith('https://') and parsedate_to_datetime(i.findtext('pubDate')) for i in items)
  if canal=='casos': assert {i.findtext('link').split('#caso/')[-1] for i in items}=={c['id'] for c in db['incidentes']}
 print('OK · canales de salida, enlaces y fechas')
+
+from recopilar import agrupar
+items=[{'titulo':title,'fecha':day,'url':'https://example.org/'+day} for title,day in [
+ ('Example airline confirms data breach affecting employees','2026-12-01'),
+ ('Example airline confirms breach affecting employees','2026-12-04'),
+ ('Example airline confirms breach affecting employees','2026-12-09'),
+ ('Example airline restores services','2026-12-01')]]
+agrupar(items)
+assert items[0]['grupo']==items[1]['grupo'] and len({i['grupo'] for i in items})==3
+print('OK · agrupación entre fechas y publicaciones independientes')

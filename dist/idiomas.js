@@ -2,6 +2,29 @@
 const idiomaURL=new URLSearchParams(location.search).get('lang');
 const idioma=['es','en','ca'].includes(idiomaURL)?idiomaURL:['ca','en'].includes(leer('lang','es'))?leer('lang','es'):'es';
 const lex=new Map(`Inicio|Inici|Home
+Elegir país|Triar país|Select country
+Última actualización|Darrera actualització|Last update
+Parcial|Parcial|Partial
+Historial de la ficha|Historial de la fitxa|Case history
+Evolución del incidente|Evolució de l’incident|Incident timeline
+Situación oficial|Situació oficial|Official status
+Última situación oficial documentada|Darrera situació oficial documentada|Last documented official status
+Sin comunicado oficial en las fuentes consultadas.|Sense comunicat oficial a les fonts consultades.|No official statement in the sources reviewed.
+Calidad documental|Qualitat documental|Source quality
+Sin fuente primaria|Sense font primària|No primary source
+Con fuente primaria|Amb font primària|Primary source available
+La calidad mide el respaldo de las fuentes, no la gravedad del incidente.|La qualitat indica el suport de les fonts, no la gravetat de l’incident.|This rating reflects the sources, not incident severity.
+dominio|domini|domain
+dominios|dominis|domains
+Limitada|Limitada|Limited
+Primera revisión registrada|Primera revisió registrada|First recorded review
+Fecha de estado|Data de l’estat|Status date
+Segunda quincena|Segona quinzena|Second half of the month
+Enlace no disponible|Enllaç no disponible|Unavailable link
+Otra fuente del caso|Una altra font del cas|Other source for this case
+Registro externo|Registre extern|External register
+Sin fecha precisa|Sense data precisa|Exact date unknown
+Pendiente|Pendent|Pending
 Análisis|Anàlisi|Analysis
 Última lectura|Última lectura|Last check
 Cobertura por país|Cobertura per país|Coverage by country

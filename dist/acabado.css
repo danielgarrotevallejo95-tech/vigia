@@ -1,0 +1,135 @@
+/* Portada */
+:root{--altura:clamp(490px,41.5vw,720px);--bruma:#090c10;--trazo:#a5cce6;--panel:#131d29}
+:root[data-tema=claro]{--bruma:#f4f7fb;--trazo:#336989;--panel:#fff}
+.portada .panorama{height:var(--altura);background:linear-gradient(175deg,#1d354a,#405973 69%,var(--bruma))}
+.portada .panorama:after,[data-tema=claro] .portada .panorama:after{background:linear-gradient(to bottom,transparent 58%,color-mix(in srgb,var(--bruma) 9%,transparent) 69%,color-mix(in srgb,var(--bruma) 48%,transparent) 83%,var(--bruma) 100%),linear-gradient(90deg,#0d213954,transparent 70%)}
+.hero{min-height:calc(var(--altura) - var(--head));padding-bottom:calc(var(--altura)*.16);grid-template-columns:42% 58%}
+.hero .intro h1{font-size:clamp(2.35rem,4.95vw,5.25rem);font-weight:400;line-height:1.04;letter-spacing:-.059em}
+.intro h1 em{color:#d8e6f4}
+.hero .map{transform:translateY(-1.35vw)}
+.map #base{opacity:.94}
+#pines .marca-pais[hidden]{display:none}
+.map .union{background:#ffdfbd78}
+.map .ancla{position:absolute;width:3px;height:3px;background:#ffe4c8;transform:translate(-50%,-50%);border-radius:50%}
+.map .pin:before{width:8px;height:8px;background:#ffc18c;box-shadow:0 0 0 1px #ffefdc,0 0 0 5px #ffb67c44,0 1px 9px #10253b99}
+.map .pin.peq:before{height:5px;width:5px;box-shadow:0 0 0 1px #ffe4c8,0 0 0 3px #fbac7330}
+.map .pin.activo:before,.map .pin:focus-visible:before{transform:scale(1.35);box-shadow:0 0 0 1px #fff,0 0 0 6px #ffcb9966}
+header nav,#busca{background:linear-gradient(115deg,#c7e4ff16,transparent),#122a4259;box-shadow:inset 0 1px #ffffff38,inset 0 0 0 1px #dcf1ff1f,0 5px 16px #091c3510}
+header nav a{min-height:44px}
+header .lente:before{background:linear-gradient(105deg,#f6fcff33,#eef8ff14);box-shadow:inset 0 1px #ffffff52,inset 0 0 0 1px #ffffff1a,0 2px 6px #0e233315;transform-origin:var(--sentido,center) center}
+header nav.explorando .lente:before{transform:scale(1.018,1.025);background-color:#d4eaff12}
+header nav.lista .lente{transition:transform .39s cubic-bezier(.19,.87,.27,1.055),width .33s var(--ease)}
+#balance{margin-bottom:clamp(18px,2.4vw,36px)}
+#balance .corte{font-size:.82rem;margin-bottom:10px}
+#balance .edicion{justify-content:flex-end;margin:2px 0 0;color:var(--muted)}
+#balance .sync{font-size:.79rem;min-height:40px;padding:4px;gap:6px;line-height:1.2}
+#balance .sync i{width:5px;height:5px;box-shadow:none;background:currentColor}
+#balance .sync:hover{color:var(--ink)}
+.metricas{border:0;background:none;gap:clamp(10px,1vw,18px);padding:0}
+.metricas .metrica{background:linear-gradient(134deg,#bad7ec08,transparent),var(--panel);border:1px solid var(--rule);border-radius:21px;padding:clamp(15px,1.55vw,25px);gap:10px;box-shadow:0 4px 16px #05112405}
+.metrica .numero{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.metrica strong{color:var(--strong);font-size:clamp(2rem,2.85vw,3rem);letter-spacing:-.055em;font-weight:700}
+.metrica.sector strong{font-size:clamp(1.25rem,1.74vw,1.76rem);letter-spacing:-.045em}
+.metrica.criticos strong:before{display:none}
+.metrica span{font-size:.94rem;letter-spacing:-.012em}
+.tendencia{width:min(48%,92px);height:auto;color:var(--trazo);overflow:visible}
+.listado .fila .par{font-weight:400;letter-spacing:-.028em}
+.marca-entidad,.ficha-link .marca-entidad,.listado .fila .marca-entidad,.sr .marca-entidad,.titulo-marca .marca-entidad{width:var(--logo,44px);height:var(--logo,44px);flex-basis:var(--logo,44px);padding:0;box-shadow:inset 0 0 0 1px #11274412;isolation:isolate;border-radius:26%}
+.marca-entidad img{object-fit:contain;display:block;width:74%;height:74%}
+.titulo-marca{--logo:56px}
+.sr,.ficha-link{--logo:34px}
+.listado .nivel{background:var(--muted);opacity:.75;width:6px;height:6px}
+.listado .g3{background:var(--accent);opacity:1}
+.sello{display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+.sello svg{width:17px;height:17px;flex-shrink:0}
+.sello.breve{vertical-align:middle;margin-left:6px;color:var(--muted)}
+.sello.breve svg{width:15px;height:15px}
+#ficha{--bg:var(--panel);background:var(--bg);color:var(--ink)}
+#ficha .ceja{color:var(--muted)}
+#ficha .titulo-marca{font-size:clamp(1.62rem,4vw,2.42rem);letter-spacing:-.045em;line-height:1.12}
+#ficha .ficha-top{padding:10px 0}
+#ficha .tipo{margin:9px 0}
+#ficha .rasgos{margin:12px 0;font-size:.85rem}
+#ficha .pestanias button{min-height:46px}
+#ficha .doc-nota{padding:14px 16px;background:var(--faint);border-radius:0 16px 16px 0;border-left:3px solid var(--trazo)}
+#ficha .doc-nota p{margin:0}
+#ficha h3{margin:20px 0 8px;line-height:1.25;font-size:1.05rem}
+#ficha .cuerpo{margin:4px 0;font-size:1.03rem;line-height:1.52}
+#ficha .hace{display:block;color:var(--muted);font-size:.86rem}
+#ficha .calidad{margin:9px 0 0;border:0}
+#ficha .calidad summary{display:flex;justify-content:space-between;align-items:center;font-size:.9rem;min-height:42px}
+#ficha .calidad p,#ficha .ultima-rev,.ref-caida,.sin-parte{font-size:.89rem;line-height:1.45;color:var(--muted)}
+.calidad a{text-decoration:underline;font-size:.9rem}
+#ficha .linea-tiempo li:before{background:var(--trazo);box-shadow:0 0 0 4px var(--bg)}
+#ficha .linea-tiempo .detectado:before{background:#d68340}
+#ficha .linea-tiempo .recuperado:before{background:#35a485}
+#ficha .linea-tiempo .notificado:before{background:#658bd4}
+#ficha .historial{padding-bottom:0}
+#ficha .acciones{gap:7px}
+#ficha .acciones button{padding:8px 14px;min-height:44px;font-size:.94rem}
+#ficha .impacto-detalle{background:var(--faint)}
+#ficha .impacto-detalle h3{margin-top:0}
+[data-tema=claro] #ficha :is(.ficha-link span,.sr small,.doc-nota small,.meta){color:var(--muted)}
+[data-tema=claro] .est-grav{background:#e5edf5;color:#1e354d}
+[data-tema=claro] .hoja{background:#f6fafef7}
+[data-tema=claro] .hoja :is(label,select,button){color:var(--ink)}
+[data-tema=claro] .hoja select{background:#e4ecf4}
+[data-tema=claro] .hoja button[type=submit]{background:#182f47;color:white}
+[data-tema=claro] main :is(.texto,.catalogo p,.catalogo .estado,#cantidad,.dir small,.dir .cont,.dir .codigo){color:var(--ink)}
+[data-tema=claro] main .tipos-fuente button{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--rule)}
+[data-tema=claro] main .tipos-fuente button[aria-pressed=true]{background:#193149;color:white}
+@media(min-width:731px) and (max-width:970px){
+ .hero{grid-template-columns:46% 54%}
+ .hero .intro h1{font-size:5.25vw}
+ .hero .filters{max-width:100%}
+}
+@media(max-width:850px){
+ .metrica span{font-size:.82rem}
+ .metricas .metrica{gap:6px}
+ .metrica strong{font-size:1.85rem}
+ .metrica.sector strong{font-size:1.08rem}
+}
+@media(max-width:730px){
+ :root{--altura:clamp(438px,calc(266px + 55vw),652px)}
+ .portada .panorama:before{height:55%;background-position:66% center}
+ .hero{padding:clamp(14px,4.2vw,26px) 0 8px}
+ .hero .intro h1{font-size:clamp(2.12rem,10.15vw,3.55rem);line-height:1.04}
+ .hero .datos{margin-top:17px}
+ .intro #ajustar{margin-top:15px}
+ .hero .map{width:min(106%,530px);margin-top:14px;transform:none}
+ header #busca{min-height:44px}
+ header nav{background:linear-gradient(110deg,#e4f4ff13,transparent),#132439e8;box-shadow:var(--borde),0 6px 21px #0a162528}
+ .metricas{gap:9px}
+ .metricas .metrica{padding:13px 14px;border-radius:17px}
+ #balance .edicion{justify-content:center}
+ #balance .sync{font-size:.755rem;min-height:44px}
+ #balance .corte{font-size:.78rem}
+ .listado .fila{--logo:38px}
+ #ficha{max-height:92dvh}
+ #ficha .titulo-marca{--logo:42px;gap:10px}
+ #ficha .ficha-top .ceja{font-size:.7rem}
+ #ficha .ficha-top{padding:6px 0}
+ #ficha .acciones{margin:10px 0}
+ #ficha .cuerpo{font-size:1rem}
+ .fila .par{line-height:1.24}
+ .pestanias{margin:0 0 12px}
+ footer select,.condiciones select,.herr-alertas input{font-size:1rem}
+}
+@media(max-width:375px){
+ .metricas .metrica{padding:11px}
+ .metrica span,.metrica small{font-size:.75rem}
+ .listado .fila{--logo:32px}
+ .sello.breve svg{width:13px;height:13px}
+}
+@media(prefers-reduced-motion:reduce){header nav.lista .lente{transition:none}}
+@media(prefers-reduced-transparency:reduce){header nav,#busca{background:#162539}}
+
+
+#pines a.pin{clip-path:circle(50%);touch-action:manipulation}
+#pines .pin:focus-visible:before{outline:2px solid white;outline-offset:4px}
+#pines .opcion-mapa,.opcion-mapa{min-height:48px}
+@media(max-width:730px){
+ .hero .map .pin.peq:before{width:4.5px;height:4.5px;box-shadow:0 0 0 1px #fff3e7}
+ .hero .map.ampliado .pin:before{width:7px;height:7px}
+}
+.marca-entidad img:is([src$="/agencia-tributaria.png"],[src$="/iberdrola.png"],[src$="/atib.png"]){max-width:22px;max-height:22px}

@@ -6,3 +6,7 @@ dist/casos.json
 
 dist/casos.xml
 dist/alertas.xml
+
+dist/actualizacion.json
+dist/casos/
+dist/sitemap.xml

@@ -1,6 +1,9 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const db=require('../src/base.json');
+const vodafone=db.incidentes.find(x=>x.id==='VG-049').seguimiento;
+for(const x of [vodafone.estado,...vodafone.cronologia,...vodafone.datos])if(x.evidencia==='VG-049-2')x.evidencia='VG-049-3';
+db.evidencias=db.evidencias.filter(e=>e.id!=='VG-049-2');
 const root=path.join(__dirname,'../dist');
 fs.mkdirSync(path.join(root,'marcas'),{recursive:true});
 const iconos=require('../src/iconos.json');
@@ -40,6 +43,11 @@ for(const r of require('../src/revisados.json')){
  db.incidentes.push({id,entidad,pais,sector,referencia,inicio:r.inicio||null,precision:r.precision||null,deteccion:r.deteccion||null,tipo,resumen,consejo:{texto:r.consejo,evidencia,general:true},seguimiento:{estado,datos,cronologia,servicio:r.servicio||null,escala:!!(r.cifra&&r.cifra[0]>=1000000&&['personas','cuentas','usuarios','clientes','contratos'].includes(r.cifra[1]))}});
 }
 require('./oficiales.cjs').incorporar(db,require('../dist/novedades.json'),process.argv.includes('--incorporar'));
+for(const [id,icono] of Object.entries(require('../src/marcas.json'))){
+ const logo=db.organizaciones.find(o=>o.id===id).logo;
+ logo.fuente=icono.fuente;
+ fs.writeFileSync(path.join(root,'marcas',logo.archivo),Buffer.from(icono.png,'base64'));
+}
 const proveedores={'VG-016':'Alojamiento externo de datos','VG-021':'Proveedor externo','VG-031':'Proveedor de gestión de envíos','VG-036':'APEXX','VG-037':'Proveedor de verificación de identidad','VG-038':'Software de terceros','VG-040':'Proveedor externo','VG-044':'Proveedor de electricidad y gas','VG-057':'Antiguo proveedor tecnológico','VG-072':'Yotpo'};
 for(const c of db.incidentes){
  c.proveedor=proveedores[c.id]||null;
@@ -52,9 +60,10 @@ for(const c of db.incidentes){
 
  const refs=db.evidencias.filter(v=>v.incidente===c.id&&v.clase!=='Guía general');
  c.revision=refs.map(v=>v.consulta).sort().at(-1);
- c.verificacion=c.verificacion||(/desmentido|refutado/i.test(c.seguimiento.estado.fase)?'Desmentido':refs.some(v=>['Entidad','Declaración regulatoria','SEC','Registro oficial'].includes(v.clase))?'Fuente directa':refs.some(v=>v.clase==='Autoridad')?'Fuente oficial':'Prensa');
 }
+require('./fichas.cjs')(db,process.argv.includes('--incorporar'));
 const mapa={};
+db.version=require('node:crypto').createHash('sha256').update(JSON.stringify(db)).digest('hex').slice(0,20);
 for(const x of db.evidencias)if(x.clase!=='Guía general')(mapa[x.url]??=new Set()).add(x.incidente);
 db.indiceFuentes=Object.fromEntries(Object.entries(mapa).filter(([,v])=>v.size===1).map(([k,v])=>[k,[...v]]));
 fs.writeFileSync(path.join(root,'casos.json'),JSON.stringify(db));

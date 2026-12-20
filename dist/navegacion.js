@@ -12,6 +12,7 @@
   const item=pulsado||sobre||foco||actual();
   const rect=item.getBoundingClientRect();
   const x=rect.left-nav.getBoundingClientRect().left-nav.clientLeft+nav.scrollLeft;
+  lente.style.setProperty('--sentido',x>(parseFloat(lente.dataset.x)||0)?'left':'right');lente.dataset.x=x;
   lente.style.width=rect.width+'px';
   lente.style.transform='translate3d('+x+'px,0,0)';
   nav.classList.toggle('explorando',!!(sobre||foco||pulsado));

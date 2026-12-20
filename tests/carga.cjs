@@ -9,7 +9,7 @@ const datos=JSON.parse(principal.match(/id="datos-iniciales">([^<]+)<\/script>/)
 assert.deepEqual(datos,['casos','espana','fuentes','atlas','repositorios','novedades'].map(k=>JSON.parse(read(k+'.json'))));
 for (const doc of [principal,ligera]) {
  assert.ok(!doc.includes('@@'));
- assert.equal((doc.match(/<details id="VG-/g)||[]).length,datos[0].incidentes.length);
+ assert.equal((doc.match(/<details id="(?:VG|INC|REG)-/g)||[]).length,datos[0].incidentes.length);
  for (const c of datos[0].incidentes) assert.ok(doc.includes('id="'+c.id+'"'));
 }
 assert.doesNotMatch(ligera,/<script|<img|url\(/i);

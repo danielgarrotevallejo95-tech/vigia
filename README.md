@@ -3,7 +3,7 @@ Observatorio en español. Los casos documentados y los enlaces detectados por RS
 [Abrir Vigía](https://danielgarrotevallejo95-tech.github.io/vigia/)
 
 ## Publicación
-Usar un repositorio con rama main. En Settings → Pages seleccionar GitHub Actions y ejecutar Vigía desde Actions. El flujo publica dist y vuelve a consultar seis canales cada dos horas, al minuto 17 UTC. GitHub puede retrasar o suspender ejecuciones por inactividad. Revisar los avisos de Actions y los canales fallidos en Alertas.
+Usar un repositorio con rama main. En Settings → Pages seleccionar GitHub Actions y ejecutar Vigía desde Actions. El flujo publica dist y vuelve a consultar doce canales cada dos horas, al minuto 17 UTC. GitHub puede retrasar o suspender ejecuciones por inactividad. Revisar los avisos de Actions y los canales fallidos en Alertas.
 
 El flujo usa el token temporal del repositorio para guardar cambios en dist/novedades.json e historial/. Cada URL se conserva una vez entre las 500 referencias más recientes. Los titulares enlazan con sus editores. No equivalen a incidentes confirmados. Al fallar todos los canales se conserva el último archivo. Comprobar la comunicación original antes de incorporar un caso al mapa.
 
@@ -22,7 +22,7 @@ python3 -m http.server 8800 --directory dist
 La web se instala desde el navegador por HTTPS. La caché permite consultar la última portada cargada sin red. Las fuentes y documentos de terceros pueden requerir conexión. Ver Fuentes para las referencias, licencias y limitaciones.
 
 ## Revisión editorial
-La compilación combina src/base.json con src/revisados.json y genera dist/casos.json. Para añadir un caso, contrastar las fuentes, buscar posibles duplicados y añadir a revisados una ficha con identificador estable, fechas, entidad, evidencia y alcance. Omitir la cifra cuando se desconoce. Las alertas de terceros se agrupan por fecha y titular o coincidencias temáticas concretas. Revisar cada enlace antes de incorporarlo. El historial conserva metadatos de los enlaces y el resultado de cada ciclo publicado.
+La compilación combina src/base.json con src/revisados.json y genera dist/casos.json. Para añadir un caso, contrastar las fuentes, buscar posibles duplicados y añadir a revisados una ficha con identificador estable, fechas, entidad, evidencia y alcance. Omitir la cifra cuando se desconoce. Los titulares similares se agrupan durante un máximo de cinco días desde el primer artículo. Las referencias ligadas a una misma ficha se presentan juntas. Revisar cada enlace antes de incorporarlo. El historial conserva metadatos de los enlaces y el resultado de cada ciclo publicado.
 
 Las preferencias y empresas seguidas se guardan en el navegador. Los avisos requieren permiso, un navegador compatible y la página visible. La traducción al catalán e inglés cubre los controles principales.
 
@@ -32,4 +32,11 @@ Cada compilación genera dos RSS 2.0 públicos. El canal [casos.xml](https://dan
 Los enlaces aceptan `?lang=es`, `?lang=ca` o `?lang=en` antes de la ruta con almohadilla. El parámetro no cambia la preferencia del dispositivo. La selección manual del pie de página sí se guarda en el navegador.
 
 ## Criterios de incorporación
-El flujo con --incorporar conserva en historial/oficiales.json las confirmaciones explícitas de INCIBE-CERT de los últimos siete días que identifican a una única entidad del catálogo y superan las comprobaciones de URL y duplicidad (90 días por entidad). Estas fichas llevan una etiqueta automática. El resto de titulares queda en Alertas para revisión editorial. Las comparativas de portada utilizan la fecha de publicación, con ventanas fijas de 7 y 30 días. Los recuentos geográficos pueden solaparse en casos internacionales.
+El flujo con --incorporar conserva en historial/oficiales.json las confirmaciones explícitas de INCIBE-CERT de los últimos siete días que identifican a una única entidad del catálogo y superan las comprobaciones de URL y duplicidad (90 días por entidad). También se admite un registro reciente de Have I Been Pwned con verificación de ese catálogo, dominio y nombre exactos de una entidad conocida y sin coincidencias cercanas. Estos registros se identifican como externos. Ambas vías muestran una etiqueta automática. El resto de titulares queda en Alertas para revisión editorial. Las comparativas de portada utilizan la fecha de publicación, con ventanas fijas de 7 y 30 días. Los recuentos geográficos pueden solaparse en casos internacionales.
+
+## Fichas y publicación
+La situación oficial solo se atribuye a un documento primario enlazado desde el estado o desde src/partes.json. Si falta, se muestra la fuente secundaria. La calidad documental se explica en la metodología. Para actualizar fechas o comunicados se mantienen las fuentes y el historial de versiones por ID. El flujo persiste cambios en historial/fichas.json y genera el mapa del sitio y la página pública de cada caso.
+
+Se comprueban en rotación 18 enlaces editoriales por ejecución y las retiradas recientes. Dos respuestas consecutivas 404 o 410 activan la búsqueda de alternativas entre las referencias de la ficha y, como pista sin verificar, los titulares de la misma entidad y semana. Los bloqueos de acceso y los fallos transitorios no se clasifican como retiradas.
+
+La pestaña visible comprueba cada cinco minutos y al recuperar la conexión si se ha publicado una nueva versión completa. Se preservan los filtros y se espera al cierre de un diálogo para redibujar el mapa. La frecuencia prevista de consulta de los canales de origen sigue siendo de dos horas.
