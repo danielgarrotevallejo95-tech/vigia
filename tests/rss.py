@@ -10,3 +10,10 @@ assert len(set(i['url'] for i in p['avisos']))==len(p['avisos'])<=500
 assert update({'avisos':[]},lambda n:parse(n,x+x[:0]))['avisos']==parse('brechas.es',x)
 assert update(p,lambda n:[])['avisos']==p['avisos']
 print('OK · RSS, origen, persistencia y deduplicación')
+from recopilar import grupo
+assert grupo('Fake job interview led to 1Password breach','2027-01-03')==grupo('1Password links breach to fake job interview','2027-01-03')
+assert grupo('x','2027-01-03')!=grupo('x','2027-01-04')
+def unavailable(n): raise ConnectionError()
+try: update(p,unavailable)
+except RuntimeError: pass
+else: raise AssertionError('No se detectó la caída total')

@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const db=require('../dist/casos.json');
 const atlas=require('../dist/atlas.json');
 const {encuadre,posicion,recorrido,visor}=require('../dist/mapa.js');
-const paises=[...new Set(db.incidentes.map(c=>c.pais))];
+const paises=[...new Set([...db.incidentes.map(c=>c.pais),...db.geografia.map(g=>g.iso)])];
 const regiones=[...new Set(paises.map(k=>db.regiones[k]))];
 const zonas=['',...regiones,...paises];
 const mundo=encuadre('');

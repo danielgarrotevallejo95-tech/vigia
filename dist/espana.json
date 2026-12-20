@@ -655,6 +655,14 @@
    "fecha_portada": "Noviembre 2026",
    "pagina": 3,
    "url": "https://www.aepd.es/documento/informe-brechas-octubre-2026.pdf"
+  },
+  {
+   "periodo": "2026-11",
+   "notificaciones": 1771,
+   "edicion": "2026-11",
+   "fecha_portada": "Diciembre 2026",
+   "pagina": 3,
+   "url": "https://www.aepd.es/documento/informe-brechas-noviembre-2026.pdf"
   }
  ],
  "detalle": [
@@ -1031,6 +1039,23 @@
    "malintencionada": 1217,
    "intencionalidad_desconocida": 112,
    "url": "https://www.aepd.es/documento/informe-brechas-octubre-2026.pdf"
+  },
+  {
+   "periodo": "2026-11",
+   "total": 1771,
+   "sede": 1692,
+   "otros": 79,
+   "nuevas": 1427,
+   "modificaciones": 265,
+   "privadas": 1624,
+   "publicas": 68,
+   "cifrado_secuestro": 149,
+   "phishing": 530,
+   "acceso_no_autorizado": 1284,
+   "accidental": 170,
+   "malintencionada": 1389,
+   "intencionalidad_desconocida": 133,
+   "url": "https://www.aepd.es/documento/informe-brechas-noviembre-2026.pdf"
   }
  ]
 }

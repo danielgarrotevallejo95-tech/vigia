@@ -1,0 +1,124 @@
+'use strict';
+function hoy(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid'}).format(new Date())}
+function dentro(fecha,t,fin=hoy()){
+ if(!t)return true;
+ if(t.length===4)return fecha.startsWith(t);
+ const dif=(Date.parse(fin)-Date.parse(fecha))/86400000;
+ return dif>=0&&dif<Number(t);
+}
+const familia=sector=>({
+ Banca:'Finanzas y seguros',Finanzas:'Finanzas y seguros','Información crediticia':'Finanzas y seguros','Servicios financieros':'Finanzas y seguros',Pagos:'Finanzas y seguros',Seguros:'Finanzas y seguros',
+ 'Tecnología médica':'Salud',Electrónica:'Tecnología','Empleo público':'Administración pública',Moda:'Comercio',Viajes:'Turismo',Hostelería:'Turismo',Logística:'Transporte y logística',Transporte:'Transporte y logística'
+})[sector]||sector;
+function leer(k,f){try{return JSON.parse(localStorage.getItem('vg-'+k))??f}catch{return f}}
+function guardar(k,v){try{localStorage.setItem('vg-'+k,JSON.stringify(v));return true}catch{return false}}
+const guardados=new Set(leer('seguidas',[]));
+const fechaSync=x=>x?new Date(x).toLocaleString('es-ES',{timeZone:'Europe/Madrid',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' · Madrid':'Pendiente';
+function sync(){
+ const old=!novedades.sincronizado||Date.now()-Date.parse(novedades.sincronizado)>4*3600000;
+ return '<a href="#alertas" class="sync '+(old||novedades.fallos.length?'lento':'')+'"><i></i>'+(old?'Revisar conexión':novedades.fallos.length?'Lectura parcial':'Alertas')+' · '+fechaSync(novedades.sincronizado)+'</a>';
+}
+function zonasCaso(c){return uniq([c.pais,...d.geografia.filter(g=>g.incidente===c.id).map(g=>g.iso)])}
+function territorios(ls){return uniq(ls.flatMap(zonasCaso)).sort((a,b)=>orden(d.paises[a],d.paises[b]))}
+function enZona(c,z){return !z||zonasCaso(c).some(k=>k===z||d.regiones[k]===z)}
+function seguir(o){return '<button class="accion" data-seguir="'+e(o.id)+'" aria-pressed="'+guardados.has(o.id)+'">'+(guardados.has(o.id)?'★ Siguiendo':'☆ Seguir')+' '+e(o.entidad)+'</button>'}
+function unir(items){
+ const grupos=new Map();
+ for(const x of items){const k=x.grupo||x.url;if(!grupos.has(k))grupos.set(k,[]);grupos.get(k).push(x)}
+ return [...grupos.values()];
+}
+const vinculos={'grifols-2026-12-17':'VG-059','gls-2026-12-18':'VG-001','renfe-2026-12-18':'VG-002','chollometro-2026-12-18':'VG-038','laliga-2026-11-23':'VG-033'};
+function asociado(item){return vinculos[item.url.split('/').filter(Boolean).at(-1)]}
+function relevante(i){
+ const s=plain(i.titulo+' '+i.url);
+ return orgs.some(o=>guardados.has(o.id)&&(s.includes(plain(o.entidad.split(' (')[0]))||s.includes('/'+o.id+'-')||related(asociado(i)).includes(o.id)));
+}
+function alertas(){
+ const solo=location.hash.includes('favoritas');
+ main.innerHTML=head('Alertas','Titulares de fuentes externas. El mapa incluye solo casos revisados.', 'Seguimiento · Cada dos horas',sync())+
+ '<div class="acciones"><a class="accion" aria-pressed="'+!solo+'" href="#alertas">Todas</a><a class="accion" aria-pressed="'+solo+'" href="#alertas/favoritas">★ Favoritas</a><button class="accion" id="notificar"></button></div>'+
+ '<p class="meta" id="aviso-pref"></p><div id="mis-empresas" class="acciones">'+orgs.filter(o=>guardados.has(o.id)).map(seguir).join('')+'<a class="accion" href="#entidades">Elegir empresas</a></div>'+
+ '<div class="herr-alertas"><input id="texto-alerta" type="search" aria-label="Buscar alertas" placeholder="Buscar alertas"><select id="canal" aria-label="Fuente">'+option('','Todas las fuentes','')+uniq(novedades.avisos.map(i=>i.fuente)).map(n=>option(n,n,'')).join('')+'</select></div><div id="boletin"></div>'+
+ '<details class="salud"><summary>Estado de los canales</summary>'+[...novedades.leidos,...novedades.fallos].map(n=>'<p>'+e(n)+' · '+(novedades.fallos.includes(n)?'Sin respuesta · ':'')+fechaSync(novedades.ultimaLectura?.[n])+'</p>').join('')+'</details>';
+ function mostrar(){
+  const q=plain($('#texto-alerta').value),canal=$('#canal').value;
+  const items=novedades.avisos.filter(i=>(!solo||relevante(i))&&(!canal||i.fuente===canal)&&plain(i.titulo+' '+i.fuente+' '+i.url).includes(q));
+  const grupos=unir(items);
+  $('#boletin').innerHTML=(solo&&!guardados.size?'<p>Abre una empresa y pulsa «Seguir» para recibir sus novedades aquí.</p>':'')+'<p class="meta">'+plural(grupos.length,'alerta','alertas')+' · '+plural(items.length,'referencia','referencias')+'</p>'+grupos.map(g=>{
+   const i=g[0],id=asociado(i);
+   return '<article><div class="meta">'+dia(i.fecha.slice(0,10))+' · '+e(i.categoria||'Otros')+' · '+(id?'Documentado':i.pendiente?'Sin confirmar':'Pendiente de revisión')+'</div><h3>'+e(i.titulo)+'</h3><div class="acciones">'+g.map(x=>ext(x.url,x.fuente+' ↗')).join('')+(id?'<a class="accion" href="#caso/'+id+'">Ver ficha</a>':'')+'</div></article>'
+  }).join('');
+  traducir($('#boletin'));
+ }
+ $('#texto-alerta').oninput=$('#canal').onchange=mostrar;mostrar();
+ const b=$('#notificar'),info=$('#aviso-pref');
+ const refresh=()=>{
+  b.textContent=leer('avisos',false)?'Desactivar avisos':'Activar avisos';
+  info.textContent='Preferencias locales. Los avisos del sistema requieren permiso y la web abierta. En iPhone, añade Vigía a la pantalla de inicio.';
+ };
+ refresh();b.onclick=async()=>{
+  if(leer('avisos',false)){guardar('avisos',false);refresh();return}
+  if(!('Notification' in window)||!navigator.serviceWorker){info.textContent='Avisos del sistema no disponibles. Consulta Favoritas.';return}
+  try{
+   if(await Notification.requestPermission()!=='granted')throw Error();
+   guardar('vistas',novedades.avisos.map(x=>x.url));guardar('avisos',true);refresh();
+  }catch{info.textContent='No hay permiso para notificaciones.'}
+ }
+}
+async function actualizarAlertas(){
+ if(document.hidden||!navigator.onLine)return;
+ try{
+  const res=await fetch('./novedades.json',{cache:'no-store'});if(!res.ok)return;
+  const feed=await res.json(),seen=new Set(leer('vistas',[]));
+  const nuevos=unir(feed.avisos.filter(i=>!seen.has(i.url)&&relevante(i)));
+  if(leer('avisos',false)&&nuevos.length&&'Notification' in window&&Notification.permission==='granted'){
+   const reg=await navigator.serviceWorker.getRegistration();
+   if(reg)await reg.showNotification('Vigía · '+plural(nuevos.length,'alerta','alertas'),{body:nuevos[0][0].titulo,tag:'vigia',icon:'./icon-192.png'});
+  }
+  if(leer('avisos',false))guardar('vistas',feed.avisos.map(i=>i.url));
+  if(feed.sincronizado===novedades.sincronizado)return;
+  novedades=feed;
+  if($('#boletin')){
+   const q=$('#texto-alerta').value,v=$('#canal').value;
+   alertas();$('#texto-alerta').value=q;$('#canal').value=v;$('#texto-alerta').oninput();traducir(main);
+  }
+  if($('.sync'))$('.sync').outerHTML=sync();
+ }catch{}
+}
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('[data-seguir]');if(!b)return;
+ const id=b.dataset.seguir;
+ if(guardados.has(id))guardados.delete(id);else guardados.add(id);
+ guardar('seguidas',[...guardados]);
+ if($('#boletin'))alertas();else b.outerHTML=seguir(linked(id,orgs));
+ traducir(document.body);
+});
+function estadisticas(){
+ main.innerHTML=head('Estadísticas','Casos revisados según la fecha de publicación. Un mismo incidente puede afectar a varios países.','Cobertura de Vigía')+
+ '<div class="acciones"><a class="accion" href="#espana">España · AEPD</a><a class="accion" href="#avisos">EE. UU. · Registros oficiales</a></div>'+
+ '<div class="comparador">'+['ES','US'].map((k,i)=>'<label>País '+(i+1)+'<select id="comparar'+i+'">'+countries.map(c=>option(c,d.paises[c],k)).join('')+'</select></label>').join('')+
+ '<label>Periodo<select id="periodo-comp">'+periods.map(([k,n])=>option(k,n,'')).join('')+'</select></label></div><div id="comparacion"></div>';
+ function contar(){
+  const a=$('#comparar0').value,b=$('#comparar1').value,t=$('#periodo-comp').value;
+  const list=range(t),pais=k=>list.filter(c=>enZona(c,k));
+  const ambos=uniq([a,b]);
+  const barras=(title,rows)=>'<section class="graf"><h2>'+title+'</h2>'+rows.map(([nom,v])=>'<div class="rango"><span>'+e(nom)+'</span><meter min="0" max="'+Math.max(1,...rows.map(x=>x[1]))+'" value="'+v+'"></meter><b>'+v+'</b></div>').join('')+'</section>';
+  const sectores=uniq(list.map(c=>familia(c.sector))).map(k=>[k,list.filter(c=>familia(c.sector)===k).length]).sort((a,b)=>b[1]-a[1]);
+  const anos=uniq(list.map(c=>c.referencia.slice(0,4))).sort();
+  $('#comparacion').innerHTML='<div class="dos">'+ambos.map(k=>'<a href="'+url('pais/'+k,'',t)+'"><b>'+pais(k).length+'</b>'+e(d.paises[k])+' · '+plural(totalOrgs(pais(k)),'entidad','entidades')+' ↗</a>').join('')+'</div>'+
+  '<div class="dos">'+ambos.map(k=>barras('Evolución · '+d.paises[k],anos.map(y=>[y,pais(k).filter(c=>c.referencia.startsWith(y)).length]))).join('')+'</div>'+
+  barras('Sectores · Global',sectores)+barras('Países afectados',countries.map(k=>[d.paises[k],pais(k).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]))+'<p class="meta">Los recuentos reflejan la muestra de Vigía. No indican la probabilidad de sufrir un ataque.</p>';
+  traducir($('#comparacion'))
+ }
+ main.querySelectorAll('select').forEach(el=>el.onchange=contar);contar();
+}
+function compartir(c){
+ const b=$('#compartir');b.onclick=async()=>{
+  const link=new URL('#caso/'+c.id,location.href).href;
+  try{if(navigator.share)await navigator.share({title:c.entidad+' · Vigía',url:link});else{await navigator.clipboard.writeText(link);b.textContent='Enlace copiado'}}catch(err){if(err.name!=='AbortError')window.prompt('Enlace',link)}
+ };
+}
+function configurar(){
+ document.addEventListener('visibilitychange',actualizarAlertas);setInterval(actualizarAlertas,600000);if(leer('avisos',false))actualizarAlertas();
+ const inicioDia=hoy();setInterval(()=>{if(hoy()!==inicioDia)location.reload()},60000);
+}

@@ -15,4 +15,7 @@ self.addEventListener('fetch',ev=>{
    return await c.match(req)||(req.mode==='navigate'?await c.match('./'):null)||Response.error();
   }
  })());
+});self.addEventListener('notificationclick',ev=>{
+ ev.notification.close();
+ ev.waitUntil(self.clients.openWindow(new URL('./#alertas/favoritas',base).href));
 });

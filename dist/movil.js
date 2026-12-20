@@ -17,7 +17,7 @@
   };
   hoja.querySelector('[type=button]').onclick=()=>hoja.close();
   hoja.onclick=e=>{if(e.target===hoja)hoja.close()};
-  hoja.showModal();
+  traducir(hoja);hoja.showModal();
  });
  window.addEventListener('hashchange',()=>hoja.close());
  window.addEventListener('vigia:vista',()=>{

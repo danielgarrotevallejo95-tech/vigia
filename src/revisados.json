@@ -1,0 +1,196 @@
+[
+  {
+    "id": "VG-059",
+    "revision": "2026-12-20",
+    "entidad": "Grifols",
+    "slug": "grifols",
+    "pais": "ES",
+    "sector": "Salud",
+    "referencia": "2026-12-17",
+    "tipo": "Incidente de seguridad",
+    "resumen": "Grifols comunicó un incidente y una posible exposición limitada. Su evaluación inicial no apuntaba a datos sensibles.",
+    "fase": "En investigación",
+    "estado": "La empresa activó medidas de contención y seguía delimitando el alcance.",
+    "grado": "posible",
+    "categorias": [
+      "personal"
+    ],
+    "datos": "La empresa no detalló categorías ni cantidad de afectados.",
+    "consejo": "Si recibes una solicitud de información médica, comprueba el remitente con la entidad antes de responder.",
+    "fuentes": [
+      [
+        "Grifols",
+        "Entidad",
+        "https://www.grifols.com/en/view-news/-/news/cybersecurity-incident"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "grifols.com"
+  },
+  {
+    "id": "VG-060",
+    "revision": "2026-12-20",
+    "entidad": "DKV Seguros",
+    "slug": "dkv",
+    "pais": "ES",
+    "sector": "Seguros",
+    "referencia": "2025-02-11",
+    "tipo": "Posible filtración",
+    "resumen": "INCIBE publicó un aviso tras la comunicación de DKV Seguros a sus clientes sobre una posible filtración de información personal.",
+    "fase": "Aviso a clientes",
+    "estado": "La aseguradora informó del incidente a sus clientes.",
+    "grado": "posible",
+    "categorias": [
+      "personal"
+    ],
+    "datos": "La posible exposición se refiere a datos de clientes. No se presupone que incluya información clínica.",
+    "consejo": "Comprueba con DKV cualquier petición inesperada de actualizar tu póliza.",
+    "fuentes": [
+      [
+        "INCIBE Ciudadanía",
+        "Autoridad",
+        "https://www.incibe.es/ciudadania/avisos/dkv-seguros-notifica-sus-clientes-una-posible-filtracion-de-datos-personales"
+      ]
+    ],
+    "cifra": null,
+    "dominio": null
+  },
+  {
+    "id": "VG-061",
+    "revision": "2026-12-20",
+    "entidad": "Phone House",
+    "slug": "phone-house",
+    "pais": "ES",
+    "sector": "Comercio",
+    "referencia": "2021-04-22",
+    "tipo": "Ransomware",
+    "resumen": "INCIBE-CERT documentó el robo de datos de clientes y trabajadores de Phone House y la posterior publicación de parte de ellos.",
+    "fase": "Publicación de datos",
+    "estado": "INCIBE-CERT distingue entre personas con datos publicados y el alcance potencial del ataque.",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad"
+    ],
+    "datos": "Se publicaron datos identificativos de parte de las personas afectadas.",
+    "consejo": "Desconfía de solicitudes de portabilidad que no hayas iniciado. Contrasta cualquier cambio con tu operador.",
+    "fuentes": [
+      [
+        "INCIBE-CERT",
+        "Autoridad",
+        "https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/brecha-datos-afectaria-3-millones-personas"
+      ]
+    ],
+    "cifra": [
+      1048575,
+      "personas",
+      "Alcance parcial",
+      "Personas con datos publicados según INCIBE-CERT. El alcance potencial es mayor."
+    ],
+    "dominio": null,
+    "hito": {
+      "fecha": "2021-04-11",
+      "titulo": "Ataque atribuido",
+      "texto": "INCIBE sitúa el supuesto ataque en esta fecha."
+    },
+    "inicio": "2021-04-11",
+    "precision": "Fecha estimada"
+  },
+  {
+    "id": "VG-062",
+    "revision": "2026-12-20",
+    "entidad": "Change Healthcare",
+    "slug": "change-healthcare",
+    "pais": "US",
+    "sector": "Salud",
+    "referencia": "2025-08-13",
+    "tipo": "Acceso no autorizado",
+    "resumen": "UnitedHealth comunicó una intrusión en Change Healthcare que interrumpió servicios de farmacia, facturación y pagos. La autoridad sanitaria actualizó el alcance en 2025.",
+    "fase": "Cifra actualizada",
+    "estado": "Change Healthcare comunicó a la autoridad estadounidense una estimación revisada el 31 de julio de 2025.",
+    "grado": "confirmado",
+    "categorias": [
+      "salud",
+      "personal"
+    ],
+    "datos": "La organización identificó información sanitaria y personal en los datos afectados. El contenido varía por persona.",
+    "consejo": "Revisa tus extractos de prestaciones y comunica a tu aseguradora los servicios que no reconozcas.",
+    "fuentes": [
+      [
+        "HHS · OCR",
+        "Autoridad",
+        "https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html"
+      ],
+      [
+        "UnitedHealth · SEC",
+        "Declaración regulatoria",
+        "https://www.sec.gov/Archives/edgar/data/731766/000073176624000085/unh-20240221.htm"
+      ],
+      [
+        "UnitedHealth",
+        "Entidad",
+        "https://www.unitedhealthgroup.com/newsroom/2024/2024-04-22-uhg-updates-on-change-healthcare-cyberattack.html"
+      ]
+    ],
+    "cifra": [
+      192700000,
+      "personas",
+      "Estimación oficial",
+      "Estimación comunicada a OCR el 31 de julio de 2025. Sustituye a recuentos anteriores.",
+      "≈"
+    ],
+    "dominio": "unitedhealthgroup.com",
+    "hito": {
+      "fecha": "2024-03-08",
+      "titulo": "Declaración a la SEC",
+      "texto": "UnitedHealth explica el aislamiento de los sistemas afectados.",
+      "evidencia": "VG-062-2"
+    },
+    "evidenciaDatos": "VG-062-3",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Interrupciones en farmacia, facturación y pagos.",
+      "evidencia": "VG-062-2"
+    }
+  },
+  {
+    "id": "VG-063",
+    "revision": "2026-12-20",
+    "entidad": "T-Mobile US",
+    "slug": "t-mobile",
+    "pais": "US",
+    "sector": "Telecomunicaciones",
+    "referencia": "2023-01-19",
+    "tipo": "Extracción de datos",
+    "resumen": "T-Mobile informó a la SEC del acceso indebido a datos de cuentas a través de una API. La empresa sitúa el inicio aproximado en noviembre de 2022.",
+    "fase": "Declaración regulatoria",
+    "estado": "La empresa excluyó contraseñas y datos de tarjetas del alcance comunicado.",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto"
+    ],
+    "datos": "Entre los datos accesibles había nombres, teléfonos y direcciones de facturación. Los campos varían por cuenta.",
+    "consejo": "Verifica con tu operador las solicitudes de cambio de SIM o de titularidad que no reconozcas.",
+    "fuentes": [
+      [
+        "T-Mobile · SEC",
+        "Declaración regulatoria",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000119312523010949/d641142d8k.htm"
+      ]
+    ],
+    "cifra": [
+      37000000,
+      "cuentas",
+      "Estimación oficial",
+      "Cuentas prepago y pospago. Una persona puede tener varias cuentas.",
+      "≈"
+    ],
+    "dominio": "t-mobile.com",
+    "hito": {
+      "fecha": "2022-11-25",
+      "titulo": "Inicio aproximado",
+      "texto": "La compañía sitúa aquí el primer acceso a la información."
+    },
+    "inicio": "2022-11-25",
+    "precision": "Fecha estimada"
+  }
+]
