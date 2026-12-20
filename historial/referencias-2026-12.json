@@ -4,15 +4,30 @@
   "fuente": "brechas.es",
   "titulo": "Ataque a Add4u, proveedor informático de ayuntamientos"
  },
+ "https://brechas.es/brecha/alda-2026-12-15/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Datos de reservas de Alda Hotels, usados para estafar por WhatsApp"
+ },
  "https://brechas.es/brecha/aquaservice-2026-12-18/": {
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso al nombre y el DNI de clientes de Aquaservice"
  },
- "https://brechas.es/brecha/atib-2026-12-15/": {
-  "fecha": "2026-12-18T00:00:00+00:00",
+ "https://brechas.es/brecha/asensio-2026-12-18/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
-  "titulo": "Acceso a las bases de datos de la agencia tributaria balear"
+  "titulo": "Acceso a datos de citas de pacientes de la Clínica Asensio de Valencia"
+ },
+ "https://brechas.es/brecha/atib-2026-12-15/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de contribuyentes de la agencia tributaria balear"
+ },
+ "https://brechas.es/brecha/barcelo-2026-12-16/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de reservas de Barceló, usados en mensajes falsos"
  },
  "https://brechas.es/brecha/chollometro-2026-12-18/": {
   "fecha": "2026-12-19T00:00:00+00:00",
@@ -24,6 +39,16 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a datos y documentos de clientes de ClickRent"
  },
+ "https://brechas.es/brecha/creditilia-2026-12-11/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso al servidor de Creditilia con datos de solicitantes de préstamos"
+ },
+ "https://brechas.es/brecha/culturajove-2026-12-18/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso al servidor de Cultura Jove, sin robo de datos confirmado"
+ },
  "https://brechas.es/brecha/diputacioncadiz-2026-11-23/": {
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -33,6 +58,16 @@
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a datos bancarios de inversores de Domoblock"
+ },
+ "https://brechas.es/brecha/dosfarma-2026-12-16/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Descarga de datos de clientes de Dosfarma a través de un proveedor"
+ },
+ "https://brechas.es/brecha/elejido-2026-12-19/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Posible acceso a datos de la plantilla del Ayuntamiento de El Ejido"
  },
  "https://brechas.es/brecha/eurail-2026-01-13/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -54,10 +89,30 @@
   "fuente": "brechas.es",
   "titulo": "Ataque a Grifols con una exposición limitada de datos"
  },
+ "https://brechas.es/brecha/grupomarcos-2026-12-18/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ataque con robo de archivos a Grupo Marcos Automoción"
+ },
+ "https://brechas.es/brecha/hispanitas-2026-12-18/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a una base de datos de la tienda online de Hispanitas"
+ },
  "https://brechas.es/brecha/hostelworld-2026-12-16/": {
   "fecha": "2026-12-19T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de reservas de Hostelworld, ya usados en estafas"
+ },
+ "https://brechas.es/brecha/hotelesposeidon-2026-12-16/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Datos de clientes de Hoteles Poseidón afectados por un ataque a un proveedor"
+ },
+ "https://brechas.es/brecha/institutmarques-2026-12-17/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a Institut Marquès en octubre de 2026, con alcance sin aclarar"
  },
  "https://brechas.es/brecha/juntaandalucia-2026-11-23/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -74,20 +129,50 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de clientes y accionistas de MGS Seguros"
  },
+ "https://brechas.es/brecha/milanuncios-2026-12-16/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso no autorizado a datos de usuarios de Milanuncios"
+ },
  "https://brechas.es/brecha/orange-2022-11-07/": {
   "fecha": "2026-12-19T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Datos de clientes expuestos en un proveedor de recobro"
  },
- "https://brechas.es/brecha/redes-2026-12-19/": {
-  "fecha": "2026-12-19T00:00:00+00:00",
+ "https://brechas.es/brecha/reciclaya-2026-12-18/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
-  "titulo": "Intrusión en Red.es publicada por El Mundo, sin confirmación oficial"
+  "titulo": "Descarga de datos de canjes de ReciclaYa, el servicio de reciclaje de Carrefour"
+ },
+ "https://brechas.es/brecha/redes-2026-12-19/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso no autorizado a sistemas de Red.es, sin robo de datos detectado"
  },
  "https://brechas.es/brecha/renfe-2026-12-18/": {
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de usuarios registrados en la web de Renfe"
+ },
+ "https://brechas.es/brecha/sorli-2026-12-10/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Copia de datos de dos servidores de los supermercados Sorli"
+ },
+ "https://brechas.es/brecha/thatsenglish-2026-12-19/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Correos con una oferta falsa enviados en nombre de That’s English!"
+ },
+ "https://brechas.es/brecha/toyota-2026-12-16/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Copia de datos de alquileres de Toyota y Kinto en un proveedor"
+ },
+ "https://brechas.es/brecha/tresc-2026-12-19/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de claves de la base de datos de TRESC, sin acceso a datos confirmado"
  },
  "https://brechas.es/brecha/uma-2026-07-22/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -98,6 +183,11 @@
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Datos del aula virtual Canvas de la Universidad Europea"
+ },
+ "https://brechas.es/brecha/vertice-2026-12-15/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de reservas de Vértice Hoteles en un proveedor"
  },
  "https://therecord.media/british-brands-report-wave-of-christmas-breaches": {
   "fecha": "2026-12-18T11:26:00+00:00",
