@@ -27,11 +27,11 @@
     {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan",
-      "titulo": "La DGT sufre un ciberataque que tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan",
+      "titulo": "La DGT sufre un ciberataque y tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan",
       "fecha": "2026-12-21T17:16:00+00:00",
       "categoria": "Otros",
       "pendiente": false,
-      "grupo": "la dgt sufre un ciberataque que tumba varios de sus servicios online midgt y sede electrónica no funcionan-2026-12-21"
+      "grupo": "la dgt sufre un ciberataque y tumba varios de sus servicios online midgt y sede electrónica no funcionan-2026-12-21"
     },
     {
       "fuente": "Xataka",
@@ -1393,19 +1393,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-21T20:53:17+00:00",
+  "sincronizado": "2026-12-21T22:50:33+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-21T20:53:17+00:00",
-    "RedesZone": "2026-12-21T20:53:17+00:00",
-    "Infosecurity Magazine": "2026-12-21T20:53:17+00:00",
-    "Security.NL": "2026-12-21T20:53:17+00:00",
-    "CCB Bélgica": "2026-12-21T20:53:17+00:00",
-    "Have I Been Pwned": "2026-12-21T20:53:17+00:00",
-    "brechas.es": "2026-12-21T20:53:17+00:00",
-    "INCIBE-CERT": "2026-12-21T20:53:17+00:00",
-    "INCIBE Ciudadanía": "2026-12-21T20:53:17+00:00",
-    "The Record": "2026-12-21T20:53:17+00:00",
-    "BleepingComputer": "2026-12-21T20:53:17+00:00",
-    "SecurityWeek": "2026-12-21T20:53:17+00:00"
+    "Xataka": "2026-12-21T22:50:33+00:00",
+    "RedesZone": "2026-12-21T22:50:33+00:00",
+    "Infosecurity Magazine": "2026-12-21T22:50:33+00:00",
+    "Security.NL": "2026-12-21T22:50:33+00:00",
+    "CCB Bélgica": "2026-12-21T22:50:33+00:00",
+    "Have I Been Pwned": "2026-12-21T22:50:33+00:00",
+    "brechas.es": "2026-12-21T22:50:33+00:00",
+    "INCIBE-CERT": "2026-12-21T22:50:33+00:00",
+    "INCIBE Ciudadanía": "2026-12-21T22:50:33+00:00",
+    "The Record": "2026-12-21T22:50:33+00:00",
+    "BleepingComputer": "2026-12-21T22:50:33+00:00",
+    "SecurityWeek": "2026-12-21T22:50:33+00:00"
   }
 }
