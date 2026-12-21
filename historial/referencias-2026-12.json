@@ -254,6 +254,11 @@
   "fuente": "The Record",
   "titulo": "British tax agency was hacked and never told 8.5 million people their data was stolen"
  },
+ "https://therecord.media/eurostar-cyberattack-europe-trains": {
+  "fecha": "2026-12-21T13:15:00+00:00",
+  "fuente": "The Record",
+  "titulo": "Rail operator Eurostar discloses data breach involving third-party software provider"
+ },
  "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions": {
   "fecha": "2026-12-18T15:21:00+00:00",
   "fuente": "The Record",
@@ -513,6 +518,11 @@
   "fecha": "2026-12-21T08:26:35+00:00",
   "fuente": "SecurityWeek",
   "titulo": "Konami Data Breach May Affect 2.2 Million Records"
+ },
+ "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/": {
+  "fecha": "2026-12-21T13:45:35+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Quest Diagnostics Data Breach Impacts 2.45 Million People"
  },
  "https://www.xataka.com/empresas-y-economia/algunos-ceos-no-confian-frenar-ciberataques-ahora-pagan-negociadores-rescates-adelantado": {
   "fecha": "2026-12-21T10:11:24+00:00",
