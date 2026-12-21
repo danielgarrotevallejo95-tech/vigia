@@ -7,14 +7,33 @@
     "CCB Bélgica",
     "Have I Been Pwned",
     "brechas.es",
-    "INCIBE-CERT",
-    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [],
+  "fallos": [
+    "INCIBE-CERT",
+    "INCIBE Ciudadanía"
+  ],
   "avisos": [
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "titulo": "Nestlé data breach exposed information of 1 million accounts",
+      "fecha": "2026-12-21T12:56:24+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "nestlé data breach exposed information of 1 million accounts-2026-12-21"
+    },
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "titulo": "European railway operator Eurostar discloses data breach",
+      "fecha": "2026-12-21T11:38:02+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "european railway operator eurostar discloses data breach-2026-12-21"
+    },
     {
       "fuente": "SecurityWeek",
       "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
@@ -73,7 +92,7 @@
       "fuente": "Security.NL",
       "url": "https://www.security.nl/posting/966786/Belgische+bank+Argenta+haalt+website+offline+wegens+cyberaanval",
       "titulo": "Belgische bank Argenta haalt website offline wegens cyberaanval",
-      "fecha": "2026-12-21T08:14:55+00:00",
+      "fecha": "2026-12-21T08:14:00+00:00",
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "belgische bank argenta haalt website offline wegens cyberaanval-2026-12-21"
@@ -1222,19 +1241,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-21T11:00:36+00:00",
+  "sincronizado": "2026-12-21T13:15:27+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-21T11:00:36+00:00",
-    "RedesZone": "2026-12-21T11:00:36+00:00",
-    "Infosecurity Magazine": "2026-12-21T11:00:36+00:00",
-    "Security.NL": "2026-12-21T11:00:36+00:00",
-    "CCB Bélgica": "2026-12-21T11:00:36+00:00",
-    "Have I Been Pwned": "2026-12-21T11:00:36+00:00",
-    "brechas.es": "2026-12-21T11:00:36+00:00",
+    "Xataka": "2026-12-21T13:15:27+00:00",
+    "RedesZone": "2026-12-21T13:15:27+00:00",
+    "Infosecurity Magazine": "2026-12-21T13:15:27+00:00",
+    "Security.NL": "2026-12-21T13:15:27+00:00",
+    "CCB Bélgica": "2026-12-21T13:15:27+00:00",
+    "Have I Been Pwned": "2026-12-21T13:15:27+00:00",
+    "brechas.es": "2026-12-21T13:15:27+00:00",
     "INCIBE-CERT": "2026-12-21T11:00:36+00:00",
     "INCIBE Ciudadanía": "2026-12-21T11:00:36+00:00",
-    "The Record": "2026-12-21T11:00:36+00:00",
-    "BleepingComputer": "2026-12-21T11:00:36+00:00",
-    "SecurityWeek": "2026-12-21T11:00:36+00:00"
+    "The Record": "2026-12-21T13:15:27+00:00",
+    "BleepingComputer": "2026-12-21T13:15:27+00:00",
+    "SecurityWeek": "2026-12-21T13:15:27+00:00"
   }
 }
