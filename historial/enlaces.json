@@ -1,36 +1,36 @@
 {
  "https://about.att.com/ecms/dam/snrdocs/pdf/2024/addressing-illegal-download.pdf": {
-  "fecha": "2026-12-20T20:32:20+00:00",
+  "fecha": "2026-12-21T09:37:12+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://agenciabrasil.ebc.com.br/saude/noticia/2021-12/sites-e-aplicativo-do-ministerio-da-saude-sofrem-ataque-cibernetico": {
-  "fecha": "2026-12-20T20:32:20+00:00",
+  "fecha": "2026-12-21T09:37:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://amp.rtve.es/noticias/20221107/orange-sufre-ciberataque-expone-informacion-clientes/2408267.shtml": {
-  "fecha": "2026-12-20T20:32:20+00:00",
+  "fecha": "2026-12-21T09:37:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://amp.rtve.es/noticias/20261218/renfe-ciberataque-robo-datos-usuarios/17366761.shtml": {
-  "fecha": "2026-12-20T20:32:20+00:00",
+  "fecha": "2026-12-21T09:37:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://assets.laliga.com/assets/2026/12/11/originals/2bc4486b3f4129521227e5b8ea1ad0ad.pdf#page=1": {
-  "fecha": "2026-12-20T20:32:20+00:00",
+  "fecha": "2026-12-21T09:37:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://bandaancha.eu/articulos/filtracion-datos-bancarios-clientes-11324": {
-  "fecha": "2026-12-20T20:32:20+00:00",
+  "fecha": "2026-12-21T09:37:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://brechas.es/brecha/aquaservice-2026-12-18/": {
-  "fecha": "2026-12-20T20:32:20+00:00",
+  "fecha": "2026-12-21T09:37:12+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -721,6 +721,61 @@
  },
  "https://www.uab.cat/doc/informe-ciberatac-claustre-des21": {
   "fecha": "2026-12-21T09:13:27+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.uab.cat/web/sala-de-prensa/detalle-noticia/el-claustro-debate-el-informe-del-rector-1345830290069.html?detid=1345859827037": {
+  "fecha": "2026-12-21T09:37:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.uab.cat/web/sala-de-prensa/detalle-noticia/se-reanuda-el-cobro-de-la-matricula-1345830290069.html?detid=1345852372077": {
+  "fecha": "2026-12-21T09:37:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.ucm.es/comunicado-filtraci%C3%B3n-datos-estudiantes/": {
+  "fecha": "2026-12-21T09:37:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.ultimahora.es/noticias/local/2026/12/16/2770899/ciberataque-sustrae-claves-acceso-bases-datos-agencia-tributaria-balear.html": {
+  "fecha": "2026-12-21T09:37:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.unitedhealthgroup.com/newsroom/2024/2024-04-22-uhg-updates-on-change-healthcare-cyberattack.html": {
+  "fecha": "2026-12-21T09:37:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.vodafone.pt/press-releases/2022/2/vodafone-portugal-alvo-de-ciberataque.html": {
+  "fecha": "2026-12-21T09:37:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios?render=menu": {
+  "fecha": "2026-12-21T09:37:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes/amp": {
+  "fecha": "2026-12-21T09:37:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www2.hse.ie/services/cyber-attack/received-letter/": {
+  "fecha": "2026-12-21T09:37:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www2.hse.ie/services/cyber-attack/what-happened/": {
+  "fecha": "2026-12-21T09:37:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www3.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html": {
+  "fecha": "2026-12-21T09:37:12+00:00",
   "codigo": 200,
   "veces": 0
  }

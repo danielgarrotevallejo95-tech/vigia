@@ -8,14 +8,22 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
+      "titulo": "ICO Warns of Record Year for Cyber-Related Data Breaches",
+      "fecha": "2026-12-21T09:15:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "ico warns of record year for cyber related data breaches-2026-12-21"
+    },
     {
       "fuente": "Security.NL",
       "url": "https://www.security.nl/posting/966791/Eurostar+meldt+datalek+met+persoonsgegevens+van+reizigers",
@@ -1160,19 +1168,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-21T09:13:26+00:00",
+  "sincronizado": "2026-12-21T09:37:12+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-21T09:13:26+00:00",
-    "RedesZone": "2026-12-21T09:13:26+00:00",
-    "Infosecurity Magazine": "2026-12-21T09:13:26+00:00",
-    "Security.NL": "2026-12-21T09:13:26+00:00",
-    "CCB Bélgica": "2026-12-21T09:13:26+00:00",
-    "Have I Been Pwned": "2026-12-21T09:13:26+00:00",
-    "brechas.es": "2026-12-21T09:13:26+00:00",
-    "INCIBE-CERT": "2026-12-21T09:13:26+00:00",
-    "INCIBE Ciudadanía": "2026-12-21T07:37:05+00:00",
-    "The Record": "2026-12-21T09:13:26+00:00",
-    "BleepingComputer": "2026-12-21T09:13:26+00:00",
-    "SecurityWeek": "2026-12-21T09:13:26+00:00"
+    "Xataka": "2026-12-21T09:37:12+00:00",
+    "RedesZone": "2026-12-21T09:37:12+00:00",
+    "Infosecurity Magazine": "2026-12-21T09:37:12+00:00",
+    "Security.NL": "2026-12-21T09:37:12+00:00",
+    "CCB Bélgica": "2026-12-21T09:37:12+00:00",
+    "Have I Been Pwned": "2026-12-21T09:37:12+00:00",
+    "brechas.es": "2026-12-21T09:37:12+00:00",
+    "INCIBE-CERT": "2026-12-21T09:37:12+00:00",
+    "INCIBE Ciudadanía": "2026-12-21T09:37:12+00:00",
+    "The Record": "2026-12-21T09:37:12+00:00",
+    "BleepingComputer": "2026-12-21T09:37:12+00:00",
+    "SecurityWeek": "2026-12-21T09:37:12+00:00"
   }
 }
