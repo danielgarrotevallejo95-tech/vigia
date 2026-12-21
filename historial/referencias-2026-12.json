@@ -144,6 +144,11 @@
   "fuente": "brechas.es",
   "titulo": "Datos de clientes expuestos en un proveedor de recobro"
  },
+ "https://brechas.es/brecha/patagonia-2026-12-19/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Descarga de datos de pedidos de clientes de Patagonia a través de Yotpo"
+ },
  "https://brechas.es/brecha/reciclaya-2026-12-18/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -155,9 +160,14 @@
   "titulo": "Acceso no autorizado a sistemas de Red.es, sin robo de datos detectado"
  },
  "https://brechas.es/brecha/renfe-2026-12-18/": {
-  "fecha": "2026-12-18T00:00:00+00:00",
+  "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de usuarios registrados en la web de Renfe"
+ },
+ "https://brechas.es/brecha/rolex-2026-12-18/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de clientes de Rolex, con su DNI y su dirección"
  },
  "https://brechas.es/brecha/sorli-2026-12-10/": {
   "fecha": "2026-12-20T00:00:00+00:00",
@@ -198,6 +208,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de reservas de Vértice Hoteles en un proveedor"
+ },
+ "https://brechas.es/brecha/wizzair-2026-12-11/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a correos y contraseñas protegidas de cuentas de Wizz Air"
  },
  "https://haveibeenpwned.com/Breach/ARTE": {
   "fecha": "2026-12-02T05:03:09+00:00",
@@ -464,10 +479,20 @@
   "fuente": "Security.NL",
   "titulo": "Eurostar meldt datalek met persoonsgegevens van reizigers"
  },
+ "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/": {
+  "fecha": "2026-12-21T10:40:10+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "British Tax Agency Data Breach Impacts 8.5 Million"
+ },
  "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/": {
   "fecha": "2026-12-18T14:31:09+00:00",
   "fuente": "SecurityWeek",
   "titulo": "Fake Job Interview Led to 1Password Data Breach"
+ },
+ "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/": {
+  "fecha": "2026-12-21T09:50:31+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Guitar Center Data Breach Hits Nearly 4.4 Million People"
  },
  "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/": {
   "fecha": "2026-12-18T14:36:17+00:00",
@@ -478,6 +503,11 @@
   "fecha": "2026-12-21T08:26:35+00:00",
   "fuente": "SecurityWeek",
   "titulo": "Konami Data Breach May Affect 2.2 Million Records"
+ },
+ "https://www.xataka.com/empresas-y-economia/algunos-ceos-no-confian-frenar-ciberataques-ahora-pagan-negociadores-rescates-adelantado": {
+  "fecha": "2026-12-21T10:11:24+00:00",
+  "fuente": "Xataka",
+  "titulo": "Algunos CEOs ya no confían en frenar los ciberataques: ahora pagan negociadores de rescates por adelantado"
  },
  "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado": {
   "fecha": "2026-12-20T07:02:00+00:00",

@@ -16,6 +16,33 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "titulo": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "fecha": "2026-12-21T10:40:10+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "british tax agency data breach impacts 8 5 million-2026-12-21"
+    },
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/empresas-y-economia/algunos-ceos-no-confian-frenar-ciberataques-ahora-pagan-negociadores-rescates-adelantado",
+      "titulo": "Algunos CEOs ya no confían en frenar los ciberataques: ahora pagan negociadores de rescates por adelantado",
+      "fecha": "2026-12-21T10:11:24+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "algunos ceos ya no confían en frenar los ciberataques ahora pagan negociadores de rescates por adelantado-2026-12-21"
+    },
+    {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "titulo": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "fecha": "2026-12-21T09:50:31+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "guitar center data breach hits nearly 4 4 million people-2026-12-21"
+    },
+    {
       "fuente": "Infosecurity Magazine",
       "url": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
       "titulo": "ICO Warns of Record Year for Cyber-Related Data Breaches",
@@ -50,6 +77,42 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "belgische bank argenta haalt website offline wegens cyberaanval-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/wizzair-2026-12-11/",
+      "titulo": "Acceso a correos y contraseñas protegidas de cuentas de Wizz Air",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a correos y contraseñas protegidas de cuentas de wizz air-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/rolex-2026-12-18/",
+      "titulo": "Robo de datos de clientes de Rolex, con su DNI y su dirección",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de clientes de rolex con su dni y su dirección-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/renfe-2026-12-18/",
+      "titulo": "Robo de datos de usuarios registrados en la web de Renfe",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de usuarios registrados en la web de renfe-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/patagonia-2026-12-19/",
+      "titulo": "Descarga de datos de pedidos de clientes de Patagonia a través de Yotpo",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "descarga de datos de pedidos de clientes de patagonia a través de yotpo-2026-12-21"
     },
     {
       "fuente": "Have I Been Pwned",
@@ -448,15 +511,6 @@
       "fecha": "2026-12-18T00:00:00+00:00",
       "categoria": "Datos",
       "grupo": "un excel con datos de 934 personas con discapacidad por correo-2026-12-18",
-      "pendiente": false
-    },
-    {
-      "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/renfe-2026-12-18/",
-      "titulo": "Robo de datos de usuarios registrados en la web de Renfe",
-      "fecha": "2026-12-18T00:00:00+00:00",
-      "categoria": "Datos",
-      "grupo": "robo de datos de usuarios registrados en la web de renfe-2026-12-18",
       "pendiente": false
     },
     {
@@ -1168,19 +1222,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-21T09:37:12+00:00",
+  "sincronizado": "2026-12-21T11:00:36+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-21T09:37:12+00:00",
-    "RedesZone": "2026-12-21T09:37:12+00:00",
-    "Infosecurity Magazine": "2026-12-21T09:37:12+00:00",
-    "Security.NL": "2026-12-21T09:37:12+00:00",
-    "CCB Bélgica": "2026-12-21T09:37:12+00:00",
-    "Have I Been Pwned": "2026-12-21T09:37:12+00:00",
-    "brechas.es": "2026-12-21T09:37:12+00:00",
-    "INCIBE-CERT": "2026-12-21T09:37:12+00:00",
-    "INCIBE Ciudadanía": "2026-12-21T09:37:12+00:00",
-    "The Record": "2026-12-21T09:37:12+00:00",
-    "BleepingComputer": "2026-12-21T09:37:12+00:00",
-    "SecurityWeek": "2026-12-21T09:37:12+00:00"
+    "Xataka": "2026-12-21T11:00:36+00:00",
+    "RedesZone": "2026-12-21T11:00:36+00:00",
+    "Infosecurity Magazine": "2026-12-21T11:00:36+00:00",
+    "Security.NL": "2026-12-21T11:00:36+00:00",
+    "CCB Bélgica": "2026-12-21T11:00:36+00:00",
+    "Have I Been Pwned": "2026-12-21T11:00:36+00:00",
+    "brechas.es": "2026-12-21T11:00:36+00:00",
+    "INCIBE-CERT": "2026-12-21T11:00:36+00:00",
+    "INCIBE Ciudadanía": "2026-12-21T11:00:36+00:00",
+    "The Record": "2026-12-21T11:00:36+00:00",
+    "BleepingComputer": "2026-12-21T11:00:36+00:00",
+    "SecurityWeek": "2026-12-21T11:00:36+00:00"
   }
 }
