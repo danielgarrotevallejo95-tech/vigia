@@ -7,15 +7,23 @@
     "CCB Bélgica",
     "Have I Been Pwned",
     "brechas.es",
+    "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE-CERT",
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
+      "titulo": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
+      "fecha": "2026-12-21T19:01:14+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "satya nadella ceo de microsoft la barrera para lanzar ciberataques se ha desplomado-2026-12-21"
+    },
     {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan",
@@ -42,6 +50,15 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "quest diagnostics says data stolen in cyberattack affects more than 2 4 million people-2026-12-21"
+    },
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "titulo": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "fecha": "2026-12-21T15:26:55+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "coinbase discloses vendor data breach exposing kyc verification info-2026-12-21"
     },
     {
       "fuente": "BleepingComputer",
@@ -153,12 +170,30 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/yepoda-2026-12-21/",
+      "titulo": "Descarga de datos de pedidos de clientes de Yepoda a través de Yotpo",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "descarga de datos de pedidos de clientes de patagonia a través de yotpo-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/wizzair-2026-12-11/",
       "titulo": "Acceso a correos y contraseñas protegidas de cuentas de Wizz Air",
       "fecha": "2026-12-21T00:00:00+00:00",
       "categoria": "Acceso",
       "pendiente": false,
       "grupo": "acceso a correos y contraseñas protegidas de cuentas de wizz air-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/uco-2026-12-21/",
+      "titulo": "Publicación de datos de perfiles de Moodle de la Universidad de Córdoba",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "publicación de datos de perfiles de moodle de la universidad de córdoba-2026-12-21"
     },
     {
       "fuente": "brechas.es",
@@ -186,6 +221,78 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "descarga de datos de pedidos de clientes de patagonia a través de yotpo-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/lafabrica-2026-12-21/",
+      "titulo": "Acceso a la cuenta de La Fábrica en Clientify, usada para enviar correos fraudulentos",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a la cuenta de la fábrica en clientify usada para enviar correos fraudulentos-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/kutxabank-2026-12-21/",
+      "titulo": "Acceso a formularios de contacto de Kutxabank alojados por un proveedor",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a formularios de contacto de kutxabank alojados por un proveedor-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/diputacionbadajoz-2026-12-21/",
+      "titulo": "Ciberataque a la Diputación de Badajoz, que suspende sus servicios a los ayuntamientos",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a la diputación de badajoz que suspende sus servicios a los ayuntamientos-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/dgt-2026-12-21/",
+      "titulo": "Ciberataque a la DGT que deja sin servicio miDGT y la sede electrónica",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a la dgt que deja sin servicio midgt y la sede electrónica-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/deichmann-2026-11-24/",
+      "titulo": "Acceso a facturas y datos de compras de clientes de Deichmann",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a facturas y datos de compras de clientes de deichmann-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/bricodepot-2026-12-21/",
+      "titulo": "Robo de datos de pedidos de clientes de Brico Dépôt en el proveedor de sus valoraciones",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de pedidos de clientes de brico dépôt en el proveedor de sus valoraciones-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/barcelo-2026-12-16/",
+      "titulo": "Robo de datos de reservas de Barceló, usados en mensajes falsos",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de reservas de barceló usados en mensajes falsos-2026-12-21"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/ayuntamientomurcia-2026-12-19/",
+      "titulo": "Ciberataque contenido en los sistemas del Ayuntamiento de Murcia",
+      "fecha": "2026-12-21T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque contenido en los sistemas del ayuntamiento de murcia-2026-12-21"
     },
     {
       "fuente": "Have I Been Pwned",
@@ -369,15 +476,6 @@
       "categoria": "Datos",
       "grupo": "acceso al servidor de creditilia con datos de solicitantes de préstamos-2026-12-20",
       "pendiente": false
-    },
-    {
-      "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/barcelo-2026-12-16/",
-      "titulo": "Robo de datos de reservas de Barceló, usados en mensajes falsos",
-      "fecha": "2026-12-20T00:00:00+00:00",
-      "categoria": "Datos",
-      "pendiente": false,
-      "grupo": "robo de datos de reservas de barceló usados en mensajes falsos-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -1295,19 +1393,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-21T18:59:40+00:00",
+  "sincronizado": "2026-12-21T20:53:17+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-21T18:59:40+00:00",
-    "RedesZone": "2026-12-21T18:59:40+00:00",
-    "Infosecurity Magazine": "2026-12-21T18:59:40+00:00",
-    "Security.NL": "2026-12-21T18:59:40+00:00",
-    "CCB Bélgica": "2026-12-21T18:59:40+00:00",
-    "Have I Been Pwned": "2026-12-21T18:59:40+00:00",
-    "brechas.es": "2026-12-21T18:59:40+00:00",
-    "INCIBE-CERT": "2026-12-21T16:57:09+00:00",
-    "INCIBE Ciudadanía": "2026-12-21T16:57:09+00:00",
-    "The Record": "2026-12-21T18:59:40+00:00",
-    "BleepingComputer": "2026-12-21T18:59:40+00:00",
-    "SecurityWeek": "2026-12-21T18:59:40+00:00"
+    "Xataka": "2026-12-21T20:53:17+00:00",
+    "RedesZone": "2026-12-21T20:53:17+00:00",
+    "Infosecurity Magazine": "2026-12-21T20:53:17+00:00",
+    "Security.NL": "2026-12-21T20:53:17+00:00",
+    "CCB Bélgica": "2026-12-21T20:53:17+00:00",
+    "Have I Been Pwned": "2026-12-21T20:53:17+00:00",
+    "brechas.es": "2026-12-21T20:53:17+00:00",
+    "INCIBE-CERT": "2026-12-21T20:53:17+00:00",
+    "INCIBE Ciudadanía": "2026-12-21T20:53:17+00:00",
+    "The Record": "2026-12-21T20:53:17+00:00",
+    "BleepingComputer": "2026-12-21T20:53:17+00:00",
+    "SecurityWeek": "2026-12-21T20:53:17+00:00"
   }
 }

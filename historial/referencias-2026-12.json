@@ -24,10 +24,20 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de contribuyentes de la agencia tributaria balear"
  },
+ "https://brechas.es/brecha/ayuntamientomurcia-2026-12-19/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque contenido en los sistemas del Ayuntamiento de Murcia"
+ },
  "https://brechas.es/brecha/barcelo-2026-12-16/": {
-  "fecha": "2026-12-20T00:00:00+00:00",
+  "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de reservas de Barceló, usados en mensajes falsos"
+ },
+ "https://brechas.es/brecha/bricodepot-2026-12-21/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de pedidos de clientes de Brico Dépôt en el proveedor de sus valoraciones"
  },
  "https://brechas.es/brecha/chollometro-2026-12-18/": {
   "fecha": "2026-12-19T00:00:00+00:00",
@@ -48,6 +58,21 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso al servidor de Cultura Jove, sin robo de datos confirmado"
+ },
+ "https://brechas.es/brecha/deichmann-2026-11-24/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a facturas y datos de compras de clientes de Deichmann"
+ },
+ "https://brechas.es/brecha/dgt-2026-12-21/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a la DGT que deja sin servicio miDGT y la sede electrónica"
+ },
+ "https://brechas.es/brecha/diputacionbadajoz-2026-12-21/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a la Diputación de Badajoz, que suspende sus servicios a los ayuntamientos"
  },
  "https://brechas.es/brecha/diputacioncadiz-2026-11-23/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -118,6 +143,16 @@
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Notas de una oposición que revelaban la discapacidad"
+ },
+ "https://brechas.es/brecha/kutxabank-2026-12-21/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a formularios de contacto de Kutxabank alojados por un proveedor"
+ },
+ "https://brechas.es/brecha/lafabrica-2026-12-21/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a la cuenta de La Fábrica en Clientify, usada para enviar correos fraudulentos"
  },
  "https://brechas.es/brecha/laliga-2026-11-23/": {
   "fecha": "2026-12-19T00:00:00+00:00",
@@ -194,6 +229,11 @@
   "fuente": "brechas.es",
   "titulo": "Posible acceso a cuentas de Turespazo, la web de Turismo de Galicia para alojamientos"
  },
+ "https://brechas.es/brecha/uco-2026-12-21/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Publicación de datos de perfiles de Moodle de la Universidad de Córdoba"
+ },
  "https://brechas.es/brecha/uma-2026-07-22/": {
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -213,6 +253,11 @@
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a correos y contraseñas protegidas de cuentas de Wizz Air"
+ },
+ "https://brechas.es/brecha/yepoda-2026-12-21/": {
+  "fecha": "2026-12-21T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Descarga de datos de pedidos de clientes de Yepoda a través de Yotpo"
  },
  "https://haveibeenpwned.com/Breach/ARTE": {
   "fecha": "2026-12-02T05:03:09+00:00",
@@ -283,6 +328,11 @@
   "fecha": "2026-12-21T15:26:55+00:00",
   "fuente": "BleepingComputer",
   "titulo": "Coinbase data breach exposes customer KYC verification information"
+ },
+ "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/": {
+  "fecha": "2026-12-21T15:26:55+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Coinbase discloses vendor data breach exposing KYC verification info"
  },
  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": {
   "fecha": "2026-12-18T10:20:40+00:00",
@@ -548,6 +598,11 @@
   "fecha": "2026-12-21T16:33:28+00:00",
   "fuente": "Xataka",
   "titulo": "Por qué está habiendo tantos ciberataques en España (y en el mundo) este 2026: la IA ha disparado la productividad de los hackers"
+ },
+ "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado": {
+  "fecha": "2026-12-21T19:01:14+00:00",
+  "fuente": "Xataka",
+  "titulo": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\""
  },
  "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado": {
   "fecha": "2026-12-20T07:02:00+00:00",
