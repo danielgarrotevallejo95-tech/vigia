@@ -449,6 +449,16 @@
   "fuente": "Security.NL",
   "titulo": "1Password noemt nepsollicitatie oorzaak van recent datalek"
  },
+ "https://www.security.nl/posting/966786/Belgische+bank+Argenta+haalt+website+offline+wegens+cyberaanval": {
+  "fecha": "2026-12-21T08:14:55+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Belgische bank Argenta haalt website offline wegens cyberaanval"
+ },
+ "https://www.security.nl/posting/966791/Eurostar+meldt+datalek+met+persoonsgegevens+van+reizigers": {
+  "fecha": "2026-12-21T08:49:34+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Eurostar meldt datalek met persoonsgegevens van reizigers"
+ },
  "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/": {
   "fecha": "2026-12-18T14:31:09+00:00",
   "fuente": "SecurityWeek",
@@ -458,6 +468,11 @@
   "fecha": "2026-12-18T14:36:17+00:00",
   "fuente": "SecurityWeek",
   "titulo": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft"
+ },
+ "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/": {
+  "fecha": "2026-12-21T08:26:35+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Konami Data Breach May Affect 2.2 Million Records"
  },
  "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado": {
   "fecha": "2026-12-20T07:02:00+00:00",
