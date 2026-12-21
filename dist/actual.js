@@ -150,7 +150,7 @@ function estadisticas(){
   const ambos=uniq([a,b]);
   const barras=(title,rows)=>'<section class="graf"><h2>'+title+'</h2>'+rows.map(([nom,v])=>'<div class="rango"><span>'+e(nom)+'</span><meter min="0" max="'+Math.max(1,...rows.map(x=>x[1]))+'" value="'+v+'"></meter><b>'+v+'</b></div>').join('')+'</section>';
   const sectores=uniq(list.map(c=>familia(c.sector))).map(k=>[k,list.filter(c=>familia(c.sector)===k).length]).sort((a,b)=>b[1]-a[1]);
-  const anos=uniq(list.map(c=>c.referencia.slice(0,4))).sort();
+  const anos=uniq(list.map(c=>c.referencia.slice(0,4))).sort((a,b)=>b-a);
   $('#comparacion').innerHTML='<div class="dos">'+ambos.map(k=>'<a href="'+url('pais/'+k,'',t)+'"><b>'+pais(k).length+'</b>'+e(d.paises[k])+' · '+plural(totalOrgs(pais(k)),'entidad','entidades')+' ↗</a>').join('')+'</div>'+
   '<div class="dos">'+ambos.map(k=>barras('Evolución · '+d.paises[k],anos.map(y=>[y,pais(k).filter(c=>c.referencia.startsWith(y)).length]))).join('')+'</div>'+
   barras('Sectores · Global',sectores)+barras('Cobertura por país',countries.map(k=>[d.paises[k],pais(k).length]).filter(x=>x[1]))+'<p class="meta">Los recuentos reflejan la muestra de Vigía. No indican la probabilidad de sufrir un ataque.</p><a class="enlace" href="#avisos">EE. UU. · Registros oficiales</a>';
