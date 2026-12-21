@@ -543,5 +543,95 @@
   "fecha": "2026-12-21T05:09:52+00:00",
   "codigo": 200,
   "veces": 0
+ },
+ "https://www.medibank.com.au/livebetter/newsroom/post/medibank-cybercrime-update1Dec": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.medibank.com.au/livebetter/newsroom/post/updating-our-customers-about-the-cybercrime": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.ncsc.gov.ie/pdfs/HSE_Conti_140521_UPDATE.pdf": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://www.oaic.gov.au/news/media-centre/oaic-making-inquiries-with-medibank": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://www.oaic.gov.au/news/media-centre/oaic-updated-statement-on-optus-data-breach": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://www.ocu.org/tecnologia/ciberseguridad/noticias/filtracion-de-datos-renfe": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.odido.nl/veiligheid-eng": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.odido.nl/veiligheid/cyberaanval": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.publico.es/sociedad/sanidad/grupo-privado-hm-hospitales-alerta-robo-datos-pacientes-pide-extremar-precaucion.amp.html": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.railin.net/es/noticias/renfe-amplia-el-alcance-del-ciberataque/": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.red.es/es/actualidad/noticias/comunicado_institucional": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.renfe.com/es/es/ayuda/notificacion-personas-afectadas": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
+ "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
+ "https://www.reuters.com/legal/litigation/spains-redsys-says-cyberattack-affected-500000-bank-cards-2026-12-15/": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
+ "https://www.rtve.es/noticias/20231010/air-europa-sufre-ciberataque-supuesto-robo-informacion-bancaria-algunos-usuarios/2458010.shtml": {
+  "fecha": "2026-12-21T07:37:08+00:00",
+  "codigo": 200,
+  "veces": 0
  }
 }
