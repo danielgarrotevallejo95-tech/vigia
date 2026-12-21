@@ -264,6 +264,11 @@
   "fuente": "The Record",
   "titulo": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft"
  },
+ "https://therecord.media/quest-cyberattack-data-sec": {
+  "fecha": "2026-12-21T16:15:00+00:00",
+  "fuente": "The Record",
+  "titulo": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people"
+ },
  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": {
   "fecha": "2026-12-18T08:13:51+00:00",
   "fuente": "BleepingComputer",
@@ -273,6 +278,11 @@
   "fecha": "2026-12-17T20:19:23+00:00",
   "fuente": "BleepingComputer",
   "titulo": "Booking.com warns of third-party breach exposing ID verification data"
+ },
+ "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/": {
+  "fecha": "2026-12-21T15:26:55+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Coinbase data breach exposes customer KYC verification information"
  },
  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": {
   "fecha": "2026-12-18T10:20:40+00:00",
@@ -528,6 +538,11 @@
   "fecha": "2026-12-21T10:11:24+00:00",
   "fuente": "Xataka",
   "titulo": "Algunos CEOs ya no confían en frenar los ciberataques: ahora pagan negociadores de rescates por adelantado"
+ },
+ "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers": {
+  "fecha": "2026-12-21T16:33:28+00:00",
+  "fuente": "Xataka",
+  "titulo": "Por qué está habiendo tantos ciberataques en España (y en el mundo) este 2026: la IA ha disparado la productividad de los hackers"
  },
  "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado": {
   "fecha": "2026-12-20T07:02:00+00:00",

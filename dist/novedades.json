@@ -8,14 +8,40 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers",
+      "titulo": "Por qué está habiendo tantos ciberataques en España (y en el mundo) este 2026: la IA ha disparado la productividad de los hackers",
+      "fecha": "2026-12-21T16:33:28+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "por qué está habiendo tantos ciberataques en españa y en el mundo este 2026 la ia ha disparado la productividad de los hackers-2026-12-21"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/quest-cyberattack-data-sec",
+      "titulo": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "fecha": "2026-12-21T16:15:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "quest diagnostics says data stolen in cyberattack affects more than 2 4 million people-2026-12-21"
+    },
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "titulo": "Coinbase data breach exposes customer KYC verification information",
+      "fecha": "2026-12-21T15:26:55+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "coinbase data breach exposes customer kyc verification information-2026-12-21"
+    },
     {
       "fuente": "SecurityWeek",
       "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
@@ -1259,19 +1285,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-21T15:01:23+00:00",
+  "sincronizado": "2026-12-21T16:57:09+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-21T15:01:23+00:00",
-    "RedesZone": "2026-12-21T15:01:23+00:00",
-    "Infosecurity Magazine": "2026-12-21T15:01:23+00:00",
-    "Security.NL": "2026-12-21T15:01:23+00:00",
-    "CCB Bélgica": "2026-12-21T15:01:23+00:00",
-    "Have I Been Pwned": "2026-12-21T15:01:23+00:00",
-    "brechas.es": "2026-12-21T15:01:23+00:00",
-    "INCIBE-CERT": "2026-12-21T15:01:23+00:00",
-    "INCIBE Ciudadanía": "2026-12-21T11:00:36+00:00",
-    "The Record": "2026-12-21T15:01:23+00:00",
-    "BleepingComputer": "2026-12-21T15:01:23+00:00",
-    "SecurityWeek": "2026-12-21T15:01:23+00:00"
+    "Xataka": "2026-12-21T16:57:09+00:00",
+    "RedesZone": "2026-12-21T16:57:09+00:00",
+    "Infosecurity Magazine": "2026-12-21T16:57:09+00:00",
+    "Security.NL": "2026-12-21T16:57:09+00:00",
+    "CCB Bélgica": "2026-12-21T16:57:09+00:00",
+    "Have I Been Pwned": "2026-12-21T16:57:09+00:00",
+    "brechas.es": "2026-12-21T16:57:09+00:00",
+    "INCIBE-CERT": "2026-12-21T16:57:09+00:00",
+    "INCIBE Ciudadanía": "2026-12-21T16:57:09+00:00",
+    "The Record": "2026-12-21T16:57:09+00:00",
+    "BleepingComputer": "2026-12-21T16:57:09+00:00",
+    "SecurityWeek": "2026-12-21T16:57:09+00:00"
   }
 }
