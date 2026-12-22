@@ -9,6 +9,16 @@
   "fuente": "brechas.es",
   "titulo": "Datos de reservas de Alda Hotels, usados para estafar por WhatsApp"
  },
+ "https://brechas.es/brecha/alpinestars-2026-12-22/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de compras de clientes de Alpinestars a través de Yotpo"
+ },
+ "https://brechas.es/brecha/apartamentos3000-2026-12-22/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a los datos de reservas de clientes de Grupo Apartamentos 3000"
+ },
  "https://brechas.es/brecha/aquaservice-2026-12-18/": {
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -25,7 +35,7 @@
   "titulo": "Acceso a datos de contribuyentes de la agencia tributaria balear"
  },
  "https://brechas.es/brecha/ayuntamientomurcia-2026-12-19/": {
-  "fecha": "2026-12-21T00:00:00+00:00",
+  "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ciberataque contenido en los sistemas del Ayuntamiento de Murcia"
  },
@@ -53,6 +63,11 @@
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a datos y documentos de clientes de ClickRent"
+ },
+ "https://brechas.es/brecha/coamu-2026-12-13/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Un ransomware cifra los sistemas del Colegio de Arquitectos de la Región de Murcia"
  },
  "https://brechas.es/brecha/creditilia-2026-12-11/": {
   "fecha": "2026-12-20T00:00:00+00:00",
@@ -124,6 +139,11 @@
   "fuente": "brechas.es",
   "titulo": "Ataque a Grifols con una exposición limitada de datos"
  },
+ "https://brechas.es/brecha/grossonapoletano-2026-11-27/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso al proveedor del programa de fidelización de Grosso Napoletano"
+ },
  "https://brechas.es/brecha/grupomarcos-2026-12-18/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -165,7 +185,7 @@
   "titulo": "Acceso a la cuenta de La Fábrica en Clientify, usada para enviar correos fraudulentos"
  },
  "https://brechas.es/brecha/laliga-2026-11-23/": {
-  "fecha": "2026-12-19T00:00:00+00:00",
+  "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Extracción de datos de aficionados de LaLiga y de varios clubes"
  },
@@ -184,6 +204,11 @@
   "fuente": "brechas.es",
   "titulo": "Copia de datos de pedidos de la cadena de muebles Mondo Convenienza"
  },
+ "https://brechas.es/brecha/occident-2026-12-22/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de asegurados de Occident"
+ },
  "https://brechas.es/brecha/orange-2022-11-07/": {
   "fecha": "2026-12-19T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -193,6 +218,11 @@
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Descarga de datos de pedidos de clientes de Patagonia a través de Yotpo"
+ },
+ "https://brechas.es/brecha/procomobel-2026-12-22/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a la base de datos de clientes de la tienda de muebles Procomobel"
  },
  "https://brechas.es/brecha/reciclaya-2026-12-18/": {
   "fecha": "2026-12-20T00:00:00+00:00",
@@ -269,6 +299,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de reservas de Vértice Hoteles en un proveedor"
  },
+ "https://brechas.es/brecha/wecity-2026-12-22/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Intrusión en un servidor de wecity con datos de sus inversores"
+ },
  "https://brechas.es/brecha/wizzair-2026-12-11/": {
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -344,6 +379,11 @@
   "fuente": "The Record",
   "titulo": "Suspected cyberattack disrupts major Russian pharmacy chains"
  },
+ "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity": {
+  "fecha": "2026-12-22T15:30:00+00:00",
+  "fuente": "The Record",
+  "titulo": "USPS says it contained cyberattack after finding suspicious activity on servers"
+ },
  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": {
   "fecha": "2026-12-18T08:13:51+00:00",
   "fuente": "BleepingComputer",
@@ -409,6 +449,11 @@
   "fuente": "BleepingComputer",
   "titulo": "US charges ShinyHunters members with operating BreachForums hacker forum"
  },
+ "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
+  "fecha": "2026-12-22T15:36:47+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "USPS confirms cyberattack after 'The Cabal' claims data theft"
+ },
  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
   "fecha": "2026-12-21T23:00:16+00:00",
   "fuente": "BleepingComputer",
@@ -473,6 +518,11 @@
   "fecha": "2026-12-01T11:00:00+00:00",
   "fuente": "Infosecurity Magazine",
   "titulo": "Japanese Power Generation Giant JERA Reveals Breach"
+ },
+ "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/": {
+  "fecha": "2026-12-22T15:00:00+00:00",
+  "fuente": "Infosecurity Magazine",
+  "titulo": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs"
  },
  "https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/": {
   "fecha": "2026-12-14T11:35:00+00:00",

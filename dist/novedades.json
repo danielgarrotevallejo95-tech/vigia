@@ -16,6 +16,33 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "titulo": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "fecha": "2026-12-22T15:36:47+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "usps confirms cyberattack after the cabal claims data theft-2026-12-22"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "titulo": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "fecha": "2026-12-22T15:30:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "usps says it contained cyberattack after finding suspicious activity on servers-2026-12-22"
+    },
+    {
+      "fuente": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/",
+      "titulo": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
+      "fecha": "2026-12-22T15:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "card skimmer hides stolen data in webrtc channels evading logs-2026-12-22"
+    },
+    {
       "fuente": "RedesZone",
       "url": "https://www.redeszone.net/noticias/seguridad/brico-depot-incidente-datos-clientes/",
       "titulo": "Brico Depôt alerta de una filtración de datos: qué se ha filtrado y qué hacer",
@@ -143,6 +170,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/wecity-2026-12-22/",
+      "titulo": "Intrusión en un servidor de wecity con datos de sus inversores",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "intrusión en un servidor de wecity con datos de sus inversores-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/ufd-2026-12-04/",
       "titulo": "Acceso a datos de clientes de UFD, la distribuidora eléctrica de Naturgy",
       "fecha": "2026-12-22T00:00:00+00:00",
@@ -161,6 +197,42 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/procomobel-2026-12-22/",
+      "titulo": "Acceso a la base de datos de clientes de la tienda de muebles Procomobel",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a la base de datos de clientes de la tienda de muebles procomobel-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/occident-2026-12-22/",
+      "titulo": "Acceso a datos de asegurados de Occident",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de asegurados de occident-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/laliga-2026-11-23/",
+      "titulo": "Extracción de datos de aficionados de LaLiga y de varios clubes",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "extracción de datos de aficionados de laliga y de varios clubes-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/grossonapoletano-2026-11-27/",
+      "titulo": "Acceso al proveedor del programa de fidelización de Grosso Napoletano",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso al proveedor del programa de fidelización de grosso napoletano-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/fiveguys-2026-12-21/",
       "titulo": "Acceso al proveedor de nóminas de Five Guys en España, con datos de su plantilla",
       "fecha": "2026-12-22T00:00:00+00:00",
@@ -170,12 +242,48 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/coamu-2026-12-13/",
+      "titulo": "Un ransomware cifra los sistemas del Colegio de Arquitectos de la Región de Murcia",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "un ransomware cifra los sistemas del colegio de arquitectos de la región de murcia-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/caaf-2026-12-21/",
       "titulo": "Acceso a un servidor con recibos de los abonados del agua de Fuerteventura",
       "fecha": "2026-12-22T00:00:00+00:00",
       "categoria": "Acceso",
       "pendiente": false,
       "grupo": "acceso a un servidor con recibos de los abonados del agua de fuerteventura-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/ayuntamientomurcia-2026-12-19/",
+      "titulo": "Ciberataque contenido en los sistemas del Ayuntamiento de Murcia",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque contenido en los sistemas del ayuntamiento de murcia-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/apartamentos3000-2026-12-22/",
+      "titulo": "Acceso a los datos de reservas de clientes de Grupo Apartamentos 3000",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a los datos de reservas de clientes de grupo apartamentos 3000-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/alpinestars-2026-12-22/",
+      "titulo": "Robo de datos de compras de clientes de Alpinestars a través de Yotpo",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de compras de clientes de alpinestars a través de yotpo-2026-12-22"
     },
     {
       "fuente": "BleepingComputer",
@@ -457,15 +565,6 @@
       "grupo": "robo de datos de reservas de barceló usados en mensajes falsos-2026-12-21"
     },
     {
-      "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/ayuntamientomurcia-2026-12-19/",
-      "titulo": "Ciberataque contenido en los sistemas del Ayuntamiento de Murcia",
-      "fecha": "2026-12-21T00:00:00+00:00",
-      "categoria": "Otros",
-      "pendiente": false,
-      "grupo": "ciberataque contenido en los sistemas del ayuntamiento de murcia-2026-12-21"
-    },
-    {
       "fuente": "Have I Been Pwned",
       "url": "https://haveibeenpwned.com/Breach/Nestle",
       "titulo": "Brecha incorporada a Have I Been Pwned · Nestlé",
@@ -691,15 +790,6 @@
       "fecha": "2026-12-19T00:00:00+00:00",
       "categoria": "Datos",
       "grupo": "datos de clientes expuestos en un proveedor de recobro-2026-12-19",
-      "pendiente": false
-    },
-    {
-      "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/laliga-2026-11-23/",
-      "titulo": "Extracción de datos de aficionados de LaLiga y de varios clubes",
-      "fecha": "2026-12-19T00:00:00+00:00",
-      "categoria": "Datos",
-      "grupo": "extracción de datos de aficionados de laliga y de varios clubes-2026-12-19",
       "pendiente": false
     },
     {
@@ -1564,19 +1654,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-22T14:59:17+00:00",
+  "sincronizado": "2026-12-22T17:00:18+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-22T14:59:17+00:00",
-    "RedesZone": "2026-12-22T14:59:17+00:00",
-    "Infosecurity Magazine": "2026-12-22T14:59:17+00:00",
-    "Security.NL": "2026-12-22T14:59:17+00:00",
-    "CCB Bélgica": "2026-12-22T14:59:17+00:00",
-    "Have I Been Pwned": "2026-12-22T14:59:17+00:00",
-    "brechas.es": "2026-12-22T14:59:17+00:00",
-    "INCIBE-CERT": "2026-12-22T14:59:17+00:00",
-    "INCIBE Ciudadanía": "2026-12-22T14:59:17+00:00",
-    "The Record": "2026-12-22T14:59:17+00:00",
-    "BleepingComputer": "2026-12-22T14:59:17+00:00",
-    "SecurityWeek": "2026-12-22T14:59:17+00:00"
+    "Xataka": "2026-12-22T17:00:18+00:00",
+    "RedesZone": "2026-12-22T17:00:18+00:00",
+    "Infosecurity Magazine": "2026-12-22T17:00:18+00:00",
+    "Security.NL": "2026-12-22T17:00:18+00:00",
+    "CCB Bélgica": "2026-12-22T17:00:18+00:00",
+    "Have I Been Pwned": "2026-12-22T17:00:18+00:00",
+    "brechas.es": "2026-12-22T17:00:18+00:00",
+    "INCIBE-CERT": "2026-12-22T17:00:18+00:00",
+    "INCIBE Ciudadanía": "2026-12-22T17:00:18+00:00",
+    "The Record": "2026-12-22T17:00:18+00:00",
+    "BleepingComputer": "2026-12-22T17:00:18+00:00",
+    "SecurityWeek": "2026-12-22T17:00:18+00:00"
   }
 }
