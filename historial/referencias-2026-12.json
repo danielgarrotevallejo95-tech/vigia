@@ -39,6 +39,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de pedidos de clientes de Brico Dépôt en el proveedor de sus valoraciones"
  },
+ "https://brechas.es/brecha/caaf-2026-12-21/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a un servidor con recibos de los abonados del agua de Fuerteventura"
+ },
  "https://brechas.es/brecha/chollometro-2026-12-18/": {
   "fecha": "2026-12-19T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -98,6 +103,11 @@
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de viajeros de Interrail y DiscoverEU"
+ },
+ "https://brechas.es/brecha/fiveguys-2026-12-21/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso al proveedor de nóminas de Five Guys en España, con datos de su plantilla"
  },
  "https://brechas.es/brecha/forus-2026-12-18/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -199,6 +209,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de usuarios registrados en la web de Renfe"
  },
+ "https://brechas.es/brecha/rituals-2026-04-22/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Descarga de datos de clientes del programa My Rituals"
+ },
  "https://brechas.es/brecha/rolex-2026-12-18/": {
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -233,6 +248,11 @@
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Publicación de datos de perfiles de Moodle de la Universidad de Córdoba"
+ },
+ "https://brechas.es/brecha/ufd-2026-12-04/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de clientes de UFD, la distribuidora eléctrica de Naturgy"
  },
  "https://brechas.es/brecha/uma-2026-07-22/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -368,6 +388,11 @@
   "fecha": "2026-12-17T19:24:00+00:00",
   "fuente": "BleepingComputer",
   "titulo": "Redis suffers security breach exposing customer database backups"
+ },
+ "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/": {
+  "fecha": "2026-12-22T09:01:11+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "US charges ShinyHunters members of operating BreachForums hacker forum"
  },
  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
   "fecha": "2026-12-21T23:00:16+00:00",
@@ -584,6 +609,11 @@
   "fuente": "SecurityWeek",
   "titulo": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft"
  },
+ "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/": {
+  "fecha": "2026-12-22T09:44:41+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack"
+ },
  "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/": {
   "fecha": "2026-12-21T08:26:35+00:00",
   "fuente": "SecurityWeek",
@@ -599,10 +629,20 @@
   "fuente": "Xataka",
   "titulo": "Algunos CEOs ya no confían en frenar los ciberataques: ahora pagan negociadores de rescates por adelantado"
  },
+ "https://www.xataka.com/empresas-y-economia/edenred-decide-apagar-parte-sus-apps-noche-fin-semana-ola-ciberataques-ue-acaba-recomendar-algo-muy-parecido": {
+  "fecha": "2026-12-22T10:10:50+00:00",
+  "fuente": "Xataka",
+  "titulo": "Edenred decide apagar parte de sus apps de noche y en fin de semana ante la ola de ciberataques. La UE acaba de recomendar algo muy parecido"
+ },
  "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan": {
   "fecha": "2026-12-21T17:16:00+00:00",
   "fuente": "Xataka",
   "titulo": "La DGT sufre un ciberataque y tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan"
+ },
+ "https://www.xataka.com/seguridad/kutxabank-caixa-geral-depositos-mayor-banco-portugal-victimas-nuevos-ciberataques": {
+  "fecha": "2026-12-22T09:08:00+00:00",
+  "fuente": "Xataka",
+  "titulo": "Kutxabank y Caixa Geral de Depósitos, el mayor banco de Portugal, son víctimas de nuevos ciberataques"
  },
  "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers": {
   "fecha": "2026-12-21T16:33:28+00:00",
