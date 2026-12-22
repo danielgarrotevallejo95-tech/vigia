@@ -4,6 +4,11 @@
   "fuente": "brechas.es",
   "titulo": "Ataque a Add4u, proveedor informático de ayuntamientos"
  },
+ "https://brechas.es/brecha/aeol-2026-12-22/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de autoescuelas, alumnos y profesores en AEOL Service"
+ },
  "https://brechas.es/brecha/alda-2026-12-15/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -89,6 +94,11 @@
   "fuente": "brechas.es",
   "titulo": "Ciberataque a la DGT que deja sin servicio miDGT y la sede electrónica"
  },
+ "https://brechas.es/brecha/dingus-2026-12-01/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a reservas de hoteles gestionadas con la plataforma Dingus"
+ },
  "https://brechas.es/brecha/diputacionbadajoz-2026-12-21/": {
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -119,6 +129,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de viajeros de Interrail y DiscoverEU"
  },
+ "https://brechas.es/brecha/fisersa-2026-12-11/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a un servidor de Fisersa, la empresa municipal de servicios de Figueres"
+ },
  "https://brechas.es/brecha/fiveguys-2026-12-21/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -135,7 +150,7 @@
   "titulo": "Robo de datos de destinatarios de envíos de GLS en España"
  },
  "https://brechas.es/brecha/grifols-2026-12-17/": {
-  "fecha": "2026-12-19T00:00:00+00:00",
+  "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ataque a Grifols con una exposición limitada de datos"
  },
@@ -179,6 +194,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a formularios de contacto de Kutxabank alojados por un proveedor"
  },
+ "https://brechas.es/brecha/labsmobile-2026-12-22/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de facturación de clientes de LabsMobile"
+ },
  "https://brechas.es/brecha/lafabrica-2026-12-21/": {
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -188,6 +208,11 @@
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Extracción de datos de aficionados de LaLiga y de varios clubes"
+ },
+ "https://brechas.es/brecha/mapfre-2026-12-22/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de clientes de Mapfre con claves de corredurías"
  },
  "https://brechas.es/brecha/mgs-2026-03-09/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -204,10 +229,30 @@
   "fuente": "brechas.es",
   "titulo": "Copia de datos de pedidos de la cadena de muebles Mondo Convenienza"
  },
+ "https://brechas.es/brecha/muchocamping-2026-12-22/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a los sistemas de la tienda de camping Muchocamping"
+ },
+ "https://brechas.es/brecha/muziker-2026-12-22/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a los datos de clientes de la tienda de música Muziker"
+ },
+ "https://brechas.es/brecha/nuek-2026-12-15/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a la plataforma de pagos de Nuek, filial de Indra"
+ },
  "https://brechas.es/brecha/occident-2026-12-22/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de asegurados de Occident"
+ },
+ "https://brechas.es/brecha/ont-2026-12-11/": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a la Organización Nacional de Trasplantes, con alcance aún desconocido"
  },
  "https://brechas.es/brecha/orange-2022-11-07/": {
   "fecha": "2026-12-19T00:00:00+00:00",
@@ -358,6 +403,11 @@
   "fecha": "2026-12-21T13:15:00+00:00",
   "fuente": "The Record",
   "titulo": "Rail operator Eurostar discloses data breach involving third-party software provider"
+ },
+ "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach": {
+  "fecha": "2026-12-22T18:51:00+00:00",
+  "fuente": "The Record",
+  "titulo": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach"
  },
  "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism": {
   "fecha": "2026-12-22T11:55:00+00:00",

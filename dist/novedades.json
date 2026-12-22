@@ -16,6 +16,15 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "The Record",
+      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "titulo": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "fecha": "2026-12-22T18:51:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "guitar center says 4 3 million had payment card info stolen during black friday breach-2026-12-22"
+    },
+    {
       "fuente": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
       "titulo": "USPS confirms cyberattack after 'The Cabal' claims data theft",
@@ -206,12 +215,57 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/ont-2026-12-11/",
+      "titulo": "Ciberataque a la Organización Nacional de Trasplantes, con alcance aún desconocido",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a la organización nacional de trasplantes con alcance aún desconocido-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/occident-2026-12-22/",
       "titulo": "Acceso a datos de asegurados de Occident",
       "fecha": "2026-12-22T00:00:00+00:00",
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "acceso a datos de asegurados de occident-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/nuek-2026-12-15/",
+      "titulo": "Ciberataque a la plataforma de pagos de Nuek, filial de Indra",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a la plataforma de pagos de nuek filial de indra-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/muziker-2026-12-22/",
+      "titulo": "Acceso a los datos de clientes de la tienda de música Muziker",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a los datos de clientes de la tienda de música muziker-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/muchocamping-2026-12-22/",
+      "titulo": "Acceso a los sistemas de la tienda de camping Muchocamping",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a los sistemas de la tienda de camping muchocamping-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/mapfre-2026-12-22/",
+      "titulo": "Acceso a datos de clientes de Mapfre con claves de corredurías",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de clientes de mapfre con claves de corredurías-2026-12-22"
     },
     {
       "fuente": "brechas.es",
@@ -224,6 +278,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/labsmobile-2026-12-22/",
+      "titulo": "Robo de datos de facturación de clientes de LabsMobile",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de facturación de clientes de labsmobile-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/grossonapoletano-2026-11-27/",
       "titulo": "Acceso al proveedor del programa de fidelización de Grosso Napoletano",
       "fecha": "2026-12-22T00:00:00+00:00",
@@ -233,12 +296,39 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/grifols-2026-12-17/",
+      "titulo": "Ataque a Grifols con una exposición limitada de datos",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "ataque a grifols con una exposición limitada de datos-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/fiveguys-2026-12-21/",
       "titulo": "Acceso al proveedor de nóminas de Five Guys en España, con datos de su plantilla",
       "fecha": "2026-12-22T00:00:00+00:00",
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "acceso al proveedor de nóminas de five guys en españa con datos de su plantilla-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/fisersa-2026-12-11/",
+      "titulo": "Acceso a un servidor de Fisersa, la empresa municipal de servicios de Figueres",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a un servidor de fisersa la empresa municipal de servicios de figueres-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/dingus-2026-12-01/",
+      "titulo": "Acceso a reservas de hoteles gestionadas con la plataforma Dingus",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a reservas de hoteles gestionadas con la plataforma dingus-2026-12-22"
     },
     {
       "fuente": "brechas.es",
@@ -284,6 +374,15 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "robo de datos de compras de clientes de alpinestars a través de yotpo-2026-12-22"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/aeol-2026-12-22/",
+      "titulo": "Acceso a datos de autoescuelas, alumnos y profesores en AEOL Service",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de autoescuelas alumnos y profesores en aeol service-2026-12-22"
     },
     {
       "fuente": "BleepingComputer",
@@ -799,15 +898,6 @@
       "fecha": "2026-12-19T00:00:00+00:00",
       "categoria": "Datos",
       "grupo": "robo de datos de reservas de hostelworld ya usados en estafas-2026-12-19",
-      "pendiente": false
-    },
-    {
-      "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/grifols-2026-12-17/",
-      "titulo": "Ataque a Grifols con una exposición limitada de datos",
-      "fecha": "2026-12-19T00:00:00+00:00",
-      "categoria": "Datos",
-      "grupo": "ataque a grifols con una exposición limitada de datos-2026-12-19",
       "pendiente": false
     },
     {
@@ -1654,19 +1744,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-22T19:02:34+00:00",
+  "sincronizado": "2026-12-22T20:56:03+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-22T19:02:34+00:00",
-    "RedesZone": "2026-12-22T19:02:34+00:00",
-    "Infosecurity Magazine": "2026-12-22T19:02:34+00:00",
-    "Security.NL": "2026-12-22T19:02:34+00:00",
-    "CCB Bélgica": "2026-12-22T19:02:34+00:00",
-    "Have I Been Pwned": "2026-12-22T19:02:34+00:00",
-    "brechas.es": "2026-12-22T19:02:34+00:00",
-    "INCIBE-CERT": "2026-12-22T19:02:34+00:00",
-    "INCIBE Ciudadanía": "2026-12-22T19:02:34+00:00",
-    "The Record": "2026-12-22T19:02:34+00:00",
-    "BleepingComputer": "2026-12-22T19:02:34+00:00",
-    "SecurityWeek": "2026-12-22T19:02:34+00:00"
+    "Xataka": "2026-12-22T20:56:03+00:00",
+    "RedesZone": "2026-12-22T20:56:03+00:00",
+    "Infosecurity Magazine": "2026-12-22T20:56:03+00:00",
+    "Security.NL": "2026-12-22T20:56:03+00:00",
+    "CCB Bélgica": "2026-12-22T20:56:03+00:00",
+    "Have I Been Pwned": "2026-12-22T20:56:03+00:00",
+    "brechas.es": "2026-12-22T20:56:03+00:00",
+    "INCIBE-CERT": "2026-12-22T20:56:03+00:00",
+    "INCIBE Ciudadanía": "2026-12-22T20:56:03+00:00",
+    "The Record": "2026-12-22T20:56:03+00:00",
+    "BleepingComputer": "2026-12-22T20:56:03+00:00",
+    "SecurityWeek": "2026-12-22T20:56:03+00:00"
   }
 }
