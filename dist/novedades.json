@@ -16,6 +16,15 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/966983/Coinbase+meldt+datalek+met+identiteitsbewijzen+van+gebruikers",
+      "titulo": "Coinbase meldt datalek met identiteitsbewijzen van gebruikers",
+      "fecha": "2026-12-22T08:51:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "coinbase meldt datalek met identiteitsbewijzen van gebruikers-2026-12-22"
+    },
+    {
       "fuente": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
       "titulo": "Yazio data breach exposes personal data of 26.5 million users",
@@ -1402,19 +1411,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-22T07:20:39+00:00",
+  "sincronizado": "2026-12-22T08:59:47+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-22T07:20:39+00:00",
-    "RedesZone": "2026-12-22T07:20:39+00:00",
-    "Infosecurity Magazine": "2026-12-22T07:20:39+00:00",
-    "Security.NL": "2026-12-22T07:20:39+00:00",
-    "CCB Bélgica": "2026-12-22T07:20:39+00:00",
-    "Have I Been Pwned": "2026-12-22T07:20:39+00:00",
-    "brechas.es": "2026-12-22T07:20:39+00:00",
-    "INCIBE-CERT": "2026-12-22T07:20:39+00:00",
-    "INCIBE Ciudadanía": "2026-12-22T07:20:39+00:00",
-    "The Record": "2026-12-22T07:20:39+00:00",
-    "BleepingComputer": "2026-12-22T07:20:39+00:00",
-    "SecurityWeek": "2026-12-22T07:20:39+00:00"
+    "Xataka": "2026-12-22T08:59:47+00:00",
+    "RedesZone": "2026-12-22T08:59:47+00:00",
+    "Infosecurity Magazine": "2026-12-22T08:59:47+00:00",
+    "Security.NL": "2026-12-22T08:59:47+00:00",
+    "CCB Bélgica": "2026-12-22T08:59:47+00:00",
+    "Have I Been Pwned": "2026-12-22T08:59:47+00:00",
+    "brechas.es": "2026-12-22T08:59:47+00:00",
+    "INCIBE-CERT": "2026-12-22T08:59:47+00:00",
+    "INCIBE Ciudadanía": "2026-12-22T08:59:47+00:00",
+    "The Record": "2026-12-22T08:59:47+00:00",
+    "BleepingComputer": "2026-12-22T08:59:47+00:00",
+    "SecurityWeek": "2026-12-22T08:59:47+00:00"
   }
 }
