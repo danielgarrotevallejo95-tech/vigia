@@ -8,13 +8,59 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
-    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [],
+  "fallos": [
+    "INCIBE Ciudadanía"
+  ],
   "avisos": [
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos",
+      "titulo": "Hasta noviembre de 2026 ha habido en España casi tantas notificaciones de brechas de datos como en los cuatro últimos años… juntos",
+      "fecha": "2026-12-22T13:01:16+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hasta noviembre de 2026 ha habido en españa casi tantas notificaciones de brechas de datos como en los cuatro últimos años juntos-2026-12-22"
+    },
+    {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "titulo": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "fecha": "2026-12-22T12:26:58+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "1 million email addresses exposed in nestle data breach-2026-12-22"
+    },
+    {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "titulo": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "fecha": "2026-12-22T12:18:55+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "cyberattack disrupts healthcare platform used by 65 000 us practitioners-2026-12-22"
+    },
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "titulo": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "fecha": "2026-12-22T11:11:31+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ivanti shuts down itsm cloud services after ai driven cyberattack-2026-12-22"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967004/Schotse+gezondheidsdienst+krijgt+boete+voor+zeer+gevoelig+datalek",
+      "titulo": "Schotse gezondheidsdienst krijgt boete voor zeer gevoelig datalek",
+      "fecha": "2026-12-22T11:01:07+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "schotse gezondheidsdienst krijgt boete voor zeer gevoelig datalek-2026-12-22"
+    },
     {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/empresas-y-economia/edenred-decide-apagar-parte-sus-apps-noche-fin-semana-ola-ciberataques-ue-acaba-recomendar-algo-muy-parecido",
@@ -45,11 +91,11 @@
     {
       "fuente": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "titulo": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "titulo": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "fecha": "2026-12-22T09:01:11+00:00",
       "categoria": "Datos",
       "pendiente": false,
-      "grupo": "us charges shinyhunters members of operating breachforums hacker forum-2026-12-22"
+      "grupo": "us charges shinyhunters members with operating breachforums hacker forum-2026-12-22"
     },
     {
       "fuente": "Security.NL",
@@ -59,6 +105,15 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "coinbase meldt datalek met identiteitsbewijzen van gebruikers-2026-12-22"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+      "titulo": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+      "fecha": "2026-12-22T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "british tax agency rejects hack cover up claims after 8 5 million people s data stolen-2026-12-22"
     },
     {
       "fuente": "brechas.es",
@@ -1483,19 +1538,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-22T10:56:09+00:00",
+  "sincronizado": "2026-12-22T13:11:25+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-22T10:56:09+00:00",
-    "RedesZone": "2026-12-22T10:56:09+00:00",
-    "Infosecurity Magazine": "2026-12-22T10:56:09+00:00",
-    "Security.NL": "2026-12-22T10:56:09+00:00",
-    "CCB Bélgica": "2026-12-22T10:56:09+00:00",
-    "Have I Been Pwned": "2026-12-22T10:56:09+00:00",
-    "brechas.es": "2026-12-22T10:56:09+00:00",
-    "INCIBE-CERT": "2026-12-22T10:56:09+00:00",
+    "Xataka": "2026-12-22T13:11:25+00:00",
+    "RedesZone": "2026-12-22T13:11:25+00:00",
+    "Infosecurity Magazine": "2026-12-22T13:11:25+00:00",
+    "Security.NL": "2026-12-22T13:11:25+00:00",
+    "CCB Bélgica": "2026-12-22T13:11:25+00:00",
+    "Have I Been Pwned": "2026-12-22T13:11:25+00:00",
+    "brechas.es": "2026-12-22T13:11:25+00:00",
+    "INCIBE-CERT": "2026-12-22T13:11:25+00:00",
     "INCIBE Ciudadanía": "2026-12-22T10:56:09+00:00",
-    "The Record": "2026-12-22T10:56:09+00:00",
-    "BleepingComputer": "2026-12-22T10:56:09+00:00",
-    "SecurityWeek": "2026-12-22T10:56:09+00:00"
+    "The Record": "2026-12-22T13:11:25+00:00",
+    "BleepingComputer": "2026-12-22T13:11:25+00:00",
+    "SecurityWeek": "2026-12-22T13:11:25+00:00"
   }
 }

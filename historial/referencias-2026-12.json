@@ -324,6 +324,11 @@
   "fuente": "The Record",
   "titulo": "Rail operator Eurostar discloses data breach involving third-party software provider"
  },
+ "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism": {
+  "fecha": "2026-12-22T00:00:00+00:00",
+  "fuente": "The Record",
+  "titulo": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen"
+ },
  "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions": {
   "fecha": "2026-12-18T15:21:00+00:00",
   "fuente": "The Record",
@@ -364,6 +369,11 @@
   "fuente": "BleepingComputer",
   "titulo": "European railway operator Eurostar discloses data breach"
  },
+ "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
+  "fecha": "2026-12-22T11:11:31+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
+ },
  "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": {
   "fecha": "2026-12-19T15:17:34+00:00",
   "fuente": "BleepingComputer",
@@ -392,7 +402,7 @@
  "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/": {
   "fecha": "2026-12-22T09:01:11+00:00",
   "fuente": "BleepingComputer",
-  "titulo": "US charges ShinyHunters members of operating BreachForums hacker forum"
+  "titulo": "US charges ShinyHunters members with operating BreachForums hacker forum"
  },
  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
   "fecha": "2026-12-21T23:00:16+00:00",
@@ -589,10 +599,25 @@
   "fuente": "Security.NL",
   "titulo": "Coinbase meldt datalek met identiteitsbewijzen van gebruikers"
  },
+ "https://www.security.nl/posting/967004/Schotse+gezondheidsdienst+krijgt+boete+voor+zeer+gevoelig+datalek": {
+  "fecha": "2026-12-22T11:01:07+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Schotse gezondheidsdienst krijgt boete voor zeer gevoelig datalek"
+ },
+ "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
+  "fecha": "2026-12-22T12:26:58+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "1 Million Email Addresses Exposed in Nestle Data Breach"
+ },
  "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/": {
   "fecha": "2026-12-21T10:40:10+00:00",
   "fuente": "SecurityWeek",
   "titulo": "British Tax Agency Data Breach Impacts 8.5 Million"
+ },
+ "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/": {
+  "fecha": "2026-12-22T12:18:55+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners"
  },
  "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/": {
   "fecha": "2026-12-18T14:31:09+00:00",
@@ -643,6 +668,11 @@
   "fecha": "2026-12-22T09:08:00+00:00",
   "fuente": "Xataka",
   "titulo": "Kutxabank y Caixa Geral de Depósitos, el mayor banco de Portugal, son víctimas de nuevos ciberataques"
+ },
+ "https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos": {
+  "fecha": "2026-12-22T13:01:16+00:00",
+  "fuente": "Xataka",
+  "titulo": "Hasta noviembre de 2026 ha habido en España casi tantas notificaciones de brechas de datos como en los cuatro últimos años… juntos"
  },
  "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers": {
   "fecha": "2026-12-21T16:33:28+00:00",
