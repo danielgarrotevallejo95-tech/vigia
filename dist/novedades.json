@@ -8,19 +8,45 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
+    {
+      "fuente": "RedesZone",
+      "url": "https://www.redeszone.net/noticias/seguridad/brico-depot-incidente-datos-clientes/",
+      "titulo": "Brico Depôt alerta de una filtración de datos: qué se ha filtrado y qué hacer",
+      "fecha": "2026-12-22T14:49:33+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "brico depôt alerta de una filtración de datos qué se ha filtrado y qué hacer-2026-12-22"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+      "titulo": "Suspected cyberattack disrupts major Russian pharmacy chains",
+      "fecha": "2026-12-22T14:15:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "suspected cyberattack disrupts major russian pharmacy chains-2026-12-22"
+    },
+    {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "titulo": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "fecha": "2026-12-22T13:33:46+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "australia says criminal groups not state actors are behind a wave of cyberattacks-2026-12-22"
+    },
     {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos",
       "titulo": "Hasta noviembre de 2026 ha habido en España casi tantas notificaciones de brechas de datos como en los cuatro últimos años… juntos",
-      "fecha": "2026-12-22T13:01:16+00:00",
+      "fecha": "2026-12-22T13:00:00+00:00",
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "hasta noviembre de 2026 ha habido en españa casi tantas notificaciones de brechas de datos como en los cuatro últimos años juntos-2026-12-22"
@@ -42,6 +68,15 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "cyberattack disrupts healthcare platform used by 65 000 us practitioners-2026-12-22"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+      "titulo": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+      "fecha": "2026-12-22T11:55:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "british tax agency rejects hack cover up claims after 8 5 million people s data stolen-2026-12-22"
     },
     {
       "fuente": "BleepingComputer",
@@ -105,15 +140,6 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "coinbase meldt datalek met identiteitsbewijzen van gebruikers-2026-12-22"
-    },
-    {
-      "fuente": "The Record",
-      "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-      "titulo": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
-      "fecha": "2026-12-22T00:00:00+00:00",
-      "categoria": "Datos",
-      "pendiente": false,
-      "grupo": "british tax agency rejects hack cover up claims after 8 5 million people s data stolen-2026-12-22"
     },
     {
       "fuente": "brechas.es",
@@ -1538,19 +1564,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-22T13:11:25+00:00",
+  "sincronizado": "2026-12-22T14:59:17+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-22T13:11:25+00:00",
-    "RedesZone": "2026-12-22T13:11:25+00:00",
-    "Infosecurity Magazine": "2026-12-22T13:11:25+00:00",
-    "Security.NL": "2026-12-22T13:11:25+00:00",
-    "CCB Bélgica": "2026-12-22T13:11:25+00:00",
-    "Have I Been Pwned": "2026-12-22T13:11:25+00:00",
-    "brechas.es": "2026-12-22T13:11:25+00:00",
-    "INCIBE-CERT": "2026-12-22T13:11:25+00:00",
-    "INCIBE Ciudadanía": "2026-12-22T10:56:09+00:00",
-    "The Record": "2026-12-22T13:11:25+00:00",
-    "BleepingComputer": "2026-12-22T13:11:25+00:00",
-    "SecurityWeek": "2026-12-22T13:11:25+00:00"
+    "Xataka": "2026-12-22T14:59:17+00:00",
+    "RedesZone": "2026-12-22T14:59:17+00:00",
+    "Infosecurity Magazine": "2026-12-22T14:59:17+00:00",
+    "Security.NL": "2026-12-22T14:59:17+00:00",
+    "CCB Bélgica": "2026-12-22T14:59:17+00:00",
+    "Have I Been Pwned": "2026-12-22T14:59:17+00:00",
+    "brechas.es": "2026-12-22T14:59:17+00:00",
+    "INCIBE-CERT": "2026-12-22T14:59:17+00:00",
+    "INCIBE Ciudadanía": "2026-12-22T14:59:17+00:00",
+    "The Record": "2026-12-22T14:59:17+00:00",
+    "BleepingComputer": "2026-12-22T14:59:17+00:00",
+    "SecurityWeek": "2026-12-22T14:59:17+00:00"
   }
 }
