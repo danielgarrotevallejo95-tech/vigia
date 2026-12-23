@@ -16,6 +16,36 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+      "titulo": "Brecha incorporada a Have I Been Pwned · Stanley Black & Decker",
+      "fecha": "2026-12-23T18:38:13+00:00",
+      "dominio": "stanleyblackanddecker.com",
+      "nombre": "Stanley Black & Decker",
+      "incidente": "2026-12-17",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-StanleyBlackAndDecker"
+    },
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "titulo": "W3C resets all account passwords after hackers breach its systems",
+      "fecha": "2026-12-23T18:33:14+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "w3c resets all account passwords after hackers breach its systems-2026-12-23"
+    },
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
+      "titulo": "Qué fácil es echarle la culpa a la IA de los ciberataques con la casa sin barrer",
+      "fecha": "2026-12-23T17:30:29+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "qué fácil es echarle la culpa a la ia de los ciberataques con la casa sin barrer-2026-12-23"
+    },
+    {
       "fuente": "The Record",
       "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
       "titulo": "Fidelity becomes latest UK investment platform to report data breach",
@@ -152,6 +182,24 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/ucjc-2026-12-23/",
+      "titulo": "Intrusión en un servidor de gestión de la Universidad Camilo José Cela",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "intrusión en un servidor de gestión de la universidad camilo josé cela-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/uc3m-2026-12-23/",
+      "titulo": "Incidente de seguridad en las aplicaciones de la Universidad Carlos III",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "incidente de seguridad en las aplicaciones de la universidad carlos iii-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/porthotels-2026-12-16/",
       "titulo": "Datos de clientes de Port Hotels afectados por un incidente en un proveedor",
       "fecha": "2026-12-23T00:00:00+00:00",
@@ -188,6 +236,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/laliga-2026-11-23/",
+      "titulo": "Extracción de datos de aficionados de LaLiga y de varios clubes",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "extracción de datos de aficionados de laliga y de varios clubes-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/ionos-2026-12-07/",
       "titulo": "Acceso a credenciales de la plataforma en la nube de IONOS",
       "fecha": "2026-12-23T00:00:00+00:00",
@@ -197,12 +254,48 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/heymondo-2026-12-23/",
+      "titulo": "Descarga de informes con datos de clientes del seguro de viaje Heymondo",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "descarga de informes con datos de clientes del seguro de viaje heymondo-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/gofit-2026-12-22/",
       "titulo": "Acceso a datos personales de clientes de los gimnasios GOfit",
       "fecha": "2026-12-23T00:00:00+00:00",
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "acceso a datos personales de clientes de los gimnasios gofit-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/endesa-2026-12-23/",
+      "titulo": "Robo de datos de clientes de Endesa en su proveedor de firma digital",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de clientes de endesa en su proveedor de firma digital-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/emma-2026-12-23/",
+      "titulo": "Robo de datos de pedidos de clientes de los colchones Emma a través de Yotpo",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de pedidos de clientes de los colchones emma a través de yotpo-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/druni-2026-12-23/",
+      "titulo": "Descarga de un listado de clientes de la tienda en línea de Druni",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "descarga de un listado de clientes de la tienda en línea de druni-2026-12-23"
     },
     {
       "fuente": "brechas.es",
@@ -230,6 +323,15 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "robo de datos de pedidos de clientes de brico dépôt en el proveedor de sus valoraciones-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/asos-2026-10-06/",
+      "titulo": "Acceso a datos de clientes de ASOS tras una notificación falsa en su app",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de clientes de asos tras una notificación falsa en su app-2026-12-23"
     },
     {
       "fuente": "brechas.es",
@@ -500,15 +602,6 @@
       "categoria": "Acceso",
       "pendiente": false,
       "grupo": "acceso a los sistemas de la tienda de camping muchocamping-2026-12-22"
-    },
-    {
-      "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/laliga-2026-11-23/",
-      "titulo": "Extracción de datos de aficionados de LaLiga y de varios clubes",
-      "fecha": "2026-12-22T00:00:00+00:00",
-      "categoria": "Datos",
-      "pendiente": false,
-      "grupo": "extracción de datos de aficionados de laliga y de varios clubes-2026-12-22"
     },
     {
       "fuente": "brechas.es",
@@ -1960,19 +2053,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-23T16:58:54+00:00",
+  "sincronizado": "2026-12-23T19:02:42+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-23T16:58:54+00:00",
-    "RedesZone": "2026-12-23T16:58:54+00:00",
-    "Infosecurity Magazine": "2026-12-23T16:58:54+00:00",
-    "Security.NL": "2026-12-23T16:58:54+00:00",
-    "CCB Bélgica": "2026-12-23T16:58:54+00:00",
-    "Have I Been Pwned": "2026-12-23T16:58:54+00:00",
-    "brechas.es": "2026-12-23T16:58:54+00:00",
-    "INCIBE-CERT": "2026-12-23T16:58:54+00:00",
-    "INCIBE Ciudadanía": "2026-12-23T16:58:54+00:00",
-    "The Record": "2026-12-23T16:58:54+00:00",
-    "BleepingComputer": "2026-12-23T16:58:54+00:00",
-    "SecurityWeek": "2026-12-23T16:58:54+00:00"
+    "Xataka": "2026-12-23T19:02:42+00:00",
+    "RedesZone": "2026-12-23T19:02:42+00:00",
+    "Infosecurity Magazine": "2026-12-23T19:02:42+00:00",
+    "Security.NL": "2026-12-23T19:02:42+00:00",
+    "CCB Bélgica": "2026-12-23T19:02:42+00:00",
+    "Have I Been Pwned": "2026-12-23T19:02:42+00:00",
+    "brechas.es": "2026-12-23T19:02:42+00:00",
+    "INCIBE-CERT": "2026-12-23T19:02:42+00:00",
+    "INCIBE Ciudadanía": "2026-12-23T19:02:42+00:00",
+    "The Record": "2026-12-23T19:02:42+00:00",
+    "BleepingComputer": "2026-12-23T19:02:42+00:00",
+    "SecurityWeek": "2026-12-23T19:02:42+00:00"
   }
 }

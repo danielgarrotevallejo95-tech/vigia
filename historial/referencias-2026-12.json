@@ -39,6 +39,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de citas de pacientes de la Clínica Asensio de Valencia"
  },
+ "https://brechas.es/brecha/asos-2026-10-06/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de clientes de ASOS tras una notificación falsa en su app"
+ },
  "https://brechas.es/brecha/atib-2026-12-15/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -134,10 +139,25 @@
   "fuente": "brechas.es",
   "titulo": "Descarga de datos de clientes de Dosfarma a través de un proveedor"
  },
+ "https://brechas.es/brecha/druni-2026-12-23/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Descarga de un listado de clientes de la tienda en línea de Druni"
+ },
  "https://brechas.es/brecha/elejido-2026-12-19/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Posible acceso a datos de la plantilla del Ayuntamiento de El Ejido"
+ },
+ "https://brechas.es/brecha/emma-2026-12-23/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de pedidos de clientes de los colchones Emma a través de Yotpo"
+ },
+ "https://brechas.es/brecha/endesa-2026-12-23/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de clientes de Endesa en su proveedor de firma digital"
  },
  "https://brechas.es/brecha/eurail-2026-01-13/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -183,6 +203,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ataque con robo de archivos a Grupo Marcos Automoción"
+ },
+ "https://brechas.es/brecha/heymondo-2026-12-23/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Descarga de informes con datos de clientes del seguro de viaje Heymondo"
  },
  "https://brechas.es/brecha/hispanitas-2026-12-18/": {
   "fecha": "2026-12-20T00:00:00+00:00",
@@ -230,7 +255,7 @@
   "titulo": "Acceso a la cuenta de La Fábrica en Clientify, usada para enviar correos fraudulentos"
  },
  "https://brechas.es/brecha/laliga-2026-11-23/": {
-  "fecha": "2026-12-22T00:00:00+00:00",
+  "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Extracción de datos de aficionados de LaLiga y de varios clubes"
  },
@@ -354,6 +379,16 @@
   "fuente": "brechas.es",
   "titulo": "Posible acceso a cuentas de Turespazo, la web de Turismo de Galicia para alojamientos"
  },
+ "https://brechas.es/brecha/uc3m-2026-12-23/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Incidente de seguridad en las aplicaciones de la Universidad Carlos III"
+ },
+ "https://brechas.es/brecha/ucjc-2026-12-23/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Intrusión en un servidor de gestión de la Universidad Camilo José Cela"
+ },
  "https://brechas.es/brecha/uco-2026-12-21/": {
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -433,6 +468,11 @@
   "fecha": "2026-12-20T07:18:08+00:00",
   "fuente": "Have I Been Pwned",
   "titulo": "Brecha incorporada a Have I Been Pwned · Nestlé"
+ },
+ "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker": {
+  "fecha": "2026-12-23T18:38:13+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · Stanley Black & Decker"
  },
  "https://therecord.media/british-brands-report-wave-of-christmas-breaches": {
   "fecha": "2026-12-18T11:26:00+00:00",
@@ -578,6 +618,11 @@
   "fecha": "2026-12-23T10:40:05+00:00",
   "fuente": "BleepingComputer",
   "titulo": "Financial services giant Voya discloses data breach affecting advisors"
+ },
+ "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/": {
+  "fecha": "2026-12-23T18:33:14+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "W3C resets all account passwords after hackers breach its systems"
  },
  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
   "fecha": "2026-12-21T23:00:16+00:00",
@@ -883,6 +928,11 @@
   "fecha": "2026-12-22T10:10:50+00:00",
   "fuente": "Xataka",
   "titulo": "Edenred decide apagar parte de sus apps de noche y en fin de semana ante la ola de ciberataques. La UE acaba de recomendar algo muy parecido"
+ },
+ "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer": {
+  "fecha": "2026-12-23T17:30:29+00:00",
+  "fuente": "Xataka",
+  "titulo": "Qué fácil es echarle la culpa a la IA de los ciberataques con la casa sin barrer"
  },
  "https://www.xataka.com/seguridad/ciberataque-nuestros-datos-peor-parados-que-hacer-para-blindarte-dos-meses-hackeos-record": {
   "fecha": "2026-12-23T08:00:00+00:00",
