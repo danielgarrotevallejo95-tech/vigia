@@ -17,6 +17,24 @@
   "avisos": [
     {
       "fuente": "The Record",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "titulo": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "fecha": "2026-12-23T21:25:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "moneygram agrees to 5 million settlement after 2024 cyberattack-2026-12-23"
+    },
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "titulo": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "fecha": "2026-12-23T20:56:29+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "casio says yotpo breach exposed 1 35 million customer records-2026-12-23"
+    },
+    {
+      "fuente": "The Record",
       "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
       "titulo": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
       "fecha": "2026-12-23T20:00:00+00:00",
@@ -2062,19 +2080,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-23T20:52:28+00:00",
+  "sincronizado": "2026-12-23T22:49:51+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-23T20:52:28+00:00",
-    "RedesZone": "2026-12-23T20:52:28+00:00",
-    "Infosecurity Magazine": "2026-12-23T20:52:28+00:00",
-    "Security.NL": "2026-12-23T20:52:28+00:00",
-    "CCB Bélgica": "2026-12-23T20:52:28+00:00",
-    "Have I Been Pwned": "2026-12-23T20:52:28+00:00",
-    "brechas.es": "2026-12-23T20:52:28+00:00",
-    "INCIBE-CERT": "2026-12-23T20:52:28+00:00",
-    "INCIBE Ciudadanía": "2026-12-23T20:52:28+00:00",
-    "The Record": "2026-12-23T20:52:28+00:00",
-    "BleepingComputer": "2026-12-23T20:52:28+00:00",
-    "SecurityWeek": "2026-12-23T20:52:28+00:00"
+    "Xataka": "2026-12-23T22:49:51+00:00",
+    "RedesZone": "2026-12-23T22:49:51+00:00",
+    "Infosecurity Magazine": "2026-12-23T22:49:51+00:00",
+    "Security.NL": "2026-12-23T22:49:51+00:00",
+    "CCB Bélgica": "2026-12-23T22:49:51+00:00",
+    "Have I Been Pwned": "2026-12-23T22:49:51+00:00",
+    "brechas.es": "2026-12-23T22:49:51+00:00",
+    "INCIBE-CERT": "2026-12-23T22:49:51+00:00",
+    "INCIBE Ciudadanía": "2026-12-23T22:49:51+00:00",
+    "The Record": "2026-12-23T22:49:51+00:00",
+    "BleepingComputer": "2026-12-23T22:49:51+00:00",
+    "SecurityWeek": "2026-12-23T22:49:51+00:00"
   }
 }
