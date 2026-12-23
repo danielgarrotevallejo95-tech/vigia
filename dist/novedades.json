@@ -8,14 +8,49 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
+      "titulo": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
+      "fecha": "2026-12-23T12:47:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "sigue el calendario de hackviento en tiempo real con los ciberataques en españa este diciembre-2026-12-23"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967219/AT%26T+schikt+zaak+over+twee+grote+datalekken+voor+59+miljoen+dollar",
+      "titulo": "AT&T schikt zaak over twee grote datalekken voor 59 miljoen dollar",
+      "fecha": "2026-12-23T12:15:18+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "at t schikt zaak over twee grote datalekken voor 59 miljoen dollar-2026-12-23"
+    },
+    {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "titulo": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "fecha": "2026-12-23T11:49:58+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "vendor breach puts up to 27 57 million sompo records at risk-2026-12-23"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967208/Britse+toezichthouder%3A+teveel+datalekken+door+ontbreken+basismaatregelen",
+      "titulo": "Britse toezichthouder: teveel datalekken door ontbreken basismaatregelen",
+      "fecha": "2026-12-23T11:15:51+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "britse toezichthouder teveel datalekken door ontbreken basismaatregelen-2026-12-23"
+    },
     {
       "fuente": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
@@ -1898,19 +1933,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-23T10:57:06+00:00",
+  "sincronizado": "2026-12-23T13:12:32+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-23T10:57:06+00:00",
-    "RedesZone": "2026-12-23T10:57:06+00:00",
-    "Infosecurity Magazine": "2026-12-23T10:57:06+00:00",
-    "Security.NL": "2026-12-23T10:57:06+00:00",
-    "CCB Bélgica": "2026-12-23T10:57:06+00:00",
-    "Have I Been Pwned": "2026-12-23T10:57:06+00:00",
-    "brechas.es": "2026-12-23T10:57:06+00:00",
-    "INCIBE-CERT": "2026-12-23T10:57:06+00:00",
-    "INCIBE Ciudadanía": "2026-12-23T09:00:07+00:00",
-    "The Record": "2026-12-23T10:57:06+00:00",
-    "BleepingComputer": "2026-12-23T10:57:06+00:00",
-    "SecurityWeek": "2026-12-23T10:57:06+00:00"
+    "Xataka": "2026-12-23T13:12:32+00:00",
+    "RedesZone": "2026-12-23T13:12:32+00:00",
+    "Infosecurity Magazine": "2026-12-23T13:12:32+00:00",
+    "Security.NL": "2026-12-23T13:12:32+00:00",
+    "CCB Bélgica": "2026-12-23T13:12:32+00:00",
+    "Have I Been Pwned": "2026-12-23T13:12:32+00:00",
+    "brechas.es": "2026-12-23T13:12:32+00:00",
+    "INCIBE-CERT": "2026-12-23T13:12:32+00:00",
+    "INCIBE Ciudadanía": "2026-12-23T13:12:32+00:00",
+    "The Record": "2026-12-23T13:12:32+00:00",
+    "BleepingComputer": "2026-12-23T13:12:32+00:00",
+    "SecurityWeek": "2026-12-23T13:12:32+00:00"
   }
 }

@@ -789,6 +789,16 @@
   "fuente": "Security.NL",
   "titulo": "Roompot getroffen door datalek: 'Persoonlijke gegevens gasten gestolen'"
  },
+ "https://www.security.nl/posting/967208/Britse+toezichthouder%3A+teveel+datalekken+door+ontbreken+basismaatregelen": {
+  "fecha": "2026-12-23T11:15:51+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Britse toezichthouder: teveel datalekken door ontbreken basismaatregelen"
+ },
+ "https://www.security.nl/posting/967219/AT%26T+schikt+zaak+over+twee+grote+datalekken+voor+59+miljoen+dollar": {
+  "fecha": "2026-12-23T12:15:18+00:00",
+  "fuente": "Security.NL",
+  "titulo": "AT&T schikt zaak over twee grote datalekken voor 59 miljoen dollar"
+ },
  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
   "fecha": "2026-12-22T12:26:58+00:00",
   "fuente": "SecurityWeek",
@@ -839,6 +849,11 @@
   "fuente": "SecurityWeek",
   "titulo": "Quest Diagnostics Data Breach Impacts 2.45 Million People"
  },
+ "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/": {
+  "fecha": "2026-12-23T11:49:58+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk"
+ },
  "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/": {
   "fecha": "2026-12-23T09:15:10+00:00",
   "fuente": "SecurityWeek",
@@ -883,6 +898,11 @@
   "fecha": "2026-12-21T19:01:14+00:00",
   "fuente": "Xataka",
   "titulo": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\""
+ },
+ "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre": {
+  "fecha": "2026-12-23T12:47:00+00:00",
+  "fuente": "Xataka",
+  "titulo": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre"
  },
  "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado": {
   "fecha": "2026-12-20T07:02:00+00:00",
