@@ -16,6 +16,42 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/ciberataque-nuestros-datos-peor-parados-que-hacer-para-blindarte-dos-meses-hackeos-record",
+      "titulo": "Con tanto ciberataque nuestros datos son los peor parados: qué hacer para protegerte al máximo tras dos meses de hackeos récord",
+      "fecha": "2026-12-23T08:01:12+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "con tanto ciberataque nuestros datos son los peor parados qué hacer para protegerte al máximo tras dos meses de hackeos récord-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/nacex-2026-12-22/",
+      "titulo": "Incidente en la web de gestión de envíos de NACEX",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "incidente en la web de gestión de envíos de nacex-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/gofit-2026-12-22/",
+      "titulo": "Acceso a datos personales de clientes de los gimnasios GOfit",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos personales de clientes de los gimnasios gofit-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/cajamar-2026-12-22/",
+      "titulo": "Acceso no autorizado a sistemas internos de Cajamar",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso no autorizado a sistemas internos de cajamar-2026-12-23"
+    },
+    {
       "fuente": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
       "titulo": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -1762,19 +1798,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-23T07:19:51+00:00",
+  "sincronizado": "2026-12-23T09:00:07+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-23T07:19:51+00:00",
-    "RedesZone": "2026-12-23T07:19:51+00:00",
-    "Infosecurity Magazine": "2026-12-23T07:19:51+00:00",
-    "Security.NL": "2026-12-23T07:19:51+00:00",
-    "CCB Bélgica": "2026-12-23T07:19:51+00:00",
-    "Have I Been Pwned": "2026-12-23T07:19:51+00:00",
-    "brechas.es": "2026-12-23T07:19:51+00:00",
-    "INCIBE-CERT": "2026-12-23T07:19:51+00:00",
-    "INCIBE Ciudadanía": "2026-12-23T07:19:51+00:00",
-    "The Record": "2026-12-23T07:19:51+00:00",
-    "BleepingComputer": "2026-12-23T07:19:51+00:00",
-    "SecurityWeek": "2026-12-23T07:19:51+00:00"
+    "Xataka": "2026-12-23T09:00:07+00:00",
+    "RedesZone": "2026-12-23T09:00:07+00:00",
+    "Infosecurity Magazine": "2026-12-23T09:00:07+00:00",
+    "Security.NL": "2026-12-23T09:00:07+00:00",
+    "CCB Bélgica": "2026-12-23T09:00:07+00:00",
+    "Have I Been Pwned": "2026-12-23T09:00:07+00:00",
+    "brechas.es": "2026-12-23T09:00:07+00:00",
+    "INCIBE-CERT": "2026-12-23T09:00:07+00:00",
+    "INCIBE Ciudadanía": "2026-12-23T09:00:07+00:00",
+    "The Record": "2026-12-23T09:00:07+00:00",
+    "BleepingComputer": "2026-12-23T09:00:07+00:00",
+    "SecurityWeek": "2026-12-23T09:00:07+00:00"
   }
 }
