@@ -454,6 +454,11 @@
   "fuente": "The Record",
   "titulo": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach"
  },
+ "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm": {
+  "fecha": "2026-12-23T14:33:00+00:00",
+  "fuente": "The Record",
+  "titulo": "Hackers test bank accounts after cyberattack on French accounting software firm"
+ },
  "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism": {
   "fecha": "2026-12-22T11:55:00+00:00",
   "fuente": "The Record",
@@ -508,6 +513,11 @@
   "fecha": "2026-12-21T11:38:02+00:00",
   "fuente": "BleepingComputer",
   "titulo": "European railway operator Eurostar discloses data breach"
+ },
+ "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": {
+  "fecha": "2026-12-23T13:54:39+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Game marketplace itch.io discloses data breach affecting early users"
  },
  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/": {
   "fecha": "2026-12-22T21:25:12+00:00",

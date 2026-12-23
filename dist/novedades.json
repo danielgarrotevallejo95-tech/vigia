@@ -16,6 +16,24 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "The Record",
+      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "titulo": "Hackers test bank accounts after cyberattack on French accounting software firm",
+      "fecha": "2026-12-23T14:33:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "hackers test bank accounts after cyberattack on french accounting software firm-2026-12-23"
+    },
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "titulo": "Game marketplace itch.io discloses data breach affecting early users",
+      "fecha": "2026-12-23T13:54:39+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "game marketplace itch io discloses data breach affecting early users-2026-12-23"
+    },
+    {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
       "titulo": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
@@ -1933,19 +1951,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-23T13:12:32+00:00",
+  "sincronizado": "2026-12-23T15:02:55+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-23T13:12:32+00:00",
-    "RedesZone": "2026-12-23T13:12:32+00:00",
-    "Infosecurity Magazine": "2026-12-23T13:12:32+00:00",
-    "Security.NL": "2026-12-23T13:12:32+00:00",
-    "CCB Bélgica": "2026-12-23T13:12:32+00:00",
-    "Have I Been Pwned": "2026-12-23T13:12:32+00:00",
-    "brechas.es": "2026-12-23T13:12:32+00:00",
-    "INCIBE-CERT": "2026-12-23T13:12:32+00:00",
-    "INCIBE Ciudadanía": "2026-12-23T13:12:32+00:00",
-    "The Record": "2026-12-23T13:12:32+00:00",
-    "BleepingComputer": "2026-12-23T13:12:32+00:00",
-    "SecurityWeek": "2026-12-23T13:12:32+00:00"
+    "Xataka": "2026-12-23T15:02:55+00:00",
+    "RedesZone": "2026-12-23T15:02:55+00:00",
+    "Infosecurity Magazine": "2026-12-23T15:02:55+00:00",
+    "Security.NL": "2026-12-23T15:02:55+00:00",
+    "CCB Bélgica": "2026-12-23T15:02:55+00:00",
+    "Have I Been Pwned": "2026-12-23T15:02:55+00:00",
+    "brechas.es": "2026-12-23T15:02:55+00:00",
+    "INCIBE-CERT": "2026-12-23T15:02:55+00:00",
+    "INCIBE Ciudadanía": "2026-12-23T15:02:55+00:00",
+    "The Record": "2026-12-23T15:02:55+00:00",
+    "BleepingComputer": "2026-12-23T15:02:55+00:00",
+    "SecurityWeek": "2026-12-23T15:02:55+00:00"
   }
 }
