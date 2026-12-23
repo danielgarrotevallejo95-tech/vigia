@@ -4,6 +4,11 @@
   "fuente": "brechas.es",
   "titulo": "Ataque a Add4u, proveedor informático de ayuntamientos"
  },
+ "https://brechas.es/brecha/aena-2026-12-16/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Extracción de datos de clientes de Aena Parking tras un ataque a Aena"
+ },
  "https://brechas.es/brecha/aeol-2026-12-22/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -50,7 +55,7 @@
   "titulo": "Robo de datos de reservas de Barceló, usados en mensajes falsos"
  },
  "https://brechas.es/brecha/bricodepot-2026-12-21/": {
-  "fecha": "2026-12-21T00:00:00+00:00",
+  "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de pedidos de clientes de Brico Dépôt en el proveedor de sus valoraciones"
  },
@@ -63,6 +68,11 @@
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso no autorizado a sistemas internos de Cajamar"
+ },
+ "https://brechas.es/brecha/cecotec-2026-03-18/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Datos de clientes de la antigua tienda online de Cecotec"
  },
  "https://brechas.es/brecha/chollometro-2026-12-18/": {
   "fecha": "2026-12-19T00:00:00+00:00",
@@ -194,6 +204,11 @@
   "fuente": "brechas.es",
   "titulo": "Ciberataque a Institut Marquès en octubre de 2026, con alcance sin aclarar"
  },
+ "https://brechas.es/brecha/ionos-2026-12-07/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a credenciales de la plataforma en la nube de IONOS"
+ },
  "https://brechas.es/brecha/juntaandalucia-2026-11-23/": {
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -220,7 +235,7 @@
   "titulo": "Extracción de datos de aficionados de LaLiga y de varios clubes"
  },
  "https://brechas.es/brecha/mapfre-2026-12-22/": {
-  "fecha": "2026-12-22T00:00:00+00:00",
+  "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de clientes de Mapfre con claves de corredurías"
  },
@@ -230,7 +245,7 @@
   "titulo": "Robo de datos de clientes y accionistas de MGS Seguros"
  },
  "https://brechas.es/brecha/milanuncios-2026-12-16/": {
-  "fecha": "2026-12-20T00:00:00+00:00",
+  "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso no autorizado a datos de usuarios de Milanuncios"
  },
@@ -278,6 +293,11 @@
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Descarga de datos de pedidos de clientes de Patagonia a través de Yotpo"
+ },
+ "https://brechas.es/brecha/porthotels-2026-12-16/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Datos de clientes de Port Hotels afectados por un incidente en un proveedor"
  },
  "https://brechas.es/brecha/procomobel-2026-12-22/": {
   "fecha": "2026-12-22T00:00:00+00:00",
@@ -354,10 +374,20 @@
   "fuente": "brechas.es",
   "titulo": "Datos del aula virtual Canvas de la Universidad Europea"
  },
+ "https://brechas.es/brecha/upv-2026-12-22/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ataque informático a los servicios de la Universitat Politècnica de València"
+ },
  "https://brechas.es/brecha/vertice-2026-12-15/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de reservas de Vértice Hoteles en un proveedor"
+ },
+ "https://brechas.es/brecha/vincci-2026-12-01/": {
+  "fecha": "2026-12-23T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Incidente de seguridad con posibles datos de clientes de Vincci Hoteles"
  },
  "https://brechas.es/brecha/wecity-2026-12-22/": {
   "fecha": "2026-12-22T00:00:00+00:00",
@@ -528,6 +558,11 @@
   "fecha": "2026-12-22T15:36:47+00:00",
   "fuente": "BleepingComputer",
   "titulo": "USPS confirms cyberattack after 'The Cabal' claims data theft"
+ },
+ "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": {
+  "fecha": "2026-12-23T10:40:05+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Financial services giant Voya discloses data breach affecting advisors"
  },
  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
   "fecha": "2026-12-21T23:00:16+00:00",
@@ -739,6 +774,21 @@
   "fuente": "Security.NL",
   "titulo": "Schotse gezondheidsdienst krijgt boete voor zeer gevoelig datalek"
  },
+ "https://www.security.nl/posting/967157/ECB+verwacht+als+gevolg+van+cyberaanvallen+meer+bankstoringen": {
+  "fecha": "2026-12-23T08:57:00+00:00",
+  "fuente": "Security.NL",
+  "titulo": "ECB verwacht als gevolg van cyberaanvallen meer bankstoringen"
+ },
+ "https://www.security.nl/posting/967162/Japans+drankenconcern+Suntory+staakt+leveringen+door+cyberaanval": {
+  "fecha": "2026-12-23T09:13:50+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Japans drankenconcern Suntory staakt leveringen door cyberaanval"
+ },
+ "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27": {
+  "fecha": "2026-12-23T10:15:00+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Roompot getroffen door datalek: 'Persoonlijke gegevens gasten gestolen'"
+ },
  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
   "fecha": "2026-12-22T12:26:58+00:00",
   "fuente": "SecurityWeek",
@@ -789,6 +839,11 @@
   "fuente": "SecurityWeek",
   "titulo": "Quest Diagnostics Data Breach Impacts 2.45 Million People"
  },
+ "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/": {
+  "fecha": "2026-12-23T09:15:10+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Voya Financial Discloses Data Breach Impacting Thousands"
+ },
  "https://www.xataka.com/empresas-y-economia/algunos-ceos-no-confian-frenar-ciberataques-ahora-pagan-negociadores-rescates-adelantado": {
   "fecha": "2026-12-21T10:11:24+00:00",
   "fuente": "Xataka",
@@ -800,7 +855,7 @@
   "titulo": "Edenred decide apagar parte de sus apps de noche y en fin de semana ante la ola de ciberataques. La UE acaba de recomendar algo muy parecido"
  },
  "https://www.xataka.com/seguridad/ciberataque-nuestros-datos-peor-parados-que-hacer-para-blindarte-dos-meses-hackeos-record": {
-  "fecha": "2026-12-23T08:01:12+00:00",
+  "fecha": "2026-12-23T08:00:00+00:00",
   "fuente": "Xataka",
   "titulo": "Con tanto ciberataque nuestros datos son los peor parados: qué hacer para protegerte al máximo tras dos meses de hackeos récord"
  },

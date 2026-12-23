@@ -8,21 +8,94 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
-    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [],
+  "fallos": [
+    "INCIBE Ciudadanía"
+  ],
   "avisos": [
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "titulo": "Financial services giant Voya discloses data breach affecting advisors",
+      "fecha": "2026-12-23T10:40:05+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "financial services giant voya discloses data breach affecting advisors-2026-12-23"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27",
+      "titulo": "Roompot getroffen door datalek: 'Persoonlijke gegevens gasten gestolen'",
+      "fecha": "2026-12-23T10:15:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "roompot getroffen door datalek persoonlijke gegevens gasten gestolen-2026-12-23"
+    },
+    {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "titulo": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "fecha": "2026-12-23T09:15:10+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "voya financial discloses data breach impacting thousands-2026-12-23"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967162/Japans+drankenconcern+Suntory+staakt+leveringen+door+cyberaanval",
+      "titulo": "Japans drankenconcern Suntory staakt leveringen door cyberaanval",
+      "fecha": "2026-12-23T09:13:50+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "japans drankenconcern suntory staakt leveringen door cyberaanval-2026-12-23"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967157/ECB+verwacht+als+gevolg+van+cyberaanvallen+meer+bankstoringen",
+      "titulo": "ECB verwacht als gevolg van cyberaanvallen meer bankstoringen",
+      "fecha": "2026-12-23T08:57:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ecb verwacht als gevolg van cyberaanvallen meer bankstoringen-2026-12-23"
+    },
     {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/seguridad/ciberataque-nuestros-datos-peor-parados-que-hacer-para-blindarte-dos-meses-hackeos-record",
       "titulo": "Con tanto ciberataque nuestros datos son los peor parados: qué hacer para protegerte al máximo tras dos meses de hackeos récord",
-      "fecha": "2026-12-23T08:01:12+00:00",
+      "fecha": "2026-12-23T08:00:00+00:00",
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "con tanto ciberataque nuestros datos son los peor parados qué hacer para protegerte al máximo tras dos meses de hackeos récord-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/vincci-2026-12-01/",
+      "titulo": "Incidente de seguridad con posibles datos de clientes de Vincci Hoteles",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "incidente de seguridad con posibles datos de clientes de vincci hoteles-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/upv-2026-12-22/",
+      "titulo": "Ataque informático a los servicios de la Universitat Politècnica de València",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ataque informático a los servicios de la universitat politècnica de valència-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/porthotels-2026-12-16/",
+      "titulo": "Datos de clientes de Port Hotels afectados por un incidente en un proveedor",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "datos de clientes de port hotels afectados por un incidente en un proveedor-2026-12-23"
     },
     {
       "fuente": "brechas.es",
@@ -35,6 +108,33 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/milanuncios-2026-12-16/",
+      "titulo": "Acceso no autorizado a datos de usuarios de Milanuncios",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso no autorizado a datos de usuarios de milanuncios-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/mapfre-2026-12-22/",
+      "titulo": "Acceso a datos de clientes de Mapfre con claves de corredurías",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de clientes de mapfre con claves de corredurías-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/ionos-2026-12-07/",
+      "titulo": "Acceso a credenciales de la plataforma en la nube de IONOS",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a credenciales de la plataforma en la nube de ionos-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/gofit-2026-12-22/",
       "titulo": "Acceso a datos personales de clientes de los gimnasios GOfit",
       "fecha": "2026-12-23T00:00:00+00:00",
@@ -44,12 +144,39 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/cecotec-2026-03-18/",
+      "titulo": "Datos de clientes de la antigua tienda online de Cecotec",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "datos de clientes de la antigua tienda online de cecotec-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/cajamar-2026-12-22/",
       "titulo": "Acceso no autorizado a sistemas internos de Cajamar",
       "fecha": "2026-12-23T00:00:00+00:00",
       "categoria": "Acceso",
       "pendiente": false,
       "grupo": "acceso no autorizado a sistemas internos de cajamar-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/bricodepot-2026-12-21/",
+      "titulo": "Robo de datos de pedidos de clientes de Brico Dépôt en el proveedor de sus valoraciones",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de pedidos de clientes de brico dépôt en el proveedor de sus valoraciones-2026-12-23"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/aena-2026-12-16/",
+      "titulo": "Extracción de datos de clientes de Aena Parking tras un ataque a Aena",
+      "fecha": "2026-12-23T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "extracción de datos de clientes de aena parking tras un ataque a aena-2026-12-23"
     },
     {
       "fuente": "BleepingComputer",
@@ -311,15 +438,6 @@
       "categoria": "Acceso",
       "pendiente": false,
       "grupo": "acceso a los sistemas de la tienda de camping muchocamping-2026-12-22"
-    },
-    {
-      "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/mapfre-2026-12-22/",
-      "titulo": "Acceso a datos de clientes de Mapfre con claves de corredurías",
-      "fecha": "2026-12-22T00:00:00+00:00",
-      "categoria": "Datos",
-      "pendiente": false,
-      "grupo": "acceso a datos de clientes de mapfre con claves de corredurías-2026-12-22"
     },
     {
       "fuente": "brechas.es",
@@ -701,15 +819,6 @@
     },
     {
       "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/bricodepot-2026-12-21/",
-      "titulo": "Robo de datos de pedidos de clientes de Brico Dépôt en el proveedor de sus valoraciones",
-      "fecha": "2026-12-21T00:00:00+00:00",
-      "categoria": "Datos",
-      "pendiente": false,
-      "grupo": "robo de datos de pedidos de clientes de brico dépôt en el proveedor de sus valoraciones-2026-12-21"
-    },
-    {
-      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/barcelo-2026-12-16/",
       "titulo": "Robo de datos de reservas de Barceló, usados en mensajes falsos",
       "fecha": "2026-12-21T00:00:00+00:00",
@@ -818,15 +927,6 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "copia de datos de pedidos de la cadena de muebles mondo convenienza-2026-12-20"
-    },
-    {
-      "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/milanuncios-2026-12-16/",
-      "titulo": "Acceso no autorizado a datos de usuarios de Milanuncios",
-      "fecha": "2026-12-20T00:00:00+00:00",
-      "categoria": "Datos",
-      "pendiente": false,
-      "grupo": "acceso no autorizado a datos de usuarios de milanuncios-2026-12-20"
     },
     {
       "fuente": "brechas.es",
@@ -1798,19 +1898,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-23T09:00:07+00:00",
+  "sincronizado": "2026-12-23T10:57:06+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-23T09:00:07+00:00",
-    "RedesZone": "2026-12-23T09:00:07+00:00",
-    "Infosecurity Magazine": "2026-12-23T09:00:07+00:00",
-    "Security.NL": "2026-12-23T09:00:07+00:00",
-    "CCB Bélgica": "2026-12-23T09:00:07+00:00",
-    "Have I Been Pwned": "2026-12-23T09:00:07+00:00",
-    "brechas.es": "2026-12-23T09:00:07+00:00",
-    "INCIBE-CERT": "2026-12-23T09:00:07+00:00",
+    "Xataka": "2026-12-23T10:57:06+00:00",
+    "RedesZone": "2026-12-23T10:57:06+00:00",
+    "Infosecurity Magazine": "2026-12-23T10:57:06+00:00",
+    "Security.NL": "2026-12-23T10:57:06+00:00",
+    "CCB Bélgica": "2026-12-23T10:57:06+00:00",
+    "Have I Been Pwned": "2026-12-23T10:57:06+00:00",
+    "brechas.es": "2026-12-23T10:57:06+00:00",
+    "INCIBE-CERT": "2026-12-23T10:57:06+00:00",
     "INCIBE Ciudadanía": "2026-12-23T09:00:07+00:00",
-    "The Record": "2026-12-23T09:00:07+00:00",
-    "BleepingComputer": "2026-12-23T09:00:07+00:00",
-    "SecurityWeek": "2026-12-23T09:00:07+00:00"
+    "The Record": "2026-12-23T10:57:06+00:00",
+    "BleepingComputer": "2026-12-23T10:57:06+00:00",
+    "SecurityWeek": "2026-12-23T10:57:06+00:00"
   }
 }
