@@ -304,6 +304,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://status.w3.org/history": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://store.liverpoolfc.com/customer-services/yotpo-data-security-notice": {
   "fecha": "2026-12-23T19:02:42+00:00",
   "codigo": 200,
@@ -311,6 +316,16 @@
  },
  "https://therecord.media/british-brands-report-wave-of-christmas-breaches": {
   "fecha": "2026-12-23T19:02:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://therecord.media/fidelity-uk-investment-platform-data-breach": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm": {
+  "fecha": "2026-12-24T11:00:39+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -324,6 +339,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://veja.abril.com.br/saude/conectesus-volta-a-funcionar-apos-13-dias-diz-ministerio-da-saude/": {
   "fecha": "2026-12-23T19:02:42+00:00",
   "codigo": 200,
@@ -334,8 +354,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://world.casio.com/news/2026/1222-yotpo/": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.01net.com/actualites/passeports-cartes-didentite-et-selfies-booking-com-alerte-ses-utilisateurs-apres-un-piratage.html": {
   "fecha": "2026-12-23T19:02:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.20minutos.es/lainformacion/economia-y-finanzas/cajamar-sufre-un-ciberataque-que-afecta-los-datos-personales-sus-clientes_7076915_0.html": {
+  "fecha": "2026-12-24T11:00:39+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -349,8 +379,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.20minutos.es/tecnologia/ciberseguridad/endesa-alerta-ciberataque-deja-descubierto-nombres-telefonos-dni-clientes_7077420_0.html": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.acn.cat/new/tresc-informa-dun-incident-de-seguretat-als-servidors-del-seu-web-tot-i-que-no-te-evidencia-que-shagin-extret-dades/texts": {
   "fecha": "2026-12-23T19:02:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.adslzone.net/noticias/seguridad/endesa-confirma-ciberataque-1226/": {
+  "fecha": "2026-12-24T11:00:39+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -369,6 +409,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.aragondigital.es/articulo/zaragoza/ciberataque-colapsa-avanza-caida-app-deja-viajeros-poder-recargar-abonos/202612211115501029679.html": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.aragonhoy.es/vicepresidencia-presidencia-economia-justicia/consejos-direccion-general-consumidores-incidente-seguridad-endesa-103532": {
   "fecha": "2026-12-23T19:02:42+00:00",
   "codigo": 200,
@@ -379,8 +424,48 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/": {
   "fecha": "2026-12-23T19:02:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.bpost.be/en/faq/when-will-all-services-be-available-again-0": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/": {
+  "fecha": "2026-12-24T11:00:39+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -452,6 +537,11 @@
  "https://www.coinbase.com/blog/protecting-our-customers-standing-up-to-extortionists": {
   "fecha": "2026-12-23T20:52:30+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://www.computerworld.es/article/4264885/mapfre-y-cajamar-engrosan-la-nomina-de-empresas-victimas-de-ciberataques.html": {
+  "fecha": "2026-12-24T11:00:39+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.eldiario.es/tecnologia/audiencia-nacional-confirma-multa-air-europa-grave-robo-datos-personales-similar-2023_1_11562773.html": {

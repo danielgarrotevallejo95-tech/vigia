@@ -55,7 +55,7 @@
   "titulo": "Ciberataque a Avanza, la concesionaria del autobús urbano de Zaragoza"
  },
  "https://brechas.es/brecha/ayuntamientomurcia-2026-12-19/": {
-  "fecha": "2026-12-22T00:00:00+00:00",
+  "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ciberataque contenido en los sistemas del Ayuntamiento de Murcia"
  },
@@ -65,7 +65,7 @@
   "titulo": "Robo de datos de reservas de Barceló, usados en mensajes falsos"
  },
  "https://brechas.es/brecha/bricodepot-2026-12-21/": {
-  "fecha": "2026-12-23T00:00:00+00:00",
+  "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de pedidos de clientes de Brico Dépôt en el proveedor de sus valoraciones"
  },
@@ -334,6 +334,11 @@
   "fuente": "brechas.es",
   "titulo": "Ciberataque a la tienda de electrónica Pixmania con datos de clientes"
  },
+ "https://brechas.es/brecha/platjadaro-2026-12-21/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Posible acceso a datos de la cita previa de Castell-Platja d'Aro"
+ },
  "https://brechas.es/brecha/porthotels-2026-12-16/": {
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -368,6 +373,11 @@
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de clientes de Rolex, con su DNI y su dirección"
+ },
+ "https://brechas.es/brecha/snipes-2026-11-25/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a facturas y datos de compras de clientes de SNIPES"
  },
  "https://brechas.es/brecha/sorli-2026-12-10/": {
   "fecha": "2026-12-20T00:00:00+00:00",
@@ -453,6 +463,16 @@
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a correos y contraseñas protegidas de cuentas de Wizz Air"
+ },
+ "https://brechas.es/brecha/xtralife-2026-12-14/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de pedidos de la tienda de videojuegos xtralife"
+ },
+ "https://brechas.es/brecha/yazio-2026-12-02/": {
+  "fecha": "2026-12-20T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de peso, altura y facturas de usuarios de Yazio"
  },
  "https://brechas.es/brecha/yepoda-2026-12-21/": {
   "fecha": "2026-12-21T00:00:00+00:00",
@@ -898,6 +918,11 @@
   "fecha": "2026-12-24T07:34:22+00:00",
   "fuente": "Security.NL",
   "titulo": "Datalek Oldenzaal raakt burgerservicenummers duizenden inwoners"
+ },
+ "https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk": {
+  "fecha": "2026-12-24T10:37:33+00:00",
+  "fuente": "Security.NL",
+  "titulo": "MoneyGram schikt datalek veroorzaakt door social engineering van helpdesk"
  },
  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
   "fecha": "2026-12-22T12:26:58+00:00",
