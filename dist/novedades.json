@@ -7,14 +7,24 @@
     "CCB Bélgica",
     "Have I Been Pwned",
     "brechas.es",
-    "INCIBE-CERT",
     "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [],
+  "fallos": [
+    "INCIBE-CERT"
+  ],
   "avisos": [
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/endesa-empezo-2026-ciberataque-va-a-cerrar-acceso-no-autorizado-nombre-telefono-dni-robados",
+      "titulo": "Endesa empezó 2026 con un ciberataque. Lo va a cerrar con un acceso no autorizado: nombre, teléfono y DNI, robados",
+      "fecha": "2026-12-24T06:47:03+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "endesa empezó 2026 con un ciberataque lo va a cerrar con un acceso no autorizado nombre teléfono y dni robados-2026-12-24"
+    },
     {
       "fuente": "The Record",
       "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
@@ -2080,19 +2090,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-24T05:02:41+00:00",
+  "sincronizado": "2026-12-24T07:20:50+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-24T05:02:41+00:00",
-    "RedesZone": "2026-12-24T05:02:41+00:00",
-    "Infosecurity Magazine": "2026-12-24T05:02:41+00:00",
-    "Security.NL": "2026-12-24T05:02:41+00:00",
-    "CCB Bélgica": "2026-12-24T05:02:41+00:00",
-    "Have I Been Pwned": "2026-12-24T05:02:41+00:00",
-    "brechas.es": "2026-12-24T05:02:41+00:00",
+    "Xataka": "2026-12-24T07:20:50+00:00",
+    "RedesZone": "2026-12-24T07:20:50+00:00",
+    "Infosecurity Magazine": "2026-12-24T07:20:50+00:00",
+    "Security.NL": "2026-12-24T07:20:50+00:00",
+    "CCB Bélgica": "2026-12-24T07:20:50+00:00",
+    "Have I Been Pwned": "2026-12-24T07:20:50+00:00",
+    "brechas.es": "2026-12-24T07:20:50+00:00",
     "INCIBE-CERT": "2026-12-24T05:02:41+00:00",
-    "INCIBE Ciudadanía": "2026-12-24T05:02:41+00:00",
-    "The Record": "2026-12-24T05:02:41+00:00",
-    "BleepingComputer": "2026-12-24T05:02:41+00:00",
-    "SecurityWeek": "2026-12-24T05:02:41+00:00"
+    "INCIBE Ciudadanía": "2026-12-24T07:20:50+00:00",
+    "The Record": "2026-12-24T07:20:50+00:00",
+    "BleepingComputer": "2026-12-24T07:20:50+00:00",
+    "SecurityWeek": "2026-12-24T07:20:50+00:00"
   }
 }
