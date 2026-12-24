@@ -1828,6 +1828,35 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Resumen",
+    "Fuentes",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Un mismo incidente en el proveedor de marketing y valoraciones Yotpo motivó avisos de varias marcas. Esta semana se añadieron comunicaciones de Casio, Brico Dépôt y Emma; no son ataques independientes a cada empresa. Ingka Group confirma que el mismo proveedor sufrió una brecha que afecta al servicio de reseñas de IKEA.",
+    "estado": "Casio comunicó la contención del incidente por Yotpo y suspendió las funciones de reseñas y marketing; mantiene ventas. Brico Dépôt y Emma avisaron a clientes según las fuentes secundarias.",
+    "oficial": "Casio confirmó que Yotpo había contenido el acceso y que no se identificaba intrusión en sus propios sistemas; suspendió las funciones de reseñas y marketing del proveedor. Este aviso se refiere a Casio, no al conjunto de marcas.",
+    "fuentes": [
+     "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+     "https://world.casio.com/news/2026/1222-yotpo/",
+     "https://facua.org/noticias/una-brecha-de-seguridad-en-brico-depot-expone-los-datos-personales-de-sus-clientes/",
+     "https://brechas.es/brecha/emma-2026-12-23/",
+     "https://www.cyberattaque.org/les-commandes-des-clients-demma-exposees-apres-le-piratage-de-yotpo/",
+     "https://store.liverpoolfc.com/customer-services/yotpo-data-security-notice",
+     "https://casiouksupport.zendesk.com/hc/en-gb/articles/32780360370716-Yotpo-Security-Incident",
+     "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/",
+     "https://es.euronews.com/2026/12/21/ikea-confirma-brecha-de-datos-de-clientes-en-su-proveedor-yotpo"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-073": [
@@ -2194,6 +2223,28 @@
     "fechaEstado": "2026-12-21",
     "exposicion": [
      "No consta alcance de datos. Se han comunicado limitaciones de miDGT, sede electrónica y trámites de matriculación."
+    ],
+    "volumen": []
+   }
+  },
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Fuentes",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "El Ministerio del Interior confirmó un incidente que provocó restricciones temporales de servicios digitales de la DGT.",
+    "estado": "La DGT coordina la recuperación progresiva con CCN y COCS y ha informado a las autoridades. No ha confirmado extracción de datos.",
+    "oficial": "La DGT coordina la recuperación progresiva con CCN y COCS y ha informado a las autoridades. No ha confirmado extracción de datos.",
+    "fuentes": [
+     "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./",
+     "https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones",
+     "https://www.rtve.es/noticias/20261224/dgt-amplia-plazos-tramites-telematicos-tras-ciberataque/17373605.shtml"
+    ],
+    "fechaEstado": "2026-12-21",
+    "exposicion": [
+     "No consta alcance de datos. Se han comunicado limitaciones de miDGT, sede electrónica y trámites de matriculación. El 24 de diciembre se comunicó una ampliación de plazos de trámites con efecto desde el 22."
     ],
     "volumen": []
    }
@@ -2571,6 +2622,366 @@
       "usuarios"
      ]
     ]
+   }
+  }
+ ],
+ "VG-106": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro especializado recoge un aviso a socios y clientes por acceso indebido a datos.",
+    "estado": "Según el aviso recogido por brechas.es, la cooperativa ha resuelto la incidencia y sus servicios funcionan normalmente.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/somenergia-2026-12-24/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Nombre, correo, NIF, número de socio, código postal y tipo de contrato; volumen no indicado."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-107": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro brechas.es recibió el 23 de diciembre un segundo aviso sin fecha a usuarios de Sunday Marketplace acerca de una intrusión en TropiPay, su proveedor de verificación de identidad.",
+    "estado": "Según el aviso recogido, la intrusión está contenida y se reforzó la seguridad.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/tropipay-2026-12-23/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Sistema de verificación de identidad, sin detalle de atributos ni número; el aviso excluye cuentas y fondos de Sunday Marketplace."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-108": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Brechas.es recoge un aviso de clientes del mayorista de seguridad que descubrió el 20 de diciembre una intrusión y copia de información.",
+    "estado": "Según el aviso, se bloqueó el acceso y se estaba informando a la AEPD; no consta uso fraudulento.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/visiotech-2026-12-23/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Según servicio: credenciales, identidad, contacto, cuenta bancaria y datos de SIM, así como datos de compras. No consta número ni alcance individual."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-109": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro especializado recibió un aviso a clientes españoles de Pixmania: la intrusión se detectó el 20 de diciembre.",
+    "estado": "Según el aviso, se retiraron accesos comprometidos, se corrigieron los componentes y se informó a la AEPD.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/pixmania-2026-12-23/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Nombre, apellidos, correo y teléfono potencialmente extraídos; se excluyen contraseñas y datos bancarios."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-110": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Brechas.es recoge un informe de Hackmanac sobre acceso indebido el día 22 al sistema de gestión comercial de Fideltour.",
+    "estado": "No se ha localizado comunicado primario ni medidas de respuesta detalladas.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/fideltour-2026-12-23/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Posibles datos de contacto profesionales; el informe excluye la plataforma principal, reservas, datos de huéspedes y pagos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-111": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un aviso recibido por brechas.es el 24 describe acceso indebido a los sistemas de Neobookings los días 20 y 21, proveedor del motor de reservas de Blue Sea Hotels.",
+    "estado": "Según ese aviso, el proveedor analiza los registros para precisar el impacto.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/bluesea-2026-12-24/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Información básica de reservas y, en algunas, DNI o pasaporte; otros datos no descartados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-112": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "KFC Japón comunicó operaciones no autorizadas sobre datos de clientes en un servicio externo de análisis cloud, detectadas el 19 de diciembre.",
+    "estado": "Bloqueó el acceso y suspendió parte de las funciones de tarjetas prepago; gestiona el alcance con el proveedor. Los pedidos y recogidas siguen operativos.",
+    "oficial": "Bloqueó el acceso y suspendió parte de las funciones de tarjetas prepago; gestiona el alcance con el proveedor. Los pedidos y recogidas siguen operativos.",
+    "fuentes": [
+     "https://japan.kfc.co.jp/news_release/8208",
+     "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Información de socios de la app, contacto y nacimiento, identificadores de fidelización y números/PIN de tarjetas prepago. No se almacenaban tarjetas de crédito ni contraseñas de la app; empleados también potencialmente afectados."
+    ],
+    "volumen": [
+     [
+      17450000,
+      "usuarios"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-113": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "ScyllaDB comunicó una intrusión en Scylla Cloud el 16 y 17 de diciembre; la actualización pública y cobertura del 24 confirman lectura de datos de clústeres de 11 clientes.",
+    "estado": "Los clientes afectados han sido avisados, los accesos bloqueados y las credenciales renovadas. Se mantiene la investigación y revisión independiente.",
+    "oficial": "Los clientes afectados han sido avisados, los accesos bloqueados y las credenciales renovadas. Se mantiene la investigación y revisión independiente.",
+    "fuentes": [
+     "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/",
+     "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+     "https://status.cloud.scylladb.com/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Credenciales técnicas, código privado y datos de negocio de algunos clústeres; no corresponde a 11 personas ni a toda la base de clientes."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-114": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Axpo confirmó una extracción de datos de contrapartes polacas, algunos empleados locales y trabajadores del grupo, tras un ataque entre el 11 y el 13 de diciembre.",
+    "estado": "La empresa no observa actividad no autorizada y mantiene la vigilancia con especialistas; suministro eléctrico y de gas sin alteración.",
+    "oficial": "La empresa no observa actividad no autorizada y mantiene la vigilancia con especialistas; suministro eléctrico y de gas sin alteración.",
+    "fuentes": [
+     "https://www.axpo.com/group/en/news-and-stories/media-releases/2026/cyberattack-update--customer-data-in-poland-and-data-of-axpo-gro.html",
+     "https://www.axpo.com/pl/en/newsroom/media-releases/2026/cyberattack-update.html",
+     "https://www.axpo.com/pl/en/legal-information.html"
+    ],
+    "fechaEstado": "2026-12-22",
+    "exposicion": [
+     "Datos de contacto de empleados y representantes comerciales; identificación/PESEL de un grupo reducido de empleados polacos. No consta cifra total."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-115": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "NHG Health y Synapxe comunicaron acceso no autorizado al CRM sanitario, detectado el 22 de diciembre.",
+    "estado": "Deshabilitaron la cuenta implicada, desconectaron encuestas de experiencia y notificaron a autoridades y policía.",
+    "oficial": "Deshabilitaron la cuenta implicada, desconectaron encuestas de experiencia y notificaron a autoridades y policía.",
+    "fuentes": [
+     "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Nombre, contacto, número NRIC, edad y códigos administrativos de enfermedades crónicas. El aviso excluye historias clínicas, tarjetas y datos bancarios."
+    ],
+    "volumen": [
+     [
+      1100000,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-116": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Eurostar confirmó una incidencia de seguridad del 17 de diciembre en una aplicación de un proveedor.",
+    "estado": "Contuvo el incidente e inició una investigación; informó a clientes afectados.",
+    "oficial": "Contuvo el incidente e inició una investigación; informó a clientes afectados.",
+    "fuentes": [
+     "https://press.eurostar.com/information-on-data-security-incident/?country=UK&lang=eng"
+    ],
+    "fechaEstado": "2026-12-19",
+    "exposicion": [
+     "Posible información personal vinculada a viajes; Eurostar excluye datos de pago, pasaportes y contraseñas. No publicó una cifra."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-117": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El Gobierno checo comunicó el 21 de diciembre refuerzos para recuperar los sistemas del Ministerio del Interior tras el ataque detectado el día 10.",
+    "estado": "Se desconectaron sistemas preventivamente; se suspendieron decisiones sobre visados y residencia. Se desplegará apoyo técnico adicional para la recuperación.",
+    "oficial": "Se desconectaron sistemas preventivamente; se suspendieron decisiones sobre visados y residencia. Se desplegará apoyo técnico adicional para la recuperación.",
+    "fuentes": [
+     "https://vlada.gov.cz/cz/media-centrum/aktualne/na-reseni-dusledku-kybernetickeho-utoku-na-systemy-statu-se-budou-podilet-i-armadni-specialiste--rozhodla-vlada-230827/",
+     "https://mzv.gov.cz/jnp/en/information_for_aliens/news/interruption_of_visa_and_residence.html"
+    ],
+    "fechaEstado": "2026-12-21",
+    "exposicion": [
+     "Sin volumen confirmado de datos; afección operativa de trámites públicos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-118": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El proveedor australiano de servicios de empleo confirmó que se descargaron archivos de clientes. Avisó inicialmente el 23 de diciembre y notificó personalmente el 24.",
+    "estado": "Bloqueó accesos, aseguró sistemas y colabora con organismos públicos y Services Australia para proteger los datos afectados.",
+    "oficial": "Bloqueó accesos, aseguró sistemas y colabora con organismos públicos y Services Australia para proteger los datos afectados.",
+    "fuentes": [
+     "https://www.matchworks.com.au/news/data-breach-december-2026/",
+     "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Los archivos varían según el cliente; pueden incluir datos de contacto, trayectoria laboral, discapacidad o salud e información de apoyo. No consta cifra total."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-119": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Según el comunicado conjunto recogido por medios locales, el ataque a la red municipal y del condado del 13 de diciembre incluyó sustracción de datos.",
+    "estado": "Las autoridades reabrieron oficinas con servicios limitados e investigan con fuerzas de seguridad.",
+    "oficial": null,
+    "fuentes": [
+     "https://nebraskaexaminer.com/2026/12/22/omaha-and-douglas-county-confirm-data-stolen-and-ransom-demanded-in-criminal-cyberattack/",
+     "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    ],
+    "fechaEstado": "2026-12-22",
+    "exposicion": [
+     "Datos sustraídos sin categorías o número de personas confirmado. La población del municipio no equivale al alcance de la brecha."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-120": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Medios neerlandeses recogen un aviso municipal por datos de residentes accesibles a terceros debido a una incidencia informática.",
+    "estado": "El municipio cerró el acceso y está investigando; informó a la autoridad de protección de datos, sin indicios de uso indebido.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.1twente.nl/artikel/6492598/gemeente-oldenzaal-waarschuwt-inwoners-na-datalek",
+     "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Identificadores BSN, nombre, nacimiento y género. No hay evidencia de extracción o ataque, solo exposición."
+    ],
+    "volumen": [
+     [
+      3600,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-121": [
+  {
+   "fecha": "2026-12-24",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Reuters recoge el aviso de Praemium sobre acceso a un entorno secundario en la nube vinculado a su plataforma de gestión patrimonial.",
+    "estado": "Se está investigando el alcance. No se atribuye el incidente al proveedor de infraestructura sin prueba.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.reuters.com/legal/litigation/australias-praemiums-wealth-management-platform-hit-by-cyberattack-2026-12-23/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Posibles nombres, contacto, fechas de nacimiento e información de cuentas, sin cifra publicada."
+    ],
+    "volumen": []
    }
   }
  ]

@@ -54,6 +54,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/bluesea-2026-12-24/": {
+  "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/druni-2026-12-23/": {
   "fecha": "2026-12-24T09:25:04+00:00",
   "codigo": 200,
@@ -66,6 +71,11 @@
  },
  "https://brechas.es/brecha/emma-2026-12-23/": {
   "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/fideltour-2026-12-23/": {
+  "fecha": "2026-12-24T17:05:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -104,8 +114,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/pixmania-2026-12-23/": {
+  "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/redes-2026-12-19/": {
   "fecha": "2026-12-24T02:59:41+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/somenergia-2026-12-24/": {
+  "fecha": "2026-12-24T17:05:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -114,8 +134,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/tropipay-2026-12-23/": {
+  "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/upv-2026-12-22/": {
   "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/visiotech-2026-12-23/": {
+  "fecha": "2026-12-24T17:05:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -209,6 +239,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://es.euronews.com/2026/12/21/ikea-confirma-brecha-de-datos-de-clientes-en-su-proveedor-yotpo": {
+  "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://facua.org/noticias/facua-alerta-de-una-brecha-de-seguridad-en-aena-que-expone-datos-personales-de-clientes-de-su-servicio-de-parking/": {
   "fecha": "2026-12-24T09:00:22+00:00",
   "codigo": 200,
@@ -259,6 +294,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://japan.kfc.co.jp/news_release/8208": {
+  "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://maldita.es/desinfo/20261123/renfe-viajeros-informo-publicamente-de-un-incidente-de-ciberseguridad-el-28-de-septiembre-de-2026-y-advierte-de-posibles-estafas-a-sus-clientes/": {
   "fecha": "2026-12-24T14:59:04+00:00",
   "codigo": 200,
@@ -266,6 +306,16 @@
  },
  "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze": {
   "fecha": "2026-12-24T14:59:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://mzv.gov.cz/jnp/en/information_for_aliens/news/interruption_of_visa_and_residence.html": {
+  "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://nebraskaexaminer.com/2026/12/22/omaha-and-douglas-county-confirm-data-stolen-and-ransom-demanded-in-criminal-cyberattack/": {
+  "fecha": "2026-12-24T17:05:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -294,6 +344,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://press.eurostar.com/information-on-data-security-incident/?country=UK&lang=eng": {
+  "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://roams.es/actualidad/alarmas-seguridad/ciberataque-renfe-datos-pudieron-exponerse-como-proteger-cuenta/": {
   "fecha": "2026-12-24T14:59:04+00:00",
   "codigo": 403,
@@ -301,6 +356,11 @@
  },
  "https://secure.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/files/DB-Year-to-Date-Report-2025.pdf#page=10": {
   "fecha": "2026-12-24T14:59:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://status.cloud.scylladb.com/": {
+  "fecha": "2026-12-24T17:05:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -334,6 +394,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://therecord.media/omaha-cyberattack-ransomware-nebraska": {
+  "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions": {
   "fecha": "2026-12-24T14:59:04+00:00",
   "codigo": 200,
@@ -349,6 +414,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://vlada.gov.cz/cz/media-centrum/aktualne/na-reseni-dusledku-kybernetickeho-utoku-na-systemy-statu-se-budou-podilet-i-armadni-specialiste--rozhodla-vlada-230827/": {
+  "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://world.casio.com/news/2025/0107-incident/": {
   "fecha": "2026-12-24T16:58:09+00:00",
   "codigo": 200,
@@ -361,6 +431,11 @@
  },
  "https://www.01net.com/actualites/passeports-cartes-didentite-et-selfies-booking-com-alerte-ses-utilisateurs-apres-un-piratage.html": {
   "fecha": "2026-12-24T16:58:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.1twente.nl/artikel/6492598/gemeente-oldenzaal-waarschuwt-inwoners-na-datalek": {
+  "fecha": "2026-12-24T17:05:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -416,6 +491,21 @@
  },
  "https://www.aragonhoy.es/vicepresidencia-presidencia-economia-justicia/consejos-direccion-general-consumidores-incidente-seguridad-endesa-103532": {
   "fecha": "2026-12-24T16:58:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.axpo.com/group/en/news-and-stories/media-releases/2026/cyberattack-update--customer-data-in-poland-and-data-of-axpo-gro.html": {
+  "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.axpo.com/pl/en/legal-information.html": {
+  "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.axpo.com/pl/en/newsroom/media-releases/2026/cyberattack-update.html": {
+  "fecha": "2026-12-24T17:05:26+00:00",
   "codigo": 200,
   "veces": 0
  },
