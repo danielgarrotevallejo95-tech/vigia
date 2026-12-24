@@ -2,6 +2,10 @@
 const idiomaURL=new URLSearchParams(location.search).get('lang');
 const idioma=['es','en','ca'].includes(idiomaURL)?idiomaURL:['ca','en'].includes(leer('lang','es'))?leer('lang','es'):'es';
 const lex=new Map(`Inicio|Inici|Home
+Extracción de datos en proveedor|Extracció de dades en proveïdor|Data exfiltration at supplier
+Videojuegos|Videojocs|Video games
+Alimentación y bebidas|Alimentació i begudes|Food and beverages
+Bélgica|Bèlgica|Belgium
 Elegir país|Triar país|Select country
 Última actualización|Darrera actualització|Last update
 Parcial|Parcial|Partial

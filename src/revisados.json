@@ -489,27 +489,58 @@
   },
   {
     "id": "VG-072",
-    "revision": "2026-12-20",
-    "entidad": "T. M. Lewin, Liverpool FC y Wimbledon",
+    "revision": "2026-12-24",
+    "entidad": "Yotpo · T. M. Lewin, Liverpool FC, Wimbledon, Casio, Brico Dépôt y Emma",
     "slug": "tm-lewin",
     "pais": "GB",
     "sector": "Comercio",
     "referencia": "2026-12-18",
     "tipo": "Incidente en un proveedor",
-    "resumen": "Varias marcas notificaron un posible acceso a datos a través de Yotpo, proveedor de marketing. Se registra un solo episodio compartido.",
+    "resumen": "Un mismo incidente en el proveedor de marketing y valoraciones Yotpo motivó avisos de varias marcas. Esta semana se añadieron comunicaciones de Casio, Brico Dépôt y Emma; no son ataques independientes a cada empresa.",
     "fase": "Aviso a clientes",
-    "estado": "Varias marcas avisaron a sus clientes por un mismo incidente en Yotpo.",
+    "estado": "Casio comunicó la contención del incidente por Yotpo y suspendió las funciones de reseñas y marketing; mantiene ventas. Brico Dépôt y Emma avisaron a clientes según las fuentes secundarias.",
     "grado": "posible",
     "categorias": [
-      "contacto"
+      "contacto",
+      "compras"
     ],
-    "datos": "Avisos relacionados con el proveedor Yotpo. Se agrupan las marcas y no se presume una intrusión distinta por marca.",
+    "datos": "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas.",
     "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
     "fuentes": [
       [
         "therecord.media",
         "Prensa",
         "https://therecord.media/british-brands-report-wave-of-christmas-breaches"
+      ],
+      [
+        "Casio",
+        "Entidad",
+        "https://world.casio.com/news/2026/1222-yotpo/"
+      ],
+      [
+        "FACUA",
+        "Prensa",
+        "https://facua.org/noticias/una-brecha-de-seguridad-en-brico-depot-expone-los-datos-personales-de-sus-clientes/"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/emma-2026-12-23/"
+      ],
+      [
+        "Cyberattaque",
+        "Prensa",
+        "https://www.cyberattaque.org/les-commandes-des-clients-demma-exposees-apres-le-piratage-de-yotpo/"
+      ],
+      [
+        "Liverpool FC",
+        "Entidad",
+        "https://store.liverpoolfc.com/customer-services/yotpo-data-security-notice"
+      ],
+      [
+        "Casio · FAQ",
+        "Entidad",
+        "https://casiouksupport.zendesk.com/hc/en-gb/articles/32780360370716-Yotpo-Security-Incident"
       ]
     ],
     "dominio": "tmlewin.co.uk",
@@ -538,8 +569,60 @@
         "Tecnología",
         "US",
         "Proveedor implicado"
+      ],
+      [
+        "casio",
+        "Casio",
+        "casio.com",
+        "Electrónica",
+        "JP",
+        "Cliente de Yotpo"
+      ],
+      [
+        "brico-depot",
+        "Brico Dépôt",
+        "bricodepot.es",
+        "Comercio",
+        "ES",
+        "Cliente de Yotpo"
+      ],
+      [
+        "emma",
+        "Emma",
+        "emma-sleep.com",
+        "Comercio",
+        "DE",
+        "Cliente de Yotpo"
       ]
-    ]
+    ],
+    "hitos": [
+      {
+        "fecha": "2026-12-16",
+        "titulo": "Aviso de Liverpool FC",
+        "texto": "El club confirmó el incidente en el proveedor de reseñas.",
+        "evidencia": "VG-072-6"
+      },
+      {
+        "fecha": "2026-12-22",
+        "titulo": "Aviso de Casio y Brico Dépôt",
+        "texto": "Casio publica un comunicado directo; FACUA recoge el aviso de Brico Dépôt.",
+        "evidencia": "VG-072-2"
+      },
+      {
+        "fecha": "2026-12-23",
+        "titulo": "Aviso de Emma",
+        "texto": "Se informa de datos de clientes y pedidos expuestos en el mismo proveedor.",
+        "evidencia": "VG-072-4"
+      }
+    ],
+    "areas": [
+      "ES",
+      "JP",
+      "US"
+    ],
+    "fechaEstado": "2026-12-23",
+    "inicio": "2026-12-10",
+    "precision": "Día"
   },
   {
     "id": "VG-073",
@@ -724,5 +807,1025 @@
       ]
     ],
     "dominio": "sainsburys.co.uk"
+  },
+  {
+    "id": "VG-079",
+    "revision": "2026-12-24",
+    "entidad": "Endesa y Energía XXI",
+    "slug": "endesa",
+    "pais": "ES",
+    "sector": "Energía",
+    "referencia": "2026-12-23",
+    "tipo": "Extracción de datos en proveedor",
+    "resumen": "Las comercializadoras comunicaron una extracción de datos en el proveedor de firma electrónica de contratos, conocida por Endesa el 9 de diciembre. Es independiente del incidente de enero.",
+    "fase": "Aviso a clientes",
+    "estado": "Según los comunicados recogidos por la prensa, se desactivó y reconstruyó el servicio de firma afectado, se notificó a la AEPD y no consta uso fraudulento.",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad",
+      "contacto"
+    ],
+    "datos": "Nombre, apellidos, teléfono, correo y número de DNI. La empresa descarta datos bancarios en este episodio. No hay cifra publicada.",
+    "consejo": "Verifica facturas, devoluciones y nuevas firmas en la app o web oficial; no facilites códigos por mensajes inesperados.",
+    "fuentes": [
+      [
+        "ADSLZone",
+        "Prensa",
+        "https://www.adslzone.net/noticias/seguridad/endesa-confirma-ciberataque-1226/"
+      ],
+      [
+        "20minutos",
+        "Prensa",
+        "https://www.20minutos.es/tecnologia/ciberseguridad/endesa-alerta-ciberataque-deja-descubierto-nombres-telefonos-dni-clientes_7077420_0.html"
+      ],
+      [
+        "El Periódico de Ceuta",
+        "Prensa",
+        "https://www.elperiodicodeceuta.es/endesa-alerta-de-un-ciberataque-en-un-proveedor-que-deja-al-descubierto-nombres-telefonos-y-dni-de-clientes-de-endesa-energia-y-energia-xxi/"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "endesa.com",
+    "deteccion": "2026-12-09",
+    "rol": "Entidad vinculada al proveedor",
+    "otros": [
+      [
+        "energia-xxi",
+        "Energía XXI",
+        "energiaxxi.com",
+        "Energía",
+        "ES",
+        "Entidad vinculada al proveedor"
+      ]
+    ]
+  },
+  {
+    "id": "VG-080",
+    "revision": "2026-12-24",
+    "entidad": "Kutxabank",
+    "slug": "kutxabank",
+    "pais": "ES",
+    "sector": "Banca",
+    "referencia": "2026-12-21",
+    "tipo": "Acceso no autorizado",
+    "resumen": "Se detectó acceso malicioso a formularios de contacto y páginas secundarias alojadas por un proveedor externo.",
+    "fase": "En investigación",
+    "estado": "El banco aisló servidores, restringió accesos y comenzó notificaciones individuales y a las autoridades; la investigación sigue abierta.",
+    "grado": "confirmado",
+    "categorias": [
+      "personal"
+    ],
+    "datos": "Datos personales de formularios; evaluación inicial sin datos bancarios. Volumen y campos exactos sin publicar.",
+    "consejo": "Accede a la banca desde la app habitual y no des PIN ni códigos por llamadas o mensajes.",
+    "fuentes": [
+      [
+        "EFE",
+        "Prensa",
+        "https://efe.com/economia/2026-12-21/kutxabank-incidencia-seguridad-servidores-formularios/"
+      ],
+      [
+        "RTVE",
+        "Prensa",
+        "https://www.rtve.es/noticias/20261222/kutxabank-detecta-ciberataque-acceso-datos-personales-clientes-formularios-contacto/17370691.shtml"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "kutxabank.es",
+    "rol": "Entidad vinculada al proveedor"
+  },
+  {
+    "id": "VG-081",
+    "revision": "2026-12-24",
+    "entidad": "Grupo Cooperativo Cajamar",
+    "slug": "cajamar",
+    "pais": "ES",
+    "sector": "Banca",
+    "referencia": "2026-12-22",
+    "tipo": "Acceso no autorizado",
+    "resumen": "Cajamar comunicó un acceso indebido a ciertos sistemas internos con posible afectación de datos personales.",
+    "fase": "En investigación",
+    "estado": "Activó protocolos de contención y protección. La prensa recoge que la entidad no conoce uso fraudulento de datos.",
+    "grado": "posible",
+    "categorias": [
+      "personal"
+    ],
+    "datos": "Alcance pendiente. El análisis inicial no apuntaba a datos bancarios.",
+    "consejo": "Verifica cualquier aviso de seguridad entrando en la banca directamente.",
+    "fuentes": [
+      [
+        "20minutos",
+        "Prensa",
+        "https://www.20minutos.es/lainformacion/economia-y-finanzas/cajamar-sufre-un-ciberataque-que-afecta-los-datos-personales-sus-clientes_7076915_0.html"
+      ],
+      [
+        "Computerworld",
+        "Prensa",
+        "https://www.computerworld.es/article/4264885/mapfre-y-cajamar-engrosan-la-nomina-de-empresas-victimas-de-ciberataques.html"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "cajamar.es"
+  },
+  {
+    "id": "VG-082",
+    "revision": "2026-12-24",
+    "entidad": "MAPFRE",
+    "slug": "mapfre",
+    "pais": "ES",
+    "sector": "Seguros",
+    "referencia": "2026-12-22",
+    "tipo": "Acceso no autorizado",
+    "resumen": "Avisos a asegurados describen una consulta indebida de datos en el portal de mediadores mediante cuentas de varias corredurías.",
+    "fase": "Aviso a clientes",
+    "estado": "Según el registro especializado y prensa, bloqueó los accesos, reforzó la vigilancia y avisó a la AEPD, policía y corredurías. No se localizó publicación directa.",
+    "grado": "posible",
+    "categorias": [
+      "identidad",
+      "contratos",
+      "financiero"
+    ],
+    "datos": "Nombres, DNI, referencias de pólizas y, según el cliente, coberturas, datos de recibos y cuenta asociada. Sin cifra ni confirmación de campos para cada persona.",
+    "consejo": "Contrasta cualquier solicitud de pago o cambio de cuenta con tu mediador por un canal conocido.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/mapfre-2026-12-22/"
+      ],
+      [
+        "EscudoDigital",
+        "Prensa",
+        "https://www.escudodigital.com/ciberseguridad/aseguradoras-mapfre-occident-brechas-datos.html"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "mapfre.es"
+  },
+  {
+    "id": "VG-083",
+    "revision": "2026-12-24",
+    "entidad": "Occident",
+    "slug": "occident",
+    "pais": "ES",
+    "sector": "Seguros",
+    "referencia": "2026-12-22",
+    "tipo": "Acceso no autorizado",
+    "resumen": "La aseguradora informó del acceso a registros que contenían datos básicos de parte de sus asegurados.",
+    "fase": "Contenido",
+    "estado": "Según el comunicado recogido por Europa Press, subsanó la vulnerabilidad, reforzó controles y notificó a clientes y AEPD.",
+    "grado": "confirmado",
+    "categorias": [
+      "personal",
+      "contratos"
+    ],
+    "datos": "Nombre, apellidos y tipo de seguro. La entidad excluye datos financieros, contraseñas y contacto. Sin cifra publicada.",
+    "consejo": "Si alguien conoce tu póliza y solicita un pago, comprueba el mensaje con la aseguradora.",
+    "fuentes": [
+      [
+        "Europa Press",
+        "Prensa",
+        "https://www.europapress.es/economia/finanzas-00340/noticia-occident-sufre-acceso-no-autorizado-datos-personales-tipos-poliza-contratados-20261222132007.html"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/occident-2026-12-22/"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "occident.com"
+  },
+  {
+    "id": "VG-084",
+    "revision": "2026-12-24",
+    "entidad": "NACEX",
+    "slug": "nacex",
+    "pais": "ES",
+    "sector": "Logística",
+    "referencia": "2026-12-22",
+    "tipo": "Incidente de seguridad",
+    "resumen": "La empresa informó de un incidente que afectó temporalmente a la web de gestión de envíos; ciertos datos de clientes y colaboradores pudieron verse comprometidos.",
+    "fase": "Contenido",
+    "estado": "NACEX afirma que contuvo inmediatamente el incidente, mantiene vigilancia y sigue investigando; no detectó nuevas incidencias al publicar su nota.",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "identidad"
+    ],
+    "datos": "Posibles nombres, documentos identificativos, direcciones, correos y teléfonos; sin total publicado.",
+    "consejo": "Comprueba el estado de los envíos directamente en NACEX y no pagues tasas desde mensajes inesperados.",
+    "fuentes": [
+      [
+        "NACEX",
+        "Entidad",
+        "https://blog.nacex.es/2026/incidente-de-ciberseguridad-en-nacex/"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/nacex-2026-12-22/"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "nacex.es",
+    "servicio": {
+      "nivel": 1,
+      "texto": "Afectación temporal a la web de gestión de envíos.",
+      "evidencia": "VG-084-1"
+    }
+  },
+  {
+    "id": "VG-085",
+    "revision": "2026-12-24",
+    "entidad": "GO fit",
+    "slug": "gofit",
+    "pais": "ES",
+    "sector": "Deporte",
+    "referencia": "2026-12-22",
+    "tipo": "Acceso no autorizado",
+    "resumen": "Según un aviso a clientes recogido por brechas.es, el 19 de diciembre la cadena detectó consultas indebidas en un sistema de gestión.",
+    "fase": "Aviso a clientes",
+    "estado": "El registro recoge bloqueo de acceso, vigilancia reforzada y notificación a AEPD; no encontró comunicado público.",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "personal"
+    ],
+    "datos": "Datos de identificación, nacimiento, contacto, domicilio y centros asociados. El aviso excluye pagos, credenciales y datos de salud o actividad.",
+    "consejo": "No envíes documentos o datos de pago a quien contacte en nombre del gimnasio.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/gofit-2026-12-22/"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "go-fit.es",
+    "deteccion": "2026-12-19"
+  },
+  {
+    "id": "VG-086",
+    "revision": "2026-12-24",
+    "entidad": "Heymondo",
+    "slug": "heymondo",
+    "pais": "ES",
+    "sector": "Seguros",
+    "referencia": "2026-12-23",
+    "tipo": "Extracción de datos",
+    "resumen": "Un aviso a clientes recogido por brechas.es describe la descarga no autorizada de informes. La entidad conoció el incidente el 19 de diciembre.",
+    "fase": "En investigación",
+    "estado": "El registro indica que bloqueó accesos, reforzó la protección y notificó a la AEPD el 22. No se encontró comunicado público propio.",
+    "grado": "posible",
+    "categorias": [
+      "identidad",
+      "contacto"
+    ],
+    "datos": "Los informes pueden contener nombres, correo, DNI o pasaporte. El aviso excluye tarjetas y contraseñas. Sin número de personas.",
+    "consejo": "Confirma en la app o web cualquier mensaje sobre un viaje, póliza o devolución.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/heymondo-2026-12-23/"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "heymondo.es",
+    "deteccion": "2026-12-19"
+  },
+  {
+    "id": "VG-087",
+    "revision": "2026-12-24",
+    "entidad": "Druni",
+    "slug": "druni",
+    "pais": "ES",
+    "sector": "Comercio",
+    "referencia": "2026-12-23",
+    "tipo": "Extracción de datos",
+    "resumen": "El registro brechas.es recoge un aviso de descarga de un listado de cuentas de la tienda online, descubierto el 8 de diciembre.",
+    "fase": "Contenido",
+    "estado": "Según ese aviso, se cerraron las sesiones y corrigió la vulnerabilidad, se limitaron accesos y se comunicó el incidente a la AEPD.",
+    "grado": "posible",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "personal"
+    ],
+    "datos": "Datos básicos de clientes y, si fueron facilitados, teléfonos, direcciones y NIF. El aviso excluye contraseñas, pedidos y datos bancarios.",
+    "consejo": "Desconfía de sorteos o supuestos envíos que soliciten pagos o datos personales.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/druni-2026-12-23/"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "druni.es",
+    "deteccion": "2026-12-08"
+  },
+  {
+    "id": "VG-088",
+    "revision": "2026-12-24",
+    "entidad": "Avanza Zaragoza",
+    "slug": "avanza-zaragoza",
+    "pais": "ES",
+    "sector": "Transporte",
+    "referencia": "2026-12-21",
+    "tipo": "Interrupción operativa",
+    "resumen": "Un ataque informático afectó la aplicación de autobús urbano de Zaragoza, con incidencias en recargas de abonos.",
+    "fase": "Recuperación",
+    "estado": "La empresa indicó a la prensa que trabajaba en recuperar el servicio y gestionar los reembolsos.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "No se ha precisado si hubo exposición de datos personales.",
+    "consejo": "Comprueba recargas e incidencias mediante atención al cliente oficial.",
+    "fuentes": [
+      [
+        "Heraldo de Aragón",
+        "Prensa",
+        "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/21/ataque-informatico-provoca-afecciones-aplicacion-avanza-zaragoza-como-afecta-los-usuarios-2078878.html"
+      ],
+      [
+        "Aragón Digital",
+        "Prensa",
+        "https://www.aragondigital.es/articulo/zaragoza/ciberataque-colapsa-avanza-caida-app-deja-viajeros-poder-recargar-abonos/202612211115501029679.html"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "avanzagrupo.com",
+    "servicio": {
+      "nivel": 1,
+      "texto": "Fallos en recargas y consulta de la aplicación.",
+      "evidencia": "VG-088-2"
+    }
+  },
+  {
+    "id": "VG-089",
+    "revision": "2026-12-24",
+    "entidad": "Dirección General de Tráfico (DGT)",
+    "slug": "dgt",
+    "pais": "ES",
+    "sector": "Administración pública",
+    "referencia": "2026-12-21",
+    "tipo": "Incidente de seguridad",
+    "resumen": "El Ministerio del Interior confirmó un incidente que provocó restricciones temporales de servicios digitales de la DGT.",
+    "fase": "Recuperación",
+    "estado": "La DGT coordina la recuperación progresiva con CCN y COCS y ha informado a las autoridades. No ha confirmado extracción de datos.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "No consta alcance de datos. Se han comunicado limitaciones de miDGT, sede electrónica y trámites de matriculación.",
+    "consejo": "Consulta la sede oficial y evita supuestas gestiones alternativas por enlaces no verificados.",
+    "fuentes": [
+      [
+        "Ministerio del Interior",
+        "Autoridad",
+        "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./"
+      ],
+      [
+        "Xataka",
+        "Prensa",
+        "https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "dgt.es",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Limitaciones de servicios electrónicos y matriculación según Xataka.",
+      "evidencia": "VG-089-2"
+    }
+  },
+  {
+    "id": "VG-090",
+    "revision": "2026-12-24",
+    "entidad": "Universitat Politècnica de València",
+    "slug": "upv",
+    "pais": "ES",
+    "sector": "Educación",
+    "referencia": "2026-12-22",
+    "tipo": "Interrupción operativa",
+    "resumen": "Según el registro especializado, un ataque obligó a suspender durante horas la autenticación para intranet, web y servicios dependientes de ella.",
+    "fase": "Recuperación",
+    "estado": "Se restableció el inicio de sesión y se recomendó cambio de contraseña a quienes intentaron acceder durante el incidente, según fuentes externas.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "No consta extracción de datos; el impacto documentado es de disponibilidad.",
+    "consejo": "Sigue los avisos institucionales de la UPV y no utilices enlaces de acceso no oficiales.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/upv-2026-12-22/"
+      ],
+      [
+        "AESYC",
+        "Prensa",
+        "https://aesyc.com/observatorio-ciberataques-espana/"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "upv.es",
+    "servicio": {
+      "nivel": 1,
+      "texto": "Interrupción temporal de la autenticación.",
+      "evidencia": "VG-090-1"
+    }
+  },
+  {
+    "id": "VG-091",
+    "revision": "2026-12-24",
+    "entidad": "World Wide Web Consortium (W3C)",
+    "slug": "w3c",
+    "pais": "US",
+    "sector": "Tecnología",
+    "referencia": "2026-12-21",
+    "tipo": "Acceso no autorizado",
+    "resumen": "El consorcio confirmó una intrusión en su infraestructura interna los días 19 y 20 de diciembre; afectó credenciales, documentación y repositorios.",
+    "fase": "Recuperación",
+    "estado": "W3C bloqueó el acceso el 20, revocó claves y sesiones, restableció contraseñas y reconstruye servicios afectados; sus validadores se suspendieron.",
+    "grado": "confirmado",
+    "categorias": [
+      "credenciales",
+      "corporativo",
+      "codigo",
+      "comunicaciones"
+    ],
+    "datos": "Contraseñas protegidas mediante hash, registros de participantes, documentación, correo interno, código y configuración; sin volumen total.",
+    "consejo": "Cambia la contraseña de W3C y cualquier otra que reutilizara la anterior.",
+    "fuentes": [
+      [
+        "W3C",
+        "Entidad",
+        "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+      ],
+      [
+        "W3C Status",
+        "Entidad",
+        "https://status.w3.org/history"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "w3.org",
+    "inicio": "2026-12-19",
+    "precision": "Día",
+    "deteccion": "2026-12-20",
+    "servicio": {
+      "nivel": 1,
+      "texto": "Validadores web suspendidos temporalmente.",
+      "evidencia": "VG-091-1"
+    }
+  },
+  {
+    "id": "VG-092",
+    "revision": "2026-12-24",
+    "entidad": "Ivanti",
+    "slug": "ivanti",
+    "pais": "US",
+    "sector": "Tecnología",
+    "referencia": "2026-12-21",
+    "tipo": "Acceso no autorizado",
+    "resumen": "Ivanti suspendió sus entornos ITSM Cloud tras detectar actividad maliciosa; identificó exposición de credenciales de integración.",
+    "fase": "Recuperación",
+    "estado": "El fabricante investiga, informa a clientes afectados y recomienda rotar credenciales de integración; la restitución de servicios seguía en curso.",
+    "grado": "confirmado",
+    "categorias": [
+      "credenciales"
+    ],
+    "datos": "Credenciales de integración compartidas por clientes con ITSM; uso indebido comunicado en algunos entornos. No hay cifra global publicada.",
+    "consejo": "Los administradores deben seguir la guía de remediación del fabricante y rotar las credenciales de integración afectadas.",
+    "fuentes": [
+      [
+        "Ivanti",
+        "Entidad",
+        "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+      ],
+      [
+        "BleepingComputer",
+        "Prensa",
+        "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "ivanti.com",
+    "deteccion": "2026-12-17",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Suspensión preventiva de los entornos ITSM Cloud.",
+      "evidencia": "VG-092-1"
+    }
+  },
+  {
+    "id": "VG-093",
+    "revision": "2026-12-24",
+    "entidad": "itch.io",
+    "slug": "itch-io",
+    "pais": "US",
+    "sector": "Videojuegos",
+    "referencia": "2026-12-23",
+    "tipo": "Extracción de datos",
+    "resumen": "La plataforma confirmó que el 15 de diciembre se extrajo una copia de la base de datos de abril de 2015 y del código de 2013 desde un servidor antiguo.",
+    "fase": "Contenido",
+    "estado": "Revocó tokens y claves antiguos, desactivó contraseñas de unas 43.000 cuentas que podían seguir usándolas y sigue verificando registros del procesador de pagos.",
+    "grado": "confirmado",
+    "categorias": [
+      "credenciales",
+      "contacto",
+      "compras",
+      "codigo"
+    ],
+    "datos": "Nombres de usuario, correos, hashes, historial histórico de compras y algunos registros parciales de pagos. La copia no contiene actividad posterior a abril de 2015.",
+    "consejo": "Cambia contraseñas antiguas reutilizadas y activa la verificación en dos pasos.",
+    "fuentes": [
+      [
+        "itch.io",
+        "Entidad",
+        "https://itch.io/docs/general/security-incident-2026"
+      ],
+      [
+        "BleepingComputer",
+        "Prensa",
+        "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "itch.io",
+    "inicio": "2026-12-15",
+    "precision": "Día"
+  },
+  {
+    "id": "VG-094",
+    "revision": "2026-12-24",
+    "entidad": "Fidelity International (Reino Unido)",
+    "slug": "fidelity-international",
+    "pais": "GB",
+    "sector": "Servicios financieros",
+    "referencia": "2026-12-23",
+    "tipo": "Extracción de datos",
+    "resumen": "Un tercero obtuvo información personal de algunos clientes de inversión particular mediante una plataforma de correo independiente de la operativa de inversión.",
+    "fase": "Contenido",
+    "estado": "Fidelity retiró inmediatamente el acceso y está avisando a afectados. Afirma que el dinero y las inversiones no están comprometidos.",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "datos": "Nombre, email, fecha de nacimiento y código postal. Número de afectados sin publicar.",
+    "consejo": "Comprueba las comunicaciones de inversión mediante los canales oficiales; no facilites claves ni códigos.",
+    "fuentes": [
+      [
+        "Fidelity",
+        "Entidad",
+        "https://www.fidelity.co.uk/customer-communication/"
+      ],
+      [
+        "The Record",
+        "Prensa",
+        "https://therecord.media/fidelity-uk-investment-platform-data-breach"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "fidelity.co.uk"
+  },
+  {
+    "id": "VG-095",
+    "revision": "2026-12-24",
+    "entidad": "Roompot (grupo Landal)",
+    "slug": "roompot",
+    "pais": "NL",
+    "sector": "Hostelería",
+    "referencia": "2026-12-22",
+    "tipo": "Extracción de datos en proveedor",
+    "resumen": "Landal informó de que un socio tecnológico fue atacado entre el 9 y el 15 de diciembre y se copiaron archivos de antiguos sistemas de reserva de Roompot.",
+    "fase": "Aviso a clientes",
+    "estado": "Landal aseguró los sistemas junto con el proveedor, cambió credenciales y notificó a la autoridad neerlandesa; comenzó avisos el 22.",
+    "grado": "confirmado",
+    "categorias": [
+      "personal",
+      "contacto",
+      "viajes"
+    ],
+    "datos": "Datos de huéspedes de Roompot entre octubre de 2022 y enero de 2025 y algunos propietarios: contacto y detalles de estancia. No se copiaron tarjetas ni contraseñas ni datos de huéspedes de Landal.",
+    "consejo": "Desconfía de reembolsos de vacaciones que pidan dinero o información por SMS.",
+    "fuentes": [
+      [
+        "Landal",
+        "Entidad",
+        "https://news.landal.com/informatie-over-een-data-incident-bij-roompot-nu-onderdeel-van-landal"
+      ],
+      [
+        "Security.NL",
+        "Prensa",
+        "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "roompot.nl",
+    "inicio": "2026-12-09",
+    "precision": "Día",
+    "rol": "Entidad vinculada al proveedor"
+  },
+  {
+    "id": "VG-096",
+    "revision": "2026-12-24",
+    "entidad": "Dicker Data",
+    "slug": "dicker-data",
+    "pais": "AU",
+    "sector": "Tecnología",
+    "referencia": "2026-12-21",
+    "tipo": "Acceso no autorizado",
+    "resumen": "Dicker Data comunicó acceso no autorizado a entornos de gestión de servicios cloud de Microsoft para sus socios, ocurrido los días 19 y 20.",
+    "fase": "Contenido",
+    "estado": "En declaración bursátil del 22, confirmó contención y ausencia de impacto significativo esperado en operaciones principales. Sigue colaborando con Microsoft.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "Acceso a entornos de gestión de socios; no consta volumen ni categorías de datos extraídos.",
+    "consejo": "Los socios deben consultar las recomendaciones de Dicker Data y revisar sus entornos por los canales oficiales.",
+    "fuentes": [
+      [
+        "Dicker Data",
+        "Entidad",
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      [
+        "Dicker Data · ASX",
+        "Declaración regulatoria",
+        "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "dickerdata.com.au",
+    "inicio": "2026-12-19",
+    "precision": "Día"
+  },
+  {
+    "id": "VG-097",
+    "revision": "2026-12-24",
+    "entidad": "Sompo Japan Insurance",
+    "slug": "sompo-japan",
+    "pais": "JP",
+    "sector": "Seguros",
+    "referencia": "2026-12-21",
+    "tipo": "Extracción de datos en proveedor",
+    "resumen": "La aseguradora actualizó el alcance del ataque a los servidores de encuestas de Scala Communications, notificado inicialmente el 7 de diciembre.",
+    "fase": "Cifra actualizada",
+    "estado": "Sompo sigue identificando afectados para avisos individuales; no ha confirmado acceso a sistemas internos ni uso fraudulento.",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "contratos",
+      "laboral",
+      "salud"
+    ],
+    "datos": "Registros de pólizas, teléfonos, direcciones, fechas de nacimiento, respuestas a encuestas y registros laborales; algunas respuestas podrían incluir salud. No hay evidencia de cuentas bancarias ni tarjetas.",
+    "consejo": "Comprueba los avisos de la aseguradora antes de facilitar datos personales.",
+    "fuentes": [
+      [
+        "Sompo Japan",
+        "Entidad",
+        "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+      ],
+      [
+        "Sompo Japan · información",
+        "Entidad",
+        "https://www.sompo-japan.co.jp/announce/2026/202612_02/"
+      ]
+    ],
+    "cifra": [
+      27570000,
+      "registros",
+      "Máximo potencial",
+      "Suma de máximos de siete clases del comunicado, no personas únicas ni una cifra de extracción confirmada.",
+      "≤"
+    ],
+    "dominio": "sompo-japan.co.jp",
+    "inicio": "2026-12-04",
+    "precision": "Día",
+    "hito": {
+      "fecha": "2026-12-07",
+      "titulo": "Primer comunicado",
+      "texto": "La aseguradora informó de posible filtración desde un proveedor."
+    },
+    "rol": "Entidad vinculada al proveedor"
+  },
+  {
+    "id": "VG-098",
+    "revision": "2026-12-24",
+    "entidad": "Voya Financial",
+    "slug": "voya-financial",
+    "pais": "US",
+    "sector": "Servicios financieros",
+    "referencia": "2026-12-21",
+    "tipo": "Extracción de datos",
+    "resumen": "En una declaración a la SEC, Voya confirmó que el acceso no autorizado a dos portales descubierto el 29 de octubre afectó a información de asesores financieros.",
+    "fase": "Aviso",
+    "estado": "La entidad contuvo el incidente, mantiene sistemas operativos y sigue investigando y notificando. Los fondos de clientes se mantuvieron seguros.",
+    "grado": "confirmado",
+    "categorias": [
+      "personal"
+    ],
+    "datos": "Información personal de un número significativo de asesores. No hay total global comunicado en el 8-K.",
+    "consejo": "Los asesores notificados deben verificar comunicaciones y consultar las medidas de protección ofrecidas.",
+    "fuentes": [
+      [
+        "Voya · SEC",
+        "Declaración regulatoria",
+        "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm"
+      ],
+      [
+        "BleepingComputer",
+        "Prensa",
+        "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "voya.com",
+    "deteccion": "2026-10-29"
+  },
+  {
+    "id": "VG-099",
+    "revision": "2026-12-24",
+    "entidad": "Caixa Geral de Depósitos",
+    "slug": "cgd",
+    "pais": "PT",
+    "sector": "Banca",
+    "referencia": "2026-12-22",
+    "tipo": "Interrupción operativa",
+    "resumen": "Según información de prensa, el banco portugués suspendió canales digitales tras detectar una intrusión el 20 de diciembre; tarjetas y cajeros continuaron funcionando.",
+    "fase": "Recuperación",
+    "estado": "La web ya era accesible el 22 y se restauraban otros servicios. El banco no detectó indicios de acceso a cuentas o datos de clientes; no se ha establecido extracción.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "No hay filtración confirmada ni número de personas afectadas por datos.",
+    "consejo": "Comprueba los avisos de banca únicamente desde los canales oficiales.",
+    "fuentes": [
+      [
+        "Xataka",
+        "Prensa",
+        "https://www.xataka.com/seguridad/kutxabank-caixa-geral-depositos-mayor-banco-portugal-victimas-nuevos-ciberataques"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "cgd.pt",
+    "deteccion": "2026-12-20",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Interrupción de canales digitales; tarjetas y cajeros operativos.",
+      "evidencia": "VG-099-1"
+    }
+  },
+  {
+    "id": "VG-100",
+    "revision": "2026-12-24",
+    "entidad": "Cegid",
+    "slug": "cegid",
+    "pais": "FR",
+    "sector": "Tecnología",
+    "referencia": "2026-12-23",
+    "tipo": "Interrupción operativa",
+    "resumen": "Cegid suspendió dos plataformas de conexión entre banca y contabilidad tras un incidente detectado el 20 de diciembre. Qonto informó de intentos limitados de prueba de transacciones a través de la conexión.",
+    "fase": "En investigación",
+    "estado": "Según The Record, Cegid investiga y Qonto suspendió la conexión, sin indicios de intrusión en sus propios sistemas ni de un impacto más amplio sobre cuentas.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "No hay extracción de datos confirmada. La interrupción de conexión afectaba unos 22.000 clientes de Qonto, no equivale a víctimas de filtración.",
+    "consejo": "Comprueba operaciones con tu banco y confirma cualquier instrucción de pago por vías habituales.",
+    "fuentes": [
+      [
+        "The Record",
+        "Prensa",
+        "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "cegid.com",
+    "deteccion": "2026-12-20",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Dos plataformas de conexión bancaria suspendidas; sin fecha de restablecimiento confirmada.",
+      "evidencia": "VG-100-1"
+    }
+  },
+  {
+    "id": "VG-101",
+    "revision": "2026-12-24",
+    "entidad": "United States Postal Service (USPS)",
+    "slug": "usps",
+    "pais": "US",
+    "sector": "Logística",
+    "referencia": "2026-12-22",
+    "tipo": "Incidente de seguridad",
+    "resumen": "USPS confirmó un incidente a medios después de alegaciones de robo de información por terceros. No ha validado las cifras o categorías difundidas por estos.",
+    "fase": "Contenido",
+    "estado": "El operador comunicó que contuvo y remedió el incidente, sin indicios de ataque generalizado; los sistemas seguían operativos.",
+    "grado": "indeterminado",
+    "categorias": [],
+    "datos": "No se dispone de confirmación independiente del tipo o volumen de datos extraídos.",
+    "consejo": "Consulta envíos en la web oficial y evita notificaciones falsas que pidan pagos.",
+    "fuentes": [
+      [
+        "BleepingComputer",
+        "Prensa",
+        "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+      ],
+      [
+        "The Record",
+        "Prensa",
+        "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+      ]
+    ],
+    "cifra": null,
+    "dominio": "usps.com"
+  },
+  {
+    "id": "VG-102",
+    "revision": "2026-12-24",
+    "entidad": "Suntory Group",
+    "slug": "suntory",
+    "pais": "JP",
+    "sector": "Alimentación y bebidas",
+    "referencia": "2026-12-23",
+    "tipo": "Extracción de datos",
+    "resumen": "Suntory confirmó el acceso a servidores que incluían gestión de expediciones, detectado el 10 de diciembre. Se suspendió temporalmente la distribución durante el 11 y se reanudó el 12.",
+    "fase": "Aviso",
+    "estado": "Notificó a la autoridad japonesa el 23 y comenzó comunicaciones individuales, sin constancia de uso indebido. Se construyó un sistema alternativo.",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "laboral"
+    ],
+    "datos": "Datos de unos 3.000 conductores de compañías logísticas confirmados; posible exposición adicional de empleados y familiares. No sumar cifras potenciales como confirmadas.",
+    "consejo": "Contrasta solicitudes inesperadas de datos de personal o de entrega con tu empresa.",
+    "fuentes": [
+      [
+        "Suntory",
+        "Entidad",
+        "https://www.suntory.co.jp/note/detail/261223_008220.html"
+      ]
+    ],
+    "cifra": [
+      3000,
+      "personas",
+      "Confirmado parcial",
+      "Conductores con nombre, empresa y teléfono expuestos; otros grupos siguen como posible exposición.",
+      "≈"
+    ],
+    "dominio": "suntory.co.jp",
+    "deteccion": "2026-12-10",
+    "servicio": {
+      "nivel": 1,
+      "texto": "Envíos suspendidos un día, reanudados el 12.",
+      "evidencia": "VG-102-1"
+    }
+  },
+  {
+    "id": "VG-103",
+    "revision": "2026-12-24",
+    "entidad": "Konami Digital Entertainment",
+    "slug": "konami",
+    "pais": "JP",
+    "sector": "Videojuegos",
+    "referencia": "2026-12-23",
+    "dominio": "konami.com",
+    "cifra": [
+      2557,
+      "registros",
+      "Confirmado parcial",
+      "Registros de clientes confirmados el 23 dic; otros 9.784 registros de transacciones de envío contienen nueve coincidencias. No sumar como personas."
+    ],
+    "tipo": "Extracción de datos",
+    "resumen": "Konami publicó el resultado de su investigación sobre el acceso del 16 de diciembre a la tienda Konami Style, corrigiendo a la baja las cifras preliminares del 17.",
+    "fase": "Cifra actualizada",
+    "estado": "La investigación concluyó que se extrajeron 2.557 registros de clientes y 9.784 registros de operaciones de envío, con nueve coincidencias entre ambas categorías. Se está notificando a los afectados.",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "compras",
+      "personal"
+    ],
+    "datos": "Nombre, nacimiento, género, teléfono, dirección, correo y parte del historial de compras. Sin información de tarjetas, ID de inicio de sesión ni ID de producto; se filtraron algunos códigos digitales.",
+    "consejo": "Usa solo el portal oficial para consultar avisos sobre compras o códigos digitales.",
+    "fuentes": [
+      [
+        "Konami",
+        "Entidad",
+        "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+      ],
+      [
+        "Konami · FAQ",
+        "Entidad",
+        "https://www.konami.com/games/corporate/ja/news/notice/20261223faq/"
+      ]
+    ],
+    "inicio": "2026-12-16",
+    "precision": "Día",
+    "hito": {
+      "fecha": "2026-12-17",
+      "titulo": "Primer comunicado",
+      "texto": "Konami estimó un máximo potencial de 2,24 millones de registros de clientes; la investigación posterior redujo esa cifra."
+    }
+  },
+  {
+    "id": "VG-104",
+    "revision": "2026-12-24",
+    "entidad": "Bpost",
+    "slug": "bpost",
+    "pais": "BE",
+    "sector": "Logística",
+    "referencia": "2026-12-23",
+    "dominio": "bpost.be",
+    "cifra": [
+      292000,
+      "personas",
+      "Confirmado parcial",
+      "Personas con datos de identificación afectados en Sign4Me; la base de contactos profesionales es independiente."
+    ],
+    "tipo": "Extracción de datos",
+    "resumen": "El operador postal belga confirmó la extracción de datos en el incidente detectado el 18 de diciembre, con afectación de su servicio de recepción de correo certificado.",
+    "fase": "Recuperación",
+    "estado": "Bpost confirmó las dos categorías de datos y sigue recuperando los servicios pendientes, sin plazo completo confirmado.",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad",
+      "contacto"
+    ],
+    "datos": "Documentos identificativos de 292.000 personas usuarias de Sign4Me y unos 100.000 contactos profesionales en otra base. No sumarlos como víctimas únicas.",
+    "consejo": "Verifica avisos de envío en la web oficial y desconfía de solicitudes de identidad o pagos.",
+    "fuentes": [
+      [
+        "Bpost",
+        "Entidad",
+        "https://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0"
+      ],
+      [
+        "Bpost · estado de servicios",
+        "Entidad",
+        "https://www.bpost.be/en/faq/when-will-all-services-be-available-again-0"
+      ]
+    ],
+    "deteccion": "2026-12-18",
+    "servicio": {
+      "nivel": 1,
+      "texto": "Servicios digitales parcialmente afectados, en recuperación.",
+      "evidencia": "VG-104-2"
+    }
+  },
+  {
+    "id": "VG-105",
+    "revision": "2026-12-24",
+    "entidad": "Yazio",
+    "slug": "yazio",
+    "pais": "DE",
+    "sector": "Tecnología",
+    "referencia": "2026-12-21",
+    "dominio": "yazio.com",
+    "cifra": [
+      26500000,
+      "usuarios",
+      "Estimación externa",
+      "Cifra atribuida a notificaciones y medios especializados, no publicada en el aviso de Yazio; posible exposición, no extracción confirmada de todos.",
+      "≈"
+    ],
+    "tipo": "Extracción de datos",
+    "resumen": "Yazio confirmó una copia no autorizada de información de su entorno de análisis los días 15 y 16 de noviembre. Esta semana se difundió el alcance potencial de unos 26,5 millones de usuarios citado en avisos y prensa.",
+    "fase": "Cifra actualizada",
+    "estado": "La aplicación está operativa; Yazio bloqueó el acceso, sustituyó credenciales técnicas, desvinculó Polar como precaución y notifica a los afectados.",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "personal",
+      "salud",
+      "compras"
+    ],
+    "datos": "Correos, datos de perfil, información de nutrición y actividad física, y ciertos datos de facturación y suscripción. No afectó contraseñas ni números completos de tarjeta o banco.",
+    "consejo": "Comprueba mensajes sobre suscripciones por la app y no facilites información personal por correo.",
+    "fuentes": [
+      [
+        "Yazio",
+        "Entidad",
+        "https://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach"
+      ],
+      [
+        "BleepingComputer",
+        "Prensa",
+        "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+      ],
+      [
+        "Business Insider",
+        "Prensa",
+        "https://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/"
+      ]
+    ],
+    "inicio": "2026-11-15",
+    "precision": "Día",
+    "deteccion": "2026-11-18",
+    "hito": {
+      "fecha": "2026-12-02",
+      "titulo": "Aviso inicial",
+      "texto": "Yazio informó de acceso indebido a datos de usuarios."
+    },
+    "cifraEvidencia": "VG-105-2"
   }
 ]

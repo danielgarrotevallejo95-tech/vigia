@@ -9,7 +9,7 @@ module.exports=(db,guardar)=>{
  const canales=require('../dist/novedades.json').avisos;
  const normal=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]+/g,' ').trim();
  for(const c of db.incidentes){
-  const estado=c.seguimiento.estado,p=partes[c.id],consulta='2026-12-20';
+  const estado=c.seguimiento.estado,p=partes[c.id],consulta=p?.consulta||'2026-12-20';
   if(p?.url)db.evidencias.push({incidente:c.id,id:c.id+'-oficial',url:p.url,clase:p.clase||'Entidad',fuente:p.fuente,consulta});
   if(c.id==='VG-074'){
    c.deteccion='2026-11';

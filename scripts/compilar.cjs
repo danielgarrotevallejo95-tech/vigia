@@ -7,8 +7,8 @@ db.evidencias=db.evidencias.filter(e=>e.id!=='VG-049-2');
 const root=path.join(__dirname,'../dist');
 fs.mkdirSync(path.join(root,'marcas'),{recursive:true});
 const iconos=require('../src/iconos.json');
-const originales={'murcia.es':'https://sede.murcia.es/sites/default/files/ayto.png','phonehouse.es':'https://phonehouse.vtexassets.com/assets/vtex/assets-builder/phonehouse.store-theme/5.14.5/seo/logo-phonehouse-organizacion___ca3aef26a12921e44570dcf2140c561e.png'};
-for(const [k,v] of Object.entries({PL:'Polonia',CZ:'Chequia',SK:'Eslovaquia',LT:'Lituania',DE:'Alemania'})){
+const originales={"kutxabank.es":"https://www.google.com/s2/favicons?domain=portal.kutxabank.es&sz=128","cajamar.es":"https://www.cajamar.es/frontend/img/ico/apple-icon-144x144.png","druni.es":"https://www.google.com/s2/favicons?domain=www.druni.es&sz=128","fidelity.co.uk":"https://www.google.com/s2/favicons?domain=www.fidelity.co.uk&sz=128","dickerdata.com.au":"https://www.google.com/s2/favicons?domain=www.dickerdata.com.au&sz=128","sompo-japan.co.jp":"https://www.google.com/s2/favicons?domain=www.sompo-japan.co.jp&sz=128","cgd.pt":"https://www.google.com/s2/favicons?domain=www.cgd.pt&sz=128","konami.com":"https://www.google.com/s2/favicons?domain=www.konami.com&sz=128","bpost.be":"https://www.google.com/s2/favicons?domain=www.bpost.be&sz=128","dgt.es":"https://www.google.com/s2/favicons?domain=www.dgt.es&sz=128",'murcia.es':'https://sede.murcia.es/sites/default/files/ayto.png','phonehouse.es':'https://phonehouse.vtexassets.com/assets/vtex/assets-builder/phonehouse.store-theme/5.14.5/seo/logo-phonehouse-organizacion___ca3aef26a12921e44570dcf2140c561e.png'};
+for(const [k,v] of Object.entries({PL:'Polonia',CZ:'Chequia',SK:'Eslovaquia',LT:'Lituania',DE:'Alemania',BE:'Bélgica'})){
  db.paises[k]=v;db.regiones[k]='Europa';
 }
 function entidadNueva(id,entidad,dominio,sector,pais,rol,incidente){
@@ -33,12 +33,13 @@ for(const r of require('../src/revisados.json')){
  db.geografia.push({incidente:id,iso:pais,criterio:'Referencia'});
  for(const iso of r.areas||[])db.geografia.push({incidente:id,iso,criterio:'Impacto operativo'});
  const h=r.hito||{fecha:null,titulo:'Inicio sin precisar',texto:'La fuente no precisa el inicio del incidente.'};
- const estado={fase:r.fase,fecha:referencia,texto:r.estado,evidencia};
- const cronologia=[{evidencia,...h},...(r.hitos||[]).map(x=>({...x,evidencia})),{fecha:referencia,titulo:r.fase,texto:r.estado,evidencia}].sort((a,b)=>(a.fecha||'Z').localeCompare(b.fecha||'Z'));
+ const fechaEstado=r.fechaEstado||referencia;
+ const estado={fase:r.fase,fecha:fechaEstado,texto:r.estado,evidencia};
+ const cronologia=[{evidencia,...h},...(r.hitos||[]).map(x=>({evidencia,...x})),{fecha:fechaEstado,titulo:r.fase,texto:r.estado,evidencia}].sort((a,b)=>(a.fecha||'Z').localeCompare(b.fecha||'Z'));
  const datos=[{tipo:r.grado,categorias:r.categorias,texto:r.datos,evidencia:r.evidenciaDatos||evidencia}];
  if(r.cifra){
   const [cantidad,unidad,matiz,nota,signo='']=r.cifra;
-  db.impacto.push({incidente:id,evidencia,cantidad,unidad,matiz,nota,signo,secundaria:false});
+  db.impacto.push({incidente:id,evidencia:r.cifraEvidencia||evidencia,cantidad,unidad,matiz,nota,signo,secundaria:false});
  }
  db.incidentes.push({id,entidad,pais,sector,referencia,inicio:r.inicio||null,precision:r.precision||null,deteccion:r.deteccion||null,tipo,resumen,consejo:{texto:r.consejo,evidencia,general:true},seguimiento:{estado,datos,cronologia,servicio:r.servicio||null,escala:!!(r.cifra&&r.cifra[0]>=1000000&&['personas','cuentas','usuarios','clientes','contratos'].includes(r.cifra[1]))}});
 }
