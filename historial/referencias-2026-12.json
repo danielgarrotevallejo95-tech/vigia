@@ -539,6 +539,11 @@
   "fuente": "Have I Been Pwned",
   "titulo": "Brecha incorporada a Have I Been Pwned · BreachForums (breached.st)"
  },
+ "https://haveibeenpwned.com/Breach/CCIJP": {
+  "fecha": "2026-12-24T16:26:38+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · CCIJP"
+ },
  "https://haveibeenpwned.com/Breach/DoorDash2026": {
   "fecha": "2026-12-07T06:46:10+00:00",
   "fuente": "Have I Been Pwned",
@@ -1055,9 +1060,9 @@
   "titulo": "España se queda sin estrenar coches: el ciberataque a la DGT frena las matriculaciones hasta nuevo aviso"
  },
  "https://www.xataka.com/movilidad/prisa-para-pagar-multas-trafico-ciberataque-a-dgt-obliga-a-ampliar-todos-plazos": {
-  "fecha": "2026-12-24T11:06:48+00:00",
+  "fecha": "2026-12-24T11:06:00+00:00",
   "fuente": "Xataka",
-  "titulo": "Sin prisa para pagar las multas de tráfico: el ciberataque a la DGT obliga a ampliar todos los plazos"
+  "titulo": "La DGT amplía los plazos de multas y trámites tras el ciberataque: \"hasta que los servicios se puedan restablecer de forma segura\""
  },
  "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer": {
   "fecha": "2026-12-23T17:30:29+00:00",

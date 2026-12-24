@@ -16,6 +16,18 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/CCIJP",
+      "titulo": "Brecha incorporada a Have I Been Pwned · CCIJP",
+      "fecha": "2026-12-24T16:26:38+00:00",
+      "dominio": "ccijp.fr",
+      "nombre": "CCIJP",
+      "incidente": "2026-12-21",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-CCIJP"
+    },
+    {
       "fuente": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
       "titulo": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -36,11 +48,11 @@
     {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/movilidad/prisa-para-pagar-multas-trafico-ciberataque-a-dgt-obliga-a-ampliar-todos-plazos",
-      "titulo": "Sin prisa para pagar las multas de tráfico: el ciberataque a la DGT obliga a ampliar todos los plazos",
-      "fecha": "2026-12-24T11:06:48+00:00",
+      "titulo": "La DGT amplía los plazos de multas y trámites tras el ciberataque: \"hasta que los servicios se puedan restablecer de forma segura\"",
+      "fecha": "2026-12-24T11:06:00+00:00",
       "categoria": "Otros",
       "pendiente": false,
-      "grupo": "sin prisa para pagar las multas de tráfico el ciberataque a la dgt obliga a ampliar todos los plazos-2026-12-24"
+      "grupo": "la dgt amplía los plazos de multas y trámites tras el ciberataque hasta que los servicios se puedan restablecer de forma segura-2026-12-24"
     },
     {
       "fuente": "Security.NL",
@@ -2296,19 +2308,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-24T14:59:03+00:00",
+  "sincronizado": "2026-12-24T16:58:09+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-24T14:59:03+00:00",
-    "RedesZone": "2026-12-24T14:59:03+00:00",
-    "Infosecurity Magazine": "2026-12-24T14:59:03+00:00",
-    "Security.NL": "2026-12-24T14:59:03+00:00",
-    "CCB Bélgica": "2026-12-24T14:59:03+00:00",
-    "Have I Been Pwned": "2026-12-24T14:59:03+00:00",
-    "brechas.es": "2026-12-24T14:59:03+00:00",
-    "INCIBE-CERT": "2026-12-24T14:59:03+00:00",
-    "INCIBE Ciudadanía": "2026-12-24T14:59:03+00:00",
-    "The Record": "2026-12-24T14:59:03+00:00",
-    "BleepingComputer": "2026-12-24T14:59:03+00:00",
-    "SecurityWeek": "2026-12-24T14:59:03+00:00"
+    "Xataka": "2026-12-24T16:58:09+00:00",
+    "RedesZone": "2026-12-24T16:58:09+00:00",
+    "Infosecurity Magazine": "2026-12-24T16:58:09+00:00",
+    "Security.NL": "2026-12-24T16:58:09+00:00",
+    "CCB Bélgica": "2026-12-24T16:58:09+00:00",
+    "Have I Been Pwned": "2026-12-24T16:58:09+00:00",
+    "brechas.es": "2026-12-24T16:58:09+00:00",
+    "INCIBE-CERT": "2026-12-24T16:58:09+00:00",
+    "INCIBE Ciudadanía": "2026-12-24T16:58:09+00:00",
+    "The Record": "2026-12-24T16:58:09+00:00",
+    "BleepingComputer": "2026-12-24T16:58:09+00:00",
+    "SecurityWeek": "2026-12-24T16:58:09+00:00"
   }
 }
