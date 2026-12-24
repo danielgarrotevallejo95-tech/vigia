@@ -64,6 +64,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de reservas de Barceló, usados en mensajes falsos"
  },
+ "https://brechas.es/brecha/bluesea-2026-12-24/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a las reservas de Blue Sea Hotels a través de Neobookings"
+ },
  "https://brechas.es/brecha/bricodepot-2026-12-21/": {
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -169,6 +174,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de viajeros de Interrail y DiscoverEU"
  },
+ "https://brechas.es/brecha/fideltour-2026-12-23/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a los contactos comerciales de Fideltour, proveedor de software para hoteles"
+ },
  "https://brechas.es/brecha/finutive-2026-11-13/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -234,6 +244,11 @@
   "fuente": "brechas.es",
   "titulo": "Datos de clientes de Hoteles Poseidón afectados por un ataque a un proveedor"
  },
+ "https://brechas.es/brecha/ikea-2026-12-17/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de clientes de IKEA en España a través de Yotpo"
+ },
  "https://brechas.es/brecha/institutmarques-2026-12-17/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -268,6 +283,16 @@
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Extracción de datos de aficionados de LaLiga y de varios clubes"
+ },
+ "https://brechas.es/brecha/ledger-2026-12-17/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de pedidos de clientes de Ledger a través de Yotpo"
+ },
+ "https://brechas.es/brecha/mancomunidadcentrosur-2025-12-02/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ransomware en la Mancomunidad Centro Sur de Fuerteventura"
  },
  "https://brechas.es/brecha/mapfre-2026-12-22/": {
   "fecha": "2026-12-23T00:00:00+00:00",
@@ -324,6 +349,11 @@
   "fuente": "brechas.es",
   "titulo": "Datos de clientes expuestos en un proveedor de recobro"
  },
+ "https://brechas.es/brecha/parquesantiago-2026-12-21/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Brecha en un proveedor de los apartamentos Parque Santiago, en Tenerife"
+ },
  "https://brechas.es/brecha/patagonia-2026-12-19/": {
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -359,6 +389,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso no autorizado a sistemas de Red.es, sin robo de datos detectado"
  },
+ "https://brechas.es/brecha/remarkable-2026-12-17/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de pedidos de clientes de reMarkable a través de Yotpo"
+ },
  "https://brechas.es/brecha/renfe-2026-12-18/": {
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -379,6 +414,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a facturas y datos de compras de clientes de SNIPES"
  },
+ "https://brechas.es/brecha/somenergia-2026-12-24/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de socios y clientes de la cooperativa Som Energia"
+ },
  "https://brechas.es/brecha/sorli-2026-12-10/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -398,6 +438,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de claves de la base de datos de TRESC, sin acceso a datos confirmado"
+ },
+ "https://brechas.es/brecha/tropipay-2026-12-23/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a TropiPay, que verifica la identidad de clientes de otras empresas"
  },
  "https://brechas.es/brecha/turismogalicia-2026-12-18/": {
   "fecha": "2026-12-20T00:00:00+00:00",
@@ -633,6 +678,11 @@
   "fecha": "2026-12-22T11:11:31+00:00",
   "fuente": "BleepingComputer",
   "titulo": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
+ },
+ "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
+  "fecha": "2026-12-24T14:00:43+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "KFC Japan warns of data breach affecting up to 17.45 million customers"
  },
  "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": {
   "fecha": "2026-12-19T15:17:34+00:00",

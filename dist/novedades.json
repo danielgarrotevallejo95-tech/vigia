@@ -8,14 +8,22 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "titulo": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "fecha": "2026-12-24T14:00:43+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "kfc japan warns of data breach affecting up to 17 45 million customers-2026-12-24"
+    },
     {
       "fuente": "SecurityWeek",
       "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
@@ -81,6 +89,33 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/tropipay-2026-12-23/",
+      "titulo": "Ciberataque a TropiPay, que verifica la identidad de clientes de otras empresas",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a tropipay que verifica la identidad de clientes de otras empresas-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/somenergia-2026-12-24/",
+      "titulo": "Acceso a datos de socios y clientes de la cooperativa Som Energia",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de socios y clientes de la cooperativa som energia-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/remarkable-2026-12-17/",
+      "titulo": "Acceso a datos de pedidos de clientes de reMarkable a través de Yotpo",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de pedidos de clientes de ledger a través de yotpo-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/platjadaro-2026-12-21/",
       "titulo": "Posible acceso a datos de la cita previa de Castell-Platja d'Aro",
       "fecha": "2026-12-24T00:00:00+00:00",
@@ -99,12 +134,66 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/parquesantiago-2026-12-21/",
+      "titulo": "Brecha en un proveedor de los apartamentos Parque Santiago, en Tenerife",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "brecha en un proveedor de los apartamentos parque santiago en tenerife-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/mancomunidadcentrosur-2025-12-02/",
+      "titulo": "Ransomware en la Mancomunidad Centro Sur de Fuerteventura",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "ransomware en la mancomunidad centro sur de fuerteventura-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/ledger-2026-12-17/",
+      "titulo": "Acceso a datos de pedidos de clientes de Ledger a través de Yotpo",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de pedidos de clientes de ledger a través de yotpo-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/ikea-2026-12-17/",
+      "titulo": "Robo de datos de clientes de IKEA en España a través de Yotpo",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de clientes de ikea en españa a través de yotpo-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/finutive-2026-11-13/",
       "titulo": "Acceso a documentos de clientes de la gestoría en línea Finutive",
       "fecha": "2026-12-24T00:00:00+00:00",
       "categoria": "Acceso",
       "pendiente": false,
       "grupo": "acceso a documentos de clientes de la gestoría en línea finutive-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/fideltour-2026-12-23/",
+      "titulo": "Acceso a los contactos comerciales de Fideltour, proveedor de software para hoteles",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a los contactos comerciales de fideltour proveedor de software para hoteles-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/bluesea-2026-12-24/",
+      "titulo": "Acceso a las reservas de Blue Sea Hotels a través de Neobookings",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a las reservas de blue sea hotels a través de neobookings-2026-12-24"
     },
     {
       "fuente": "brechas.es",
@@ -2207,19 +2296,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-24T13:11:31+00:00",
+  "sincronizado": "2026-12-24T14:59:03+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-24T13:11:31+00:00",
-    "RedesZone": "2026-12-24T13:11:31+00:00",
-    "Infosecurity Magazine": "2026-12-24T13:11:31+00:00",
-    "Security.NL": "2026-12-24T13:11:31+00:00",
-    "CCB Bélgica": "2026-12-24T13:11:31+00:00",
-    "Have I Been Pwned": "2026-12-24T13:11:31+00:00",
-    "brechas.es": "2026-12-24T13:11:31+00:00",
-    "INCIBE-CERT": "2026-12-24T13:11:31+00:00",
-    "INCIBE Ciudadanía": "2026-12-24T11:00:39+00:00",
-    "The Record": "2026-12-24T13:11:31+00:00",
-    "BleepingComputer": "2026-12-24T13:11:31+00:00",
-    "SecurityWeek": "2026-12-24T13:11:31+00:00"
+    "Xataka": "2026-12-24T14:59:03+00:00",
+    "RedesZone": "2026-12-24T14:59:03+00:00",
+    "Infosecurity Magazine": "2026-12-24T14:59:03+00:00",
+    "Security.NL": "2026-12-24T14:59:03+00:00",
+    "CCB Bélgica": "2026-12-24T14:59:03+00:00",
+    "Have I Been Pwned": "2026-12-24T14:59:03+00:00",
+    "brechas.es": "2026-12-24T14:59:03+00:00",
+    "INCIBE-CERT": "2026-12-24T14:59:03+00:00",
+    "INCIBE Ciudadanía": "2026-12-24T14:59:03+00:00",
+    "The Record": "2026-12-24T14:59:03+00:00",
+    "BleepingComputer": "2026-12-24T14:59:03+00:00",
+    "SecurityWeek": "2026-12-24T14:59:03+00:00"
   }
 }
