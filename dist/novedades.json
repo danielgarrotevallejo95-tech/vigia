@@ -7,15 +7,32 @@
     "CCB Bélgica",
     "Have I Been Pwned",
     "brechas.es",
+    "INCIBE-CERT",
     "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE-CERT"
-  ],
+  "fallos": [],
   "avisos": [
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones",
+      "titulo": "España se queda sin estrenar coches: el ciberataque a la DGT frena las matriculaciones hasta nuevo aviso",
+      "fecha": "2026-12-24T08:30:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "españa se queda sin estrenar coches el ciberataque a la dgt frena las matriculaciones hasta nuevo aviso-2026-12-24"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners",
+      "titulo": "Datalek Oldenzaal raakt burgerservicenummers duizenden inwoners",
+      "fecha": "2026-12-24T07:34:22+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "datalek oldenzaal raakt burgerservicenummers duizenden inwoners-2026-12-24"
+    },
     {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/seguridad/endesa-empezo-2026-ciberataque-va-a-cerrar-acceso-no-autorizado-nombre-telefono-dni-robados",
@@ -24,6 +41,42 @@
       "categoria": "Acceso",
       "pendiente": false,
       "grupo": "endesa empezó 2026 con un ciberataque lo va a cerrar con un acceso no autorizado nombre teléfono y dni robados-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/visiotech-2026-12-23/",
+      "titulo": "Descarga de datos de clientes del mayorista de videovigilancia Visiotech",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "descarga de datos de clientes del mayorista de videovigilancia visiotech-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/pixmania-2026-12-23/",
+      "titulo": "Ciberataque a la tienda de electrónica Pixmania con datos de clientes",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "ciberataque a la tienda de electrónica pixmania con datos de clientes-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/finutive-2026-11-13/",
+      "titulo": "Acceso a documentos de clientes de la gestoría en línea Finutive",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a documentos de clientes de la gestoría en línea finutive-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/avanzazaragoza-2026-12-21/",
+      "titulo": "Ciberataque a Avanza, la concesionaria del autobús urbano de Zaragoza",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a avanza la concesionaria del autobús urbano de zaragoza-2026-12-24"
     },
     {
       "fuente": "The Record",
@@ -2090,19 +2143,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-24T07:20:50+00:00",
+  "sincronizado": "2026-12-24T09:00:18+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-24T07:20:50+00:00",
-    "RedesZone": "2026-12-24T07:20:50+00:00",
-    "Infosecurity Magazine": "2026-12-24T07:20:50+00:00",
-    "Security.NL": "2026-12-24T07:20:50+00:00",
-    "CCB Bélgica": "2026-12-24T07:20:50+00:00",
-    "Have I Been Pwned": "2026-12-24T07:20:50+00:00",
-    "brechas.es": "2026-12-24T07:20:50+00:00",
-    "INCIBE-CERT": "2026-12-24T05:02:41+00:00",
-    "INCIBE Ciudadanía": "2026-12-24T07:20:50+00:00",
-    "The Record": "2026-12-24T07:20:50+00:00",
-    "BleepingComputer": "2026-12-24T07:20:50+00:00",
-    "SecurityWeek": "2026-12-24T07:20:50+00:00"
+    "Xataka": "2026-12-24T09:00:18+00:00",
+    "RedesZone": "2026-12-24T09:00:18+00:00",
+    "Infosecurity Magazine": "2026-12-24T09:00:18+00:00",
+    "Security.NL": "2026-12-24T09:00:18+00:00",
+    "CCB Bélgica": "2026-12-24T09:00:18+00:00",
+    "Have I Been Pwned": "2026-12-24T09:00:18+00:00",
+    "brechas.es": "2026-12-24T09:00:18+00:00",
+    "INCIBE-CERT": "2026-12-24T09:00:18+00:00",
+    "INCIBE Ciudadanía": "2026-12-24T09:00:18+00:00",
+    "The Record": "2026-12-24T09:00:18+00:00",
+    "BleepingComputer": "2026-12-24T09:00:18+00:00",
+    "SecurityWeek": "2026-12-24T09:00:18+00:00"
   }
 }

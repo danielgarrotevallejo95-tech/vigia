@@ -49,6 +49,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de contribuyentes de la agencia tributaria balear"
  },
+ "https://brechas.es/brecha/avanzazaragoza-2026-12-21/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a Avanza, la concesionaria del autobús urbano de Zaragoza"
+ },
  "https://brechas.es/brecha/ayuntamientomurcia-2026-12-19/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -163,6 +168,11 @@
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de viajeros de Interrail y DiscoverEU"
+ },
+ "https://brechas.es/brecha/finutive-2026-11-13/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a documentos de clientes de la gestoría en línea Finutive"
  },
  "https://brechas.es/brecha/fisersa-2026-12-11/": {
   "fecha": "2026-12-22T00:00:00+00:00",
@@ -319,6 +329,11 @@
   "fuente": "brechas.es",
   "titulo": "Descarga de datos de pedidos de clientes de Patagonia a través de Yotpo"
  },
+ "https://brechas.es/brecha/pixmania-2026-12-23/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a la tienda de electrónica Pixmania con datos de clientes"
+ },
  "https://brechas.es/brecha/porthotels-2026-12-16/": {
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -423,6 +438,11 @@
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Incidente de seguridad con posibles datos de clientes de Vincci Hoteles"
+ },
+ "https://brechas.es/brecha/visiotech-2026-12-23/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Descarga de datos de clientes del mayorista de videovigilancia Visiotech"
  },
  "https://brechas.es/brecha/wecity-2026-12-22/": {
   "fecha": "2026-12-22T00:00:00+00:00",
@@ -874,6 +894,11 @@
   "fuente": "Security.NL",
   "titulo": "AT&T schikt zaak over twee grote datalekken voor 59 miljoen dollar"
  },
+ "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners": {
+  "fecha": "2026-12-24T07:34:22+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Datalek Oldenzaal raakt burgerservicenummers duizenden inwoners"
+ },
  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
   "fecha": "2026-12-22T12:26:58+00:00",
   "fuente": "SecurityWeek",
@@ -943,6 +968,11 @@
   "fecha": "2026-12-22T10:10:50+00:00",
   "fuente": "Xataka",
   "titulo": "Edenred decide apagar parte de sus apps de noche y en fin de semana ante la ola de ciberataques. La UE acaba de recomendar algo muy parecido"
+ },
+ "https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones": {
+  "fecha": "2026-12-24T08:30:00+00:00",
+  "fuente": "Xataka",
+  "titulo": "España se queda sin estrenar coches: el ciberataque a la DGT frena las matriculaciones hasta nuevo aviso"
  },
  "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer": {
   "fecha": "2026-12-23T17:30:29+00:00",
