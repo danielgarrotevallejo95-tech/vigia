@@ -544,6 +544,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.cyberattaque.org/les-commandes-des-clients-demma-exposees-apres-le-piratage-de-yotpo/": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.dickerdata.com.au/blog/cyber-security-incident-update": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.eldiario.es/tecnologia/audiencia-nacional-confirma-multa-air-europa-grave-robo-datos-personales-similar-2023_1_11562773.html": {
   "fecha": "2026-12-23T20:52:30+00:00",
   "codigo": 200,
@@ -564,6 +574,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.elperiodicodeceuta.es/endesa-alerta-de-un-ciberataque-en-un-proveedor-que-deja-al-descubierto-nombres-telefonos-y-dni-de-clientes-de-endesa-energia-y-energia-xxi/": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.escudodigital.com/ciberseguridad/aseguradoras-mapfre-occident-brechas-datos.html": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.escudodigital.com/ciberseguridad/milanuncios-brecha-datos.html": {
   "fecha": "2026-12-23T20:52:30+00:00",
   "codigo": 200,
@@ -571,6 +591,11 @@
  },
  "https://www.escudodigital.com/ciberseguridad/movistar-confirma-ha-sufrido-fallo-seguridad-ya-ha-sido-subsanado.html": {
   "fecha": "2026-12-23T22:49:52+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.europapress.es/economia/finanzas-00340/noticia-occident-sufre-acceso-no-autorizado-datos-personales-tipos-poliza-contratados-20261222132007.html": {
+  "fecha": "2026-12-24T13:11:32+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -599,6 +624,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.fidelity.co.uk/customer-communication/": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.ftc.gov/news-events/news/press-releases/2019/07/equifax-pay-575-million-part-settlement-ftc-cfpb-states-related-2017-data-breach?src_trk=em67b3d4b2f0e517.34971636127999325": {
   "fecha": "2026-12-23T20:52:30+00:00",
   "codigo": 404,
@@ -621,6 +651,11 @@
  },
  "https://www.grifols.com/en/view-news/-/news/cybersecurity-incident": {
   "fecha": "2026-12-23T22:49:52+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/21/ataque-informatico-provoca-afecciones-aplicacion-avanza-zaragoza-como-afecta-los-usuarios-2078878.html": {
+  "fecha": "2026-12-24T13:11:32+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -669,8 +704,23 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://www.itpro.com/cyber-resilience/cyber-attacks/sainsburys-cyber-attack-supermarket-chain-confirms-customer-data-stolen-in-cyber-attack-heres-what-we-know-so-far": {
   "fecha": "2026-12-24T01:16:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.konami.com/games/corporate/ja/news/notice/20261217/": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.konami.com/games/corporate/ja/news/notice/20261223faq/": {
+  "fecha": "2026-12-24T13:11:32+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -829,6 +879,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.rtve.es/noticias/20261222/kutxabank-detecta-ciberataque-acceso-datos-personales-clientes-formularios-contacto/17370691.shtml": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.santander.com/en/stories/statement": {
   "fecha": "2026-12-24T05:02:42+00:00",
   "codigo": 200,
@@ -846,6 +901,11 @@
  },
  "https://www.sec.gov/Archives/edgar/data/1335258/000133525824000081/lyv-20240520.htm": {
   "fecha": "2026-12-24T07:20:50+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm": {
+  "fecha": "2026-12-24T13:11:32+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -894,9 +954,29 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.sernac.cl/portal/609/articles-88510_archivo_01.pdf#page=1": {
   "fecha": "2026-12-24T07:20:50+00:00",
   "codigo": 0,
+  "veces": 0
+ },
+ "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://www.sompo-japan.co.jp/announce/2026/202612_02/": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://www.suntory.co.jp/note/detail/261223_008220.html": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.uab.cat/doc/informe-ciberatac-claustre-des21": {
@@ -931,6 +1011,16 @@
  },
  "https://www.vodafone.pt/press-releases/2022/2/vodafone-portugal-alvo-de-ciberataque.html": {
   "fecha": "2026-12-24T09:00:22+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/": {
+  "fecha": "2026-12-24T13:11:32+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones": {
+  "fecha": "2026-12-24T13:11:32+00:00",
   "codigo": 200,
   "veces": 0
  },

@@ -8,13 +8,32 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
-    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [],
+  "fallos": [
+    "INCIBE Ciudadanía"
+  ],
   "avisos": [
+    {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "titulo": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "fecha": "2026-12-24T12:19:04+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "scylladb cloud breach exposes customer data and source code-2026-12-24"
+    },
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/movilidad/prisa-para-pagar-multas-trafico-ciberataque-a-dgt-obliga-a-ampliar-todos-plazos",
+      "titulo": "Sin prisa para pagar las multas de tráfico: el ciberataque a la DGT obliga a ampliar todos los plazos",
+      "fecha": "2026-12-24T11:06:48+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "sin prisa para pagar las multas de tráfico el ciberataque a la dgt obliga a ampliar todos los plazos-2026-12-24"
+    },
     {
       "fuente": "Security.NL",
       "url": "https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk",
@@ -45,11 +64,11 @@
     {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/seguridad/endesa-empezo-2026-ciberataque-va-a-cerrar-acceso-no-autorizado-nombre-telefono-dni-robados",
-      "titulo": "Endesa empezó 2026 con un ciberataque. Lo va a cerrar con un acceso no autorizado: nombre, teléfono y DNI, robados",
-      "fecha": "2026-12-24T06:47:03+00:00",
+      "titulo": "Endesa empezó 2026 con un ciberataque. Lo va a cerrar con otro acceso no autorizado: nombre, teléfono y DNI, robados",
+      "fecha": "2026-12-24T06:47:00+00:00",
       "categoria": "Acceso",
       "pendiente": false,
-      "grupo": "endesa empezó 2026 con un ciberataque lo va a cerrar con un acceso no autorizado nombre teléfono y dni robados-2026-12-24"
+      "grupo": "endesa empezó 2026 con un ciberataque lo va a cerrar con otro acceso no autorizado nombre teléfono y dni robados-2026-12-24"
     },
     {
       "fuente": "brechas.es",
@@ -2188,19 +2207,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-24T11:00:39+00:00",
+  "sincronizado": "2026-12-24T13:11:31+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-24T11:00:39+00:00",
-    "RedesZone": "2026-12-24T11:00:39+00:00",
-    "Infosecurity Magazine": "2026-12-24T11:00:39+00:00",
-    "Security.NL": "2026-12-24T11:00:39+00:00",
-    "CCB Bélgica": "2026-12-24T11:00:39+00:00",
-    "Have I Been Pwned": "2026-12-24T11:00:39+00:00",
-    "brechas.es": "2026-12-24T11:00:39+00:00",
-    "INCIBE-CERT": "2026-12-24T11:00:39+00:00",
+    "Xataka": "2026-12-24T13:11:31+00:00",
+    "RedesZone": "2026-12-24T13:11:31+00:00",
+    "Infosecurity Magazine": "2026-12-24T13:11:31+00:00",
+    "Security.NL": "2026-12-24T13:11:31+00:00",
+    "CCB Bélgica": "2026-12-24T13:11:31+00:00",
+    "Have I Been Pwned": "2026-12-24T13:11:31+00:00",
+    "brechas.es": "2026-12-24T13:11:31+00:00",
+    "INCIBE-CERT": "2026-12-24T13:11:31+00:00",
     "INCIBE Ciudadanía": "2026-12-24T11:00:39+00:00",
-    "The Record": "2026-12-24T11:00:39+00:00",
-    "BleepingComputer": "2026-12-24T11:00:39+00:00",
-    "SecurityWeek": "2026-12-24T11:00:39+00:00"
+    "The Record": "2026-12-24T13:11:31+00:00",
+    "BleepingComputer": "2026-12-24T13:11:31+00:00",
+    "SecurityWeek": "2026-12-24T13:11:31+00:00"
   }
 }

@@ -974,6 +974,11 @@
   "fuente": "SecurityWeek",
   "titulo": "Quest Diagnostics Data Breach Impacts 2.45 Million People"
  },
+ "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
+  "fecha": "2026-12-24T12:19:04+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
+ },
  "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/": {
   "fecha": "2026-12-23T11:49:58+00:00",
   "fuente": "SecurityWeek",
@@ -999,6 +1004,11 @@
   "fuente": "Xataka",
   "titulo": "España se queda sin estrenar coches: el ciberataque a la DGT frena las matriculaciones hasta nuevo aviso"
  },
+ "https://www.xataka.com/movilidad/prisa-para-pagar-multas-trafico-ciberataque-a-dgt-obliga-a-ampliar-todos-plazos": {
+  "fecha": "2026-12-24T11:06:48+00:00",
+  "fuente": "Xataka",
+  "titulo": "Sin prisa para pagar las multas de tráfico: el ciberataque a la DGT obliga a ampliar todos los plazos"
+ },
  "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer": {
   "fecha": "2026-12-23T17:30:29+00:00",
   "fuente": "Xataka",
@@ -1015,9 +1025,9 @@
   "titulo": "La DGT sufre un ciberataque y tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan"
  },
  "https://www.xataka.com/seguridad/endesa-empezo-2026-ciberataque-va-a-cerrar-acceso-no-autorizado-nombre-telefono-dni-robados": {
-  "fecha": "2026-12-24T06:47:03+00:00",
+  "fecha": "2026-12-24T06:47:00+00:00",
   "fuente": "Xataka",
-  "titulo": "Endesa empezó 2026 con un ciberataque. Lo va a cerrar con un acceso no autorizado: nombre, teléfono y DNI, robados"
+  "titulo": "Endesa empezó 2026 con un ciberataque. Lo va a cerrar con otro acceso no autorizado: nombre, teléfono y DNI, robados"
  },
  "https://www.xataka.com/seguridad/kutxabank-caixa-geral-depositos-mayor-banco-portugal-victimas-nuevos-ciberataques": {
   "fecha": "2026-12-22T09:08:00+00:00",
