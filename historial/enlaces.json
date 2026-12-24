@@ -529,6 +529,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
+  "fecha": "2026-12-24T18:58:38+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
   "fecha": "2026-12-24T11:00:39+00:00",
   "codigo": 200,
@@ -595,37 +600,37 @@
   "veces": 0
  },
  "https://www.clinicbarcelona.org/noticias/el-incidente-de-filtracion-de-datos-no-ha-supuesto-la-perdida-de-datos-y-por-tanto-el-hospital-clinic-de-barcelona-no-pedira-informacion-a-los-pacientes": {
-  "fecha": "2026-12-23T20:52:30+00:00",
+  "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.clinicbarcelona.org/prensa/ultima-hora/ciberataque-al-hospital-clinic-de-barcelona": {
-  "fecha": "2026-12-23T20:52:30+00:00",
+  "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.cnil.fr/en/sanction-free-2026": {
-  "fecha": "2026-12-23T20:52:30+00:00",
+  "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.cnil.fr/fr/france-travail-la-cnil-enquete-sur-la-fuite-de-donnees-et-donne-des-conseils-pour-se-proteger": {
-  "fecha": "2026-12-23T20:52:30+00:00",
+  "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.cnil.fr/fr/violation-de-donnees-sanction-5millions-france-travail": {
-  "fecha": "2026-12-23T20:52:30+00:00",
+  "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B97d364a5-65a5-4888-81af-7b2e8d5dd8b7%7D#page=21": {
-  "fecha": "2026-12-23T20:52:30+00:00",
+  "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.coinbase.com/blog/protecting-our-customers-standing-up-to-extortionists": {
-  "fecha": "2026-12-23T20:52:30+00:00",
+  "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -645,7 +650,7 @@
   "veces": 0
  },
  "https://www.eldiario.es/tecnologia/audiencia-nacional-confirma-multa-air-europa-grave-robo-datos-personales-similar-2023_1_11562773.html": {
-  "fecha": "2026-12-23T20:52:30+00:00",
+  "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -794,6 +799,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/": {
+  "fecha": "2026-12-24T18:58:38+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./": {
   "fecha": "2026-12-24T13:11:32+00:00",
   "codigo": 403,
@@ -864,6 +874,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.matchworks.com.au/news/data-breach-december-2026/": {
+  "fecha": "2026-12-24T18:58:38+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.medibank.com.au/livebetter/newsroom/post/medibank-cybercrime-update1Dec": {
   "fecha": "2026-12-24T02:59:41+00:00",
   "codigo": 200,
@@ -877,6 +892,11 @@
  "https://www.ncsc.gov.ie/pdfs/HSE_Conti_140521_UPDATE.pdf": {
   "fecha": "2026-12-24T02:59:41+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem": {
+  "fecha": "2026-12-24T18:58:38+00:00",
+  "codigo": 429,
   "veces": 0
  },
  "https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus": {
@@ -939,6 +959,11 @@
   "codigo": 401,
   "veces": 0
  },
+ "https://www.reuters.com/legal/litigation/australias-praemiums-wealth-management-platform-hit-by-cyberattack-2026-12-23/": {
+  "fecha": "2026-12-24T18:58:38+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
  "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/": {
   "fecha": "2026-12-24T05:02:42+00:00",
   "codigo": 401,
@@ -974,6 +999,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.rtve.es/noticias/20261224/dgt-amplia-plazos-tramites-telematicos-tras-ciberataque/17373605.shtml": {
+  "fecha": "2026-12-24T18:58:38+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.santander.com/en/stories/statement": {
   "fecha": "2026-12-24T05:02:42+00:00",
   "codigo": 200,
@@ -981,6 +1011,11 @@
  },
  "https://www.saude.ms.gov.br/ses-informa-a-volta-de-notificacao-de-casos-e-obitos-por-covid-19-mas-conectesus-segue-fora-do-ar/": {
   "fecha": "2026-12-24T05:02:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/": {
+  "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1049,6 +1084,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners": {
+  "fecha": "2026-12-24T18:58:38+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
+  "fecha": "2026-12-24T18:58:38+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.sernac.cl/portal/609/articles-88510_archivo_01.pdf#page=1": {
   "fecha": "2026-12-24T07:20:50+00:00",
   "codigo": 0,
@@ -1067,6 +1112,11 @@
  "https://www.suntory.co.jp/note/detail/261223_008220.html": {
   "fecha": "2026-12-24T13:11:32+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked": {
+  "fecha": "2026-12-24T18:58:38+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.uab.cat/doc/informe-ciberatac-claustre-des21": {

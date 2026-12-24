@@ -119,6 +119,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/sevibe-2026-12-24/",
+      "titulo": "Ciberataque al banco de cordón umbilical Sevibe Cells con datos de clientes",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "ciberataque al banco de cordón umbilical sevibe cells con datos de clientes-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/remarkable-2026-12-17/",
       "titulo": "Acceso a datos de pedidos de clientes de reMarkable a través de Yotpo",
       "fecha": "2026-12-24T00:00:00+00:00",
@@ -182,6 +191,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/iberia-2026-12-24/",
+      "titulo": "Robo de datos de clientes en el sistema de equipaje extraviado de Iberia",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de clientes en el sistema de equipaje extraviado de iberia-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/finutive-2026-11-13/",
       "titulo": "Acceso a documentos de clientes de la gestoría en línea Finutive",
       "fecha": "2026-12-24T00:00:00+00:00",
@@ -197,6 +215,24 @@
       "categoria": "Acceso",
       "pendiente": false,
       "grupo": "acceso a los contactos comerciales de fideltour proveedor de software para hoteles-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/dogfydiet-2026-12-24/",
+      "titulo": "Acceso a datos de clientes de Dogfy Diet, la marca de comida para perros",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de clientes de dogfy diet la marca de comida para perros-2026-12-24"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/destinia-2026-11-18/",
+      "titulo": "Robo de datos de tarjetas de clientes de la agencia de viajes Destinia",
+      "fecha": "2026-12-24T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "robo de datos de tarjetas de clientes de la agencia de viajes destinia-2026-12-24"
     },
     {
       "fuente": "brechas.es",
@@ -2308,19 +2344,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-24T17:05:26+00:00",
+  "sincronizado": "2026-12-24T18:58:35+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-24T17:05:26+00:00",
-    "RedesZone": "2026-12-24T17:05:26+00:00",
-    "Infosecurity Magazine": "2026-12-24T17:05:26+00:00",
-    "Security.NL": "2026-12-24T17:05:26+00:00",
-    "CCB Bélgica": "2026-12-24T17:05:26+00:00",
-    "Have I Been Pwned": "2026-12-24T17:05:26+00:00",
-    "brechas.es": "2026-12-24T17:05:26+00:00",
-    "INCIBE-CERT": "2026-12-24T17:05:26+00:00",
-    "INCIBE Ciudadanía": "2026-12-24T17:05:26+00:00",
-    "The Record": "2026-12-24T17:05:26+00:00",
-    "BleepingComputer": "2026-12-24T17:05:26+00:00",
-    "SecurityWeek": "2026-12-24T17:05:26+00:00"
+    "Xataka": "2026-12-24T18:58:35+00:00",
+    "RedesZone": "2026-12-24T18:58:35+00:00",
+    "Infosecurity Magazine": "2026-12-24T18:58:35+00:00",
+    "Security.NL": "2026-12-24T18:58:35+00:00",
+    "CCB Bélgica": "2026-12-24T18:58:35+00:00",
+    "Have I Been Pwned": "2026-12-24T18:58:35+00:00",
+    "brechas.es": "2026-12-24T18:58:35+00:00",
+    "INCIBE-CERT": "2026-12-24T18:58:35+00:00",
+    "INCIBE Ciudadanía": "2026-12-24T18:58:35+00:00",
+    "The Record": "2026-12-24T18:58:35+00:00",
+    "BleepingComputer": "2026-12-24T18:58:35+00:00",
+    "SecurityWeek": "2026-12-24T18:58:35+00:00"
   }
 }

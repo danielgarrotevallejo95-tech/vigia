@@ -119,6 +119,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a facturas y datos de compras de clientes de Deichmann"
  },
+ "https://brechas.es/brecha/destinia-2026-11-18/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de tarjetas de clientes de la agencia de viajes Destinia"
+ },
  "https://brechas.es/brecha/dgt-2026-12-21/": {
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -138,6 +143,11 @@
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "DNI y patologías de opositores, en la web de la Diputación de Cádiz"
+ },
+ "https://brechas.es/brecha/dogfydiet-2026-12-24/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de clientes de Dogfy Diet, la marca de comida para perros"
  },
  "https://brechas.es/brecha/domoblock-2026-10-16/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -243,6 +253,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Datos de clientes de Hoteles Poseidón afectados por un ataque a un proveedor"
+ },
+ "https://brechas.es/brecha/iberia-2026-12-24/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de clientes en el sistema de equipaje extraviado de Iberia"
  },
  "https://brechas.es/brecha/ikea-2026-12-17/": {
   "fecha": "2026-12-24T00:00:00+00:00",
@@ -408,6 +423,11 @@
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de clientes de Rolex, con su DNI y su dirección"
+ },
+ "https://brechas.es/brecha/sevibe-2026-12-24/": {
+  "fecha": "2026-12-24T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque al banco de cordón umbilical Sevibe Cells con datos de clientes"
  },
  "https://brechas.es/brecha/snipes-2026-11-25/": {
   "fecha": "2026-12-20T00:00:00+00:00",
