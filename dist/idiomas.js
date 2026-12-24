@@ -6,6 +6,10 @@ Extracción de datos en proveedor|Extracció de dades en proveïdor|Data exfiltr
 Videojuegos|Videojocs|Video games
 Alimentación y bebidas|Alimentació i begudes|Food and beverages
 Bélgica|Bèlgica|Belgium
+Suiza|Suïssa|Switzerland
+Singapur|Singapur|Singapore
+Servicios de empleo|Serveis d’ocupació|Employment services
+Máximo potencial|Màxim potencial|Potential maximum
 Elegir país|Triar país|Select country
 Última actualización|Darrera actualització|Last update
 Parcial|Parcial|Partial
