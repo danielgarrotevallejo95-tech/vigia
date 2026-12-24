@@ -4,6 +4,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://aesyc.com/observatorio-ciberataques-espana/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://agenciabrasil.ebc.com.br/saude/noticia/2021-12/sites-e-aplicativo-do-ministerio-da-saude-sofrem-ataque-cibernetico": {
   "fecha": "2026-12-24T01:16:19+00:00",
   "codigo": 200,
@@ -19,6 +24,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf": {
+  "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://assets.laliga.com/assets/2026/12/11/originals/2bc4486b3f4129521227e5b8ea1ad0ad.pdf#page=1": {
   "fecha": "2026-12-24T01:16:19+00:00",
   "codigo": 200,
@@ -26,6 +36,11 @@
  },
  "https://bandaancha.eu/articulos/filtracion-datos-bancarios-clientes-11324": {
   "fecha": "2026-12-24T01:16:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://blog.nacex.es/2026/incidente-de-ciberseguridad-en-nacex/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -39,8 +54,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/druni-2026-12-23/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/elejido-2026-12-19/": {
   "fecha": "2026-12-24T02:59:41+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/emma-2026-12-23/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -49,8 +74,33 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/gofit-2026-12-22/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/heymondo-2026-12-23/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/hostelworld-2026-12-16/": {
   "fecha": "2026-12-24T02:59:41+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/mapfre-2026-12-22/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/nacex-2026-12-22/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/occident-2026-12-22/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -61,6 +111,11 @@
  },
  "https://brechas.es/brecha/tresc-2026-12-19/": {
   "fecha": "2026-12-24T05:02:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/upv-2026-12-22/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -77,6 +132,11 @@
  "https://cadenaser.com/nacional/2026/12/19/la-entidad-publica-redes-detecta-un-acceso-no-autorizado-a-sus-sistemas-aunque-descarta-una-filtracion-de-datos-personales-cadena-ser/": {
   "fecha": "2026-12-24T05:02:42+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://casiouksupport.zendesk.com/hc/en-gb/articles/32780360370716-Yotpo-Security-Incident": {
+  "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://ciberseguridad.castillalamancha.es/noticias/iberia-denuncia-haber-sufrido-un-ciberataque-y-confirma-la-exposicion-de-datos-de-clientes": {
@@ -111,6 +171,11 @@
  },
  "https://efe.com/economia/2026-12-15/division-medios-pago-nuek-indra-sufre-ciberataque-afecta-servicios/": {
   "fecha": "2026-12-24T07:20:50+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://efe.com/economia/2026-12-21/kutxabank-incidencia-seguridad-servidores-formularios/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -154,6 +219,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://facua.org/noticias/una-brecha-de-seguridad-en-brico-depot-expone-los-datos-personales-de-sus-clientes/": {
+  "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://gls-group.com/ES/es/gls-informa/avisos/aviso.html/": {
   "fecha": "2026-12-23T16:58:54+00:00",
   "codigo": 200,
@@ -161,6 +231,16 @@
  },
  "https://help.ticketmaster.com/hc/en-us/articles/26110487861137-Ticketmaster-Data-Security-Incident": {
   "fecha": "2026-12-23T16:58:54+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach": {
+  "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US": {
+  "fecha": "2026-12-24T09:25:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -174,6 +254,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://itch.io/docs/general/security-incident-2026": {
+  "fecha": "2026-12-24T09:25:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://maldita.es/desinfo/20261123/renfe-viajeros-informo-publicamente-de-un-incidente-de-ciberseguridad-el-28-de-septiembre-de-2026-y-advierte-de-posibles-estafas-a-sus-clientes/": {
   "fecha": "2026-12-23T16:58:54+00:00",
   "codigo": 200,
@@ -181,6 +266,11 @@
  },
  "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze": {
   "fecha": "2026-12-23T16:58:54+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://news.landal.com/informatie-over-een-data-incident-bij-roompot-nu-onderdeel-van-landal": {
+  "fecha": "2026-12-24T09:25:04+00:00",
   "codigo": 200,
   "veces": 0
  },
