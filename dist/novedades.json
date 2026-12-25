@@ -16,6 +16,24 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/mistral-2026-12-24/",
+      "titulo": "Acceso a entornos de trabajo de usuarios de Vibe, el asistente de Mistral",
+      "fecha": "2026-12-25T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a entornos de trabajo de usuarios de vibe el asistente de mistral-2026-12-25"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/dibaq-2026-12-24/",
+      "titulo": "Intento de acceso a la tienda en línea de Dibaq con posibles datos de clientes",
+      "fecha": "2026-12-25T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "intento de acceso a la tienda en línea de dibaq con posibles datos de clientes-2026-12-25"
+    },
+    {
       "fuente": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "titulo": "Singapore healthcare data breach impacts 1.1 million people",
@@ -2362,19 +2380,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-24T22:54:27+00:00",
+  "sincronizado": "2026-12-25T01:16:47+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-24T22:54:27+00:00",
-    "RedesZone": "2026-12-24T22:54:27+00:00",
-    "Infosecurity Magazine": "2026-12-24T22:54:27+00:00",
-    "Security.NL": "2026-12-24T22:54:27+00:00",
-    "CCB Bélgica": "2026-12-24T22:54:27+00:00",
-    "Have I Been Pwned": "2026-12-24T22:54:27+00:00",
-    "brechas.es": "2026-12-24T22:54:27+00:00",
-    "INCIBE-CERT": "2026-12-24T22:54:27+00:00",
-    "INCIBE Ciudadanía": "2026-12-24T22:54:27+00:00",
-    "The Record": "2026-12-24T22:54:27+00:00",
-    "BleepingComputer": "2026-12-24T22:54:27+00:00",
-    "SecurityWeek": "2026-12-24T22:54:27+00:00"
+    "Xataka": "2026-12-25T01:16:47+00:00",
+    "RedesZone": "2026-12-25T01:16:47+00:00",
+    "Infosecurity Magazine": "2026-12-25T01:16:47+00:00",
+    "Security.NL": "2026-12-25T01:16:47+00:00",
+    "CCB Bélgica": "2026-12-25T01:16:47+00:00",
+    "Have I Been Pwned": "2026-12-25T01:16:47+00:00",
+    "brechas.es": "2026-12-25T01:16:47+00:00",
+    "INCIBE-CERT": "2026-12-25T01:16:47+00:00",
+    "INCIBE Ciudadanía": "2026-12-25T01:16:47+00:00",
+    "The Record": "2026-12-25T01:16:47+00:00",
+    "BleepingComputer": "2026-12-25T01:16:47+00:00",
+    "SecurityWeek": "2026-12-25T01:16:47+00:00"
   }
 }

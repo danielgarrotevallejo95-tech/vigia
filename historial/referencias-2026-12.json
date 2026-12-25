@@ -129,6 +129,11 @@
   "fuente": "brechas.es",
   "titulo": "Ciberataque a la DGT que deja sin servicio miDGT y la sede electrónica"
  },
+ "https://brechas.es/brecha/dibaq-2026-12-24/": {
+  "fecha": "2026-12-25T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Intento de acceso a la tienda en línea de Dibaq con posibles datos de clientes"
+ },
  "https://brechas.es/brecha/dingus-2026-12-01/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -323,6 +328,11 @@
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso no autorizado a datos de usuarios de Milanuncios"
+ },
+ "https://brechas.es/brecha/mistral-2026-12-24/": {
+  "fecha": "2026-12-25T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a entornos de trabajo de usuarios de Vibe, el asistente de Mistral"
  },
  "https://brechas.es/brecha/mondoconvenienza-2026-12-15/": {
   "fecha": "2026-12-20T00:00:00+00:00",
