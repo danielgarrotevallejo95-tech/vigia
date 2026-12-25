@@ -490,21 +490,21 @@
   {
     "id": "VG-072",
     "revision": "2026-12-25",
-    "entidad": "Yotpo · T. M. Lewin, Liverpool FC, Wimbledon, Casio, Brico Dépôt y Emma, IKEA (Ingka Group), Ledger y reMarkable",
+    "entidad": "Yotpo · T. M. Lewin, Liverpool FC, Wimbledon, Casio, Brico Dépôt y Emma, IKEA (Ingka Group), Ledger y reMarkable y otras marcas (Coop, Alpinestars, Yepoda, Kmart)",
     "slug": "tm-lewin",
     "pais": "GB",
     "sector": "Comercio",
     "referencia": "2026-12-18",
     "tipo": "Incidente en un proveedor",
-    "resumen": "Un mismo incidente en el proveedor de marketing y valoraciones Yotpo motivó avisos de varias marcas. Esta semana se añadieron comunicaciones de Casio, Brico Dépôt y Emma; no son ataques independientes a cada empresa. Ingka Group confirma que el mismo proveedor sufrió una brecha que afecta al servicio de reseñas de IKEA. Dos marcas adicionales, Ledger y reMarkable, comunicaron el mismo incidente a clientes el 17 de diciembre según los avisos publicados por el registro especializado.",
+    "resumen": "Un mismo incidente en el proveedor de marketing y valoraciones Yotpo motivó avisos de varias marcas. Esta semana se añadieron comunicaciones de Casio, Brico Dépôt y Emma; no son ataques independientes a cada empresa. Ingka Group confirma que el mismo proveedor sufrió una brecha que afecta al servicio de reseñas de IKEA. Dos marcas adicionales, Ledger y reMarkable, comunicaron el mismo incidente a clientes el 17 de diciembre según los avisos publicados por el registro especializado. Se incorporan los avisos de Coop Norge, Alpinestars, Yepoda y Kmart Australia; todos vinculados al proveedor. IKEA notificó también a clientes en España.",
     "fase": "Aviso a clientes",
-    "estado": "Casio comunicó la contención del incidente por Yotpo y suspendió las funciones de reseñas y marketing; mantiene ventas. Brico Dépôt y Emma avisaron a clientes según las fuentes secundarias.",
+    "estado": "Casio comunicó la contención del incidente por Yotpo y suspendió las funciones de reseñas y marketing; mantiene ventas. Brico Dépôt y Emma avisaron a clientes según las fuentes secundarias. Coop confirma que el acceso cesó y avisó al regulador noruego.",
     "grado": "posible",
     "categorias": [
       "contacto",
       "compras"
     ],
-    "datos": "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países. Ledger y reMarkable: contacto y detalles de pedidos; los avisos excluyen sus sistemas propios, datos de pago y, respectivamente, frases de recuperación y documentos o notas.",
+    "datos": "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países. Ledger y reMarkable: contacto y detalles de pedidos; los avisos excluyen sus sistemas propios, datos de pago y, respectivamente, frases de recuperación y documentos o notas. Coop: nombre, correo, número y fecha de pedido y productos, excluye claves y datos bancarios. Alpinestars y Yepoda: contacto y compras. Kmart: nombre, correo y pedidos. IKEA en España: contacto y datos relacionados con compras y reseñas; alcance nacional sin cifra.",
     "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
     "fuentes": [
       [
@@ -571,6 +571,31 @@
         "Borncity",
         "Prensa",
         "https://borncity.com/blog/2026/12/20/sicherheits-news-sammelbeitrag-zum-20-12-2026/"
+      ],
+      [
+        "Coop Norge",
+        "Entidad",
+        "https://www.coop.no/informasjon-til-vaare-kunder"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/alpinestars-2026-12-22/"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/yepoda-2026-12-21/"
+      ],
+      [
+        "The Guardian",
+        "Prensa",
+        "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+      ],
+      [
+        "El País",
+        "Prensa",
+        "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
       ]
     ],
     "dominio": "tmlewin.co.uk",
@@ -647,6 +672,38 @@
         "Electrónica",
         "NO",
         "Cliente de Yotpo"
+      ],
+      [
+        "coop-norge",
+        "Coop Norge (Obs y Obs BYGG)",
+        "coop.no",
+        "Comercio",
+        "NO",
+        "Cliente de Yotpo"
+      ],
+      [
+        "alpinestars",
+        "Alpinestars",
+        "alpinestars.com",
+        "Comercio",
+        "IT",
+        "Cliente de Yotpo"
+      ],
+      [
+        "yepoda",
+        "Yepoda",
+        "yepoda.com",
+        "Comercio",
+        "DE",
+        "Cliente de Yotpo"
+      ],
+      [
+        "kmart-au",
+        "Kmart Australia",
+        "kmart.com.au",
+        "Comercio",
+        "AU",
+        "Cliente de Yotpo"
       ]
     ],
     "hitos": [
@@ -679,14 +736,22 @@
         "titulo": "Avisos de Ledger y reMarkable",
         "texto": "La revisión de comunicaciones publicadas el 24 confirma la vinculación de ambos avisos al mismo proveedor.",
         "evidencia": "VG-072-10"
+      },
+      {
+        "fecha": "2026-12-25",
+        "titulo": "Ampliación de entidades vinculadas",
+        "texto": "Revisión de los avisos públicos de Coop, Alpinestars, Yepoda, Kmart e IKEA España.",
+        "evidencia": "VG-072-14"
       }
     ],
     "areas": [
       "ES",
       "JP",
-      "US"
+      "US",
+      "NO",
+      "AU"
     ],
-    "fechaEstado": "2026-12-23",
+    "fechaEstado": "2026-12-25",
     "inicio": "2026-12-10",
     "precision": "Día"
   },
@@ -2518,8 +2583,8 @@
       "personal"
     ],
     "resumen": "Brechas.es recoge un aviso de Iberia a clientes afectados por el acceso del 19 de diciembre al sistema de reclamaciones de equipaje. Este episodio es distinto del registrado en 2025.",
-    "estado": "La aerolínea seguía investigando, según el aviso recogido por el registro; no se ha localizado comunicado público.",
-    "datos": "Según el aviso, existen indicios de extracción de nombres, contactos, datos de vuelo, códigos de reserva y direcciones de entrega o etiquetas de equipaje. No consta volumen.",
+    "estado": "Según la comunicación recogida por El País, Iberia reforzó los controles, notificó a la autoridad y excluyó contraseñas, credenciales y datos bancarios.",
+    "datos": "Según el aviso, existen indicios de extracción de nombres, contactos, datos de vuelo, códigos de reserva y direcciones de entrega o etiquetas de equipaje. No consta volumen. La comunicación recogida el 25 excluye claves y datos bancarios.",
     "consejo": "Si reclamaste equipaje, confirma cualquier solicitud de pago, indemnización o entrega por los canales oficiales.",
     "fuentes": [
       [
@@ -2531,11 +2596,17 @@
         "ADSLZone",
         "Prensa",
         "https://www.adslzone.net/noticias/seguridad/iberia-robo-datos-clientes-equipaje-extraviado/"
+      ],
+      [
+        "El País",
+        "Prensa",
+        "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
       ]
     ],
     "cifra": null,
     "inicio": "2026-12-19",
-    "precision": "Día"
+    "precision": "Día",
+    "fechaEstado": "2026-12-25"
   },
   {
     "id": "VG-123",
@@ -3032,5 +3103,526 @@
       "Direcciones únicas según HIBP; atribución y alcance corporativo no confirmados.",
       "≈"
     ]
+  },
+  {
+    "id": "VG-136",
+    "revision": "2026-12-25",
+    "entidad": "Five Guys España · Squarepoint",
+    "slug": "five-guys-es",
+    "dominio": "fiveguys.es",
+    "pais": "ES",
+    "sector": "Alimentación y bebidas",
+    "referencia": "2026-12-21",
+    "tipo": "Incidente en un proveedor",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "financiero",
+      "laboral",
+      "salud"
+    ],
+    "resumen": "Un aviso a la plantilla española, recogido por un registro especializado, describe una intrusión en Squarepoint, proveedor de conexión entre recursos humanos y nóminas.",
+    "estado": "Según el aviso, se notificó a la AEPD y el proveedor investiga con especialistas externos.",
+    "datos": "El sistema almacenaba contacto, DNI, cuentas bancarias, nóminas y bajas laborales. No se conoce qué registros se extrajeron ni el número de afectados.",
+    "consejo": "Verifica comunicaciones de nómina o cambios bancarios con RR. HH.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/fiveguys-2026-12-21/"
+      ]
+    ],
+    "cifra": null,
+    "otros": [
+      [
+        "squarepoint",
+        "Squarepoint",
+        "squarepoint.es",
+        "Tecnología",
+        "ES",
+        "Proveedor implicado"
+      ]
+    ],
+    "rol": "Entidad vinculada al proveedor"
+  },
+  {
+    "id": "VG-137",
+    "revision": "2026-12-25",
+    "entidad": "Muchocamping",
+    "slug": "muchocamping",
+    "dominio": "muchocamping.com",
+    "pais": "ES",
+    "sector": "Comercio",
+    "referencia": "2026-12-22",
+    "tipo": "Acceso no autorizado",
+    "fase": "Contenido",
+    "grado": "posible",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "compras"
+    ],
+    "resumen": "El registro recoge un aviso de acceso no autorizado a sistemas de la tienda en diciembre.",
+    "estado": "El aviso describe actualización de servidores, renovación de claves, retirada de cuentas no autorizadas y notificación a la AEPD.",
+    "datos": "Posibles datos de identidad, contacto, NIF, compras y facturas; sin alcance cuantificado.",
+    "consejo": "Confirma facturas y pagos con la tienda.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/muchocamping-2026-12-22/"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-138",
+    "revision": "2026-12-25",
+    "entidad": "Procomobel",
+    "slug": "procomobel",
+    "dominio": "procomobel.com",
+    "pais": "ES",
+    "sector": "Comercio",
+    "referencia": "2026-12-22",
+    "tipo": "Acceso no autorizado",
+    "fase": "Contenido",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "compras",
+      "credenciales",
+      "comunicaciones"
+    ],
+    "resumen": "Según el aviso recopilado por brechas.es, hubo acceso a sistemas y a la base de clientes entre el 19 de octubre y el 3 de diciembre.",
+    "estado": "La empresa informó de bloqueo de accesos, renovación de claves, refuerzo de controles y notificación a la AEPD.",
+    "datos": "Posibles datos de contacto, pedidos, mensajes y contraseñas; volumen no publicado.",
+    "consejo": "Renueva las contraseñas reutilizadas y comprueba mensajes de entregas.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/procomobel-2026-12-22/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-10-19",
+    "deteccion": "2026-12-03",
+    "precision": "Día"
+  },
+  {
+    "id": "VG-139",
+    "revision": "2026-12-25",
+    "entidad": "LabsMobile",
+    "slug": "labsmobile",
+    "dominio": "labsmobile.com",
+    "pais": "ES",
+    "sector": "Tecnología",
+    "referencia": "2026-12-22",
+    "tipo": "Extracción de datos",
+    "fase": "Contenido",
+    "grado": "posible",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "compras"
+    ],
+    "resumen": "El registro recoge un aviso de extracción de información de la aplicación de facturación de LabsMobile del 15 al 18 de diciembre.",
+    "estado": "Según el aviso, desactivaron la aplicación, cambiaron claves y notificaron a la AEPD.",
+    "datos": "Datos de identidad, dirección y facturación. El aviso excluye tarjetas, cuentas bancarias, contraseñas de clientes, contenido de SMS y números de destinatarios.",
+    "consejo": "Verifica avisos de facturación por los canales habituales.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/labsmobile-2026-12-22/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-15",
+    "precision": "Día"
+  },
+  {
+    "id": "VG-140",
+    "revision": "2026-12-25",
+    "entidad": "wecity",
+    "slug": "wecity",
+    "dominio": "wecity.com",
+    "pais": "ES",
+    "sector": "Servicios financieros",
+    "referencia": "2026-12-22",
+    "tipo": "Acceso no autorizado",
+    "fase": "Contenido",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "financiero"
+    ],
+    "resumen": "El registro recoge el aviso de wecity por actividad no autorizada detectada el 13 de diciembre en un servidor.",
+    "estado": "Según el aviso, se aisló el servidor, restableció el servicio en otro entorno y notificó a la AEPD y la CNMV.",
+    "datos": "El servidor contenía contacto y, para inversores verificados, documento de identidad, datos bancarios e inversiones. Sin confirmación pública de extracción.",
+    "consejo": "Comprueba instrucciones de inversión o cambios bancarios en la plataforma oficial.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/wecity-2026-12-22/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-13"
+  },
+  {
+    "id": "VG-141",
+    "revision": "2026-12-25",
+    "entidad": "Muziker",
+    "slug": "muziker",
+    "dominio": "muziker.com",
+    "pais": "SK",
+    "sector": "Comercio",
+    "referencia": "2026-12-22",
+    "tipo": "Acceso no autorizado",
+    "fase": "Contenido",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "compras",
+      "credenciales",
+      "financiero"
+    ],
+    "resumen": "El registro recoge un aviso del comercio eslovaco a clientes tras acceso no autorizado el 17 de diciembre.",
+    "estado": "El aviso indica bloqueo de accesos, cierre de sesiones y renovación de códigos de recogida.",
+    "datos": "Contacto y pedidos; según el cliente, credenciales protegidas, IBAN de reembolsos, NIF o mensajes de soporte. No consta número.",
+    "consejo": "Verifica mensajes relativos a recogidas o reembolsos y renueva contraseñas reutilizadas.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/muziker-2026-12-22/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-17",
+    "precision": "Día",
+    "areas": [
+      "ES"
+    ]
+  },
+  {
+    "id": "VG-142",
+    "revision": "2026-12-25",
+    "entidad": "SUEZ (servicios de agua en Francia)",
+    "slug": "suez",
+    "dominio": "suez.com",
+    "pais": "FR",
+    "sector": "Agua y saneamiento",
+    "referencia": "2026-12-25",
+    "tipo": "Interrupción operativa",
+    "fase": "Recuperación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "El portal Tout sur mon eau muestra un aviso corporativo de suspensión temporal por un ciberataque. El registro FrenchBreaches constató avisos equivalentes en 24 de 30 portales consultados el 25.",
+    "estado": "SUEZ mantiene atención al cliente mientras analiza el incidente y trabaja en recuperar sus servicios digitales.",
+    "datos": "No se ha confirmado exposición de datos ni impacto en el suministro de agua. Los usuarios totales del servicio no equivalen a afectados.",
+    "consejo": "Consulta al proveedor por sus canales habituales; verifica las solicitudes de pago de facturas.",
+    "fuentes": [
+      [
+        "Tout sur mon eau",
+        "Entidad",
+        "https://www.toutsurmoneau.fr/"
+      ],
+      [
+        "FrenchBreaches",
+        "Registro especializado",
+        "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-24",
+    "precision": "Día",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Portales de gestión y facturación suspendidos preventivamente; atención al cliente disponible.",
+      "evidencia": "VG-142-1"
+    }
+  },
+  {
+    "id": "VG-143",
+    "revision": "2026-12-25",
+    "entidad": "Basware · Ramirent",
+    "slug": "basware",
+    "dominio": "basware.com",
+    "pais": "FI",
+    "sector": "Tecnología",
+    "referencia": "2026-12-22",
+    "tipo": "Incidente en un proveedor",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "corporativo"
+    ],
+    "resumen": "Ramirent comunicó que su proveedor de facturación Basware había informado el 21 de diciembre de acceso no autorizado a datos de clientes.",
+    "estado": "El 24 Ramirent confirmó que se afectó una cantidad muy limitada de información empresarial propia, sin cambios detectados ni indicios de uso indebido.",
+    "datos": "Alcance general de Basware no cuantificado. Ramirent excluye su maestro de proveedores del servidor afectado; no detalla los registros implicados.",
+    "consejo": "Confirma por un contacto conocido cualquier cambio de cuenta de pago.",
+    "fuentes": [
+      [
+        "Ramirent",
+        "Entidad",
+        "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/"
+      ]
+    ],
+    "cifra": null,
+    "rol": "Proveedor implicado",
+    "otros": [
+      [
+        "ramirent",
+        "Ramirent",
+        "ramirent.com",
+        "Servicios empresariales",
+        "FI",
+        "Entidad vinculada al proveedor"
+      ]
+    ],
+    "fechaEstado": "2026-12-24",
+    "hito": {
+      "fecha": "2026-12-21",
+      "titulo": "Aviso del proveedor",
+      "texto": "Basware notificó acceso no autorizado a datos de clientes."
+    }
+  },
+  {
+    "id": "VG-144",
+    "revision": "2026-12-25",
+    "entidad": "Electrolux Australia · Westinghouse, AEG, BeefEater y Unilux",
+    "slug": "electrolux-au",
+    "dominio": "electrolux.com.au",
+    "pais": "AU",
+    "sector": "Comercio",
+    "referencia": "2026-12-25",
+    "tipo": "Sustracción de datos de pago",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "financiero"
+    ],
+    "resumen": "Investigadores detectaron código de captura de datos de pago en cinco tiendas australianas del grupo. ABC obtuvo confirmación de Electrolux de que investiga el incidente.",
+    "estado": "La empresa desactivó los accesos a pasarelas de pago de las tiendas afectadas; no ha confirmado la duración ni la captura de datos.",
+    "datos": "Información de tarjetas potencialmente expuesta; no hay cifra confirmada ni evidencia pública de tarjetas sustraídas.",
+    "consejo": "Si compraste en las tiendas, revisa cargos y contacta con tu banco ante movimientos desconocidos.",
+    "fuentes": [
+      [
+        "ABC News",
+        "Prensa",
+        "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+      ],
+      [
+        "OzBreach",
+        "Registro especializado",
+        "https://ozbreach.com/incidents/electrolux-card-skimming-december-2026"
+      ]
+    ],
+    "cifra": null,
+    "otros": [
+      [
+        "westinghouse-au",
+        "Westinghouse Australia",
+        "westinghouse.com.au",
+        "Comercio",
+        "AU",
+        "Entidad afectada"
+      ],
+      [
+        "aeg-au",
+        "AEG Australia",
+        "aegaustralia.com.au",
+        "Comercio",
+        "AU",
+        "Entidad afectada"
+      ],
+      [
+        "beefeater",
+        "BeefEater BBQ",
+        "beefeaterbbq.com",
+        "Comercio",
+        "AU",
+        "Entidad afectada"
+      ],
+      [
+        "unilux-au",
+        "Unilux",
+        "uniluxaccessories.com.au",
+        "Comercio",
+        "AU",
+        "Entidad afectada"
+      ]
+    ]
+  },
+  {
+    "id": "VG-145",
+    "revision": "2026-12-25",
+    "entidad": "Fujicco",
+    "slug": "fujicco",
+    "dominio": "fujicco.co.jp",
+    "pais": "JP",
+    "sector": "Alimentación y bebidas",
+    "referencia": "2026-12-25",
+    "tipo": "Extracción de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal",
+      "compras"
+    ],
+    "resumen": "Fujicco comunicó una intrusión en el comercio electrónico, que comparte base de datos con pedidos por teléfono.",
+    "estado": "Detectado el 21, cerró la tienda el 22 y notificó al regulador el 24. Continúa investigando y prevé avisos individuales.",
+    "datos": "Nombre, dirección, nacimiento, género, edad, contacto y datos de pedidos. Se confirmó además la consulta de 150 registros de tarjetas, pero no su extracción; claves transformadas y otros datos pudieron quedar visibles. Número de personas por determinar.",
+    "consejo": "Revisa cargos bancarios y cambia las contraseñas compartidas con otros servicios.",
+    "fuentes": [
+      [
+        "Fujicco",
+        "Entidad",
+        "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf"
+      ]
+    ],
+    "cifra": [
+      2434597,
+      "registros",
+      "Confirmado parcial",
+      "Registros que la empresa considera filtrados, pueden contener duplicados y destinatarios de regalos; cifras definitivas pendientes."
+    ],
+    "inicio": "2026-12-20",
+    "deteccion": "2026-12-21",
+    "precision": "Día",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Tienda electrónica cerrada desde el 22 de diciembre.",
+      "evidencia": "VG-145-1"
+    }
+  },
+  {
+    "id": "VG-146",
+    "revision": "2026-12-25",
+    "entidad": "Korea Customs Service",
+    "slug": "korea-customs",
+    "dominio": "customs.go.kr",
+    "pais": "KR",
+    "sector": "Administración pública",
+    "referencia": "2026-12-25",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "personal",
+      "viajes"
+    ],
+    "resumen": "El servicio aduanero surcoreano comunicó acceso anómalo el 22 de diciembre al portal de declaraciones de viajeros.",
+    "estado": "Bloqueó el acceso sospechoso y anunció notificación a afectados y revisión conjunta con autoridades de seguridad.",
+    "datos": "Posible exposición de nombres, nacimiento, tres caracteres del pasaporte, declaraciones, acompañantes y condición de tripulante. Alcance aún bajo investigación.",
+    "consejo": "Comprueba cualquier requerimiento aduanero con la autoridad oficial.",
+    "fuentes": [
+      [
+        "Reuters",
+        "Prensa",
+        "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
+      ],
+      [
+        "Yonhap",
+        "Prensa",
+        "https://en.yna.co.kr/view/AEN20261225002551320"
+      ]
+    ],
+    "cifra": [
+      860000,
+      "personas",
+      "Estimación inicial",
+      "Alcance potencial estimado por la autoridad según Reuters; no confirma extracción individual.",
+      "≈"
+    ],
+    "deteccion": "2026-12-22"
+  },
+  {
+    "id": "VG-147",
+    "revision": "2026-12-25",
+    "entidad": "Korea Federation of Banks",
+    "slug": "korea-federation-banks",
+    "dominio": "kfb.or.kr",
+    "pais": "KR",
+    "sector": "Banca",
+    "referencia": "2026-12-24",
+    "tipo": "Extracción de datos",
+    "fase": "Notificado",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "laboral"
+    ],
+    "resumen": "La federación confirmó, según medios coreanos, la filtración de información de intermediarios de crédito tras detectar anomalías el 22 de diciembre.",
+    "estado": "Notificó a autoridades y a personas afectadas; sigue investigando.",
+    "datos": "Información personal de intermediarios y, en ciertos casos, documentos aportados para la inscripción. No se ha establecido el alcance final.",
+    "consejo": "Verifica comunicaciones sobre el registro profesional por vías oficiales.",
+    "fuentes": [
+      [
+        "Maeil Business Newspaper",
+        "Prensa",
+        "https://www.mk.co.kr/en/economy/12242068"
+      ],
+      [
+        "SBS",
+        "Prensa",
+        "https://news.sbs.co.kr/amp/news.amp?news_id=N1008908323"
+      ]
+    ],
+    "cifra": [
+      59000,
+      "personas",
+      "Confirmado parcial",
+      "Intermediarios de préstamos afectados según declaración de la federación reproducida por SBS.",
+      "≈"
+    ],
+    "deteccion": "2026-12-22"
+  },
+  {
+    "id": "VG-148",
+    "revision": "2026-12-25",
+    "entidad": "Department of Home Affairs (Australia)",
+    "slug": "au-home-affairs",
+    "dominio": "homeaffairs.gov.au",
+    "pais": "AU",
+    "sector": "Administración pública",
+    "referencia": "2026-12-20",
+    "tipo": "Interrupción operativa",
+    "fase": "Contenido",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "El departamento informó de un incidente en un sistema público de una función no esencial, sin afección declarada a los sistemas centrales.",
+    "estado": "El organismo indica que identificó y contuvo el incidente; mantiene algunos formularios y portales desconectados y ofrece vías alternativas.",
+    "datos": "No se ha confirmado el acceso o extracción de datos personales.",
+    "consejo": "Consulta alternativas de tramitación únicamente en la web del departamento.",
+    "fuentes": [
+      [
+        "Department of Home Affairs",
+        "Autoridad",
+        "https://www.homeaffairs.gov.au/"
+      ],
+      [
+        "ABC News",
+        "Prensa",
+        "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+      ]
+    ],
+    "cifra": null,
+    "fechaEstado": "2026-12-25",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Algunos formularios y portales no esenciales están temporalmente desconectados.",
+      "evidencia": "VG-148-1"
+    }
   }
 ]

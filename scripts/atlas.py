@@ -6,8 +6,8 @@ y pasar la ruta como primer argumento. Solo se usa al renovar la cartografía.
 import json, sys, tempfile, subprocess
 from collections import defaultdict
 from pathlib import Path
-codes = dict(zip("NOR CHE SGP BEL POL DEU CZE SVK LTU ESP PRT FRA ITA NLD IRL GBR USA CAN BRA JPN KOR ZAF AUS CHL URY".split(),
-                 "NO CH SG BE PL DE CZ SK LT ES PT FR IT NL IE GB US CA BR JP KR ZA AU CL UY".split()))
+codes = dict(zip("FIN NOR CHE SGP BEL POL DEU CZE SVK LTU ESP PRT FRA ITA NLD IRL GBR USA CAN BRA JPN KOR ZAF AUS CHL URY".split(),
+                 "FI NO CH SG BE PL DE CZ SK LT ES PT FR IT NL IE GB US CA BR JP KR ZA AU CL UY".split()))
 regions = dict(zip(["North America","South America","Europe","Africa","Asia","Oceania"],
                    ["América del Norte","América del Sur","Europa","África","Asia","Oceanía"]))
 def project(p):

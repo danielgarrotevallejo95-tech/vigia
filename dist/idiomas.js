@@ -8,6 +8,11 @@ Alimentación y bebidas|Alimentació i begudes|Food and beverages
 Bélgica|Bèlgica|Belgium
 Suiza|Suïssa|Switzerland
 Noruega|Noruega|Norway
+Finlandia|Finlàndia|Finland
+Estimación inicial|Estimació inicial|Initial estimate
+Confirmado parcial|Confirmat parcial|Partially confirmed
+Agua y saneamiento|Aigua i sanejament|Water and sanitation
+Servicios empresariales|Serveis empresarials|Business services
 direcciones de correo|adreces de correu|email addresses
 Singapur|Singapur|Singapore
 Servicios de empleo|Serveis d’ocupació|Employment services
