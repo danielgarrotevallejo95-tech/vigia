@@ -364,6 +364,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de asegurados de Occident"
  },
+ "https://brechas.es/brecha/olistic-2026-12-24/": {
+  "fecha": "2026-12-25T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Descarga de datos de clientes de Olistic en un proveedor de su tienda en línea"
+ },
  "https://brechas.es/brecha/ont-2026-12-11/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
