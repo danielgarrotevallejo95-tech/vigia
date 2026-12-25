@@ -54,6 +54,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/alpinestars-2026-12-22/": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/aquaservice-2026-12-18/": {
   "fecha": "2026-12-25T01:16:52+00:00",
   "codigo": 200,
@@ -99,6 +104,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/fiveguys-2026-12-21/": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/forus-2026-12-18/": {
   "fecha": "2026-12-25T01:16:52+00:00",
   "codigo": 200,
@@ -124,6 +134,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/labsmobile-2026-12-22/": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/ledger-2026-12-17/": {
   "fecha": "2026-12-25T08:03:43+00:00",
   "codigo": 200,
@@ -136,6 +151,16 @@
  },
  "https://brechas.es/brecha/mistral-2026-12-24/": {
   "fecha": "2026-12-25T08:03:43+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/muchocamping-2026-12-22/": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/muziker-2026-12-22/": {
+  "fecha": "2026-12-25T17:08:30+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -156,6 +181,11 @@
  },
  "https://brechas.es/brecha/pixmania-2026-12-23/": {
   "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/procomobel-2026-12-22/": {
+  "fecha": "2026-12-25T17:08:30+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -196,6 +226,16 @@
  },
  "https://brechas.es/brecha/visiotech-2026-12-23/": {
   "fecha": "2026-12-24T17:05:26+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/wecity-2026-12-22/": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/yepoda-2026-12-21/": {
+  "fecha": "2026-12-25T17:08:30+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -294,6 +334,16 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://en.yna.co.kr/view/AEN20261225002551320": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://es.ara.cat/sociedad/ataque-informatico-uab-habria-afectado-650-000-archivos-delincuentes-reclaman-3-m_1_4149340.amp.html": {
   "fecha": "2026-12-25T07:20:28+00:00",
   "codigo": 200,
@@ -316,6 +366,11 @@
  },
  "https://facua.org/noticias/una-brecha-de-seguridad-en-brico-depot-expone-los-datos-personales-de-sus-clientes/": {
   "fecha": "2026-12-25T10:55:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h": {
+  "fecha": "2026-12-25T17:08:30+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -414,8 +469,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://news.sbs.co.kr/amp/news.amp?news_id=N1008908323": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://newsroom.odido.nl/odido-informeert-klanten-over-cyberaanval/": {
   "fecha": "2026-12-25T16:52:45+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://ozbreach.com/incidents/electrolux-card-skimming-december-2026": {
+  "fecha": "2026-12-25T17:08:30+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -544,8 +609,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044": {
   "fecha": "2026-12-25T08:03:43+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006": {
+  "fecha": "2026-12-25T17:08:30+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -744,6 +819,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.coop.no/informasjon-til-vaare-kunder": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.cyberattaque.org/les-commandes-des-clients-demma-exposees-apres-le-piratage-de-yotpo/": {
   "fecha": "2026-12-25T13:00:39+00:00",
   "codigo": 200,
@@ -849,6 +929,11 @@
   "codigo": 404,
   "veces": 7
  },
+ "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.gov.za/news/media-statements/minister-pravin-gordhan-commends-transnet-restoring-full-ports-operations-29": {
   "fecha": "2026-12-24T20:52:05+00:00",
   "codigo": 200,
@@ -872,6 +957,11 @@
  "https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html": {
   "fecha": "2026-12-24T20:52:05+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://www.homeaffairs.gov.au/": {
+  "fecha": "2026-12-25T17:08:30+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.incibe.es/ciudadania/avisos/dkv-seguros-notifica-sus-clientes-una-posible-filtracion-de-datos-personales": {
