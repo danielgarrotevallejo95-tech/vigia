@@ -16,6 +16,15 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "titulo": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "fecha": "2026-12-25T12:33:46+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "in other news rsa quantum research polish energy firms hacked unpatched windows smb flaw-2026-12-25"
+    },
+    {
       "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/olistic-2026-12-24/",
       "titulo": "Descarga de datos de clientes de Olistic en un proveedor de su tienda en línea",
@@ -2389,19 +2398,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-25T10:55:12+00:00",
+  "sincronizado": "2026-12-25T13:00:39+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-25T10:55:12+00:00",
-    "RedesZone": "2026-12-25T10:55:12+00:00",
-    "Infosecurity Magazine": "2026-12-25T10:55:12+00:00",
-    "Security.NL": "2026-12-25T10:55:12+00:00",
-    "CCB Bélgica": "2026-12-25T10:55:12+00:00",
-    "Have I Been Pwned": "2026-12-25T10:55:12+00:00",
-    "brechas.es": "2026-12-25T10:55:12+00:00",
-    "INCIBE-CERT": "2026-12-25T10:55:12+00:00",
-    "INCIBE Ciudadanía": "2026-12-25T10:55:12+00:00",
-    "The Record": "2026-12-25T10:55:12+00:00",
-    "BleepingComputer": "2026-12-25T10:55:12+00:00",
-    "SecurityWeek": "2026-12-25T10:55:12+00:00"
+    "Xataka": "2026-12-25T13:00:39+00:00",
+    "RedesZone": "2026-12-25T13:00:39+00:00",
+    "Infosecurity Magazine": "2026-12-25T13:00:39+00:00",
+    "Security.NL": "2026-12-25T13:00:39+00:00",
+    "CCB Bélgica": "2026-12-25T13:00:39+00:00",
+    "Have I Been Pwned": "2026-12-25T13:00:39+00:00",
+    "brechas.es": "2026-12-25T13:00:39+00:00",
+    "INCIBE-CERT": "2026-12-25T13:00:39+00:00",
+    "INCIBE Ciudadanía": "2026-12-25T13:00:39+00:00",
+    "The Record": "2026-12-25T13:00:39+00:00",
+    "BleepingComputer": "2026-12-25T13:00:39+00:00",
+    "SecurityWeek": "2026-12-25T13:00:39+00:00"
   }
 }

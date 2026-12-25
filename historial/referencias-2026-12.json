@@ -1059,6 +1059,11 @@
   "fuente": "SecurityWeek",
   "titulo": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft"
  },
+ "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/": {
+  "fecha": "2026-12-25T12:33:46+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
+ },
  "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/": {
   "fecha": "2026-12-22T09:44:41+00:00",
   "fuente": "SecurityWeek",
