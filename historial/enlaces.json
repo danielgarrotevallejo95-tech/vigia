@@ -180,27 +180,27 @@
   "veces": 0
  },
  "https://clientes.orange.es/emailing/nov22/DPDinfo.html": {
-  "fecha": "2026-12-24T07:20:50+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://consumer.ftc.gov/consumer-alerts/2019/07/equifax-data-breach-settlement-what-you-should-know": {
-  "fecha": "2026-12-24T07:20:50+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 404,
-  "veces": 7
+  "veces": 8
  },
  "https://corporate.marksandspencer.com/cyber-update": {
-  "fecha": "2026-12-24T07:20:50+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://cybersecuritynews.es/la-financiera-de-carrefour-sufre-un-ciberataque-que-roba-informacion-personal-de-sus-clientes/": {
-  "fecha": "2026-12-24T07:20:50+00:00",
-  "codigo": 0,
+  "fecha": "2026-12-25T05:05:07+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://efe.com/economia/2026-12-15/division-medios-pago-nuek-indra-sufre-ciberataque-afecta-servicios/": {
-  "fecha": "2026-12-24T07:20:50+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -210,8 +210,8 @@
   "veces": 0
  },
  "https://elpais.com/economia/2026-04-15/inditex-sufre-un-ataque-informatico-con-acceso-a-bases-de-datos-de-sus-filiales.html": {
-  "fecha": "2026-12-24T07:20:50+00:00",
-  "codigo": 200,
+  "fecha": "2026-12-25T05:05:07+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html": {
@@ -985,12 +985,12 @@
   "veces": 0
  },
  "https://www.rtve.es/noticias/20260926/renfe-desvela-ciberataque-con-origen-adif-filtro-nombres-mails-clientes/17241666.shtml": {
-  "fecha": "2026-12-24T05:02:42+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.rtve.es/noticias/20261215/nuek-filial-pagos-indra-restablece-plataforma-ciberataque-sin-indicios-robo-datos/17359353.shtml": {
-  "fecha": "2026-12-24T05:02:42+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1005,12 +1005,12 @@
   "veces": 0
  },
  "https://www.santander.com/en/stories/statement": {
-  "fecha": "2026-12-24T05:02:42+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.saude.ms.gov.br/ses-informa-a-volta-de-notificacao-de-casos-e-obitos-por-covid-19-mas-conectesus-segue-fora-do-ar/": {
-  "fecha": "2026-12-24T05:02:42+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1020,12 +1020,12 @@
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/1283699/000119312523010949/d641142d8k.htm": {
-  "fecha": "2026-12-24T05:02:42+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/1335258/000133525824000081/lyv-20240520.htm": {
-  "fecha": "2026-12-24T07:20:50+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -1035,32 +1035,32 @@
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/1648416/000164841623000064/fnvcyber2032023prex.htm": {
-  "fecha": "2026-12-24T07:20:50+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm": {
-  "fecha": "2026-12-24T07:20:50+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/cpng-20251215.htm": {
-  "fecha": "2026-12-24T07:20:50+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm": {
-  "fecha": "2026-12-24T07:20:50+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/731766/000073176624000085/unh-20240221.htm": {
-  "fecha": "2026-12-24T07:20:50+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/789019/000119312524011295/d708866d8k.htm": {
-  "fecha": "2026-12-24T07:20:50+00:00",
+  "fecha": "2026-12-25T05:05:07+00:00",
   "codigo": 403,
   "veces": 0
  },
