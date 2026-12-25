@@ -26,6 +26,24 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/zerotier-2026-12-25/",
+      "titulo": "Intrusión en los sistemas de ZeroTier, el servicio para crear redes privadas",
+      "fecha": "2026-12-25T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "intrusión en los sistemas de zerotier el servicio para crear redes privadas-2026-12-25"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/shelly-2026-12-18/",
+      "titulo": "Descarga de datos de cuentas de Shelly Cloud, la nube de los dispositivos Shelly",
+      "fecha": "2026-12-25T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "descarga de datos de cuentas de shelly cloud la nube de los dispositivos shelly-2026-12-25"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/olistic-2026-12-24/",
       "titulo": "Descarga de datos de clientes de Olistic en un proveedor de su tienda en línea",
       "fecha": "2026-12-25T00:00:00+00:00",
@@ -44,12 +62,30 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/hiberus-2023-06-12/",
+      "titulo": "Robo de contratos y nóminas de empleados de la tecnológica Hiberus",
+      "fecha": "2026-12-25T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "robo de contratos y nóminas de empleados de la tecnológica hiberus-2026-12-25"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/dibaq-2026-12-24/",
       "titulo": "Intento de acceso a la tienda en línea de Dibaq con posibles datos de clientes",
       "fecha": "2026-12-25T00:00:00+00:00",
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "intento de acceso a la tienda en línea de dibaq con posibles datos de clientes-2026-12-25"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/checkinscan-2026-12-25/",
+      "titulo": "Acceso a los servidores de las webs comerciales de Check-in Scan",
+      "fecha": "2026-12-25T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a los servidores de las webs comerciales de check in scan-2026-12-25"
     },
     {
       "fuente": "BleepingComputer",
@@ -2398,19 +2434,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-25T20:48:41+00:00",
+  "sincronizado": "2026-12-25T22:48:07+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-25T20:48:41+00:00",
-    "RedesZone": "2026-12-25T20:48:41+00:00",
-    "Infosecurity Magazine": "2026-12-25T20:48:41+00:00",
-    "Security.NL": "2026-12-25T20:48:41+00:00",
-    "CCB Bélgica": "2026-12-25T20:48:41+00:00",
-    "Have I Been Pwned": "2026-12-25T20:48:41+00:00",
-    "brechas.es": "2026-12-25T20:48:41+00:00",
-    "INCIBE-CERT": "2026-12-25T20:48:41+00:00",
-    "INCIBE Ciudadanía": "2026-12-25T20:48:41+00:00",
-    "The Record": "2026-12-25T20:48:41+00:00",
-    "BleepingComputer": "2026-12-25T20:48:41+00:00",
-    "SecurityWeek": "2026-12-25T20:48:41+00:00"
+    "Xataka": "2026-12-25T22:48:07+00:00",
+    "RedesZone": "2026-12-25T22:48:07+00:00",
+    "Infosecurity Magazine": "2026-12-25T22:48:07+00:00",
+    "Security.NL": "2026-12-25T22:48:07+00:00",
+    "CCB Bélgica": "2026-12-25T22:48:07+00:00",
+    "Have I Been Pwned": "2026-12-25T22:48:07+00:00",
+    "brechas.es": "2026-12-25T22:48:07+00:00",
+    "INCIBE-CERT": "2026-12-25T22:48:07+00:00",
+    "INCIBE Ciudadanía": "2026-12-25T22:48:07+00:00",
+    "The Record": "2026-12-25T22:48:07+00:00",
+    "BleepingComputer": "2026-12-25T22:48:07+00:00",
+    "SecurityWeek": "2026-12-25T22:48:07+00:00"
   }
 }
