@@ -600,7 +600,7 @@
   "veces": 0
  },
  "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -625,7 +625,7 @@
   "veces": 0
  },
  "https://www.acn.cat/new/tresc-informa-dun-incident-de-seguretat-als-servidors-del-seu-web-tot-i-que-no-te-evidencia-que-shagin-extret-dades/texts": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -640,17 +640,17 @@
   "veces": 0
  },
  "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.aepd.es/documento/ps-00089-2024.pdf": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.aepd.es/documento/ps-00258-2025.pdf": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -660,7 +660,7 @@
   "veces": 0
  },
  "https://www.aragonhoy.es/vicepresidencia-presidencia-economia-justicia/consejos-direccion-general-consumidores-incidente-seguridad-endesa-103532": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -685,7 +685,7 @@
   "veces": 0
  },
  "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-120.pdf#page=1": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -695,7 +695,7 @@
   "veces": 0
  },
  "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -745,27 +745,27 @@
   "veces": 0
  },
  "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 0,
   "veces": 0
  },
  "https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 0,
   "veces": 0
  },
  "https://www.casio.co.jp/release/2024/1008-incident/": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.casio.co.jp/release/2024/1011-incident/": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.chollometro.com/temas/aviso-importante-de-seguridad-por-un-acceso-no-autorizado-a-datos-de-usuarios-de-chollometro-2122111": {
-  "fecha": "2026-12-24T16:58:09+00:00",
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1099,6 +1099,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.mk.co.kr/en/economy/12242068": {
+  "fecha": "2026-12-25T18:56:21+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.ncsc.gov.ie/pdfs/HSE_Conti_140521_UPDATE.pdf": {
   "fecha": "2026-12-25T01:16:52+00:00",
   "codigo": 200,
@@ -1164,6 +1169,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/": {
+  "fecha": "2026-12-25T18:56:21+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.red.es/es/actualidad/noticias/comunicado_institucional": {
   "fecha": "2026-12-25T02:59:38+00:00",
   "codigo": 200,
@@ -1191,6 +1201,11 @@
  },
  "https://www.reuters.com/legal/litigation/spains-redsys-says-cyberattack-affected-500000-bank-cards-2026-12-15/": {
   "fecha": "2026-12-25T02:59:38+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
+ "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/": {
+  "fecha": "2026-12-25T18:56:21+00:00",
   "codigo": 401,
   "veces": 0
  },
@@ -1339,6 +1354,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more": {
+  "fecha": "2026-12-25T18:56:21+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis": {
   "fecha": "2026-12-25T08:58:48+00:00",
   "codigo": 200,
@@ -1347,6 +1367,11 @@
  "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked": {
   "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.toutsurmoneau.fr/": {
+  "fecha": "2026-12-25T18:56:21+00:00",
+  "codigo": 502,
   "veces": 0
  },
  "https://www.uab.cat/doc/informe-ciberatac-claustre-des21": {
