@@ -7,5 +7,6 @@
  "VG-042":{"fecha":"2025-11-23","texto":"El centro de ciberseguridad de Castilla-La Mancha recogió la confirmación de Iberia de un acceso a un repositorio gestionado por un proveedor.","evidencia":"VG-042-2"},
  "VG-066":{"fecha":"2026-12-19","texto":"Red.es detuvo el acceso e informó a la Policía, la AEPD y el CCN-CERT. Seguía recuperando los servicios y no había detectado extracción de datos personales.","fuente":"Red.es","url":"https://www.red.es/es/actualidad/noticias/comunicado_institucional"},
  "VG-072":{"fecha":"2026-12-22","consulta":"2026-12-24","texto":"Casio confirmó que Yotpo había contenido el acceso y que no se identificaba intrusión en sus propios sistemas; suspendió las funciones de reseñas y marketing del proveedor. Este aviso se refiere a Casio, no al conjunto de marcas.","evidencia":"VG-072-2"},
- "VG-074":{"fecha":"2026-12-17","texto":"Según INCIBE, IONOS detectó accesos no autorizados en la segunda mitad de noviembre, incluidos sistemas de algunos clientes.","evidencia":"VG-074-1"}
+ "VG-074":{"fecha":"2026-12-17","texto":"Según INCIBE, IONOS detectó accesos no autorizados en la segunda mitad de noviembre, incluidos sistemas de algunos clientes.","evidencia":"VG-074-1"},
+ "VG-128":{"fecha":"2026-12-24","consulta":"2026-12-25","texto":"La comisión informó de que la plataforma permanecía fuera de servicio mientras se revisaba su seguridad. Continúa la investigación y la asistencia a los afectados.","evidencia":"VG-128-2"}
 }

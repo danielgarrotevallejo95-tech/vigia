@@ -7,6 +7,8 @@ Videojuegos|Videojocs|Video games
 Alimentación y bebidas|Alimentació i begudes|Food and beverages
 Bélgica|Bèlgica|Belgium
 Suiza|Suïssa|Switzerland
+Noruega|Noruega|Norway
+direcciones de correo|adreces de correu|email addresses
 Singapur|Singapur|Singapore
 Servicios de empleo|Serveis d’ocupació|Employment services
 Máximo potencial|Màxim potencial|Potential maximum
