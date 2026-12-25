@@ -1857,6 +1857,39 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Resumen",
+    "Fuentes",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Un mismo incidente en el proveedor de marketing y valoraciones Yotpo motivó avisos de varias marcas. Esta semana se añadieron comunicaciones de Casio, Brico Dépôt y Emma; no son ataques independientes a cada empresa. Ingka Group confirma que el mismo proveedor sufrió una brecha que afecta al servicio de reseñas de IKEA. Dos marcas adicionales, Ledger y reMarkable, comunicaron el mismo incidente a clientes el 17 de diciembre según los avisos publicados por el registro especializado.",
+    "estado": "Casio comunicó la contención del incidente por Yotpo y suspendió las funciones de reseñas y marketing; mantiene ventas. Brico Dépôt y Emma avisaron a clientes según las fuentes secundarias.",
+    "oficial": "Casio confirmó que Yotpo había contenido el acceso y que no se identificaba intrusión en sus propios sistemas; suspendió las funciones de reseñas y marketing del proveedor. Este aviso se refiere a Casio, no al conjunto de marcas.",
+    "fuentes": [
+     "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+     "https://world.casio.com/news/2026/1222-yotpo/",
+     "https://facua.org/noticias/una-brecha-de-seguridad-en-brico-depot-expone-los-datos-personales-de-sus-clientes/",
+     "https://brechas.es/brecha/emma-2026-12-23/",
+     "https://www.cyberattaque.org/les-commandes-des-clients-demma-exposees-apres-le-piratage-de-yotpo/",
+     "https://store.liverpoolfc.com/customer-services/yotpo-data-security-notice",
+     "https://casiouksupport.zendesk.com/hc/en-gb/articles/32780360370716-Yotpo-Security-Incident",
+     "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/",
+     "https://es.euronews.com/2026/12/21/ikea-confirma-brecha-de-datos-de-clientes-en-su-proveedor-yotpo",
+     "https://brechas.es/brecha/ledger-2026-12-17/",
+     "https://brechas.es/brecha/remarkable-2026-12-17/",
+     "https://unchainedcrypto.com/ledger-says-yotpo-breach-reached-some-customer-order-records/",
+     "https://borncity.com/blog/2026/12/20/sicherheits-news-sammelbeitrag-zum-20-12-2026/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países. Ledger y reMarkable: contacto y detalles de pedidos; los avisos excluyen sus sistemas propios, datos de pago y, respectivamente, frases de recuperación y documentos o notas."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-073": [
@@ -2982,6 +3015,335 @@
      "Posibles nombres, contacto, fechas de nacimiento e información de cuentas, sin cifra publicada."
     ],
     "volumen": []
+   }
+  }
+ ],
+ "VG-122": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Brechas.es recoge un aviso de Iberia a clientes afectados por el acceso del 19 de diciembre al sistema de reclamaciones de equipaje. Este episodio es distinto del registrado en 2025.",
+    "estado": "La aerolínea seguía investigando, según el aviso recogido por el registro; no se ha localizado comunicado público.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/iberia-2026-12-24/",
+     "https://www.adslzone.net/noticias/seguridad/iberia-robo-datos-clientes-equipaje-extraviado/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Según el aviso, existen indicios de extracción de nombres, contactos, datos de vuelo, códigos de reserva y direcciones de entrega o etiquetas de equipaje. No consta volumen."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-123": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Brechas.es recoge un aviso remitido a clientes de Dogfy Diet tras detectar un acceso indebido a uno de sus sistemas el 21 de diciembre.",
+    "estado": "Según el aviso, el acceso fue bloqueado y la empresa corrigió la incidencia; prevé comunicarla a la AEPD.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/dogfydiet-2026-12-24/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Nombre, correo, teléfono y dirección postal; el aviso excluye contraseñas y datos bancarios o de tarjeta."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-124": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro especializado recoge un aviso a clientes de Dibaq por un intento de acceso indebido a su tienda en línea detectado el 24.",
+    "estado": "Según el aviso, bloquearon el acceso, reforzaron la web y analizan el incidente con el delegado de protección de datos.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/dibaq-2026-12-24/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Nombre, identificación, contacto y dirección podrían estar afectados; no se ha acreditado la extracción."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-125": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Brechas.es recibió el 24 de diciembre el texto de un aviso de Sevibe Cells sobre una incidencia del día 8, con acceso potencial a información personal.",
+    "estado": "Según ese aviso, no consta uso indebido; no se ha localizado comunicación pública.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/sevibe-2026-12-24/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Identificación, contacto y contratación de servicios; se desconoce si incluye información clínica o de menores."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-126": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Brechas.es recoge un aviso de apartamentos Parque Santiago en Tenerife por una brecha de un proveedor no identificado y una actualización del 24 sobre mensajes fraudulentos de reservas. No se ha establecido vínculo con otros proveedores hoteleros.",
+    "estado": "Según los avisos, se investiga el alcance; los mensajes que solicitan confirmar reservas o pagar por WhatsApp no proceden del complejo.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/parquesantiago-2026-12-21/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Datos de algunos clientes potencialmente afectados, sin categorías ni cifra confirmadas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-127": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Brechas.es recoge un aviso a usuarios de Vibe por acceso indebido a un número limitado de espacios temporales de trabajo creados el 3 y el 4 de noviembre.",
+    "estado": "Según el aviso, el acceso fue revocado y se aseguró la infraestructura. El contenido compartido después del 4 de noviembre queda fuera del alcance indicado.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/mistral-2026-12-24/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Posibles archivos, código, contenido de sesiones y claves técnicas. No consta extracción de todos esos datos ni número de usuarios."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-128": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La comisión de tarjetas de prensa confirmó la sustracción de datos vinculados a solicitudes y renovaciones, detectada el 21 de diciembre.",
+    "estado": "Comunicó el 24 que mantiene el sistema fuera de servicio mientras finaliza la auditoría y continúa informando a las personas afectadas; la investigación judicial sigue abierta.",
+    "oficial": "La comisión informó de que la plataforma permanecía fuera de servicio mientras se revisaba su seguridad. Continúa la investigación y la asistencia a los afectados.",
+    "fuentes": [
+     "https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/",
+     "https://ccijp.fr/vol-de-donnees-la-commission-de-la-carte-didentite-des-journalistes-salue-la-rapidite-des-investigations-et-renouvelle-son-appel-a-la-vigilance/",
+     "https://haveibeenpwned.com/Breach/CCIJP"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "La comisión confirma información de identidad, contacto y fotografías. HIBP describe más de 156.000 registros y unas 84.900 direcciones de correo, no necesariamente personas distintas."
+    ],
+    "volumen": [
+     [
+      156000,
+      "registros"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-129": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El Ministerio del Interior informó de conexiones sospechosas al sistema de gestión de móviles profesionales con posibilidad de acceso a buzones de correo.",
+    "estado": "El centro de ciberdefensa y ANSSI investigan el alcance; se dio traslado a la fiscalía de París.",
+    "oficial": "El centro de ciberdefensa y ANSSI investigan el alcance; se dio traslado a la fiscalía de París.",
+    "fuentes": [
+     "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "No se conoce qué datos fueron consultados o extraídos. La afectación descrita se refiere a móviles y correo profesionales, principalmente administrativos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-130": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Orlando Health comunicó que desconectó sistemas como precaución el 20 de diciembre tras un ciberataque. Persisten interrupciones de servicios digitales.",
+    "estado": "Los servicios de urgencias de Florida siguen abiertos, se presta atención y se recuperan funciones de manera gradual.",
+    "oficial": "Los servicios de urgencias de Florida siguen abiertos, se presta atención y se recuperan funciones de manera gradual.",
+    "fuentes": [
+     "https://www.orlandohealth.com/updates",
+     "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "No se ha confirmado sustracción de datos de pacientes. Algunas funciones de MyChart, agenda, facturas y recetas permanecen limitadas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-131": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Las notificaciones de Guitar Center a reguladores estatales describen acceso a datos de transacciones. El incidente se descubrió el 27 de noviembre; la campaña de avisos de diciembre y la cobertura del 22–23 dan mayor visibilidad al alcance.",
+    "estado": "La empresa retiró sistemas afectados e investiga con especialistas. Se publicaron avisos regulatorios y comunicaciones a clientes.",
+    "oficial": "La empresa retiró sistemas afectados e investiga con especialistas. Se publicaron avisos regulatorios y comunicaciones a clientes.",
+    "fuentes": [
+     "https://www.atg.wa.gov/guitar-center-inc",
+     "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+     "https://bellcrier.com/news/guitar-center-data-breach/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Datos de contacto y de tarjetas de pago, incluidos números y caducidad; los avisos excluyen los códigos de seguridad."
+    ],
+    "volumen": [
+     [
+      4372397,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-132": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La prensa australiana recoge un aviso de Petbarn a clientes por acceso no autorizado a una base de datos, detectado el 19 de diciembre.",
+    "estado": "Según el aviso, se bloqueó el acceso a la base, las tiendas y web siguen operativas y continúa la investigación.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
+     "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Contacto, direcciones, pedidos, fechas de nacimiento y datos parciales de pago o identificadores PayPal. No incluye números completos, códigos de seguridad o contraseñas PayPal."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-133": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Cotton On Group confirmó a medios que la tienda de moda Supré identificó captura indebida de datos de pago introducidos en su web por medio de un servicio externo de análisis. El periodo investigado va del 10 de noviembre al 24 de diciembre.",
+    "estado": "Según la empresa, se desactivó el servicio implicado, notificó a los clientes potencialmente afectados el 24 y comunicó los hechos a autoridades.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.heraldsun.com.au/news/victoria/supr-cyber-attack-exposes-credit-card-details-of-more-than-32000-shoppers/news-story/32a4ada034963a00bb3065dd576c5ec5",
+     "https://haberintelifi.aa.com.tr/en/asia-pacific/australian-fashion-retailer-supre-hit-by-cyberattack-affecting-over-32-000-customers/4170529"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Datos de tarjeta y contacto potencialmente capturados durante compras. No hay cifra confirmada de tarjetas efectivamente utilizadas indebidamente."
+    ],
+    "volumen": [
+     [
+      32462,
+      "usuarios"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-134": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Nestlé confirmó el 10 de diciembre un acceso indebido a información de empleados, consumidores y socios. El 20–21 se incorporó información de cuentas de correo a un registro externo de brechas.",
+    "estado": "La declaración corporativa confirma contención, colaboración con especialistas y continuidad de las operaciones; no publicó una cifra de personas afectadas.",
+    "oficial": "La declaración corporativa confirma contención, colaboración con especialistas y continuidad de las operaciones; no publicó una cifra de personas afectadas.",
+    "fuentes": [
+     "https://www.nestle.com/media/news/cyber-security-incident-december-2026",
+     "https://haveibeenpwned.com/Breach/Nestle",
+     "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+    ],
+    "fechaEstado": "2026-12-21",
+    "exposicion": [
+     "Información de empleados y determinados consumidores o socios. El registro HIBP documenta casi un millón de cuentas internas y externas; no equivale a un millón de clientes."
+    ],
+    "volumen": [
+     [
+      1000000,
+      "cuentas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-135": [
+  {
+   "fecha": "2026-12-25",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Have I Been Pwned incorporó el 23 de diciembre un conjunto de datos atribuido a la plataforma de soporte del fabricante. No se ha localizado una confirmación pública de la empresa.",
+    "estado": "Alcance y respuesta corporativa no verificados; la fuente es un registro especializado, no un aviso oficial.",
+    "oficial": null,
+    "fuentes": [
+     "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "El registro documenta alrededor de 4,6 millones de direcciones de correo únicas, datos de contacto y algunos historiales de soporte y garantías; no equivalen a personas."
+    ],
+    "volumen": [
+     [
+      4600000,
+      "direcciones de correo"
+     ]
+    ]
    }
   }
  ]
