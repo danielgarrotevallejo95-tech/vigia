@@ -5,7 +5,7 @@
   "veces": 0
  },
  "https://aesyc.com/observatorio-ciberataques-espana/": {
-  "fecha": "2026-12-24T09:25:04+00:00",
+  "fecha": "2026-12-25T08:58:48+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -25,7 +25,7 @@
   "veces": 0
  },
  "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf": {
-  "fecha": "2026-12-24T09:25:04+00:00",
+  "fecha": "2026-12-25T08:58:48+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -45,7 +45,7 @@
   "veces": 0
  },
  "https://blog.nacex.es/2026/incidente-de-ciberseguridad-en-nacex/": {
-  "fecha": "2026-12-24T09:25:04+00:00",
+  "fecha": "2026-12-25T08:58:48+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -559,6 +559,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.adslzone.net/noticias/seguridad/iberia-robo-datos-clientes-equipaje-extraviado/": {
+  "fecha": "2026-12-25T08:58:48+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html": {
   "fecha": "2026-12-24T16:58:09+00:00",
   "codigo": 200,
@@ -581,6 +586,11 @@
  },
  "https://www.aragonhoy.es/vicepresidencia-presidencia-economia-justicia/consejos-direccion-general-consumidores-incidente-seguridad-endesa-103532": {
   "fecha": "2026-12-24T16:58:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.atg.wa.gov/guitar-center-inc": {
+  "fecha": "2026-12-25T08:58:48+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -621,6 +631,11 @@
  },
  "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
   "fecha": "2026-12-24T18:58:38+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": {
+  "fecha": "2026-12-25T08:58:48+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -814,6 +829,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft": {
+  "fecha": "2026-12-25T08:58:48+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.ftc.gov/news-events/news/press-releases/2019/07/equifax-pay-575-million-part-settlement-ftc-cfpb-states-related-2017-data-breach?src_trk=em67b3d4b2f0e517.34971636127999325": {
   "fecha": "2026-12-24T20:52:05+00:00",
   "codigo": 404,
@@ -842,6 +862,11 @@
  "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/21/ataque-informatico-provoca-afecciones-aplicacion-avanza-zaragoza-como-afecta-los-usuarios-2078878.html": {
   "fecha": "2026-12-24T13:11:32+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.heraldsun.com.au/news/victoria/supr-cyber-attack-exposes-credit-card-details-of-more-than-32000-shoppers/news-story/32a4ada034963a00bb3065dd576c5ec5": {
+  "fecha": "2026-12-25T08:58:48+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html": {
@@ -892,6 +917,11 @@
  "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/": {
   "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion": {
+  "fecha": "2026-12-25T08:58:48+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./": {
@@ -984,6 +1014,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.nestle.com/media/news/cyber-security-incident-december-2026": {
+  "fecha": "2026-12-25T08:58:48+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem": {
   "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 429,
@@ -1022,6 +1057,11 @@
  "https://www.odido.nl/veiligheid/cyberaanval": {
   "fecha": "2026-12-25T02:59:38+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.orlandohealth.com/updates": {
+  "fecha": "2026-12-25T08:58:48+00:00",
+  "codigo": 429,
   "veces": 0
  },
  "https://www.publico.es/sociedad/sanidad/grupo-privado-hm-hospitales-alerta-robo-datos-pacientes-pide-extremar-precaucion.amp.html": {
@@ -1179,6 +1219,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/": {
+  "fecha": "2026-12-25T08:58:48+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
   "fecha": "2026-12-24T18:58:38+00:00",
   "codigo": 200,
@@ -1202,6 +1247,11 @@
  "https://www.suntory.co.jp/note/detail/261223_008220.html": {
   "fecha": "2026-12-24T13:11:32+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis": {
+  "fecha": "2026-12-25T08:58:48+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked": {
@@ -1255,12 +1305,12 @@
   "veces": 0
  },
  "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios?render=menu": {
-  "fecha": "2026-12-24T09:00:22+00:00",
+  "fecha": "2026-12-25T08:58:48+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes/amp": {
-  "fecha": "2026-12-24T09:00:22+00:00",
+  "fecha": "2026-12-25T08:58:48+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1270,17 +1320,17 @@
   "veces": 0
  },
  "https://www2.hse.ie/services/cyber-attack/received-letter/": {
-  "fecha": "2026-12-24T09:00:22+00:00",
+  "fecha": "2026-12-25T08:58:48+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www2.hse.ie/services/cyber-attack/what-happened/": {
-  "fecha": "2026-12-24T09:00:22+00:00",
+  "fecha": "2026-12-25T08:58:48+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www3.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html": {
-  "fecha": "2026-12-24T09:00:22+00:00",
+  "fecha": "2026-12-25T08:58:48+00:00",
   "codigo": 200,
   "veces": 0
  }
