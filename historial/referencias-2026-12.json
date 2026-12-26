@@ -74,6 +74,11 @@
   "fuente": "brechas.es",
   "titulo": "El Ayuntamiento de Béjar investiga una posible filtración de datos"
  },
+ "https://brechas.es/brecha/blackboard-2026-12-26/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Incidente de seguridad en Blackboard, el campus virtual de varias universidades"
+ },
  "https://brechas.es/brecha/bluesea-2026-12-24/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -668,6 +673,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de datos de reservas de Vértice Hoteles en un proveedor"
+ },
+ "https://brechas.es/brecha/videoedicion-2026-12-20/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Intrusión en el foro videoedicion.org, sin robo de datos confirmado"
  },
  "https://brechas.es/brecha/vincci-2026-12-01/": {
   "fecha": "2026-12-23T00:00:00+00:00",

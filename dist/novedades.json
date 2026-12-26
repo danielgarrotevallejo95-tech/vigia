@@ -8,12 +8,13 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
-    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [],
+  "fallos": [
+    "INCIBE Ciudadanía"
+  ],
   "avisos": [
     {
       "fuente": "BleepingComputer",
@@ -41,6 +42,15 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "iberia e ikea confirman la pesadilla en navidad por los ciberataques una maleta perdida o una reseña pueden acabar en fraude-2026-12-26"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/videoedicion-2026-12-20/",
+      "titulo": "Intrusión en el foro videoedicion.org, sin robo de datos confirmado",
+      "fecha": "2026-12-26T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "intrusión en el foro videoedicion org sin robo de datos confirmado-2026-12-26"
     },
     {
       "fuente": "brechas.es",
@@ -248,6 +258,15 @@
       "categoria": "Ransomware",
       "pendiente": false,
       "grupo": "ataque de ransomware a la bodega casa rojo que se negó a pagar-2026-12-26"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/blackboard-2026-12-26/",
+      "titulo": "Incidente de seguridad en Blackboard, el campus virtual de varias universidades",
+      "fecha": "2026-12-26T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "incidente de seguridad en blackboard el campus virtual de varias universidades-2026-12-26"
     },
     {
       "fuente": "brechas.es",
@@ -2686,19 +2705,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-26T20:46:13+00:00",
+  "sincronizado": "2026-12-26T22:45:10+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-26T20:46:13+00:00",
-    "RedesZone": "2026-12-26T20:46:13+00:00",
-    "Infosecurity Magazine": "2026-12-26T20:46:13+00:00",
-    "Security.NL": "2026-12-26T20:46:13+00:00",
-    "CCB Bélgica": "2026-12-26T20:46:13+00:00",
-    "Have I Been Pwned": "2026-12-26T20:46:13+00:00",
-    "brechas.es": "2026-12-26T20:46:13+00:00",
-    "INCIBE-CERT": "2026-12-26T20:46:13+00:00",
+    "Xataka": "2026-12-26T22:45:10+00:00",
+    "RedesZone": "2026-12-26T22:45:10+00:00",
+    "Infosecurity Magazine": "2026-12-26T22:45:10+00:00",
+    "Security.NL": "2026-12-26T22:45:10+00:00",
+    "CCB Bélgica": "2026-12-26T22:45:10+00:00",
+    "Have I Been Pwned": "2026-12-26T22:45:10+00:00",
+    "brechas.es": "2026-12-26T22:45:10+00:00",
+    "INCIBE-CERT": "2026-12-26T22:45:10+00:00",
     "INCIBE Ciudadanía": "2026-12-26T20:46:13+00:00",
-    "The Record": "2026-12-26T20:46:13+00:00",
-    "BleepingComputer": "2026-12-26T20:46:13+00:00",
-    "SecurityWeek": "2026-12-26T20:46:13+00:00"
+    "The Record": "2026-12-26T22:45:10+00:00",
+    "BleepingComputer": "2026-12-26T22:45:10+00:00",
+    "SecurityWeek": "2026-12-26T22:45:10+00:00"
   }
 }
