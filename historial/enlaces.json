@@ -330,22 +330,22 @@
   "veces": 0
  },
  "https://clientes.orange.es/emailing/nov22/DPDinfo.html": {
-  "fecha": "2026-12-25T05:05:07+00:00",
+  "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://consumer.ftc.gov/consumer-alerts/2019/07/equifax-data-breach-settlement-what-you-should-know": {
-  "fecha": "2026-12-25T05:05:07+00:00",
+  "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 404,
-  "veces": 8
+  "veces": 9
  },
  "https://corporate.marksandspencer.com/cyber-update": {
-  "fecha": "2026-12-25T05:05:07+00:00",
+  "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://cybersecuritynews.es/la-financiera-de-carrefour-sufre-un-ciberataque-que-roba-informacion-personal-de-sus-clientes/": {
-  "fecha": "2026-12-25T05:05:07+00:00",
+  "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -924,6 +924,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.digital.go.jp/press/20261225_01": {
+  "fecha": "2026-12-26T08:52:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.digital.go.jp/press/20261225_01/FAQ": {
+  "fecha": "2026-12-26T08:52:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.eldiario.es/tecnologia/audiencia-nacional-confirma-multa-air-europa-grave-robo-datos-personales-similar-2023_1_11562773.html": {
   "fecha": "2026-12-25T22:48:07+00:00",
   "codigo": 200,
@@ -946,6 +956,11 @@
  },
  "https://www.elperiodicodeceuta.es/endesa-alerta-de-un-ciberataque-en-un-proveedor-que-deja-al-descubierto-nombres-telefonos-y-dni-de-clientes-de-endesa-energia-y-energia-xxi/": {
   "fecha": "2026-12-25T13:00:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.engie.be/fr/professionals/support/faq/facture/basware-securite/": {
+  "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -996,6 +1011,11 @@
  },
  "https://www.fidelity.co.uk/customer-communication/": {
   "fecha": "2026-12-25T14:54:05+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update": {
+  "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1154,6 +1174,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html": {
+  "fecha": "2026-12-26T08:52:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.londonstockexchange.com/en/news/article/MKS/cyber-incident-update/16999905": {
   "fecha": "2026-12-26T04:56:35+00:00",
   "codigo": 200,
@@ -1204,9 +1229,19 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.nexigroup.com/it/media-relations/comunicati-stampa/": {
+  "fecha": "2026-12-26T08:52:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem": {
   "fecha": "2026-12-25T22:48:07+00:00",
   "codigo": 429,
+  "veces": 0
+ },
+ "https://www.nice.aeroport.fr/en/news/notice-of-data-breach-involving-a-third-party-service-provider": {
+  "fecha": "2026-12-26T08:52:39+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus": {
@@ -1249,6 +1284,11 @@
   "codigo": 429,
   "veces": 0
  },
+ "https://www.proximus.com/news/2026/202612-news-incident-related-to-certain-customer-data.html": {
+  "fecha": "2026-12-26T08:52:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.publico.es/sociedad/sanidad/grupo-privado-hm-hospitales-alerta-robo-datos-pacientes-pide-extremar-precaucion.amp.html": {
   "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
@@ -1256,6 +1296,11 @@
  },
  "https://www.railin.net/es/noticias/renfe-amplia-el-alcance-del-ciberataque/": {
   "fecha": "2026-12-26T07:09:30+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.rainews.it/articoli/2026/12/nexi-sottratti-dati-delle-carte-di-credito-e-in-alcuni-casi-anche-i-cvv-13b653bb-043e-4039-9865-3897ca0dad53.html": {
+  "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1276,6 +1321,11 @@
  },
  "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/": {
   "fecha": "2026-12-26T07:09:30+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
+ "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/": {
+  "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 401,
   "veces": 0
  },
@@ -1300,12 +1350,12 @@
   "veces": 0
  },
  "https://www.rtve.es/noticias/20231010/air-europa-sufre-ciberataque-supuesto-robo-informacion-bancaria-algunos-usuarios/2458010.shtml": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.rtve.es/noticias/20240919/repsol-sufre-ciberataque-base-datos-clientes-electricidad-gas-espana/16255555.shtml": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1439,9 +1489,19 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-datenleck-bei-railaway-trifft-rund-31-000-kundenkonten": {
+  "fecha": "2026-12-26T08:52:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.suntory.co.jp/note/detail/261223_008220.html": {
   "fecha": "2026-12-25T14:54:05+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://www.swissinfo.ch/eng/tourism-trends/data-breach-hits-31000-swiss-railway-customers/92596076": {
+  "fecha": "2026-12-26T08:52:39+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more": {
