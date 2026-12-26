@@ -8,13 +8,12 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
     {
       "fuente": "Security.NL",
@@ -96,6 +95,15 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "ciberataque a tusgsal la matriz de las ambulancias de direxis-2026-12-26"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/telde-2022-05-18/",
+      "titulo": "Ataque de ransomware al Ayuntamiento de Telde",
+      "fecha": "2026-12-26T00:00:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "ataque de ransomware al ayuntamiento de telde-2026-12-26"
     },
     {
       "fuente": "brechas.es",
@@ -240,6 +248,15 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "el ayuntamiento de béjar investiga una posible filtración de datos-2026-12-26"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/adeje-2026-01-21/",
+      "titulo": "Acceso no autorizado a la web del Ayuntamiento de Adeje",
+      "fecha": "2026-12-26T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso no autorizado a la web del ayuntamiento de adeje-2026-12-26"
     },
     {
       "fuente": "SecurityWeek",
@@ -2660,19 +2677,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-26T14:46:13+00:00",
+  "sincronizado": "2026-12-26T16:47:10+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-26T14:46:13+00:00",
-    "RedesZone": "2026-12-26T14:46:13+00:00",
-    "Infosecurity Magazine": "2026-12-26T14:46:13+00:00",
-    "Security.NL": "2026-12-26T14:46:13+00:00",
-    "CCB Bélgica": "2026-12-26T14:46:13+00:00",
-    "Have I Been Pwned": "2026-12-26T14:46:13+00:00",
-    "brechas.es": "2026-12-26T14:46:13+00:00",
-    "INCIBE-CERT": "2026-12-26T14:46:13+00:00",
-    "INCIBE Ciudadanía": "2026-12-26T12:58:07+00:00",
-    "The Record": "2026-12-26T14:46:13+00:00",
-    "BleepingComputer": "2026-12-26T14:46:13+00:00",
-    "SecurityWeek": "2026-12-26T14:46:13+00:00"
+    "Xataka": "2026-12-26T16:47:10+00:00",
+    "RedesZone": "2026-12-26T16:47:10+00:00",
+    "Infosecurity Magazine": "2026-12-26T16:47:10+00:00",
+    "Security.NL": "2026-12-26T16:47:10+00:00",
+    "CCB Bélgica": "2026-12-26T16:47:10+00:00",
+    "Have I Been Pwned": "2026-12-26T16:47:10+00:00",
+    "brechas.es": "2026-12-26T16:47:10+00:00",
+    "INCIBE-CERT": "2026-12-26T16:47:10+00:00",
+    "INCIBE Ciudadanía": "2026-12-26T16:47:10+00:00",
+    "The Record": "2026-12-26T16:47:10+00:00",
+    "BleepingComputer": "2026-12-26T16:47:10+00:00",
+    "SecurityWeek": "2026-12-26T16:47:10+00:00"
   }
 }

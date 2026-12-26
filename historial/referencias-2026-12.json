@@ -4,6 +4,11 @@
   "fuente": "brechas.es",
   "titulo": "Ataque a Add4u, proveedor informático de ayuntamientos"
  },
+ "https://brechas.es/brecha/adeje-2026-01-21/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso no autorizado a la web del Ayuntamiento de Adeje"
+ },
  "https://brechas.es/brecha/aena-2026-12-16/": {
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -558,6 +563,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Copia de datos de dos servidores de los supermercados Sorli"
+ },
+ "https://brechas.es/brecha/telde-2022-05-18/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ataque de ransomware al Ayuntamiento de Telde"
  },
  "https://brechas.es/brecha/thatsenglish-2026-12-19/": {
   "fecha": "2026-12-20T00:00:00+00:00",
