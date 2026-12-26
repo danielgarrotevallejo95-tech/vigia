@@ -210,7 +210,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/tresc-2026-12-19/": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -240,17 +240,17 @@
   "veces": 0
  },
  "https://cadenaser.com/euskadi/2026/12/17/seur-confirma-una-filtracion-de-datos-de-clientes-y-alerta-del-riesgo-de-estafas-con-falsos-mensajes-de-entrega-radio-bilbao/": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://cadenaser.com/murcia/2026/12/20/el-ayuntamiento-de-murcia-contiene-un-ciberataque-sin-afectar-a-los-servicios-municipales-radio-murcia/": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://cadenaser.com/nacional/2026/12/19/la-entidad-publica-redes-detecta-un-acceso-no-autorizado-a-sus-sistemas-aunque-descarta-una-filtracion-de-datos-personales-cadena-ser/": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -270,13 +270,13 @@
   "veces": 0
  },
  "https://ciberseguridad.castillalamancha.es/noticias/iberia-denuncia-haber-sufrido-un-ciberataque-y-confirma-la-exposicion-de-datos-de-clientes": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://cincodias.elpais.com/companias/2026-12-12/wizz-air-y-jet2-se-suman-a-ryanair-y-alertan-de-una-filtracion-de-datos-de-pasajeros.html": {
-  "fecha": "2026-12-25T02:59:38+00:00",
-  "codigo": 200,
+  "fecha": "2026-12-26T07:09:30+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://clientes.orange.es/emailing/nov22/DPDinfo.html": {
@@ -1130,27 +1130,27 @@
   "veces": 0
  },
  "https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank": {
-  "fecha": "2026-12-25T01:16:52+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.oaic.gov.au/news/media-centre/oaic-updated-statement-on-optus-data-breach": {
-  "fecha": "2026-12-25T01:16:52+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.ocu.org/tecnologia/ciberseguridad/noticias/filtracion-de-datos-renfe": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.odido.nl/veiligheid-eng": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.odido.nl/veiligheid/cyberaanval": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1160,12 +1160,12 @@
   "veces": 0
  },
  "https://www.publico.es/sociedad/sanidad/grupo-privado-hm-hospitales-alerta-robo-datos-pacientes-pide-extremar-precaucion.amp.html": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.railin.net/es/noticias/renfe-amplia-el-alcance-del-ciberataque/": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1175,17 +1175,17 @@
   "veces": 0
  },
  "https://www.red.es/es/actualidad/noticias/comunicado_institucional": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.renfe.com/es/es/ayuda/notificacion-personas-afectadas": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 401,
   "veces": 0
  },
@@ -1195,12 +1195,12 @@
   "veces": 0
  },
  "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 401,
   "veces": 0
  },
  "https://www.reuters.com/legal/litigation/spains-redsys-says-cyberattack-affected-500000-bank-cards-2026-12-15/": {
-  "fecha": "2026-12-25T02:59:38+00:00",
+  "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 401,
   "veces": 0
  },
