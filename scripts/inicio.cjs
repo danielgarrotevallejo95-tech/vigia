@@ -37,7 +37,14 @@ const css=['estilo','tendencias','impacto','fichas','cristal','actual','acabado'
 const tipos=(css.match(/^@font-face.*$/gm)||[]).map(line=>line.replace(/url\(([^)]+)\)/,(_,f)=>'url('+uri(f,'font/ttf')+')')).join('\n');
 const estilos=css.replace(/^@font-face.*$/gm,'').replace('url(cumbre.webp)','url('+uri('cumbre.webp','image/webp')+')')+'\n'+cssLigera;
 const nombres=['impacto','archivo','avisos','espana','seguimiento','navegacion','mapa','movil','actual','idiomas','resumen','ficha','panel'];
-const js=nombres.map(n=>{
+const todasBanderas=JSON.parse(read('../src/banderas.json'));
+const banderas=Object.fromEntries(Object.keys(db.paises).map(iso=>{
+ const png=todasBanderas[iso];
+ if(!png)throw Error('Falta la bandera de '+iso);
+ return [iso,png];
+}));
+const licenciaBanderas=read('LICENCIA-banderas.txt');
+const js='<script>\n/* '+licenciaBanderas+' */\nconst VigiaBanderas=Object.freeze('+JSON.stringify(banderas)+');\n</script>\n'+nombres.map(n=>{
  const source=read(n+'.js').split('\n').map(line=>line.trimEnd()).join('\n');
  if(/<\/script/i.test(source))throw Error('Cierre script en '+n);
  return '<script>\n'+source+'\n</script>';

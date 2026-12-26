@@ -40,3 +40,6 @@ La situación oficial solo se atribuye a un documento primario enlazado desde el
 Se comprueban en rotación 18 enlaces editoriales por ejecución y las retiradas recientes. Dos respuestas consecutivas 404 o 410 activan la búsqueda de alternativas entre las referencias de la ficha y, como pista sin verificar, los titulares de la misma entidad y semana. Los bloqueos de acceso y los fallos transitorios no se clasifican como retiradas.
 
 La pestaña visible comprueba cada cinco minutos y al recuperar la conexión si se ha publicado una nueva versión completa. Se preservan los filtros y se espera al cierre de un diálogo para redibujar el mapa. La frecuencia prevista de consulta de los canales de origen sigue siendo de dos horas.
+
+## Banderas del directorio
+El directorio de países muestra banderas en PNG locales (4:3) en vez de las siglas ISO visibles. Los nombres, enlaces y códigos internos se conservan. Se generan desde el catálogo ISO 3166-1 de [flag-icons](https://github.com/lipis/flag-icons) y se incorporan a la portada únicamente las banderas de países presentes. El catálogo completo se guarda en `src/banderas.json`; la licencia y atribución están en `dist/LICENCIA-banderas.txt`. No depende de una fuente de emoji ni solicita imágenes a servidores externos.

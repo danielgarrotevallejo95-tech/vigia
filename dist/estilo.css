@@ -57,6 +57,8 @@ footer b{padding:0 3px}
 .dir .par{padding:0;display:block;font-size:1.22rem}
 .dir small{display:block;font:14px/1.45 DM,Arial,sans-serif;color:var(--muted);letter-spacing:-.01em;margin-top:6px}
 .dir .cont{font:21px var(--display);margin-right:5px}
+.bandera-pais{display:inline-flex;align-items:center;justify-content:center;width:40px;height:30px;flex-shrink:0;overflow:hidden;border-radius:4px;box-shadow:0 0 0 1px rgba(150,160,174,.26)}
+.bandera-pais img{display:block;width:40px;height:30px;object-fit:contain}
 .codigo{font-size:14px;letter-spacing:.03em;color:var(--hover);font-weight:700;min-width:30px}
 .volver{margin-bottom:24px;display:inline-block;font-size:15px;color:var(--muted)}
 .reset{padding:8px 14px;text-decoration:underline;text-underline-offset:3px;font-size:14px}

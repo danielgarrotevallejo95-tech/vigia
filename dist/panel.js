@@ -214,13 +214,17 @@ function marcadores(canvas,ls,t,z,cam){
   m.p.onkeydown=ev=>{if(ev.key==='Escape')ocultar()};
  }
 }
+function banderaPais(iso){
+ const png=VigiaBanderas[iso];
+ return png?'<span class="bandera-pais" aria-hidden="true"><img src="data:image/png;base64,'+png+'" alt="" width="40" height="30" decoding="async"></span>':'<span class="codigo" aria-hidden="true">'+e(iso)+'</span>';
+}
 function directorio(paises,t){
  const ls=range(t);
  let list=paises?territorios(ls).map(k=>({id:k,nombre:d.paises[k],detalle:d.regiones[k],n:ls.filter(c=>enZona(c,k)).length})):
  orgs.map(o=>({id:o.id,nombre:o.entidad,detalle:d.paises[o.pais]+' · '+o.sector,n:relatedCases(o.id,ls).length})).filter(o=>o.n);
  list.sort((a,b)=>paises?b.n-a.n||orden(a.nombre,b.nombre):orden(a.nombre,b.nombre));
  const title=paises?'Países':'Empresas';
- main.innerHTML=head(title,'Consulta los incidentes asociados a cada '+(paises?'país afectado. Un incidente puede aparecer en varios países.':'organización. Un mismo incidente puede implicar a varias entidades.'),list.length+' '+title.toLowerCase()+' · '+plural(ls.length,'incidente','incidentes'),filtros('',t,true))+ '<div class="acciones"><a class="accion" href="#incidentes">Todos los incidentes</a><a class="accion" href="#estadisticas">Comparar países</a><a class="accion" href="#alertas/favoritas">★ Favoritas</a></div><section class="directorio">'+list.map((o,i)=>'<a class="dir" href="'+url((paises?'pais/':'entidad/')+o.id,'',t)+'">'+(paises?'<span class="codigo">'+o.id+'</span>':logoOrg(linked(o.id,orgs)))+'<span class="par">'+e(o.nombre)+'<small>'+e(o.detalle)+'</small></span><span class="cont" aria-label="'+plural(o.n,'incidente','incidentes')+'">'+o.n+'</span></a>').join('')+'</section>';
+ main.innerHTML=head(title,'Consulta los incidentes asociados a cada '+(paises?'país afectado. Un incidente puede aparecer en varios países.':'organización. Un mismo incidente puede implicar a varias entidades.'),list.length+' '+title.toLowerCase()+' · '+plural(ls.length,'incidente','incidentes'),filtros('',t,true))+ '<div class="acciones"><a class="accion" href="#incidentes">Todos los incidentes</a><a class="accion" href="#estadisticas">Comparar países</a><a class="accion" href="#alertas/favoritas">★ Favoritas</a></div><section class="directorio">'+list.map((o,i)=>'<a class="dir" href="'+url((paises?'pais/':'entidad/')+o.id,'',t)+'">'+(paises?banderaPais(o.id):logoOrg(linked(o.id,orgs)))+'<span class="par">'+e(o.nombre)+'<small>'+e(o.detalle)+'</small></span><span class="cont" aria-label="'+plural(o.n,'incidente','incidentes')+'">'+o.n+'</span></a>').join('')+'</section>';
  $('#tiempo').onchange=ev=>location.hash=url(paises?'paises':'entidades','',ev.target.value);
 }
 function detalle(pais,id,t){
