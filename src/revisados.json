@@ -489,7 +489,7 @@
   },
   {
     "id": "VG-072",
-    "revision": "2026-12-25",
+    "revision": "2026-12-26",
     "entidad": "Yotpo · T. M. Lewin, Liverpool FC, Wimbledon, Casio, Brico Dépôt y Emma, IKEA (Ingka Group), Ledger y reMarkable y otras marcas (Coop, Alpinestars, Yepoda, Kmart)",
     "slug": "tm-lewin",
     "pais": "GB",
@@ -504,7 +504,7 @@
       "contacto",
       "compras"
     ],
-    "datos": "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países. Ledger y reMarkable: contacto y detalles de pedidos; los avisos excluyen sus sistemas propios, datos de pago y, respectivamente, frases de recuperación y documentos o notas. Coop: nombre, correo, número y fecha de pedido y productos, excluye claves y datos bancarios. Alpinestars y Yepoda: contacto y compras. Kmart: nombre, correo y pedidos. IKEA en España: contacto y datos relacionados con compras y reseñas; alcance nacional sin cifra.",
+    "datos": "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países. Ledger y reMarkable: contacto y detalles de pedidos; los avisos excluyen sus sistemas propios, datos de pago y, respectivamente, frases de recuperación y documentos o notas. Coop: nombre, correo, número y fecha de pedido y productos, excluye claves y datos bancarios. Alpinestars y Yepoda: contacto y compras. Kmart: nombre, correo y pedidos. IKEA en España: contacto y datos relacionados con compras y reseñas; alcance nacional sin cifra. Casio precisó en su comunicado japonés hasta 1.350.867 registros potencialmente afectados, que no equivalen a personas únicas ni al total de clientes de Yotpo.",
     "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
     "fuentes": [
       [
@@ -596,6 +596,16 @@
         "El País",
         "Prensa",
         "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
+      ],
+      [
+        "Casio Japón",
+        "Entidad",
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      [
+        "BleepingComputer",
+        "Prensa",
+        "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
       ]
     ],
     "dominio": "tmlewin.co.uk",
@@ -4387,5 +4397,586 @@
       "texto": "Compras por internet temporalmente suspendidas; tiendas abiertas.",
       "evidencia": "VG-167-1"
     }
+  },
+  {
+    "id": "VG-168",
+    "revision": "2026-12-26",
+    "entidad": "Castell d’Aro, Platja d’Aro i S’Agaró",
+    "slug": "platjadaro",
+    "dominio": "platjadaro.com",
+    "pais": "ES",
+    "sector": "Administración pública",
+    "referencia": "2026-12-21",
+    "tipo": "Exposición de datos",
+    "fase": "Contenido",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "resumen": "El Ayuntamiento informó de una vulnerabilidad detectada el 18 de diciembre en el sistema de cita previa. Afecta potencialmente a solicitudes de varios servicios municipales desde mayo de 2023.",
+    "estado": "La vulnerabilidad fue neutralizada, se notificó a la APDCAT y se informa a las personas afectadas.",
+    "datos": "Datos de contacto y detalles de citas; no se ha establecido que se copiaran ni cuántas personas están afectadas.",
+    "consejo": "Confirma trámites y peticiones de pago directamente con el Ayuntamiento.",
+    "fuentes": [
+      [
+        "Ayuntamiento",
+        "Entidad",
+        "https://ciutada.platjadaro.com/incident-de-seguretat-digital-%C2%B7-desembre-de-2026/"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/platjadaro-2026-12-21/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-18"
+  },
+  {
+    "id": "VG-169",
+    "revision": "2026-12-26",
+    "entidad": "Diputación de Badajoz",
+    "slug": "diputacionbadajoz",
+    "dominio": "dip-badajoz.es",
+    "pais": "ES",
+    "sector": "Administración pública",
+    "referencia": "2026-12-21",
+    "tipo": "Interrupción operativa",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "La Diputación confirmó un ciberataque el 21 y desconectó de forma preventiva los servicios tecnológicos que ofrece a municipios y organismos asociados.",
+    "estado": "Investigación técnica; el 23 aún se notificaban retrasos en trámites y nóminas de pequeños municipios.",
+    "datos": "Sin confirmación de datos personales afectados; no confundir con el incidente municipal de 2025.",
+    "consejo": "Consulta con tu ayuntamiento las vías alternativas de tramitación.",
+    "fuentes": [
+      [
+        "Europa Press",
+        "Prensa",
+        "https://www.europapress.es/extremadura/noticia-diputacion-badajoz-sufre-ciberataque-suspende-forma-preventiva-servicios-informaticos-ayuntamientos-20261221204742.html"
+      ],
+      [
+        "Canal Extremadura",
+        "Prensa",
+        "https://old.canalextremadura.es/noticias/provinciadecaceres/empleados-de-pequenos-municipios-pacenses-no-han-cobrado-la-extra-tras"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/diputacionbadajoz-2026-12-21/"
+      ]
+    ],
+    "cifra": null,
+    "fechaEstado": "2026-12-23",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Servicios municipales suspendidos; se comunicaron retrasos de trámites y pagos.",
+      "evidencia": "VG-169-2"
+    }
+  },
+  {
+    "id": "VG-170",
+    "revision": "2026-12-26",
+    "entidad": "Scicon Sports",
+    "slug": "scicon",
+    "dominio": "sciconsports.com",
+    "pais": "IT",
+    "sector": "Deporte",
+    "referencia": "2026-12-22",
+    "tipo": "Extracción de datos en proveedor",
+    "fase": "Aviso a clientes",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "compras"
+    ],
+    "resumen": "Según el registro especializado, Scicon comunicó a clientes un incidente con extracción de información en un proveedor de analítica no identificado.",
+    "estado": "La empresa preparaba la notificación a autoridades, según el aviso recopilado.",
+    "datos": "Datos de clientes y compras; excluye datos bancarios, tarjetas y contraseñas. Número desconocido.",
+    "consejo": "Comprueba mensajes sobre pedidos y devoluciones en la tienda oficial.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/scicon-2026-12-22/"
+      ]
+    ],
+    "cifra": null,
+    "areas": [
+      "ES"
+    ]
+  },
+  {
+    "id": "VG-171",
+    "revision": "2026-12-26",
+    "entidad": "L’Olivera",
+    "slug": "olivera",
+    "dominio": "olivera.org",
+    "pais": "ES",
+    "sector": "Alimentación y bebidas",
+    "referencia": "2026-12-22",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "posible",
+    "categorias": [],
+    "resumen": "El registro especializado recoge un aviso de la cooperativa por un ataque a su página web.",
+    "estado": "Según el registro, se notificó a la AEPD y se recomendó renovar la contraseña.",
+    "datos": "Posible acceso a información de clientes; categorías exactas y cifra sin verificar.",
+    "consejo": "Renueva las contraseñas reutilizadas y comprueba mensajes por el canal oficial.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/olivera-2026-12-22/"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-172",
+    "revision": "2026-12-26",
+    "entidad": "Donio",
+    "slug": "donio",
+    "dominio": "donio.sk",
+    "pais": "SK",
+    "sector": "Pagos",
+    "referencia": "2026-12-25",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "posible",
+    "categorias": [
+      "financiero",
+      "personal"
+    ],
+    "resumen": "La plataforma de donaciones avisó a donantes, incluidos usuarios en España, de acceso a información de pagos el 23 de diciembre en un proveedor no identificado.",
+    "estado": "Según el aviso recopilado, el proveedor cerró el acceso y corrigió el problema ese día; Donio revisa accesos y comunica a la AEPD.",
+    "datos": "Importes, fechas, estados e identificadores de pagos y donaciones; en tarjetas, numeración parcial y caducidad. No hay cifra global publicada.",
+    "consejo": "Verifica donaciones y evita solicitudes de códigos o datos completos de tarjeta.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/donio-2026-12-25/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-23",
+    "areas": [
+      "ES"
+    ]
+  },
+  {
+    "id": "VG-173",
+    "revision": "2026-12-26",
+    "entidad": "Vélez-Málaga",
+    "slug": "velezmalaga",
+    "dominio": "velezmalaga.es",
+    "pais": "ES",
+    "sector": "Administración pública",
+    "referencia": "2026-12-21",
+    "tipo": "Incidente de seguridad",
+    "fase": "Recuperación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "El consistorio informó esta semana de código malicioso detectado en noviembre en su web municipal.",
+    "estado": "El 22 de diciembre se comunicó la recuperación de la web y la revisión de otros canales digitales.",
+    "datos": "No se ha establecido extracción de datos personales ni un volumen de afectados.",
+    "consejo": "Mantén el sistema actualizado y consulta los canales oficiales del Ayuntamiento.",
+    "fuentes": [
+      [
+        "Sur in English",
+        "Prensa",
+        "https://www.surinenglish.com/malaga/axarquia/velezmalaga-restored-council-20261222000500-nt.html"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/velezmalaga-2026-12-21/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-11-16",
+    "fechaEstado": "2026-12-22"
+  },
+  {
+    "id": "VG-174",
+    "revision": "2026-12-26",
+    "entidad": "Serrala · Achmea, Menzis y DELA",
+    "slug": "serrala",
+    "dominio": "serrala.com",
+    "pais": "DE",
+    "sector": "Tecnología",
+    "referencia": "2026-12-24",
+    "tipo": "Incidente en un proveedor",
+    "fase": "Contenido",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "financiero"
+    ],
+    "resumen": "Las tres aseguradoras neerlandesas confirmaron un incidente en Serrala, proveedor de solicitudes y confirmaciones de pago, el 23 de diciembre.",
+    "estado": "Menzis informa a sus clientes y sigue investigando con Serrala; Achmea y DELA comunican cierre del acceso. DELA notificó a la autoridad de protección de datos. No hay un comunicado público del proveedor que cuantifique el conjunto.",
+    "datos": "Achmea: aproximadamente 198.000 clientes potencialmente afectados; Menzis: unos 115.000 contactos; DELA: 37.000 clientes. No se suman como personas únicas. Correos y referencias, importes y fechas de pagos; según los avisos no hay indicios de acceso a cuentas bancarias, tarjetas ni datos médicos.",
+    "consejo": "Comprueba facturas y pagos desde el portal de tu aseguradora, no desde enlaces recibidos.",
+    "fuentes": [
+      [
+        "Menzis",
+        "Entidad",
+        "https://www.menzis.nl/over-menzis/nieuws-en-blogs/zorg/datalek-bij-leverancier-van-menzis"
+      ],
+      [
+        "Achmea",
+        "Entidad",
+        "https://news.achmea.nl/achmea-asks-group-of-customers-to-be-extra-alert-against-phishing/"
+      ],
+      [
+        "DELA",
+        "Entidad",
+        "https://www.dela.nl/over-dela/nieuws-en-media/25122026-datalek-bij-leverancier-dela"
+      ],
+      [
+        "Security.NL",
+        "Prensa",
+        "https://www.security.nl/posting/967502/Achmea%2C%2BMenzis%2Ben%2BDELA%2Bwaarschuwen%2B350_000%2Bklanten%2Bvoor%2Bdatalek"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-23",
+    "fechaEstado": "2026-12-25",
+    "rol": "Proveedor implicado",
+    "otros": [
+      [
+        "achmea",
+        "Achmea",
+        "achmea.nl",
+        "Seguros",
+        "NL",
+        "Entidad vinculada al proveedor"
+      ],
+      [
+        "menzis",
+        "Menzis",
+        "menzis.nl",
+        "Seguros",
+        "NL",
+        "Entidad vinculada al proveedor"
+      ],
+      [
+        "dela",
+        "DELA",
+        "dela.nl",
+        "Seguros",
+        "NL",
+        "Entidad vinculada al proveedor"
+      ]
+    ],
+    "areas": [
+      "NL"
+    ]
+  },
+  {
+    "id": "VG-175",
+    "revision": "2026-12-26",
+    "entidad": "ANTAI · amendes.gouv.fr",
+    "slug": "antai",
+    "dominio": "antai.gouv.fr",
+    "pais": "FR",
+    "sector": "Administración pública",
+    "referencia": "2026-12-24",
+    "tipo": "Incidente de seguridad",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "El Ministerio del Interior francés anunció una suspensión preventiva del portal de pago de sanciones tras una alerta de posible filtración vinculada al servicio de telepago. Es un incidente distinto al de la mensajería profesional.",
+    "estado": "Investigaciones abiertas; el ministerio indicó que no estaba probado el acceso no autorizado a ANTAI ni la exposición de datos personales. Se mantienen alternativas de pago.",
+    "datos": "No hay alcance ni cifra de extracción confirmados. No se incorporan las cifras atribuidas a la supuesta filtración.",
+    "consejo": "Comprueba las instrucciones de pago en los canales oficiales.",
+    "fuentes": [
+      [
+        "TF1 Info",
+        "Prensa",
+        "https://www.tf1info.fr/societe/le-paiement-en-ligne-des-contraventions-suspendu-apres-une-suspicion-de-fuite-de-donnees-2484703.html"
+      ],
+      [
+        "RTL",
+        "Prensa",
+        "https://www.rtl.fr/actu/justice-faits-divers/amendes-gouv-fr-le-paiement-des-amendes-en-ligne-suspendu-apres-des-soupcons-de-cyberattaque-7900710715"
+      ]
+    ],
+    "cifra": null,
+    "servicio": {
+      "nivel": 2,
+      "texto": "Pago por Internet suspendido preventivamente; existen otras vías de pago.",
+      "evidencia": "VG-175-1"
+    }
+  },
+  {
+    "id": "VG-176",
+    "revision": "2026-12-26",
+    "entidad": "Extenso · Ville de Versailles",
+    "slug": "extenso",
+    "dominio": "extensopartner.com",
+    "pais": "FR",
+    "sector": "Tecnología",
+    "referencia": "2026-12-23",
+    "tipo": "Incidente en un proveedor",
+    "fase": "Contenido",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "resumen": "Versalles notificó a usuarios del estacionamiento residencial el acceso no autorizado en su proveedor Extenso, filial de Flowbird, entre el 20 y el 21 de diciembre.",
+    "estado": "Según la notificación reproducida, se cerró el acceso y se reforzaron controles.",
+    "datos": "Identidad, contacto, domicilio y zona de estacionamiento. La comunicación de Versalles excluye datos bancarios, contraseñas, documentos de identidad y matrículas. Otras ciudades han comunicado incidentes de proveedor, pero no se ha confirmado su vínculo con Extenso.",
+    "consejo": "Verifica renovaciones y multas con el canal municipal.",
+    "fuentes": [
+      [
+        "Cyberattaque",
+        "Prensa",
+        "https://www.cyberattaque.org/extenso-filiale-flowbird-piratee-les-automobilistes-de-plusieurs-villes-touches/"
+      ],
+      [
+        "FrenchBreaches",
+        "Registro especializado",
+        "https://frenchbreaches.com/alertes/versailles-cyberattaque-fuite-donnees-stationnement-extenso-my0eznipj8v8h85ieyh"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-20",
+    "rol": "Proveedor implicado",
+    "otros": [
+      [
+        "versailles",
+        "Ville de Versailles",
+        "versailles.fr",
+        "Administración pública",
+        "FR",
+        "Entidad vinculada al proveedor"
+      ]
+    ]
+  },
+  {
+    "id": "VG-177",
+    "revision": "2026-12-26",
+    "entidad": "Ville de Lyon",
+    "slug": "lyon",
+    "dominio": "lyon.fr",
+    "pais": "FR",
+    "sector": "Administración pública",
+    "referencia": "2026-12-24",
+    "tipo": "Incidente en un proveedor",
+    "fase": "Recuperación",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "resumen": "Lyon informó a titulares de estacionamiento residencial de un ataque contra su proveedor informático; su identidad no consta en el aviso municipal reproducido por la prensa.",
+    "estado": "El servicio de estacionamiento se había restablecido el 26 de diciembre según Lyon Mag; notificadas las autoridades, activadas medidas de seguridad.",
+    "datos": "Identidad, contacto, localización y algunos campos socioeconómicos. No datos bancarios según el aviso. No se confirma conexión con otros incidentes de estacionamiento.",
+    "consejo": "Cambia la contraseña del portal y comprueba posibles solicitudes de pagos o multas.",
+    "fuentes": [
+      [
+        "Lyon Mag",
+        "Prensa",
+        "https://www.lyonmag.com/article/155644/lyon-cyberattaque-contre-service-stationnement-ville-donnees-personnelles-volees"
+      ],
+      [
+        "Le Figaro",
+        "Prensa",
+        "https://www.lefigaro.fr/lyon/lyon-le-service-de-stationnement-de-la-ville-vise-par-une-cyberattaque-des-donnees-clients-exposees-20261224"
+      ]
+    ],
+    "cifra": null,
+    "fechaEstado": "2026-12-26"
+  },
+  {
+    "id": "VG-178",
+    "revision": "2026-12-26",
+    "entidad": "DiviaMobilités (Dijon)",
+    "slug": "divia",
+    "dominio": "divia.fr",
+    "pais": "FR",
+    "sector": "Transporte",
+    "referencia": "2026-12-25",
+    "tipo": "Extracción de datos en proveedor",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "resumen": "La notificación de DiviaMobilités, publicada por medios especializados, confirma extracción de datos de estacionamiento de Dijon tras un ataque a un proveedor de Keolis Dijon Multimodalité el 20 y 21 de diciembre.",
+    "estado": "El operador notificó a los usuarios; no existe confirmación del nombre del proveedor ni de vínculo con el incidente de Extenso.",
+    "datos": "Datos de contacto y de estacionamiento; en cuentas profesionales, matrículas. Excluye contraseñas, datos bancarios y documentos de identidad según la notificación.",
+    "consejo": "Comprueba los avisos de estacionamiento y multas con el servicio oficial.",
+    "fuentes": [
+      [
+        "Cyberattaque",
+        "Prensa",
+        "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/"
+      ],
+      [
+        "Fuites Infos",
+        "Registro especializado",
+        "https://fuitesinfos.fr/article/2026-12-25-diviamobilites"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-20"
+  },
+  {
+    "id": "VG-179",
+    "revision": "2026-12-26",
+    "entidad": "Quest Diagnostics",
+    "slug": "questdiagnostics",
+    "dominio": "questdiagnostics.com",
+    "pais": "US",
+    "sector": "Salud",
+    "referencia": "2026-12-21",
+    "tipo": "Acceso no autorizado",
+    "fase": "Cifra actualizada",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "personal",
+      "salud"
+    ],
+    "resumen": "Una declaración SEC del 18 de diciembre, difundida por prensa el 21, cuantificó el incidente detectado el 21 de octubre en el sistema Quanum Lab Services Manager.",
+    "estado": "Se notifican unos 2,45 millones de afectados y reguladores; vigilancia de identidad ofrecida, sin interrupción material de actividad comunicada.",
+    "datos": "Según el caso, identificación, contacto, seguro médico, pruebas, códigos diagnósticos y resultados de laboratorio.",
+    "consejo": "Revisa notificaciones oficiales y posibles usos indebidos de tu identidad.",
+    "fuentes": [
+      [
+        "SEC / Quest Diagnostics",
+        "Declaración regulatoria",
+        "https://www.sec.gov/Archives/edgar/data/1022079/000094787126001111/ss7181133_8k.htm"
+      ],
+      [
+        "The Record",
+        "Prensa",
+        "https://therecord.media/quest-cyberattack-data-sec"
+      ]
+    ],
+    "cifra": [
+      2450000,
+      "personas",
+      "Confirmado",
+      "Personas a las que se notifica según la declaración de 18 de diciembre.",
+      "≈"
+    ],
+    "deteccion": "2026-10-21"
+  },
+  {
+    "id": "VG-180",
+    "revision": "2026-12-26",
+    "entidad": "Coinbase · AU10TIX",
+    "slug": "coinbase",
+    "dominio": "coinbase.com",
+    "pais": "US",
+    "sector": "Servicios financieros",
+    "referencia": "2026-12-21",
+    "tipo": "Incidente en un proveedor",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad",
+      "personal"
+    ],
+    "resumen": "Aviso regulatorio de diciembre, difundido el día 21, confirma acceso a expedientes de verificación de identidad de Coinbase en AU10TIX, tras detección el 25 de noviembre. Incidente distinto al de mayo de 2025.",
+    "estado": "Coinbase dejó de enviar datos a AU10TIX y trasladó verificaciones a otros proveedores; el proveedor corrigió la vulnerabilidad y cerró el acceso.",
+    "datos": "Nombre, datos del documento de identidad, nacimiento y enlaces a imágenes de identificación. La compañía excluye acceso a sus sistemas y fondos. 17.382 residentes de Texas según declaración citada por prensa; total mundial desconocido.",
+    "consejo": "Comprueba avisos en tu cuenta y desconfía de solicitudes de repetir identificación.",
+    "fuentes": [
+      [
+        "Fiscalía de California / Coinbase",
+        "Declaración regulatoria",
+        "https://oag.ca.gov/system/files/Cover%20Letter%20Attachment%20and%20U.S.%20Individual%20Notice%20Letter%20%28combined%29_0.pdf"
+      ],
+      [
+        "BleepingComputer",
+        "Prensa",
+        "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/amp/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-11-25",
+    "rol": "Entidad vinculada al proveedor"
+  },
+  {
+    "id": "VG-181",
+    "revision": "2026-12-26",
+    "entidad": "Coastguard New Zealand",
+    "slug": "coastguard-nz",
+    "dominio": "coastguard.nz",
+    "pais": "NZ",
+    "sector": "Transporte",
+    "referencia": "2026-12-25",
+    "tipo": "Incidente en un proveedor",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "La organización de rescate marítimo confirmó acceso a su base de datos a través de un proveedor externo de comunicaciones electrónicas.",
+    "estado": "Se revocó el acceso del proveedor, se desconectaron webs como precaución y se informó a la autoridad de privacidad; operaciones de rescate, radio y aplicación seguían funcionando.",
+    "datos": "Investiga qué información se vio afectada; descartó números completos de tarjeta, otras categorías y cifra aún desconocidas.",
+    "consejo": "Utiliza los canales habituales de atención de Coastguard.",
+    "fuentes": [
+      [
+        "1News",
+        "Prensa",
+        "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/25/coastguard-hit-by-christmas-day-cyber-attack/"
+      ],
+      [
+        "NZCSRA",
+        "Registro especializado",
+        "https://nzcsra.org.nz/news/2026-12-26-coastguard-database-breach"
+      ]
+    ],
+    "cifra": null,
+    "servicio": {
+      "nivel": 2,
+      "texto": "Webs suspendidas de forma preventiva; rescate marítimo operativo.",
+      "evidencia": "VG-181-1"
+    }
+  },
+  {
+    "id": "VG-182",
+    "revision": "2026-12-26",
+    "entidad": "WATCHA",
+    "slug": "watcha",
+    "dominio": "watcha.com",
+    "pais": "KR",
+    "sector": "Entretenimiento",
+    "referencia": "2026-12-25",
+    "tipo": "Extracción de datos",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal",
+      "compras"
+    ],
+    "resumen": "El servicio de streaming anunció acceso no autorizado el 21 de diciembre y exposición de datos de regalos y de una cuenta.",
+    "estado": "Según la notificación difundida por NBNTV, se informó a usuarios afectados y a KISA.",
+    "datos": "1.289 registros de regalos enviados por 694 miembros y una cuenta con datos de perfil, suscripción e historial de reproducción; solapamiento desconocido. Los regalos pueden contener mensajes personales.",
+    "consejo": "Comprueba cualquier mensaje sobre regalos o suscripciones desde la plataforma.",
+    "fuentes": [
+      [
+        "NBNTV",
+        "Prensa",
+        "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740"
+      ]
+    ],
+    "cifra": [
+      1289,
+      "registros",
+      "Confirmado",
+      "Registros de regalos enviados por 694 miembros; no representa personas únicas.",
+      "≈"
+    ],
+    "inicio": "2026-12-21"
   }
 ]
