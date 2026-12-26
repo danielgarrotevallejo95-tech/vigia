@@ -2,7 +2,8 @@
 import time,unicodedata
 import concurrent.futures,datetime as dt,email.utils,html,json,re,sys,os
 from pathlib import Path
-from urllib.request import Request,urlopen
+from urllib.request import Request
+from red_segura import abrir_publico
 from urllib.parse import urlsplit,urlunsplit
 import xml.etree.ElementTree as ET
 dest=Path(__file__).resolve().parents[1]/'dist'/'novedades.json'
@@ -47,7 +48,9 @@ def parse(name,raw):
    if u.scheme!='https' or u.netloc not in ({'ccb.belgium.be','www.cert.be'} if name=='CCB Bélgica' else {urlsplit(feeds[name]).netloc}) or not u.path.startswith('/') or '\\' in u.path:continue
    title=' '.join(html.unescape(x.findtext('title') or '').split())[:190]
    if not title or (name!='brechas.es' and not pat.search(title)):continue
-   date=email.utils.parsedate_to_datetime(x.findtext('pubDate') or '').astimezone(dt.timezone.utc).isoformat()
+   date=email.utils.parsedate_to_datetime(x.findtext('pubDate') or '').astimezone(dt.timezone.utc)
+   if date>dt.datetime.now(dt.timezone.utc)+dt.timedelta(days=1):continue
+   date=date.isoformat()
    found.append(dict(fuente=name,url=urlunsplit(('https',u.netloc,u.path,'','')),titulo=title,fecha=date))
   except (TypeError,ValueError,OverflowError):continue
  return found
@@ -55,7 +58,7 @@ def get(name):
  req=Request(feeds[name],headers={'User-Agent':'Vigia/1.0 RSS reader'})
  for intento in range(3):
   try:
-   with urlopen(req,timeout=12) as res:
+   with abrir_publico(req,timeout=12) as res:
     if name=='Have I Been Pwned':return registro(res.read(8000000))
     return parse(name,res.read(3000001))
   except Exception as exc:
@@ -107,7 +110,15 @@ def agrupar(items):
    grupos.append((dia,t,topic,x['grupo']))
 if __name__=='__main__':
  prev=json.loads(dest.read_text()) if dest.exists() else {}
- result=update(prev)
+ try:
+  result=update(prev)
+ except RuntimeError:
+  # Conservar la última edición válida incluso si todos los orígenes fallan.
+  if not prev.get('sincronizado') or not isinstance(prev.get('avisos'),list):raise
+  prev['leidos']=[];prev['fallos']=list(feeds)
+  dest.write_text(json.dumps(prev,ensure_ascii=False,indent=2)+'\n')
+  print('::warning::Sin fuentes disponibles; se conserva la última edición válida')
+  sys.exit(0)
  now=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
  result['sincronizado']=now
  result['ultimaLectura']={k:now if k in result['leidos'] else prev.get('ultimaLectura',{}).get(k) for k in feeds}

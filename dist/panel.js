@@ -11,7 +11,7 @@ const icono=n=>'<svg class="icono" width="18" height="18" viewBox="0 0 24 24" fi
 const fmt=n=>Intl.NumberFormat(idioma==='es'?'es-ES':idioma,{useGrouping:'always'}).format(n);
 const meses=idioma!=='es'?Array.from({length:12},(_,i)=>new Intl.DateTimeFormat(idioma,{month:'long'}).format(new Date(2026,i,1))):'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
 const dia=(d,largo=false)=>{if(!d)return 'Sin precisar';if(d.length===4)return d;const [y,m,a]=d.split('-');if(idioma!=='es')return new Intl.DateTimeFormat(idioma,{year:'numeric',month:largo?'long':'short',...(a?{day:'numeric'}:{})}).format(new Date(+y,m-1,+a||1));return [a?+a:'',largo?meses[m-1]:meses[m-1].slice(0,3),y].filter(Boolean).join(largo?' de ':' ')};
-const ext=(url,label,clase='enlace')=>/^https:\/\//.test(url)?'<a href="'+e(url)+'" target="_blank" rel="noopener noreferrer" class="'+clase+'">'+e(label)+'</a>':'';
+const ext=(url,label,clase='enlace')=>VigiaSeguridad.https(url)?'<a href="'+e(url)+'" target="_blank" rel="noopener noreferrer" class="'+clase+'">'+e(label)+'</a>':'';
 const uniq=a=>Array.from(new Set(a));
 const orden=(a,b)=>a.localeCompare(b,'es');
 const plural=(n,a,b)=>fmt(n)+' '+(n===1?a:b);
@@ -29,11 +29,11 @@ function filtros(z,t,soloFecha=false){
  let w=Math.max(136,Math.min(258,94+(d.paises[z]||z).length*8.15));
  return '<div class="filters'+(!soloFecha&&w>165?' zona-larga':'')+'">'+(soloFecha?'':sel('zona','Alcance geográfico',zonas,w))+sel('tiempo','Periodo de referencia',periodo,t.length===4?123:148)+'</div>';
 }
-const related=id=>d.relacion.filter(x=>x.incidente===id).map(x=>x.organizacion);
+const related=id=>indiceVigia?.rel.get(id)||[];
 const relatedCases=(id,ls=cases)=>ls.filter(c=>related(c.id).includes(id));
 const totalOrgs=ls=>uniq(ls.flatMap(c=>related(c.id))).length;
 
-const linked=(id,personas)=>personas.find(r=>r.id===id);
+const linked=(id,personas)=>personas===orgs?indiceVigia?.org.get(id):personas.find(r=>r.id===id);
 const range=t=>cases.filter(c=>dentro(c.referencia,t));
 const count=(n,label,plural)=>'<div class="dato"><strong>'+fmt(n)+'</strong> <span>'+(n===1?label:plural)+'</span></div>';
 const head=(title,desc,eyebrow='',extra='')=>'<section class="bloque">'+(eyebrow?'<div class="ceja">'+e(eyebrow)+'</div>':'')+'<h1>'+title+'</h1><p class="subtitulo">'+desc+'</p>'+extra+'</section>';
@@ -56,8 +56,17 @@ function impactoEnFila(c){
 function lista(ls,titulo,ampliar='',back=''){
  const cab='<div class="rotulos" aria-hidden="true"><span>Entidad</span><span>País</span><span>Incidente</span><span>Volumen afectado</span><span>Publicación</span><span></span></div>';
  return '<section class="listado"><div class="apartado"><h2>'+e(titulo)+'</h2>'+(ampliar?'<a class="enlace" href="'+e(ampliar)+'">Ver todos</a>':back)+'</div>'+
- (ls.length?cab+ls.map(c=>'<button class="fila" type="button" aria-haspopup="dialog" data-case="'+c.id+'"><span class="par">'+logoCaso(c)+'<span>'+e(c.entidad)+sello(c,true)+(c.automatico?'<small class="auto-label">Aviso automático</small>':'')+'</span></span><span class="lugar">'+d.paises[c.pais]+'</span><span class="clase"><i class="nivel g'+seg.nivel(c).n+'" title="Gravedad · '+seg.nivel(c).nombre+'" aria-label="Gravedad · '+seg.nivel(c).nombre+'"></i>'+e(c.tipo)+(location.hash.startsWith('#incidentes')?'<small class="mg">Gravedad · '+e(seg.nivel(c).nombre.toLowerCase())+'</small>':'')+'</span>'+impactoEnFila(c)+'<span class="fecha">'+dia(c.referencia)+'</span>'+mas+'</button>').join(''):'<p class="vacio">La selección no contiene casos para estos filtros. <a class="origen" href="#inicio">Restablecer filtros</a></p>')+
+ (ls.length?cab+ls.map(c=>'<button class="fila" type="button" aria-haspopup="dialog" data-case="'+e(c.id)+'"><span class="par">'+logoCaso(c)+'<span>'+e(c.entidad)+sello(c,true)+(c.automatico?'<small class="auto-label">Aviso automático</small>':'')+'</span></span><span class="lugar">'+e(d.paises[c.pais])+'</span><span class="clase"><i class="nivel g'+seg.nivel(c).n+'" title="Gravedad · '+seg.nivel(c).nombre+'" aria-label="Gravedad · '+seg.nivel(c).nombre+'"></i>'+e(c.tipo)+(location.hash.startsWith('#incidentes')?'<small class="mg">Gravedad · '+e(seg.nivel(c).nombre.toLowerCase())+'</small>':'')+'</span>'+impactoEnFila(c)+'<span class="fecha">'+dia(c.referencia)+'</span>'+mas+'</button>').join(''):'<p class="vacio">La selección no contiene casos para estos filtros. <a class="origen" href="#inicio">Restablecer filtros</a></p>')+
  '</section>';
+}
+function paginar(host,ls,titulo,back=''){
+ const tam=40;let pagina=0;
+ const pintar=()=>{
+  const inicio=pagina*tam,fin=Math.min(inicio+tam,ls.length);
+  host.innerHTML=lista(ls.slice(inicio,fin),titulo,'',back)+(ls.length>tam?'<div class="acciones paginar-casos"><button type="button" class="accion" data-pagina="-1" '+(pagina===0?'disabled':'')+'>'+local('Anterior')+'</button><span class="meta">'+fmt(inicio+1)+'–'+fmt(fin)+' / '+fmt(ls.length)+'</span><button type="button" class="accion" data-pagina="1" '+(fin===ls.length?'disabled':'')+'>'+local('Siguiente')+'</button></div>':'');
+  traducir(host);
+  host.querySelectorAll('[data-pagina]').forEach(b=>b.onclick=()=>{pagina+=Number(b.dataset.pagina);pintar();host.querySelector('h2')?.scrollIntoView({block:'start'})});
+ };pintar();
 }
 function inicio(z,t,extenso=false){
  const all=range(t),ls=all.filter(c=>enZona(c,z));
@@ -220,8 +229,10 @@ function banderaPais(iso){
 }
 function directorio(paises,t){
  const ls=range(t);
- let list=paises?territorios(ls).map(k=>({id:k,nombre:d.paises[k],detalle:d.regiones[k],n:ls.filter(c=>enZona(c,k)).length})):
- orgs.map(o=>({id:o.id,nombre:o.entidad,detalle:d.paises[o.pais]+' · '+o.sector,n:relatedCases(o.id,ls).length})).filter(o=>o.n);
+ const totales=new Map();
+ for(const c of ls)for(const k of paises?zonasCaso(c):new Set(related(c.id)))totales.set(k,(totales.get(k)||0)+1);
+ let list=paises?territorios(ls).map(k=>({id:k,nombre:d.paises[k],detalle:d.regiones[k],n:totales.get(k)||0})):
+ orgs.map(o=>({id:o.id,nombre:o.entidad,detalle:d.paises[o.pais]+' · '+o.sector,n:totales.get(o.id)||0})).filter(o=>o.n);
  list.sort((a,b)=>paises?b.n-a.n||orden(a.nombre,b.nombre):orden(a.nombre,b.nombre));
  const title=paises?'Países':'Empresas';
  main.innerHTML=head(title,'Consulta los incidentes asociados a cada '+(paises?'país afectado. Un incidente puede aparecer en varios países.':'organización. Un mismo incidente puede implicar a varias entidades.'),list.length+' '+title.toLowerCase()+' · '+plural(ls.length,'incidente','incidentes'),filtros('',t,true))+ '<div class="acciones"><a class="accion" href="#incidentes">Todos los incidentes</a><a class="accion" href="#estadisticas">Comparar países</a><a class="accion" href="#alertas/favoritas">★ Favoritas</a></div><section class="directorio">'+list.map((o,i)=>'<a class="dir" href="'+url((paises?'pais/':'entidad/')+o.id,'',t)+'">'+(paises?banderaPais(o.id):logoOrg(linked(o.id,orgs)))+'<span class="par">'+e(o.nombre)+'<small>'+e(o.detalle)+'</small></span><span class="cont" aria-label="'+plural(o.n,'incidente','incidentes')+'">'+o.n+'</span></a>').join('')+'</section>';
@@ -236,7 +247,8 @@ function detalle(pais,id,t){
  '<div class="filters">'+sel('tiempo','Periodo de referencia',periods.map(([k,n])=>option(k,n,t)).join(''),164)+
  (pais?'<a class="enlace" href="'+url('inicio',o.pais,t)+'">Ver en el mapa</a>':('<a class="enlace" href="'+url('pais/'+o.pais,'',t)+'">Ver país</a>'))+
  (pais?'<a class="enlace" href="'+url('incidentes',id,t)+'">Filtrar casos</a>':'')+
- (id==='ES'?'<a class="enlace" href="#espana">Estadísticas de la AEPD</a>':'')+'</div>'+(!pais?seguir(o):'')+'</section>'+lista(ls,'Incidentes documentados');
+ (id==='ES'?'<a class="enlace" href="#espana">Estadísticas de la AEPD</a>':'')+'</div>'+(!pais?seguir(o):'')+'</section><div id="detalle-casos"></div>';
+ paginar($('#detalle-casos'),ls,'Incidentes documentados');
  $('#tiempo').onchange=ev=>location.hash=url((pais?'pais/':'entidad/')+id,'',ev.target.value);
 }
 function abrir(leyenda,html){
@@ -303,7 +315,7 @@ function explorador(ls,area,z,t){
   for(const [k,v] of Object.entries(f))if(v)q.set(k,v);
   if(location.hash.startsWith('#incidentes'))history.replaceState(null,'','#incidentes'+(q.size?'?'+q:''));
   $('#limpia').disabled=!z&&!t&&!inputs.some(s=>s.value);
-  resultado.innerHTML=encontrados.length?lista(encontrados,area+' · '+plural(encontrados.length,'caso','casos'),'',link):'<p class="vacio">No hay casos para esta combinación. Prueba a cambiar los filtros.</p>';
+  if(encontrados.length)paginar(resultado,encontrados,area+' · '+plural(encontrados.length,'caso','casos'),link);else resultado.innerHTML='<p class="vacio">No hay casos para esta combinación. Prueba a cambiar los filtros.</p>';
   $('#exportar').disabled=!encontrados.length;
   $('#exportar').onclick=()=>csvCasos(encontrados);
  }
@@ -316,7 +328,7 @@ function explorador(ls,area,z,t){
  pintar();
 }
 function csvCasos(ls){
- const celda=v=>'"'+String(v??'').replaceAll('"','""')+'"';
+ const celda=VigiaSeguridad.celda;
  const filas=[['ID','Entidad','Entidades relacionadas','País','Sector','Referencia','Inicio','Precisión','Detección','Tipo','Resumen','Exposición','Estado','Fecha de estado','Gravedad Vigía','Motivo','Datos por grado de certeza','Volumen','Unidad','Signo','Matiz','Alcance de la cifra','Fuente de la cifra','Otras cifras','Cronología','Fuentes','Verificación','Revisión','Países afectados','Calidad documental','Situación oficial','Fecha oficial','Fuente oficial']];
  for(const c of ls){
   const s=c.seguimiento,v=VigiaImpacto.principal(d,c.id),nv=seg.nivel(c);
@@ -335,22 +347,22 @@ function ficha(id){
 
  let html='<h2 class="titulo-marca" id="modal-titulo">'+logoCaso(c)+'<span>'+e(c.entidad)+'</span></h2><span class="tipo">'+e(c.tipo)+' · '+e(c.sector)+'</span>'+pestanas(c)+'<dl>'+
  field('País de referencia','<a href="#pais/'+c.pais+'">'+e(d.paises[c.pais])+'</a>')+
- (geos.length?field('Otras áreas afectadas',geos.join(', ')):'')+
+ (geos.length?field('Otras áreas afectadas',e(geos.join(', '))):'')+
  '</dl>'+
  '<h3>Entidades</h3>'+orgList.map(x=>'<a class="ficha-link con-marca" href="#entidad/'+x.organizacion+'">'+logoOrg(linked(x.organizacion,orgs))+e(linked(x.organizacion,orgs).entidad)+'<span>'+e(x.rol)+'</span></a>').join('')+
- '<h3>Fuentes</h3>'+evid.map(x=>x.noDisponible?enlaceReferencia(x):'<a class="ficha-link" href="'+e(x.url)+'" target="_blank" rel="noopener noreferrer">'+e(x.fuente)+'<span>'+e(x.clase)+'</span></a>').join('')+
+ '<h3>Fuentes</h3>'+evid.map(x=>x.noDisponible?enlaceReferencia(x):(VigiaSeguridad.https(x.url)?'<a class="ficha-link" href="'+e(x.url)+'" target="_blank" rel="noopener noreferrer">'+e(x.fuente)+'<span>'+e(x.clase)+'</span></a>':e(x.fuente))).join('')+
  (c.id==='VG-006'||c.id==='VG-002'?'<p class="info">Renfe ha reutilizado la misma página. Las publicaciones fechadas permiten distinguir los dos episodios.</p>':'')+
- (otros.length?'<h3>Otros incidentes de la entidad</h3>'+otros.map(x=>'<button class="ficha-link" data-case="'+x.id+'">'+e(x.tipo)+'<span>'+dia(x.referencia)+'</span></button>').join(''):'');
+ (otros.length?'<h3>Otros incidentes de la entidad</h3>'+otros.map(x=>'<button class="ficha-link" data-case="'+e(x.id)+'">'+e(x.tipo)+'<span>'+dia(x.referencia)+'</span></button>').join(''):'');
  abrir('Incidente · '+c.id,html+'</div>');activarPestanas();compartir(c);traducir(dialog);
 }
 function buscar(){
  abrir('Vigía','<h2 id="modal-titulo">Buscar</h2><input id="consulta" type="search" placeholder="Entidad, país, sector o incidente" aria-label="Entidad, país, sector o incidente" autocomplete="off"><a class="ampliar-busqueda" id="ampliar-busqueda" href="#avisos">Explorar los avisos de EE. UU.</a><div class="resultados" aria-live="polite"></div>');
  const input=$('#consulta'),res=$('.resultados');
  function run(){
- const v=plain(input.value);
- const ps=countries.filter(iso=>v&&plain(d.paises[iso]+' '+local(d.paises[iso])).includes(v)).map(k=>'<a class="sr" href="#pais/'+k+'">'+d.paises[k]+' <small>País</small></a>');
+ const v=plain(input.value.slice(0,200));
+ const ps=countries.filter(iso=>v&&plain(d.paises[iso]+' '+local(d.paises[iso])).includes(v)).map(k=>'<a class="sr" href="#pais/'+k+'">'+e(d.paises[k])+' <small>País</small></a>');
  const os=orgs.filter(o=>v&&plain(o.entidad+' '+o.sector+' '+local(o.sector)).includes(v)).map(o=>'<a class="sr" href="#entidad/'+o.id+'">'+logoOrg(o)+e(o.entidad)+' <small>Entidad</small></a>');
- const cs=cases.filter(c=>plain([c.proveedor,...related(c.id).map(k=>linked(k,orgs).entidad),c.entidad,c.tipo,c.sector,local(c.tipo),local(c.sector),...zonasCaso(c).flatMap(k=>[d.paises[k],local(d.paises[k])]),c.resumen,c.referencia,c.id,c.seguimiento.estado.fase,...seg.relevantes(c.seguimiento).flatMap(x=>[x.texto,...x.categorias.map(k=>seg.tipos[k])])].join(' ')).includes(v)).slice(0,v?cases.length:5).map(c=>'<button class="sr" data-case="'+c.id+'">'+logoCaso(c)+'<span>'+e(c.entidad)+'<br><small>'+dia(c.referencia)+' · '+e(c.tipo)+'</small></span></button>');
+ const cs=cases.filter(c=>plain([c.proveedor,...related(c.id).map(k=>linked(k,orgs).entidad),c.entidad,c.tipo,c.sector,local(c.tipo),local(c.sector),...zonasCaso(c).flatMap(k=>[d.paises[k],local(d.paises[k])]),c.resumen,c.referencia,c.id,c.seguimiento.estado.fase,...seg.relevantes(c.seguimiento).flatMap(x=>[x.texto,...x.categorias.map(k=>seg.tipos[k])])].join(' ')).includes(v)).slice(0,v?100:5).map(c=>'<button class="sr" data-case="'+e(c.id)+'">'+logoCaso(c)+'<span>'+e(c.entidad)+'<br><small>'+dia(c.referencia)+' · '+e(c.tipo)+'</small></span></button>');
  res.innerHTML=(!v?'<p class="meta">Últimos casos</p>':'')+[...ps,...os,...cs,...(v?unir(novedades.avisos.filter(i=>!asociados(i).length&&plain(i.titulo+' '+i.url+' '+i.fuente).includes(v))).map(([i])=>ext(i.url,'Alerta · '+i.fuente+' · '+i.titulo+' ↗','sr')):[])].join('')||'<p class="meta">No hay resultados para esa búsqueda.</p>';
  $('#ampliar-busqueda').hidden=true;$('#ampliar-busqueda').href=enlaceConsulta(input.value);
  $('#ampliar-busqueda').textContent=v?'Buscar «'+input.value.trim().slice(0,40)+'» en los avisos de EE. UU.':'Explorar los avisos de EE. UU.';
@@ -429,6 +441,7 @@ function render(conservar=false){
  if(conservar!==true)window.scrollTo(0,0);
 }
 function indexar(){
+ indiceVigia=VigiaSeguridad.indices(d);
  cases=d.incidentes.slice().sort((a,b)=>b.referencia.localeCompare(a.referencia));
  countries=territorios(cases);regions=uniq(countries.map(c=>d.regiones[c])).sort(orden);orgs=d.organizaciones;
  periods=[['','Histórico'],['30','30 días'],['90','90 días'],...uniq(cases.map(c=>c.referencia.slice(0,4))).map(y=>[y,y])];
@@ -436,6 +449,7 @@ function indexar(){
 async function init(){
  const datos=$('#datos-iniciales');
  [d,ae,fuentes,atlas,repositorios,novedades]=JSON.parse(datos.textContent);
+ if(!VigiaSeguridad.validarCatalogo(d)||!VigiaSeguridad.validarFeed(novedades))throw Error('Datos no válidos');
  datos.remove();
  indexar();
  document.addEventListener('keydown',ev=>{

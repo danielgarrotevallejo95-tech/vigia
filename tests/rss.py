@@ -39,3 +39,15 @@ items=[{'titulo':title,'fecha':day,'url':'https://example.org/'+day} for title,d
 agrupar(items)
 assert items[0]['grupo']==items[1]['grupo'] and len({i['grupo'] for i in items})==3
 print('OK · agrupación entre fechas y publicaciones independientes')
+
+from red_segura import destino_publico
+def resolver(ips):
+ return lambda *a,**kw:[(None,None,None,None,(ip,443)) for ip in ips]
+assert destino_publico('https://example.test/noticia',resolver(['93.184.216.34']))
+for u in ('http://example.test','https://example.test:444','https://user@example.test'):
+ assert not destino_publico(u,resolver(['93.184.216.34']))
+for ip in ('127.0.0.1','10.0.0.1','169.254.169.254','::1','192.168.1.1'):
+ assert not destino_publico('https://example.test',resolver([ip]))
+assert not destino_publico('https://example.test',resolver(['93.184.216.34','10.0.0.1']))
+assert not parse('brechas.es',x.replace(b'19 Dec 2026',b'19 Dec 2099'))
+print('OK · Destinos públicos HTTPS y rechazo de fechas futuras')

@@ -7,6 +7,9 @@ const read=f=>fs.readFileSync(path.resolve(dist,f),'utf8');
 const uri=(file,mime)=>'data:'+mime+';base64,'+fs.readFileSync(path.join(dist,file)).toString('base64');
 const data=['casos','espana','fuentes','atlas','repositorios','novedades'].map(k=>JSON.parse(read(k+'.json')));
 const [db]=data;
+const segSeguro=require('../dist/seguridad.js');
+const {aplicarCSP}=require('./csp.cjs');
+if(!segSeguro.validarCatalogo(db)||!segSeguro.validarFeed(data[5]))throw Error('Catálogo o canal no válido');
 require('./canales.cjs')(dist,db,data[5],process.argv.includes('--check'));
 const imp=require('../dist/impacto.js');
 const escapar=v=>String(v??'').replace(/[<>"'&]/g,k=>({'<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','&':'&amp;'}[k]));
@@ -17,7 +20,7 @@ const indice=new Map(db.evidencias.map(item=>[item.id,item]));
 function ref(item){
  const ev=indice.get(item);
  if(ev?.noDisponible)return escapar(ev.fuente)+' (enlace no disponible)';
- if(!ev||!/^https:\/\//.test(ev.url))return '';
+ if(!ev||!segSeguro.https(ev.url))return '';
  return '<a rel="noopener noreferrer" target="_blank" href="'+escapar(ev.url)+'">'+escapar(ev.fuente)+'</a>';
 }
 function seccion(rapida){
@@ -36,7 +39,7 @@ const simple='<!doctype html><html lang="es"><head><meta charset="utf-8"><meta n
 const css=['estilo','tendencias','impacto','fichas','cristal','actual','acabado'].map(k=>read(k+'.css')).join('\n');
 const tipos=(css.match(/^@font-face.*$/gm)||[]).map(line=>line.replace(/url\(([^)]+)\)/,(_,f)=>'url('+uri(f,'font/ttf')+')')).join('\n');
 const estilos=css.replace(/^@font-face.*$/gm,'').replace('url(cumbre.webp)','url('+uri('cumbre.webp','image/webp')+')')+'\n'+cssLigera;
-const nombres=['impacto','archivo','avisos','espana','seguimiento','navegacion','mapa','movil','actual','idiomas','resumen','ficha','panel'];
+const nombres=['seguridad','impacto','archivo','avisos','espana','seguimiento','navegacion','mapa','movil','actual','idiomas','resumen','ficha','panel'];
 const todasBanderas=JSON.parse(read('../src/banderas.json'));
 const banderas=Object.fromEntries(Object.keys(db.paises).map(iso=>{
  const png=todasBanderas[iso];
@@ -52,7 +55,7 @@ const js='<script>\n/* '+licenciaBanderas+' */\nconst VigiaBanderas=Object.freez
 const SEO=require('./publicacion.cjs')(dist,db,data[5],escapar,process.argv.includes('--check'));
 const variables={SEO,ICONO:uri('marca.svg','image/svg+xml'),ESTILOS:estilos,TIPOS:tipos,LECTURA:seccion(false),DATOS:JSON.stringify(data).replace(/</g,'\\u003c'),SCRIPTS:js};
 const doc=read('../src/portada.html').replace(/@@([A-Z]+)@@/g,(_,id)=>variables[id]);
-for(const [f,s] of [['index.html',doc],['lectura.html',simple]]){
+for(const [f,s] of [['index.html',aplicarCSP(doc)],['lectura.html',aplicarCSP(simple)]]){
  const dest=path.join(dist,f);
  if(process.argv.includes('--check')){
   if(read(f)!==s)throw Error('Actualiza '+f+' con node scripts/inicio.cjs');

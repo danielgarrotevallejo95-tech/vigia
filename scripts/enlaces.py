@@ -2,6 +2,7 @@
 import datetime, concurrent.futures, urllib.request, json
 from pathlib import Path
 from urllib.parse import urlparse
+from red_segura import abrir_publico
 now=datetime.datetime.now(datetime.timezone.utc)
 stamp=now.isoformat(timespec='seconds')
 file=Path('historial/enlaces.json')
@@ -12,7 +13,7 @@ def verificar(u):
  if urlparse(u).scheme!='https':return 0
  for method in ('HEAD','GET'):
   try:
-   with urllib.request.urlopen(urllib.request.Request(u,method=method,headers={'User-Agent':'Vigia link check/2'}),timeout=5) as r:
+   with abrir_publico(urllib.request.Request(u,method=method,headers={'User-Agent':'Vigia link check/2'}),timeout=5) as r:
     if urlparse(r.url).scheme!='https':return 0
     if method=='GET':r.read(128)
     return r.status

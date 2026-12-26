@@ -9,7 +9,7 @@ async function leerArchivo(){
  try{
   const r=await fetch('./avisos.json',{signal:control.signal});
   if(!r.ok)throw Error('Datos pendientes');
-  return await r.json();
+  return await VigiaSeguridad.leerJSON(r,16*1024*1024);
  }finally{clearTimeout(limite)}
 }
 function descargarAvisos(){
@@ -34,7 +34,7 @@ function datosAviso(r,indice){
  (r.nota?'<p class="meta">'+r.nota.split(',').map(n=>e(notas[n]||'Revisar el registro de origen.')).join(' ')+'</p>':'')+
  '<p class="meta">El registro estatal no basta para determinar la gravedad, los datos concretos expuestos ni el estado de la investigación. Consulta el aviso original.</p><section class="consejo"><h3>Qué hacer si te afecta</h3><small>Orientación general</small><p>Confirma el aviso en la web oficial de la entidad antes de compartir datos o seguir enlaces.</p>'+ext('https://consumidor.ftc.gov/alertas-para-consumidores/2025/04/protegete-de-las-estafas-de-phishing','FTC · prevención del fraude','doc-impacto')+'</section><div class="enlaces-aviso">'+fuenteAviso(r.z)+'</div>'+
  (r.rel.length?'<h3>Posibles coincidencias</h3><p class="meta nota-cruce">Coinciden el nombre y una fecha de la brecha en ambos registros. La coincidencia no basta para confirmar que sea el mismo suceso.</p>'+
- r.rel.map(id=>{const otro=indice.d.get(id);return '<button class="ficha-link cruce" data-aviso="'+id+'">'+estados[otro.z]+'<span>Aviso del '+dia(otro.fecha)+'</span></button>'}).join(''):'');
+ r.rel.map(id=>{const otro=indice.d.get(id);return '<button class="ficha-link cruce" data-aviso="'+e(id)+'">'+estados[otro.z]+'<span>Aviso del '+dia(otro.fecha)+'</span></button>'}).join(''):'');
  abrir('Aviso oficial · '+estados[r.z],html);
  traducir(dialog);
  dialog.querySelectorAll('[data-aviso]').forEach(b=>b.onclick=()=>datosAviso(indice.d.get(b.dataset.aviso),indice));
@@ -120,7 +120,7 @@ async function avisos(params){
   $('#exportar-us').disabled=!total;
   $('#filas-us').innerHTML=total?
     '<div class="fila-us cab-us"><span>Entidad</span><span>Registro</span><span>Fecha del aviso</span><span>Volumen afectado</span><span>Coincidencias</span><span></span></div>'+
-    elegidas.slice(base,base+tam).map(r=>'<button class="fila-us" data-aviso="'+r.id+'" aria-haspopup="dialog"><span class="nom-us">'+logoAviso(r)+'<span>'+e(r.nombre)+'</span></span><span class="estado-us">'+estados[r.z]+'</span><span class="dia-us">'+dia(r.fecha)+'</span><span class="cantidad-us">'+(r.residentes==null?'<span class="muted-us">Sin cifra en la tabla</span>':'<b>'+fmt(r.residentes)+'</b> '+(r.residentes===1?'residente':'residentes')+' de WA')+'</span><span class="rel-us">'+(r.rel.length?plural(r.rel.length,'posible','posibles'):'<span class="muted-us">Sin coincidencias</span>')+'</span><span class="abrir-us">Ver ficha</span></button>').join(''):
+    elegidas.slice(base,base+tam).map(r=>'<button class="fila-us" data-aviso="'+e(r.id)+'" aria-haspopup="dialog"><span class="nom-us">'+logoAviso(r)+'<span>'+e(r.nombre)+'</span></span><span class="estado-us">'+estados[r.z]+'</span><span class="dia-us">'+dia(r.fecha)+'</span><span class="cantidad-us">'+(r.residentes==null?'<span class="muted-us">Sin cifra en la tabla</span>':'<b>'+fmt(r.residentes)+'</b> '+(r.residentes===1?'residente':'residentes')+' de WA')+'</span><span class="rel-us">'+(r.rel.length?plural(r.rel.length,'posible','posibles'):'<span class="muted-us">Sin coincidencias</span>')+'</span><span class="abrir-us">Ver ficha</span></button>').join(''):
     '<p class="vacio">No hay avisos con estos filtros. Prueba otro nombre o restablece los filtros.</p>';
   $('#filas-us').querySelectorAll('[data-aviso]').forEach(btn=>btn.onclick=()=>datosAviso(idx.d.get(btn.dataset.aviso),idx));
   $('#paginador').innerHTML=(num>1)?'<button id="prev-us" '+(pagina===1?'disabled':'')+'>Anterior</button><span>Página '+pagina+' de '+num+'</span><button id="next-us" '+(pagina===num?'disabled':'')+'>Siguiente</button>':'';

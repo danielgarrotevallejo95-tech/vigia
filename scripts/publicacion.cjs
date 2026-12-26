@@ -1,5 +1,6 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path');
+const {aplicarCSP}=require('./csp.cjs');
 const raiz='https://danielgarrotevallejo95-tech.github.io/vigia/';
 module.exports=(dist,db,feed,esc,check)=>{
  const escribir=(nombre,contenido)=>{
@@ -19,7 +20,7 @@ module.exports=(dist,db,feed,esc,check)=>{
   const link=x=>x.noDisponible?esc(x.fuente)+' (enlace no disponible)':'<a rel="noopener noreferrer" href="'+esc(x.url)+'">'+esc(x.fuente)+'</a>';
   const aviso=c.oficial?esc(c.oficial.texto)+'<br><small>'+link(ref(c.oficial.evidencia))+' · '+esc(c.oficial.fecha||'Sin fecha precisa')+'</small>':'Sin comunicado oficial en las fuentes de esta ficha. Última información externa — '+esc(c.seguimiento.estado.texto)+' · '+link(ref(c.seguimiento.estado.evidencia));
   const json=JSON.stringify({'@context':'https://schema.org','@type':'Article',headline:title,description:c.resumen,mainEntityOfPage:url,inLanguage:'es',image:raiz+'cumbre.webp',dateModified:c.revision,author:{'@type':'Organization',name:'Vigía',url:raiz}}).replaceAll('<','\\u003c');
-  escribir(ruta+'index.html','<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+'</title><meta name="description" content="'+esc(c.resumen)+'">'+meta(title,c.resumen,url,'article')+'<script type="application/ld+json">'+json+'</script><style>'+css+'</style></head><body><main><header><a href="../../">Vigía</a><a href="../../#fuentes">Fuentes</a></header><small>'+esc(db.paises[c.pais])+' · '+esc(c.tipo)+' · '+c.referencia+'</small><h1>'+esc(c.entidad)+'</h1><p>'+esc(c.resumen)+'</p><h2>Última situación oficial documentada</h2><p>'+aviso+'</p><a class="abrir" href="../../#caso/'+c.id+'">Ver ficha completa ↗</a><p><small>Revisión de la ficha · '+c.revision+'</small></p></main></body></html>');
+  escribir(ruta+'index.html',aplicarCSP('<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+'</title><meta name="description" content="'+esc(c.resumen)+'">'+meta(title,c.resumen,url,'article')+'<script type="application/ld+json">'+json+'</script><style>'+css+'</style></head><body><main><header><a href="../../">Vigía</a><a href="../../#fuentes">Fuentes</a></header><small>'+esc(db.paises[c.pais])+' · '+esc(c.tipo)+' · '+c.referencia+'</small><h1>'+esc(c.entidad)+'</h1><p>'+esc(c.resumen)+'</p><h2>Última situación oficial documentada</h2><p>'+aviso+'</p><a class="abrir" href="../../#caso/'+c.id+'">Ver ficha completa ↗</a><p><small>Revisión de la ficha · '+c.revision+'</small></p></main></body></html>'));
  }
  escribir('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+rutas.map(r=>'<url><loc>'+r+'</loc></url>').join('')+'</urlset>');
  escribir('actualizacion.json',JSON.stringify({version:db.version,fecha:feed.sincronizado}));

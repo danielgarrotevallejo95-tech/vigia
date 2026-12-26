@@ -18,7 +18,8 @@ function sync(){
  const old=!novedades.sincronizado||Date.now()-Date.parse(novedades.sincronizado)>4*3600000;
  return '<a href="#alertas" class="sync '+(old||novedades.fallos.length?'lento':'')+'"><i></i>'+local('Última actualización')+' · '+fechaSync(novedades.sincronizado)+(old?' · '+local('Pendiente'):novedades.fallos.length?' · '+local('Parcial'):'')+'</a>';
 }
-function zonasCaso(c){return uniq([c.pais,...d.geografia.filter(g=>g.incidente===c.id).map(g=>g.iso)])}
+let indiceVigia;
+function zonasCaso(c){return indiceVigia?.geo.get(c.id)||uniq([c.pais,...d.geografia.filter(g=>g.incidente===c.id).map(g=>g.iso)])}
 function territorios(ls){return uniq(ls.flatMap(zonasCaso)).sort((a,b)=>orden(d.paises[a],d.paises[b]))}
 function enZona(c,z){return !z||zonasCaso(c).some(k=>k===z||d.regiones[k]===z)}
 function seguir(o){return '<button class="accion" data-seguir="'+e(o.id)+'" aria-pressed="'+guardados.has(o.id)+'">'+(guardados.has(o.id)?'★ Siguiendo':'☆ Seguir')+' '+e(o.entidad)+'</button>'}
@@ -52,7 +53,7 @@ function alertas(){
   catch{window.prompt(local('Copiar enlace'),url)}
  });
  function mostrar(){
-  const q=plain($('#texto-alerta').value),canal=$('#canal').value;
+  const q=plain($('#texto-alerta').value.slice(0,200)),canal=$('#canal').value;
   const items=novedades.avisos.filter(i=>(!solo||relevante(i))&&(!canal||i.fuente===canal)&&plain(i.titulo+' '+i.fuente+' '+i.url).includes(q));
   const grupos=unir(items);
   $('#boletin').innerHTML=(solo&&!guardados.size?'<p>Abre una empresa y pulsa «Seguir» para recibir sus novedades aquí.</p>':'')+'<p class="meta">'+plural(grupos.length,'alerta','alertas')+' · '+plural(items.length,'referencia','referencias')+'</p>'+grupos.map(g=>{
@@ -104,15 +105,15 @@ async function actualizarAlertas(){
   const leerJSON=async f=>{
    const r=await fetch('./'+f+'.json',{cache:'no-store',signal:AbortSignal.timeout?.(16000)});
    if(!r.ok)throw Error('Actualización no disponible');
-   return r.json();
+   return VigiaSeguridad.leerJSON(r,f==='casos'?64*1024*1024:f==='novedades'?2*1024*1024:16384);
   };
   const manifest=await leerJSON('actualizacion');
   if(Date.parse(manifest.fecha)<Date.parse(novedades.sincronizado))return;
   const cambio=manifest.version!==d.version;
   const [feed,catalogo]=await Promise.all([manifest.fecha===novedades.sincronizado?novedades:leerJSON('novedades'),cambio?leerJSON('casos'):null]);
-  if(feed.sincronizado!==manifest.fecha||!Array.isArray(feed.avisos))return;
+  if(feed.sincronizado!==manifest.fecha||!VigiaSeguridad.validarFeed(feed))return;
   if(cambio){
-   if(catalogo.version!==manifest.version||!catalogo.incidentes?.length||!catalogo.organizaciones?.length||!catalogo.indiceFuentes)return;
+   if(catalogo.version!==manifest.version||!VigiaSeguridad.validarCatalogo(catalogo))return;
    d=catalogo;indexar();
   }
   const seen=new Set(leer('vistas',[]));
@@ -152,7 +153,7 @@ function estadisticas(){
   const sectores=uniq(list.map(c=>familia(c.sector))).map(k=>[k,list.filter(c=>familia(c.sector)===k).length]).sort((a,b)=>b[1]-a[1]);
   const anos=uniq(list.map(c=>c.referencia.slice(0,4))).sort((a,b)=>b-a);
   $('#comparacion').innerHTML='<div class="dos">'+ambos.map(k=>'<a href="'+url('pais/'+k,'',t)+'"><b>'+pais(k).length+'</b>'+e(d.paises[k])+' · '+plural(totalOrgs(pais(k)),'entidad','entidades')+' ↗</a>').join('')+'</div>'+
-  '<div class="dos">'+ambos.map(k=>barras('Evolución · '+d.paises[k],anos.map(y=>[y,pais(k).filter(c=>c.referencia.startsWith(y)).length]))).join('')+'</div>'+
+  '<div class="dos">'+ambos.map(k=>barras('Evolución · '+e(d.paises[k]),anos.map(y=>[y,pais(k).filter(c=>c.referencia.startsWith(y)).length]))).join('')+'</div>'+
   barras('Sectores · Global',sectores)+barras('Cobertura por país',countries.map(k=>[d.paises[k],pais(k).length]).filter(x=>x[1]))+'<p class="meta">Los recuentos reflejan la muestra de Vigía. No indican la probabilidad de sufrir un ataque.</p><a class="enlace" href="#avisos">EE. UU. · Registros oficiales</a>';
   traducir($('#comparacion'))
  }
@@ -173,7 +174,7 @@ function configurar(){
    refrescarVista();
   }
  },true);
- setInterval(actualizarAlertas,300000);
+ setInterval(actualizarAlertas,300000+Math.round(Math.random()*60000));
  actualizarAlertas();
  let inicioDia=hoy();
  setInterval(()=>{

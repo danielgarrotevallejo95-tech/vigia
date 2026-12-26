@@ -32,10 +32,10 @@ console.log('OK · estado y fuente por ficha, tiempo relativo, calidad, grupos y
 const js=fs.readFileSync('dist/actual.js','utf8');
 async function simular(){
  const url='#inicio?zona=Europa&tiempo=30',fecha='2026-12-20T14:00:00Z';
- const archivos={'./actualizacion.json':{version:'b',fecha},'./casos.json':{...db,version:'b'},'./novedades.json':{sincronizado:fecha,avisos:[]}};
+ const archivos={'./actualizacion.json':{version:'b',fecha},'./casos.json':{...db,version:'b'},'./novedades.json':{sincronizado:fecha,avisos:[],leidos:[],fallos:[]}};
  let renders=0,index=0,bloqueado=false;
  const ctx={document:{addEventListener(){},querySelector:()=>bloqueado,querySelectorAll:()=>[]},window:{scrollY:50,scrollTo(x,y){assert.equal(y,50)}},location:{hash:url},navigator:{onLine:true},AbortSignal,
-  fetch:async f=>({ok:true,json:async()=>archivos[f]}),d:{version:'a'},novedades:{sincronizado:'2026-12-20T12:00:00Z'},$:()=>null,
+  VigiaSeguridad:require('../dist/seguridad.js'),fetch:async f=>({ok:true,text:async()=>JSON.stringify(archivos[f])}),d:{version:'a'},novedades:{sincronizado:'2026-12-20T12:00:00Z'},$:()=>null,
   indexar:()=>index++,render:v=>{assert.equal(v,true);renders++}};
  vm.runInNewContext(js,ctx);
  await ctx.actualizarAlertas();
