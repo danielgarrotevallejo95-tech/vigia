@@ -840,17 +840,17 @@
   "veces": 0
  },
  "https://www.eldiario.es/tecnologia/financiera-carrefour-sufre-ciberataque-roba-informacion-dni-clientes-datos_1_10820210.html": {
-  "fecha": "2026-12-24T20:52:05+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.eldiario.es/tecnologia/movistar-sufre-brecha-seguridad-afecta-datos-personales-miles-clientes_1_8484730.html": {
-  "fecha": "2026-12-24T20:52:05+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.elespanol.com/invertia/empresas/distribucion/20250303/corte-ingles-informa-acceso-no-autorizado-datos-clientes-sin-riesgo-fraude/928407229_0.html": {
-  "fecha": "2026-12-24T20:52:05+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -865,12 +865,12 @@
   "veces": 0
  },
  "https://www.escudodigital.com/ciberseguridad/milanuncios-brecha-datos.html": {
-  "fecha": "2026-12-24T20:52:05+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.escudodigital.com/ciberseguridad/movistar-confirma-ha-sufrido-fallo-seguridad-ya-ha-sido-subsanado.html": {
-  "fecha": "2026-12-24T20:52:05+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -880,28 +880,28 @@
   "veces": 0
  },
  "https://www.europapress.es/economia/noticia-air-europa-sufre-ciberataque-expone-datos-bancarios-clientes-20231010101627.html": {
-  "fecha": "2026-12-24T20:52:05+00:00",
-  "codigo": 200,
+  "fecha": "2026-12-26T01:13:29+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.europapress.es/economia/noticia-hackeo-expone-datos-personales-bancarios-numero-limitado-clientes-vodafone-espana-20231122142438.html": {
-  "fecha": "2026-12-24T20:52:05+00:00",
-  "codigo": 200,
+  "fecha": "2026-12-26T01:13:29+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.europapress.es/economia/noticia-iberdrola-sufre-ciberataque-afecta-datos-mas-600000-clientes-espana-20240529180901.html": {
-  "fecha": "2026-12-24T20:52:05+00:00",
-  "codigo": 200,
+  "fecha": "2026-12-26T01:13:29+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.europapress.es/economia/transportes-00343/noticia-iberia-sufre-acceso-no-autorizado-sistemas-compromete-datos-personales-clientes-20251123115931.html": {
-  "fecha": "2026-12-24T20:52:05+00:00",
-  "codigo": 200,
+  "fecha": "2026-12-26T01:13:29+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.europapress.es/madrid/noticia-ucm-sufre-ciberataque-aplicacion-gestiona-practicas-empresa-podido-exponer-datos-usuarios-20240510155422.html": {
-  "fecha": "2026-12-24T20:52:05+00:00",
-  "codigo": 200,
+  "fecha": "2026-12-26T01:13:29+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.fidelity.co.uk/customer-communication/": {
@@ -915,19 +915,19 @@
   "veces": 0
  },
  "https://www.ftc.gov/news-events/news/press-releases/2019/07/equifax-pay-575-million-part-settlement-ftc-cfpb-states-related-2017-data-breach?src_trk=em67b3d4b2f0e517.34971636127999325": {
-  "fecha": "2026-12-24T20:52:05+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 404,
-  "veces": 7
+  "veces": 8
  },
  "https://www.ftc.gov/news-events/news/press-releases/2024/10/ftc-takes-action-against-marriott-starwood-over-multiple-data-breaches": {
-  "fecha": "2026-12-24T20:52:05+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 404,
-  "veces": 7
+  "veces": 8
  },
  "https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-finalizes-order-marriott-starwood-requiring-them-implement-robust-data-security-program-address": {
-  "fecha": "2026-12-24T20:52:05+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 404,
-  "veces": 7
+  "veces": 8
  },
  "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf": {
   "fecha": "2026-12-25T17:08:30+00:00",
@@ -935,12 +935,12 @@
   "veces": 0
  },
  "https://www.gov.za/news/media-statements/minister-pravin-gordhan-commends-transnet-restoring-full-ports-operations-29": {
-  "fecha": "2026-12-24T20:52:05+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.grifols.com/en/view-news/-/news/cybersecurity-incident": {
-  "fecha": "2026-12-24T20:52:05+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -955,7 +955,7 @@
   "veces": 0
  },
  "https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html": {
-  "fecha": "2026-12-24T20:52:05+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -1330,7 +1330,7 @@
   "veces": 0
  },
  "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
-  "fecha": "2026-12-24T18:58:38+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1365,7 +1365,7 @@
   "veces": 0
  },
  "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked": {
-  "fecha": "2026-12-24T18:58:38+00:00",
+  "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 200,
   "veces": 0
  },
