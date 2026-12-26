@@ -9,6 +9,9 @@ Bélgica|Bèlgica|Belgium
 Suiza|Suïssa|Switzerland
 Noruega|Noruega|Norway
 Finlandia|Finlàndia|Finland
+Bulgaria|Bulgària|Bulgaria
+Nueva Zelanda|Nova Zelanda|New Zealand
+transacciones|transaccions|transactions
 Estimación inicial|Estimació inicial|Initial estimate
 Confirmado parcial|Confirmat parcial|Partially confirmed
 Agua y saneamiento|Aigua i sanejament|Water and sanitation
