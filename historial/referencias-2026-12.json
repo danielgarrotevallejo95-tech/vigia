@@ -64,6 +64,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de reservas de Barceló, usados en mensajes falsos"
  },
+ "https://brechas.es/brecha/bejar-2025-11-20/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "El Ayuntamiento de Béjar investiga una posible filtración de datos"
+ },
  "https://brechas.es/brecha/bluesea-2026-12-24/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -83,6 +88,11 @@
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso no autorizado a sistemas internos de Cajamar"
+ },
+ "https://brechas.es/brecha/casarojo-2026-12-13/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ataque de ransomware a la bodega Casa Rojo, que se negó a pagar"
  },
  "https://brechas.es/brecha/cecotec-2026-03-18/": {
   "fecha": "2026-12-23T00:00:00+00:00",
@@ -114,6 +124,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso al servidor de Creditilia con datos de solicitantes de préstamos"
  },
+ "https://brechas.es/brecha/crue-2026-12-02/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Qilin dice haber atacado a Crue, que no lo ha confirmado"
+ },
  "https://brechas.es/brecha/culturajove-2026-12-18/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -133,6 +148,11 @@
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ciberataque a la DGT que deja sin servicio miDGT y la sede electrónica"
+ },
+ "https://brechas.es/brecha/dhl-2026-12-10/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a información interna de DHL desde dos cuentas de su plantilla"
  },
  "https://brechas.es/brecha/dibaq-2026-12-24/": {
   "fecha": "2026-12-25T00:00:00+00:00",
@@ -163,6 +183,11 @@
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a datos bancarios de inversores de Domoblock"
+ },
+ "https://brechas.es/brecha/donio-2026-12-25/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a los pagos de donantes de Donio a través de un proveedor"
  },
  "https://brechas.es/brecha/dosfarma-2026-12-16/": {
   "fecha": "2026-12-20T00:00:00+00:00",
@@ -289,6 +314,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de clientes de IKEA en España a través de Yotpo"
  },
+ "https://brechas.es/brecha/indra-2026-07-01/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ataque de ransomware a una filial de Indra"
+ },
  "https://brechas.es/brecha/institutmarques-2026-12-17/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -374,6 +404,16 @@
   "fuente": "brechas.es",
   "titulo": "Incidente en la web de gestión de envíos de NACEX"
  },
+ "https://brechas.es/brecha/neinver-2026-03-11/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de archivos de Neinver, que gestiona los centros The Style Outlets"
+ },
+ "https://brechas.es/brecha/nestle-2026-12-10/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de empleados, consumidores y socios de Nestlé"
+ },
  "https://brechas.es/brecha/nuek-2026-12-15/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -389,6 +429,11 @@
   "fuente": "brechas.es",
   "titulo": "Descarga de datos de clientes de Olistic en un proveedor de su tienda en línea"
  },
+ "https://brechas.es/brecha/olivera-2026-12-22/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a la web de L’Olivera con posible acceso a datos de clientes"
+ },
  "https://brechas.es/brecha/ont-2026-12-11/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -398,6 +443,11 @@
   "fecha": "2026-12-19T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Datos de clientes expuestos en un proveedor de recobro"
+ },
+ "https://brechas.es/brecha/orange-2024-01-03/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a la cuenta de Orange en RIPE que dejó sin internet a sus clientes"
  },
  "https://brechas.es/brecha/parquesantiago-2026-12-21/": {
   "fecha": "2026-12-24T00:00:00+00:00",
@@ -428,6 +478,11 @@
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a la base de datos de clientes de la tienda de muebles Procomobel"
+ },
+ "https://brechas.es/brecha/puertovigo-2026-03-24/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ataque de ransomware a la Autoridad Portuaria de Vigo"
  },
  "https://brechas.es/brecha/r2hotels-2026-11-30/": {
   "fecha": "2026-12-24T00:00:00+00:00",
@@ -464,10 +519,25 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de clientes de Rolex, con su DNI y su dirección"
  },
+ "https://brechas.es/brecha/salvamentomaritimo-2026-11-10/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a Salvamento Marítimo con posible acceso a datos personales"
+ },
+ "https://brechas.es/brecha/scicon-2026-12-22/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de clientes de Scicon Sports a través de un proveedor"
+ },
  "https://brechas.es/brecha/sevibe-2026-12-24/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ciberataque al banco de cordón umbilical Sevibe Cells con datos de clientes"
+ },
+ "https://brechas.es/brecha/sevilla-2023-09-05/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ataque de ransomware que paró los trámites del Ayuntamiento de Sevilla"
  },
  "https://brechas.es/brecha/shelly-2026-12-18/": {
   "fecha": "2026-12-25T00:00:00+00:00",
@@ -514,6 +584,21 @@
   "fuente": "brechas.es",
   "titulo": "Posible acceso a cuentas de Turespazo, la web de Turismo de Galicia para alojamientos"
  },
+ "https://brechas.es/brecha/tusgsal-2026-12-07/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a TUSGSAL, la matriz de las ambulancias de Direxis"
+ },
+ "https://brechas.es/brecha/ua-2026-07-06/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a la Universidad de Alicante, que desconectó sus servicios"
+ },
+ "https://brechas.es/brecha/ub-2026-09-01/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a la Universitat de Barcelona al empezar el curso"
+ },
  "https://brechas.es/brecha/uc3m-2026-12-23/": {
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -539,6 +624,11 @@
   "fuente": "brechas.es",
   "titulo": "Un Excel con datos de 934 personas con discapacidad, por correo"
  },
+ "https://brechas.es/brecha/umiles-2026-04-21/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Filtración de datos antiguos de Umiles, empresa española de drones"
+ },
  "https://brechas.es/brecha/universidadeuropea-2026-05-06/": {
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -548,6 +638,21 @@
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ataque informático a los servicios de la Universitat Politècnica de València"
+ },
+ "https://brechas.es/brecha/uria-2026-11-13/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a cámaras de seguridad de un edificio de Uría Menéndez"
+ },
+ "https://brechas.es/brecha/uv-2026-05-25/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ataque a un equipo de investigación de la Universitat de València"
+ },
+ "https://brechas.es/brecha/velezmalaga-2026-12-21/": {
+  "fecha": "2026-12-26T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Código malicioso en la web del Ayuntamiento de Vélez-Málaga"
  },
  "https://brechas.es/brecha/vertice-2026-12-15/": {
   "fecha": "2026-12-20T00:00:00+00:00",
