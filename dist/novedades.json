@@ -7,15 +7,23 @@
     "CCB Bélgica",
     "Have I Been Pwned",
     "brechas.es",
+    "INCIBE-CERT",
     "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE-CERT"
-  ],
+  "fallos": [],
   "avisos": [
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
+      "titulo": "Iberia e Ikea confirman la pesadilla en Navidad: ambos ciberataques dejan expuestos datos de clientes",
+      "fecha": "2026-12-26T07:33:26+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "iberia e ikea confirman la pesadilla en navidad ambos ciberataques dejan expuestos datos de clientes-2026-12-26"
+    },
     {
       "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/gmrcanarias-2024-09-20/",
@@ -2453,19 +2461,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-26T07:09:29+00:00",
+  "sincronizado": "2026-12-26T08:08:50+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-26T07:09:29+00:00",
-    "RedesZone": "2026-12-26T07:09:29+00:00",
-    "Infosecurity Magazine": "2026-12-26T07:09:29+00:00",
-    "Security.NL": "2026-12-26T07:09:29+00:00",
-    "CCB Bélgica": "2026-12-26T07:09:29+00:00",
-    "Have I Been Pwned": "2026-12-26T07:09:29+00:00",
-    "brechas.es": "2026-12-26T07:09:29+00:00",
-    "INCIBE-CERT": "2026-12-26T04:56:32+00:00",
-    "INCIBE Ciudadanía": "2026-12-26T07:09:29+00:00",
-    "The Record": "2026-12-26T07:09:29+00:00",
-    "BleepingComputer": "2026-12-26T07:09:29+00:00",
-    "SecurityWeek": "2026-12-26T07:09:29+00:00"
+    "Xataka": "2026-12-26T08:08:50+00:00",
+    "RedesZone": "2026-12-26T08:08:50+00:00",
+    "Infosecurity Magazine": "2026-12-26T08:08:50+00:00",
+    "Security.NL": "2026-12-26T08:08:50+00:00",
+    "CCB Bélgica": "2026-12-26T08:08:50+00:00",
+    "Have I Been Pwned": "2026-12-26T08:08:50+00:00",
+    "brechas.es": "2026-12-26T08:08:50+00:00",
+    "INCIBE-CERT": "2026-12-26T08:08:50+00:00",
+    "INCIBE Ciudadanía": "2026-12-26T08:08:50+00:00",
+    "The Record": "2026-12-26T08:08:50+00:00",
+    "BleepingComputer": "2026-12-26T08:08:50+00:00",
+    "SecurityWeek": "2026-12-26T08:08:50+00:00"
   }
 }

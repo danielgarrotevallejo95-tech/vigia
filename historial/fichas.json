@@ -3256,6 +3256,35 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Estado documentado",
+    "Situación oficial",
+    "Fuentes",
+    "Datos",
+    "Volumen afectado"
+   ],
+   "version": {
+    "resumen": "El Ministerio del Interior informó de conexiones sospechosas al sistema de gestión de móviles profesionales con posibilidad de acceso a buzones de correo.",
+    "estado": "El centro de ciberdefensa y ANSSI investigan el alcance; se dio traslado a la fiscalía de París. Según el Ministerio citado por AFP y Le Monde, menos de 20 cuentas identificadas como afectadas de un total de 15.000; medios operativos policiales y de gendarmería excluidos.",
+    "oficial": "El centro de ciberdefensa y ANSSI investigan el alcance; se dio traslado a la fiscalía de París. Según el Ministerio citado por AFP y Le Monde, menos de 20 cuentas identificadas como afectadas de un total de 15.000; medios operativos policiales y de gendarmería excluidos.",
+    "fuentes": [
+     "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion",
+     "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "No se conoce qué datos fueron consultados o extraídos. La afectación descrita se refiere a móviles y correo profesionales, principalmente administrativos. La cifra de cuentas alcanzadas no establece extracción de datos."
+    ],
+    "volumen": [
+     [
+      19,
+      "cuentas"
+     ]
+    ]
+   }
   }
  ],
  "VG-130": [
@@ -3578,6 +3607,32 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Resumen",
+    "Estado documentado",
+    "Situación oficial",
+    "Fuentes",
+    "Fecha de estado",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Ramirent comunicó que su proveedor de facturación Basware había informado el 21 de diciembre de acceso no autorizado a datos de clientes. ENGIE Bélgica confirma que el incidente del proveedor ocurrió el 18; Bemove avisó a socios según FrenchBreaches.",
+    "estado": "El 24 Ramirent confirmó que se afectó una cantidad muy limitada de información empresarial propia, sin cambios detectados ni indicios de uso indebido. ENGIE restableció la facturación Peppol el 24 y analiza si sus clientes están afectados; Bemove investiga posible exposición.",
+    "oficial": "El 24 Ramirent confirmó que se afectó una cantidad muy limitada de información empresarial propia, sin cambios detectados ni indicios de uso indebido. ENGIE restableció la facturación Peppol el 24 y analiza si sus clientes están afectados; Bemove investiga posible exposición.",
+    "fuentes": [
+     "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/",
+     "https://www.engie.be/fr/professionals/support/faq/facture/basware-securite/",
+     "https://frenchbreaches.com/alertes/bemove-figaro-cyberattaque-basware-fuite-donnees-bancaires-my32nyd9s249r4ja"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Alcance general de Basware no cuantificado. Ramirent excluye su maestro de proveedores del servidor afectado; no detalla los registros implicados. ENGIE: alcance de datos por determinar. Bemove: posible información profesional, facturas, pedidos y cuentas bancarias según registro especializado, no confirmación directa."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-144": [
@@ -3699,6 +3754,438 @@
     "fechaEstado": "2026-12-25",
     "exposicion": [
      "No se ha confirmado el acceso o extracción de datos personales."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-149": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un registro especializado recoge el aviso del 25 de diciembre a quienes utilizaron el formulario comercial tras una intrusión en los servidores de la web.",
+    "estado": "Según el aviso, el incidente fue resuelto; no consta uso de datos.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/checkinscan-2026-12-25/"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Nombre, correo, teléfono y mensajes del formulario; quedan fuera datos bancarios, tarjetas, contraseñas y la aplicación de registro de viajeros."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-150": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Aviso de la marca capilar de Barcelona a compradores tras acceso y descarga de datos en un proveedor sin identificar, según brechas.es.",
+    "estado": "Según el aviso, ha renovado credenciales de conexión y notificado a autoridades de protección de datos.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/olistic-2026-12-24/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Posibles nombres, teléfonos, correos y pedidos; sin número publicado. No se ha identificado al proveedor públicamente."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-151": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro recoge un aviso a estudiantes sobre un incidente en aplicaciones corporativas y suspensión temporal de la aplicación Crue UC3M por su proveedor.",
+    "estado": "Se investiga el alcance. No está establecida una relación entre el incidente y la suspensión de la aplicación.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/uc3m-2026-12-23/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Sin categorías ni número de personas confirmados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-152": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Según el aviso recopilado por brechas.es, se detectó una intrusión el 14 de diciembre en un servidor de aplicaciones de gestión, con actividad entre el 9 y el 12.",
+    "estado": "Aisló el servidor, invalidó contraseñas afectadas, migró servicios y notificó AEPD, INCIBE y Guardia Civil.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/ucjc-2026-12-23/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Posibles documentos identificativos, contacto, nacimiento, datos académicos y profesionales, seguridad social y claves. No se ha cuantificado el alcance."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-153": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro recoge un aviso sobre perfiles de una plataforma Moodle de un curso anterior; la universidad supo el 27 de noviembre que se habían publicado datos de usuarios.",
+    "estado": "Según el aviso, cerró las plataformas antiguas, corrigió la configuración y notificó a autoridades competentes.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/uco-2026-12-21/"
+    ],
+    "fechaEstado": "2026-12-21",
+    "exposicion": [
+     "Nombres y fotos de perfil de estudiantes y docentes; la publicación habría incluido unos 2.000 usuarios, no un alcance final confirmado."
+    ],
+    "volumen": [
+     [
+      2000,
+      "usuarios"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-154": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Aviso recogido por brechas.es sobre intrusión entre el 17 y el 18 de diciembre en la aplicación de gestión del alquiler vacacional.",
+    "estado": "El aviso indica contención, reforzamiento y notificación a AEPD y Policía Nacional el 21 de diciembre.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/apartamentos3000-2026-12-22/"
+    ],
+    "fechaEstado": "2026-12-22",
+    "exposicion": [
+     "Posibles nombres, nacimiento, contacto, código postal y detalles de reservas y estancias."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-155": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Según el registro, el proveedor de software de autoescuelas detectó el 24 de noviembre un acceso no autorizado; su aviso se recogió el 22 de diciembre.",
+    "estado": "Bloqueó el acceso, invalidó credenciales y notificó a la AEPD.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/aeol-2026-12-22/"
+    ],
+    "fechaEstado": "2026-12-22",
+    "exposicion": [
+     "Posibles nombres, DNI y contacto de alumnos y profesores en un sistema antiguo; cantidad sin publicar."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-156": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "ZeroTier comunicó una intrusión identificada el 21 de diciembre; la investigación preliminar acota el acceso no autorizado al periodo del 18 al 22.",
+    "estado": "La empresa renovó credenciales y claves, aplicó correcciones, desplegó servidores nuevos, reforzó vigilancia y está avisando a clientes.",
+    "oficial": "La empresa renovó credenciales y claves, aplicó correcciones, desplegó servidores nuevos, reforzó vigilancia y está avisando a clientes.",
+    "fuentes": [
+     "https://status.zerotier.com/posts/details/PEAUZTB",
+     "https://brechas.es/brecha/zerotier-2026-12-25/"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Los avisos describen posible acceso a datos de cuentas, contraseñas protegidas y activos técnicos de la plataforma. No hay cifra verificada ni extracción individual confirmada."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-157": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Eventbrite avisó a empleados y antiguos trabajadores en diciembre sobre el incidente de noviembre en CarltonOne, proveedor de WorkTango, según el registro.",
+    "estado": "Según los avisos recopilados, el proveedor desconectó sistemas, corrigió la vulnerabilidad y encargó investigación externa.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/eventbrite-2026-12-21/"
+    ],
+    "fechaEstado": "2026-12-21",
+    "exposicion": [
+     "Posibles nombres, teléfonos, correos y domicilios de empleados; no incluye contraseñas según el aviso. No afecta a sistemas propios de Eventbrite ni a compradores de entradas por ese solo hecho."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-158": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro actualizado el 25 de diciembre recoge un aviso de Shelly Cloud emitido el 18, tras detectar acceso y descarga parcial de copias de seguridad el día anterior.",
+    "estado": "Según el aviso, se bloquearon accesos, revocaron credenciales y exigió cambiar contraseñas.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/shelly-2026-12-18/"
+    ],
+    "fechaEstado": "2026-12-18",
+    "exposicion": [
+     "Correo, contraseña protegida, IP y lista de dispositivos; la estimación del aviso es menos del 1 % de cuentas, sin número absoluto ni países identificados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-159": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Nexi informó de una intrusión detectada el 10 de diciembre y extracción de datos de transacciones y tarjetas; el 25 publicó una precisión sobre el volumen.",
+    "estado": "La empresa contuvo el incidente, reforzó controles antifraude y notificó a clientes, redes de pago y autoridades.",
+    "oficial": "La empresa contuvo el incidente, reforzó controles antifraude y notificó a clientes, redes de pago y autoridades.",
+    "fuentes": [
+     "https://www.nexigroup.com/it/media-relations/comunicati-stampa/",
+     "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/",
+     "https://www.rainews.it/articoli/2026/12/nexi-sottratti-dati-delle-carte-di-credito-e-in-alcuni-casi-anche-i-cvv-13b653bb-043e-4039-9865-3897ca0dad53.html"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Datos de tarjetas, en un número limitado códigos de seguridad y en menos casos datos de contacto. Aproximadamente 42.000 transacciones con datos afectados, no 42.000 personas."
+    ],
+    "volumen": [
+     [
+      42000,
+      "transacciones"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-160": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El gestor aeroportuario de Niza confirmó acceso no autorizado a datos de clientes en Isoskèle, filial del grupo La Poste que presta servicios digitales.",
+    "estado": "Suspendió intercambios de datos con el proveedor, renovó credenciales interconectadas, notificó CNIL y ANSSI. Servicios aeroportuarios digitales normales.",
+    "oficial": "Suspendió intercambios de datos con el proveedor, renovó credenciales interconectadas, notificó CNIL y ANSSI. Servicios aeroportuarios digitales normales.",
+    "fuentes": [
+     "https://www.nice.aeroport.fr/en/news/notice-of-data-breach-involving-a-third-party-service-provider"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Posibles nombres, nacimiento, contacto, dirección y referencia de cliente; excluye datos bancarios. Sin número publicado."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-161": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un registro especializado informó de intrusión detectada el 21 de diciembre en Kaliti, plataforma inmobiliaria. Nexity envió un aviso el 25 confirmando copia de información, según prensa y registro.",
+    "estado": "Según el aviso de Nexity se notificó a CNIL y no se han observado modificaciones, eliminaciones ni uso fraudulento de cuentas.",
+    "oficial": null,
+    "fuentes": [
+     "https://frenchbreaches.com/alertes/kaliti-piratage-fuite-donnees-acheteurs-logements-immobilier-my1m6k1findjzem8uzd",
+     "https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/",
+     "https://frenchbreaches.com/alertes/nexity-cyberattaque-piratage-kaliti-fuite-donnees-clients-my39a21bmalixqwf25"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Posibles correos, identificadores, contraseñas protegidas y datos personales de compradores. No se conoce cifra ni otros clientes afectados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-162": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Proximus confirmó acceso a ficheros técnicos de su web el 22 de diciembre, detectado y contenido ese día.",
+    "estado": "Los servicios al cliente no se interrumpieron; sigue determinando qué información personal pudo estar en esos ficheros.",
+    "oficial": "Los servicios al cliente no se interrumpieron; sigue determinando qué información personal pudo estar en esos ficheros.",
+    "fuentes": [
+     "https://www.proximus.com/news/2026/202612-news-incident-related-to-certain-customer-data.html"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Posibles nombres, correo, teléfono y número de cliente; no fue acceso directo a la base de clientes. Número desconocido."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-163": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La empresa informó a clientes de acceso no autorizado a su área privada el 23, según The Brussels Times. Su web oficial confirma el cierre preventivo.",
+    "estado": "El área de clientes y la app siguen suspendidas; atención al cliente disponible. Se investiga el alcance.",
+    "oficial": "El área de clientes y la app siguen suspendidas; atención al cliente disponible. Se investiga el alcance.",
+    "fuentes": [
+     "https://totalenergies.be/fr/particuliers/aide-et-contact/contacter-totalenergies",
+     "https://www.brusselstimes.com/2463551/proximus-and-totalenergies-warn-customers-to-watch-out-for-phishing-after-cyber-incidents"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Sin confirmación pública del tipo o volumen de datos afectados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-164": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La compañía ferroviaria suiza comunicó, según Swissinfo y SRF, extracción de datos de clientes de la tienda de RailAway por un incidente de un socio tecnológico.",
+    "estado": "Según la comunicación de SBB, corrigió la vulnerabilidad y avisó a personas afectadas. No se afectó la aplicación SBB ni la tienda general de billetes.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.swissinfo.ch/eng/tourism-trends/data-breach-hits-31000-swiss-railway-customers/92596076",
+     "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-datenleck-bei-railaway-trifft-rund-31-000-kundenkonten"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Direcciones y datos de nacimiento de unos 31.000 clientes; excluye datos de pago y contraseñas."
+    ],
+    "volumen": [
+     [
+      31000,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-165": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La agencia digital japonesa confirmó intrusión en dos servicios de solicitudes electrónicas y alta de empresas vinculados a My Number, detectada el 19 de diciembre.",
+    "estado": "Ambos servicios fueron suspendidos ese día; se prevé recuperación en enero y notificación individual. Otros servicios de identificación siguen disponibles.",
+    "oficial": "Ambos servicios fueron suspendidos ese día; se prevé recuperación en enero y notificación individual. Otros servicios de identificación siguen disponibles.",
+    "fuentes": [
+     "https://www.digital.go.jp/press/20261225_01",
+     "https://www.digital.go.jp/press/20261225_01/FAQ"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Posibles nombres y contacto de 300.000 personas; en subconjuntos, unos 9.000 números personales y 11.000 cuentas de banco. No se suman los subconjuntos; no hay evidencia de saldos filtrados."
+    ],
+    "volumen": [
+     [
+      300000,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-166": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La cadena confirmó acceso no autorizado a ficheros temporales del servicio de pedidos para llevar el 17 de diciembre; considera altamente probable la consulta de datos.",
+    "estado": "Bloqueó el acceso y restableció la web el 18; avisará a los clientes correspondientes. No consta uso indebido ni difusión.",
+    "oficial": "Bloqueó el acceso y restableció la web el 18; avisará a los clientes correspondientes. No consta uso indebido ni difusión.",
+    "fuentes": [
+     "https://www.cocos-jpn.co.jp/news/2026/important/1222-126270.html"
+    ],
+    "fechaEstado": "2026-12-22",
+    "exposicion": [
+     "Total de 1.149.405 registros posiblemente consultados; 864.127 contienen contactos protegidos y 285.278 nombres/teléfonos. De estos últimos, 65.869 incluyen correo o números parciales de tarjeta; no incluye caducidad, titular ni CVV."
+    ],
+    "volumen": [
+     [
+      1149405,
+      "registros"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-167": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Foodstuffs confirmó intentos de intrusión en sus sistemas el 24 de diciembre. Suspendió preventivamente webs de clientes.",
+    "estado": "El comunicado del 26 confirma que tiendas físicas operan; compras web temporalmente no disponibles y algunos pedidos pendientes no se pueden servir.",
+    "oficial": "El comunicado del 26 confirma que tiendas físicas operan; compras web temporalmente no disponibles y algunos pedidos pendientes no se pueden servir.",
+    "fuentes": [
+     "https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update"
+    ],
+    "fechaEstado": "2026-12-26",
+    "exposicion": [
+     "La compañía declara que no hubo pérdida ni brecha de datos de clientes."
     ],
     "volumen": []
    }
