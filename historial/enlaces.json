@@ -175,7 +175,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/mapfre-2026-12-22/": {
-  "fecha": "2026-12-25T10:55:12+00:00",
+  "fecha": "2026-12-26T18:54:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -195,12 +195,12 @@
   "veces": 0
  },
  "https://brechas.es/brecha/nacex-2026-12-22/": {
-  "fecha": "2026-12-25T10:55:12+00:00",
+  "fecha": "2026-12-26T18:54:58+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://brechas.es/brecha/occident-2026-12-22/": {
-  "fecha": "2026-12-25T10:55:12+00:00",
+  "fecha": "2026-12-26T18:54:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -290,7 +290,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/upv-2026-12-22/": {
-  "fecha": "2026-12-25T10:55:12+00:00",
+  "fecha": "2026-12-26T18:54:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -335,7 +335,7 @@
   "veces": 0
  },
  "https://casiouksupport.zendesk.com/hc/en-gb/articles/32780360370716-Yotpo-Security-Incident": {
-  "fecha": "2026-12-25T10:55:12+00:00",
+  "fecha": "2026-12-26T18:54:58+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -999,6 +999,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/": {
+  "fecha": "2026-12-26T18:54:58+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.cyberattaque.org/extenso-filiale-flowbird-piratee-les-automobilistes-de-plusieurs-villes-touches/": {
+  "fecha": "2026-12-26T18:54:58+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.cyberattaque.org/les-commandes-des-clients-demma-exposees-apres-le-piratage-de-yotpo/": {
   "fecha": "2026-12-25T13:00:39+00:00",
   "codigo": 200,
@@ -1007,6 +1017,11 @@
  "https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/": {
   "fecha": "2026-12-26T08:08:50+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.dela.nl/over-dela/nieuws-en-media/25122026-datalek-bij-leverancier-dela": {
+  "fecha": "2026-12-26T18:54:58+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.dickerdata.com.au/blog/cyber-security-incident-update": {
@@ -1091,6 +1106,11 @@
  },
  "https://www.europapress.es/economia/transportes-00343/noticia-iberia-sufre-acceso-no-autorizado-sistemas-compromete-datos-personales-clientes-20251123115931.html": {
   "fecha": "2026-12-26T01:13:29+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://www.europapress.es/extremadura/noticia-diputacion-badajoz-sufre-ciberataque-suspende-forma-preventiva-servicios-informaticos-ayuntamientos-20261221204742.html": {
+  "fecha": "2026-12-26T18:54:58+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -1259,6 +1279,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.lefigaro.fr/lyon/lyon-le-service-de-stationnement-de-la-ville-vise-par-une-cyberattaque-des-donnees-clients-exposees-20261224": {
+  "fecha": "2026-12-26T18:54:58+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000053408671": {
   "fecha": "2026-12-26T04:56:35+00:00",
   "codigo": 403,
@@ -1271,6 +1296,11 @@
  },
  "https://www.londonstockexchange.com/en/news/article/MKS/cyber-incident-update/16999905": {
   "fecha": "2026-12-26T04:56:35+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.lyonmag.com/article/155644/lyon-cyberattaque-contre-service-stationnement-ville-donnees-personnelles-volees": {
+  "fecha": "2026-12-26T18:54:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1304,8 +1334,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.menzis.nl/over-menzis/nieuws-en-blogs/zorg/datalek-bij-leverancier-van-menzis": {
+  "fecha": "2026-12-26T18:54:58+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.mk.co.kr/en/economy/12242068": {
   "fecha": "2026-12-25T18:56:21+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740": {
+  "fecha": "2026-12-26T18:54:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1439,6 +1479,11 @@
   "codigo": 401,
   "veces": 0
  },
+ "https://www.rtl.fr/actu/justice-faits-divers/amendes-gouv-fr-le-paiement-des-amendes-en-ligne-suspendu-apres-des-soupcons-de-cyberattaque-7900710715": {
+  "fecha": "2026-12-26T18:54:58+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.rtve.es/noticias/20231010/air-europa-sufre-ciberataque-supuesto-robo-informacion-bancaria-algunos-usuarios/2458010.shtml": {
   "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 200,
@@ -1482,6 +1527,11 @@
  "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/": {
   "fecha": "2026-12-25T22:48:07+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.sec.gov/Archives/edgar/data/1022079/000094787126001111/ss7181133_8k.htm": {
+  "fecha": "2026-12-26T18:54:58+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/1283699/000119312523010949/d641142d8k.htm": {
@@ -1554,6 +1604,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.security.nl/posting/967502/Achmea%2C%2BMenzis%2Ben%2BDELA%2Bwaarschuwen%2B350_000%2Bklanten%2Bvoor%2Bdatalek": {
+  "fecha": "2026-12-26T18:54:58+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/": {
   "fecha": "2026-12-26T16:47:13+00:00",
   "codigo": 200,
@@ -1589,8 +1644,18 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.surinenglish.com/malaga/axarquia/velezmalaga-restored-council-20261222000500-nt.html": {
+  "fecha": "2026-12-26T18:54:58+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.swissinfo.ch/eng/tourism-trends/data-breach-hits-31000-swiss-railway-customers/92596076": {
   "fecha": "2026-12-26T08:52:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.tf1info.fr/societe/le-paiement-en-ligne-des-contraventions-suspendu-apres-une-suspicion-de-fuite-de-donnees-2484703.html": {
+  "fecha": "2026-12-26T18:54:58+00:00",
   "codigo": 200,
   "veces": 0
  },
