@@ -94,8 +94,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/diputacionbadajoz-2026-12-21/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/dogfydiet-2026-12-24/": {
   "fecha": "2026-12-26T12:58:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/donio-2026-12-25/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -199,6 +209,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/olivera-2026-12-22/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/parquesantiago-2026-12-21/": {
   "fecha": "2026-12-26T14:46:14+00:00",
   "codigo": 200,
@@ -206,6 +221,11 @@
  },
  "https://brechas.es/brecha/pixmania-2026-12-23/": {
   "fecha": "2026-12-25T20:48:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/platjadaro-2026-12-21/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -221,6 +241,11 @@
  },
  "https://brechas.es/brecha/remarkable-2026-12-17/": {
   "fecha": "2026-12-26T14:46:14+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/scicon-2026-12-22/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -266,6 +291,11 @@
  },
  "https://brechas.es/brecha/upv-2026-12-22/": {
   "fecha": "2026-12-25T10:55:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/velezmalaga-2026-12-21/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -327,6 +357,11 @@
  "https://cincodias.elpais.com/companias/2026-12-12/wizz-air-y-jet2-se-suman-a-ryanair-y-alertan-de-una-filtracion-de-datos-de-pasajeros.html": {
   "fecha": "2026-12-26T07:09:30+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://ciutada.platjadaro.com/incident-de-seguretat-digital-%C2%B7-desembre-de-2026/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://clientes.orange.es/emailing/nov22/DPDinfo.html": {
@@ -439,6 +474,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://frenchbreaches.com/alertes/versailles-cyberattaque-fuite-donnees-stationnement-extenso-my0eznipj8v8h85ieyh": {
+  "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://fuitesinfos.fr/article/2026-12-25-diviamobilites": {
+  "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://gls-group.com/ES/es/gls-informa/avisos/aviso.html/": {
   "fecha": "2026-12-25T14:54:05+00:00",
   "codigo": 200,
@@ -519,6 +564,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://news.achmea.nl/achmea-asks-group-of-customers-to-be-extra-alert-against-phishing/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://news.landal.com/informatie-over-een-data-incident-bij-roompot-nu-onderdeel-van-landal": {
   "fecha": "2026-12-25T10:55:12+00:00",
   "codigo": 200,
@@ -541,6 +591,21 @@
  },
  "https://newsroom.odido.nl/odido-informeert-klanten-over-cyberaanval/": {
   "fecha": "2026-12-25T16:52:45+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://nzcsra.org.nz/news/2026-12-26-coastguard-database-breach": {
+  "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://oag.ca.gov/system/files/Cover%20Letter%20Attachment%20and%20U.S.%20Individual%20Notice%20Letter%20%28combined%29_0.pdf": {
+  "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://old.canalextremadura.es/noticias/provinciadecaceres/empleados-de-pequenos-municipios-pacenses-no-han-cobrado-la-extra-tras": {
+  "fecha": "2026-12-26T17:11:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -619,6 +684,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://therecord.media/quest-cyberattack-data-sec": {
+  "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity": {
   "fecha": "2026-12-25T13:00:39+00:00",
   "codigo": 200,
@@ -626,6 +696,11 @@
  },
  "https://totalenergies.be/fr/particuliers/aide-et-contact/contacter-totalenergies": {
   "fecha": "2026-12-26T08:08:50+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/25/coastguard-hit-by-christmas-day-cyber-attack/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -764,6 +839,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/amp/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": {
   "fecha": "2026-12-25T13:00:39+00:00",
   "codigo": 200,
@@ -841,6 +926,11 @@
  },
  "https://www.casio.co.jp/release/2024/1011-incident/": {
   "fecha": "2026-12-25T18:56:21+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.casio.co.jp/release/2026/1222-yotpo/": {
+  "fecha": "2026-12-26T17:11:00+00:00",
   "codigo": 200,
   "veces": 0
  },

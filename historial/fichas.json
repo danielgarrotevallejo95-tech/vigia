@@ -1930,6 +1930,45 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Fuentes",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Un mismo incidente en el proveedor de marketing y valoraciones Yotpo motivó avisos de varias marcas. Esta semana se añadieron comunicaciones de Casio, Brico Dépôt y Emma; no son ataques independientes a cada empresa. Ingka Group confirma que el mismo proveedor sufrió una brecha que afecta al servicio de reseñas de IKEA. Dos marcas adicionales, Ledger y reMarkable, comunicaron el mismo incidente a clientes el 17 de diciembre según los avisos publicados por el registro especializado. Se incorporan los avisos de Coop Norge, Alpinestars, Yepoda y Kmart Australia; todos vinculados al proveedor. IKEA notificó también a clientes en España.",
+    "estado": "Casio comunicó la contención del incidente por Yotpo y suspendió las funciones de reseñas y marketing; mantiene ventas. Brico Dépôt y Emma avisaron a clientes según las fuentes secundarias. Coop confirma que el acceso cesó y avisó al regulador noruego.",
+    "oficial": "Casio confirmó que Yotpo había contenido el acceso y que no se identificaba intrusión en sus propios sistemas; suspendió las funciones de reseñas y marketing del proveedor. Este aviso se refiere a Casio, no al conjunto de marcas.",
+    "fuentes": [
+     "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+     "https://world.casio.com/news/2026/1222-yotpo/",
+     "https://facua.org/noticias/una-brecha-de-seguridad-en-brico-depot-expone-los-datos-personales-de-sus-clientes/",
+     "https://brechas.es/brecha/emma-2026-12-23/",
+     "https://www.cyberattaque.org/les-commandes-des-clients-demma-exposees-apres-le-piratage-de-yotpo/",
+     "https://store.liverpoolfc.com/customer-services/yotpo-data-security-notice",
+     "https://casiouksupport.zendesk.com/hc/en-gb/articles/32780360370716-Yotpo-Security-Incident",
+     "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/",
+     "https://es.euronews.com/2026/12/21/ikea-confirma-brecha-de-datos-de-clientes-en-su-proveedor-yotpo",
+     "https://brechas.es/brecha/ledger-2026-12-17/",
+     "https://brechas.es/brecha/remarkable-2026-12-17/",
+     "https://unchainedcrypto.com/ledger-says-yotpo-breach-reached-some-customer-order-records/",
+     "https://borncity.com/blog/2026/12/20/sicherheits-news-sammelbeitrag-zum-20-12-2026/",
+     "https://www.coop.no/informasjon-til-vaare-kunder",
+     "https://brechas.es/brecha/alpinestars-2026-12-22/",
+     "https://brechas.es/brecha/yepoda-2026-12-21/",
+     "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+     "https://www.casio.co.jp/release/2026/1222-yotpo/",
+     "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países. Ledger y reMarkable: contacto y detalles de pedidos; los avisos excluyen sus sistemas propios, datos de pago y, respectivamente, frases de recuperación y documentos o notas. Coop: nombre, correo, número y fecha de pedido y productos, excluye claves y datos bancarios. Alpinestars y Yepoda: contacto y compras. Kmart: nombre, correo y pedidos. IKEA en España: contacto y datos relacionados con compras y reseñas; alcance nacional sin cifra. Casio precisó en su comunicado japonés hasta 1.350.867 registros potencialmente afectados, que no equivalen a personas únicas ni al total de clientes de Yotpo."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-073": [
@@ -4188,6 +4227,345 @@
      "La compañía declara que no hubo pérdida ni brecha de datos de clientes."
     ],
     "volumen": []
+   }
+  }
+ ],
+ "VG-168": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El Ayuntamiento informó de una vulnerabilidad detectada el 18 de diciembre en el sistema de cita previa. Afecta potencialmente a solicitudes de varios servicios municipales desde mayo de 2023.",
+    "estado": "La vulnerabilidad fue neutralizada, se notificó a la APDCAT y se informa a las personas afectadas.",
+    "oficial": "La vulnerabilidad fue neutralizada, se notificó a la APDCAT y se informa a las personas afectadas.",
+    "fuentes": [
+     "https://ciutada.platjadaro.com/incident-de-seguretat-digital-%C2%B7-desembre-de-2026/",
+     "https://brechas.es/brecha/platjadaro-2026-12-21/"
+    ],
+    "fechaEstado": "2026-12-21",
+    "exposicion": [
+     "Datos de contacto y detalles de citas; no se ha establecido que se copiaran ni cuántas personas están afectadas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-169": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La Diputación confirmó un ciberataque el 21 y desconectó de forma preventiva los servicios tecnológicos que ofrece a municipios y organismos asociados.",
+    "estado": "Investigación técnica; el 23 aún se notificaban retrasos en trámites y nóminas de pequeños municipios.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.europapress.es/extremadura/noticia-diputacion-badajoz-sufre-ciberataque-suspende-forma-preventiva-servicios-informaticos-ayuntamientos-20261221204742.html",
+     "https://old.canalextremadura.es/noticias/provinciadecaceres/empleados-de-pequenos-municipios-pacenses-no-han-cobrado-la-extra-tras",
+     "https://brechas.es/brecha/diputacionbadajoz-2026-12-21/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Sin confirmación de datos personales afectados; no confundir con el incidente municipal de 2025."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-170": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Según el registro especializado, Scicon comunicó a clientes un incidente con extracción de información en un proveedor de analítica no identificado.",
+    "estado": "La empresa preparaba la notificación a autoridades, según el aviso recopilado.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/scicon-2026-12-22/"
+    ],
+    "fechaEstado": "2026-12-22",
+    "exposicion": [
+     "Datos de clientes y compras; excluye datos bancarios, tarjetas y contraseñas. Número desconocido."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-171": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro especializado recoge un aviso de la cooperativa por un ataque a su página web.",
+    "estado": "Según el registro, se notificó a la AEPD y se recomendó renovar la contraseña.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/olivera-2026-12-22/"
+    ],
+    "fechaEstado": "2026-12-22",
+    "exposicion": [
+     "Posible acceso a información de clientes; categorías exactas y cifra sin verificar."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-172": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La plataforma de donaciones avisó a donantes, incluidos usuarios en España, de acceso a información de pagos el 23 de diciembre en un proveedor no identificado.",
+    "estado": "Según el aviso recopilado, el proveedor cerró el acceso y corrigió el problema ese día; Donio revisa accesos y comunica a la AEPD.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/donio-2026-12-25/"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Importes, fechas, estados e identificadores de pagos y donaciones; en tarjetas, numeración parcial y caducidad. No hay cifra global publicada."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-173": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El consistorio informó esta semana de código malicioso detectado en noviembre en su web municipal.",
+    "estado": "El 22 de diciembre se comunicó la recuperación de la web y la revisión de otros canales digitales.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.surinenglish.com/malaga/axarquia/velezmalaga-restored-council-20261222000500-nt.html",
+     "https://brechas.es/brecha/velezmalaga-2026-12-21/"
+    ],
+    "fechaEstado": "2026-12-22",
+    "exposicion": [
+     "No se ha establecido extracción de datos personales ni un volumen de afectados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-174": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Las tres aseguradoras neerlandesas confirmaron un incidente en Serrala, proveedor de solicitudes y confirmaciones de pago, el 23 de diciembre.",
+    "estado": "Menzis informa a sus clientes y sigue investigando con Serrala; Achmea y DELA comunican cierre del acceso. DELA notificó a la autoridad de protección de datos. No hay un comunicado público del proveedor que cuantifique el conjunto.",
+    "oficial": "Menzis informa a sus clientes y sigue investigando con Serrala; Achmea y DELA comunican cierre del acceso. DELA notificó a la autoridad de protección de datos. No hay un comunicado público del proveedor que cuantifique el conjunto.",
+    "fuentes": [
+     "https://www.menzis.nl/over-menzis/nieuws-en-blogs/zorg/datalek-bij-leverancier-van-menzis",
+     "https://news.achmea.nl/achmea-asks-group-of-customers-to-be-extra-alert-against-phishing/",
+     "https://www.dela.nl/over-dela/nieuws-en-media/25122026-datalek-bij-leverancier-dela",
+     "https://www.security.nl/posting/967502/Achmea%2C%2BMenzis%2Ben%2BDELA%2Bwaarschuwen%2B350_000%2Bklanten%2Bvoor%2Bdatalek"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Achmea: aproximadamente 198.000 clientes potencialmente afectados; Menzis: unos 115.000 contactos; DELA: 37.000 clientes. No se suman como personas únicas. Correos y referencias, importes y fechas de pagos; según los avisos no hay indicios de acceso a cuentas bancarias, tarjetas ni datos médicos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-175": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El Ministerio del Interior francés anunció una suspensión preventiva del portal de pago de sanciones tras una alerta de posible filtración vinculada al servicio de telepago. Es un incidente distinto al de la mensajería profesional.",
+    "estado": "Investigaciones abiertas; el ministerio indicó que no estaba probado el acceso no autorizado a ANTAI ni la exposición de datos personales. Se mantienen alternativas de pago.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.tf1info.fr/societe/le-paiement-en-ligne-des-contraventions-suspendu-apres-une-suspicion-de-fuite-de-donnees-2484703.html",
+     "https://www.rtl.fr/actu/justice-faits-divers/amendes-gouv-fr-le-paiement-des-amendes-en-ligne-suspendu-apres-des-soupcons-de-cyberattaque-7900710715"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "No hay alcance ni cifra de extracción confirmados. No se incorporan las cifras atribuidas a la supuesta filtración."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-176": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Versalles notificó a usuarios del estacionamiento residencial el acceso no autorizado en su proveedor Extenso, filial de Flowbird, entre el 20 y el 21 de diciembre.",
+    "estado": "Según la notificación reproducida, se cerró el acceso y se reforzaron controles.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.cyberattaque.org/extenso-filiale-flowbird-piratee-les-automobilistes-de-plusieurs-villes-touches/",
+     "https://frenchbreaches.com/alertes/versailles-cyberattaque-fuite-donnees-stationnement-extenso-my0eznipj8v8h85ieyh"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Identidad, contacto, domicilio y zona de estacionamiento. La comunicación de Versalles excluye datos bancarios, contraseñas, documentos de identidad y matrículas. Otras ciudades han comunicado incidentes de proveedor, pero no se ha confirmado su vínculo con Extenso."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-177": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Lyon informó a titulares de estacionamiento residencial de un ataque contra su proveedor informático; su identidad no consta en el aviso municipal reproducido por la prensa.",
+    "estado": "El servicio de estacionamiento se había restablecido el 26 de diciembre según Lyon Mag; notificadas las autoridades, activadas medidas de seguridad.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.lyonmag.com/article/155644/lyon-cyberattaque-contre-service-stationnement-ville-donnees-personnelles-volees",
+     "https://www.lefigaro.fr/lyon/lyon-le-service-de-stationnement-de-la-ville-vise-par-une-cyberattaque-des-donnees-clients-exposees-20261224"
+    ],
+    "fechaEstado": "2026-12-26",
+    "exposicion": [
+     "Identidad, contacto, localización y algunos campos socioeconómicos. No datos bancarios según el aviso. No se confirma conexión con otros incidentes de estacionamiento."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-178": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La notificación de DiviaMobilités, publicada por medios especializados, confirma extracción de datos de estacionamiento de Dijon tras un ataque a un proveedor de Keolis Dijon Multimodalité el 20 y 21 de diciembre.",
+    "estado": "El operador notificó a los usuarios; no existe confirmación del nombre del proveedor ni de vínculo con el incidente de Extenso.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/",
+     "https://fuitesinfos.fr/article/2026-12-25-diviamobilites"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Datos de contacto y de estacionamiento; en cuentas profesionales, matrículas. Excluye contraseñas, datos bancarios y documentos de identidad según la notificación."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-179": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Una declaración SEC del 18 de diciembre, difundida por prensa el 21, cuantificó el incidente detectado el 21 de octubre en el sistema Quanum Lab Services Manager.",
+    "estado": "Se notifican unos 2,45 millones de afectados y reguladores; vigilancia de identidad ofrecida, sin interrupción material de actividad comunicada.",
+    "oficial": "Se notifican unos 2,45 millones de afectados y reguladores; vigilancia de identidad ofrecida, sin interrupción material de actividad comunicada.",
+    "fuentes": [
+     "https://www.sec.gov/Archives/edgar/data/1022079/000094787126001111/ss7181133_8k.htm",
+     "https://therecord.media/quest-cyberattack-data-sec"
+    ],
+    "fechaEstado": "2026-12-21",
+    "exposicion": [
+     "Según el caso, identificación, contacto, seguro médico, pruebas, códigos diagnósticos y resultados de laboratorio."
+    ],
+    "volumen": [
+     [
+      2450000,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-180": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Aviso regulatorio de diciembre, difundido el día 21, confirma acceso a expedientes de verificación de identidad de Coinbase en AU10TIX, tras detección el 25 de noviembre. Incidente distinto al de mayo de 2025.",
+    "estado": "Coinbase dejó de enviar datos a AU10TIX y trasladó verificaciones a otros proveedores; el proveedor corrigió la vulnerabilidad y cerró el acceso.",
+    "oficial": "Coinbase dejó de enviar datos a AU10TIX y trasladó verificaciones a otros proveedores; el proveedor corrigió la vulnerabilidad y cerró el acceso.",
+    "fuentes": [
+     "https://oag.ca.gov/system/files/Cover%20Letter%20Attachment%20and%20U.S.%20Individual%20Notice%20Letter%20%28combined%29_0.pdf",
+     "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/amp/"
+    ],
+    "fechaEstado": "2026-12-21",
+    "exposicion": [
+     "Nombre, datos del documento de identidad, nacimiento y enlaces a imágenes de identificación. La compañía excluye acceso a sus sistemas y fondos. 17.382 residentes de Texas según declaración citada por prensa; total mundial desconocido."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-181": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La organización de rescate marítimo confirmó acceso a su base de datos a través de un proveedor externo de comunicaciones electrónicas.",
+    "estado": "Se revocó el acceso del proveedor, se desconectaron webs como precaución y se informó a la autoridad de privacidad; operaciones de rescate, radio y aplicación seguían funcionando.",
+    "oficial": null,
+    "fuentes": [
+     "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/25/coastguard-hit-by-christmas-day-cyber-attack/",
+     "https://nzcsra.org.nz/news/2026-12-26-coastguard-database-breach"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Investiga qué información se vio afectada; descartó números completos de tarjeta, otras categorías y cifra aún desconocidas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-182": [
+  {
+   "fecha": "2026-12-26",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El servicio de streaming anunció acceso no autorizado el 21 de diciembre y exposición de datos de regalos y de una cuenta.",
+    "estado": "Según la notificación difundida por NBNTV, se informó a usuarios afectados y a KISA.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "1.289 registros de regalos enviados por 694 miembros y una cuenta con datos de perfil, suscripción e historial de reproducción; solapamiento desconocido. Los regalos pueden contener mensajes personales."
+    ],
+    "volumen": [
+     [
+      1289,
+      "registros"
+     ]
+    ]
    }
   }
  ]
