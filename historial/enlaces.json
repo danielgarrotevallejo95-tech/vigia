@@ -34,6 +34,21 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://auspost.com.au/content/dam/auspost/documents/service-updates/customer-statement-of-notification.pdf": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://auspost.com.au/content/dam/auspost/documents/service-updates/team-member-statement-of-notification.pdf": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://bandaancha.eu/articulos/filtracion-datos-bancarios-clientes-11324": {
   "fecha": "2026-12-26T02:57:30+00:00",
   "codigo": 200,
@@ -169,6 +184,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/lafabrica-2026-12-21/": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/ledger-2026-12-17/": {
   "fecha": "2026-12-26T14:46:14+00:00",
   "codigo": 200,
@@ -216,6 +236,11 @@
  },
  "https://brechas.es/brecha/parquesantiago-2026-12-21/": {
   "fecha": "2026-12-26T14:46:14+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/patagonia-2026-12-19/": {
+  "fecha": "2026-12-27T08:08:09+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -296,6 +321,11 @@
  },
  "https://brechas.es/brecha/velezmalaga-2026-12-21/": {
   "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/videoedicion-2026-12-20/": {
+  "fecha": "2026-12-27T08:08:09+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -484,6 +514,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://gls-group.com/ES/es/gls-informa/avisos/aviso.html/": {
   "fecha": "2026-12-26T19:20:29+00:00",
   "codigo": 200,
@@ -634,6 +674,11 @@
   "codigo": 0,
   "veces": 0
  },
+ "https://status.blackboard.com/incidents/c35ypdd8l8zq": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://status.cloud.scylladb.com/": {
   "fecha": "2026-12-27T04:59:14+00:00",
   "codigo": 200,
@@ -709,6 +754,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://vancouver.citynews.ca/2026/12/25/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://veja.abril.com.br/saude/conectesus-volta-a-funcionar-apos-13-dias-diz-ministerio-da-saude/": {
   "fecha": "2026-12-26T22:45:11+00:00",
   "codigo": 200,
@@ -774,8 +824,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.acn.cat/new/tresc-informa-dun-incident-de-seguretat-als-servidors-del-seu-web-tot-i-que-no-te-evidencia-que-shagin-extret-dades/texts": {
   "fecha": "2026-12-27T01:13:46+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.adesso.de/en/news/presse/adesso-provides-information-on-a-security-incident-relating-to-project-tools.jsp": {
+  "fecha": "2026-12-27T08:08:09+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -874,6 +934,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
   "fecha": "2026-12-26T19:03:15+00:00",
   "codigo": 200,
@@ -904,6 +969,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.bu.edu/tech/2026/12/26/blackboard-is-down/": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/": {
   "fecha": "2026-12-26T19:20:29+00:00",
   "codigo": 200,
@@ -931,6 +1006,11 @@
  },
  "https://www.casio.co.jp/release/2026/1222-yotpo/": {
   "fecha": "2026-12-26T17:11:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.ccc.de/disclosure/2026-12-25-request-tracker-incident": {
+  "fecha": "2026-12-27T08:08:09+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1154,6 +1234,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.giornaledibrescia.it/cronaca/attacco-hacker-a2a-sito-internet-app-iw1yiuzd": {
+  "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.gov.za/news/media-statements/minister-pravin-gordhan-commends-transnet-restoring-full-ports-operations-29": {
   "fecha": "2026-12-26T01:13:29+00:00",
   "codigo": 200,
@@ -1161,6 +1246,11 @@
  },
  "https://www.grifols.com/en/view-news/-/news/cybersecurity-incident": {
   "fecha": "2026-12-26T01:13:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.gruppoa2a.it/it/media/news/avviso-clienti-24-dicembre-2026": {
+  "fecha": "2026-12-27T08:08:09+00:00",
   "codigo": 200,
   "veces": 0
  },
