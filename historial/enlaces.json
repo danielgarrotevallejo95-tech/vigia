@@ -425,22 +425,22 @@
   "veces": 0
  },
  "https://clientes.orange.es/emailing/nov22/DPDinfo.html": {
-  "fecha": "2026-12-26T08:52:39+00:00",
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://consumer.ftc.gov/consumer-alerts/2019/07/equifax-data-breach-settlement-what-you-should-know": {
-  "fecha": "2026-12-26T08:52:39+00:00",
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 404,
-  "veces": 9
+  "veces": 10
  },
  "https://corporate.marksandspencer.com/cyber-update": {
-  "fecha": "2026-12-26T08:52:39+00:00",
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://cybersecuritynews.es/la-financiera-de-carrefour-sufre-un-ciberataque-que-roba-informacion-personal-de-sus-clientes/": {
-  "fecha": "2026-12-26T08:52:39+00:00",
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1185,12 +1185,12 @@
   "veces": 0
  },
  "https://www.digital.go.jp/press/20261225_01": {
-  "fecha": "2026-12-26T08:52:39+00:00",
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.digital.go.jp/press/20261225_01/FAQ": {
-  "fecha": "2026-12-26T08:52:39+00:00",
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1230,7 +1230,7 @@
   "veces": 0
  },
  "https://www.engie.be/fr/professionals/support/faq/facture/basware-securite/": {
-  "fecha": "2026-12-26T08:52:39+00:00",
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1290,7 +1290,7 @@
   "veces": 0
  },
  "https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update": {
-  "fecha": "2026-12-26T08:52:39+00:00",
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1439,6 +1439,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.joqr.co.jp/annai/info20261225/": {
+  "fecha": "2026-12-27T18:55:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.konami.com/games/corporate/ja/news/notice/20261217/": {
   "fecha": "2026-12-26T19:20:29+00:00",
   "codigo": 200,
@@ -1490,7 +1495,7 @@
   "veces": 0
  },
  "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html": {
-  "fecha": "2026-12-26T08:52:39+00:00",
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1565,7 +1570,7 @@
   "veces": 0
  },
  "https://www.nexigroup.com/it/media-relations/comunicati-stampa/": {
-  "fecha": "2026-12-26T08:52:39+00:00",
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1575,7 +1580,7 @@
   "veces": 0
  },
  "https://www.nice.aeroport.fr/en/news/notice-of-data-breach-involving-a-third-party-service-provider": {
-  "fecha": "2026-12-26T08:52:39+00:00",
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1656,6 +1661,11 @@
  },
  "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/": {
   "fecha": "2026-12-27T14:45:43+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
+ "https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/": {
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 401,
   "veces": 0
  },
@@ -1834,6 +1844,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.sein.nl/nieuws/2026/gegevens-van-clienten-ingezien-door-derden/": {
+  "fecha": "2026-12-27T18:55:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.sein.nl/over-sein/faq-digitale-inbraak/": {
+  "fecha": "2026-12-27T18:55:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.sernac.cl/portal/609/articles-88510_archivo_01.pdf#page=1": {
   "fecha": "2026-12-26T12:58:07+00:00",
   "codigo": 0,
@@ -1876,6 +1896,11 @@
  },
  "https://www.tf1info.fr/societe/le-paiement-en-ligne-des-contraventions-suspendu-apres-une-suspicion-de-fuite-de-donnees-2484703.html": {
   "fecha": "2026-12-26T18:54:58+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.the-independent.com/tech/vodafone-data-breach-cyber-attack-hack-b3108830.html": {
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1964,6 +1989,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.zoff.com/news/20261226-9415/": {
+  "fecha": "2026-12-27T18:55:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www2.hse.ie/services/cyber-attack/received-letter/": {
   "fecha": "2026-12-26T16:47:13+00:00",
   "codigo": 200,
@@ -1971,6 +2001,11 @@
  },
  "https://www2.hse.ie/services/cyber-attack/what-happened/": {
   "fecha": "2026-12-26T16:47:13+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www2.sagawa-exp.co.jp/information/detail/445": {
+  "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
   "veces": 0
  },
