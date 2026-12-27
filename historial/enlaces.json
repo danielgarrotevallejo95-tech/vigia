@@ -1195,8 +1195,8 @@
   "veces": 0
  },
  "https://www.europapress.es/madrid/noticia-ucm-sufre-ciberataque-aplicacion-gestiona-practicas-empresa-podido-exponer-datos-usuarios-20240510155422.html": {
-  "fecha": "2026-12-26T01:13:29+00:00",
-  "codigo": 403,
+  "fecha": "2026-12-27T08:53:24+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.fidelity.co.uk/customer-communication/": {
@@ -1215,19 +1215,19 @@
   "veces": 0
  },
  "https://www.ftc.gov/news-events/news/press-releases/2019/07/equifax-pay-575-million-part-settlement-ftc-cfpb-states-related-2017-data-breach?src_trk=em67b3d4b2f0e517.34971636127999325": {
-  "fecha": "2026-12-26T01:13:29+00:00",
+  "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 404,
-  "veces": 8
+  "veces": 9
  },
  "https://www.ftc.gov/news-events/news/press-releases/2024/10/ftc-takes-action-against-marriott-starwood-over-multiple-data-breaches": {
-  "fecha": "2026-12-26T01:13:29+00:00",
+  "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 404,
-  "veces": 8
+  "veces": 9
  },
  "https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-finalizes-order-marriott-starwood-requiring-them-implement-robust-data-security-program-address": {
-  "fecha": "2026-12-26T01:13:29+00:00",
+  "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 404,
-  "veces": 8
+  "veces": 9
  },
  "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf": {
   "fecha": "2026-12-27T01:13:46+00:00",
@@ -1240,17 +1240,22 @@
   "veces": 0
  },
  "https://www.gov.za/news/media-statements/minister-pravin-gordhan-commends-transnet-restoring-full-ports-operations-29": {
-  "fecha": "2026-12-26T01:13:29+00:00",
+  "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.grifols.com/en/view-news/-/news/cybersecurity-incident": {
-  "fecha": "2026-12-26T01:13:29+00:00",
-  "codigo": 200,
+  "fecha": "2026-12-27T08:53:24+00:00",
+  "codigo": 0,
   "veces": 0
  },
  "https://www.gruppoa2a.it/it/media/news/avviso-clienti-24-dicembre-2026": {
   "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.hellofreshgroup.com/en/newsroom/press-releases/": {
+  "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1265,12 +1270,22 @@
   "veces": 0
  },
  "https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html": {
-  "fecha": "2026-12-26T01:13:29+00:00",
+  "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.homeaffairs.gov.au/": {
   "fecha": "2026-12-27T01:13:46+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.impressholdings.com/": {
+  "fecha": "2026-12-27T08:53:24+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.impressholdings.com/pdf.php?neid=960": {
+  "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1379,8 +1394,18 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.lemonde.fr/pixels/article/2026/12/22/cyberattaques-dans-les-medias-francais-le-jdd-charlie-hebdo-et-l-humanite-parmi-les-nombreux-titres-touches_6824555_4408996.html": {
+  "fecha": "2026-12-27T08:53:24+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html": {
   "fecha": "2026-12-26T08:52:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.leparisien.fr/faits-divers/nicolas-sarkozy-et-pavel-durov-en-sont-clients-un-grand-cabinet-davocats-parisien-victime-dune-cyberattaque-26-12-2026-A7LMZFT2PNCGNFE5YR5WBAGMNQ.php": {
+  "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1544,6 +1569,11 @@
   "codigo": 401,
   "veces": 0
  },
+ "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/": {
+  "fecha": "2026-12-27T08:53:24+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
  "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/": {
   "fecha": "2026-12-26T08:52:39+00:00",
   "codigo": 401,
@@ -1551,6 +1581,11 @@
  },
  "https://www.reuters.com/legal/litigation/australias-praemiums-wealth-management-platform-hit-by-cyberattack-2026-12-23/": {
   "fecha": "2026-12-27T07:06:41+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
+ "https://www.reuters.com/legal/litigation/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-2026-12-26/": {
+  "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 401,
   "veces": 0
  },
@@ -1705,7 +1740,7 @@
   "veces": 0
  },
  "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
-  "fecha": "2026-12-26T01:13:29+00:00",
+  "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1744,6 +1779,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html": {
+  "fecha": "2026-12-27T08:53:24+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.tf1info.fr/societe/le-paiement-en-ligne-des-contraventions-suspendu-apres-une-suspicion-de-fuite-de-donnees-2484703.html": {
   "fecha": "2026-12-26T18:54:58+00:00",
   "codigo": 200,
@@ -1759,8 +1799,13 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack": {
+  "fecha": "2026-12-27T08:53:24+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked": {
-  "fecha": "2026-12-26T01:13:29+00:00",
+  "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 200,
   "veces": 0
  },
