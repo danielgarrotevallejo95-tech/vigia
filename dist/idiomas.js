@@ -19,6 +19,8 @@ Servicios empresariales|Serveis empresarials|Business services
 direcciones de correo|adreces de correu|email addresses
 Singapur|Singapur|Singapore
 Servicios de empleo|Serveis d’ocupació|Employment services
+Servicios jurídicos|Serveis jurídics|Legal services
+Medios de comunicación|Mitjans de comunicació|Media
 Máximo potencial|Màxim potencial|Potential maximum
 Elegir país|Triar país|Select country
 Última actualización|Darrera actualització|Last update

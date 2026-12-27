@@ -489,22 +489,22 @@
   },
   {
     "id": "VG-072",
-    "revision": "2026-12-26",
+    "revision": "2026-12-27",
     "entidad": "Yotpo · T. M. Lewin, Liverpool FC, Wimbledon, Casio, Brico Dépôt y Emma, IKEA (Ingka Group), Ledger y reMarkable y otras marcas (Coop, Alpinestars, Yepoda, Kmart)",
     "slug": "tm-lewin",
     "pais": "GB",
     "sector": "Comercio",
     "referencia": "2026-12-18",
     "tipo": "Incidente en un proveedor",
-    "resumen": "Un mismo incidente en el proveedor de marketing y valoraciones Yotpo motivó avisos de varias marcas. Esta semana se añadieron comunicaciones de Casio, Brico Dépôt y Emma; no son ataques independientes a cada empresa. Ingka Group confirma que el mismo proveedor sufrió una brecha que afecta al servicio de reseñas de IKEA. Dos marcas adicionales, Ledger y reMarkable, comunicaron el mismo incidente a clientes el 17 de diciembre según los avisos publicados por el registro especializado. Se incorporan los avisos de Coop Norge, Alpinestars, Yepoda y Kmart Australia; todos vinculados al proveedor. IKEA notificó también a clientes en España.",
+    "resumen": "Un mismo incidente en el proveedor de marketing y valoraciones Yotpo motivó avisos de varias marcas. Esta semana se añadieron comunicaciones de Casio, Brico Dépôt y Emma; no son ataques independientes a cada empresa. Ingka Group confirma que el mismo proveedor sufrió una brecha que afecta al servicio de reseñas de IKEA. Dos marcas adicionales, Ledger y reMarkable, comunicaron el mismo incidente a clientes el 17 de diciembre según los avisos publicados por el registro especializado. Se incorporan los avisos de Coop Norge, Alpinestars, Yepoda y Kmart Australia; todos vinculados al proveedor. IKEA notificó también a clientes en España. También se documenta el aviso de Patagonia a clientes del 19 de diciembre, incluidos avisos en español.",
     "fase": "Aviso a clientes",
-    "estado": "Casio comunicó la contención del incidente por Yotpo y suspendió las funciones de reseñas y marketing; mantiene ventas. Brico Dépôt y Emma avisaron a clientes según las fuentes secundarias. Coop confirma que el acceso cesó y avisó al regulador noruego.",
+    "estado": "Casio comunicó la contención del incidente por Yotpo y suspendió las funciones de reseñas y marketing; mantiene ventas. Brico Dépôt y Emma avisaron a clientes según las fuentes secundarias. Coop confirma que el acceso cesó y avisó al regulador noruego. Patagonia renovó credenciales de integración y avisó al regulador neerlandés según el registro.",
     "grado": "posible",
     "categorias": [
       "contacto",
       "compras"
     ],
-    "datos": "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países. Ledger y reMarkable: contacto y detalles de pedidos; los avisos excluyen sus sistemas propios, datos de pago y, respectivamente, frases de recuperación y documentos o notas. Coop: nombre, correo, número y fecha de pedido y productos, excluye claves y datos bancarios. Alpinestars y Yepoda: contacto y compras. Kmart: nombre, correo y pedidos. IKEA en España: contacto y datos relacionados con compras y reseñas; alcance nacional sin cifra. Casio precisó en su comunicado japonés hasta 1.350.867 registros potencialmente afectados, que no equivalen a personas únicas ni al total de clientes de Yotpo.",
+    "datos": "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países. Ledger y reMarkable: contacto y detalles de pedidos; los avisos excluyen sus sistemas propios, datos de pago y, respectivamente, frases de recuperación y documentos o notas. Coop: nombre, correo, número y fecha de pedido y productos, excluye claves y datos bancarios. Alpinestars y Yepoda: contacto y compras. Kmart: nombre, correo y pedidos. IKEA en España: contacto y datos relacionados con compras y reseñas; alcance nacional sin cifra. Casio precisó en su comunicado japonés hasta 1.350.867 registros potencialmente afectados, que no equivalen a personas únicas ni al total de clientes de Yotpo. Para Patagonia, nombre, correo, país y detalles de pedidos; no se conoce el número o países precisos.",
     "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
     "fuentes": [
       [
@@ -606,6 +606,11 @@
         "BleepingComputer",
         "Prensa",
         "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+      ],
+      [
+        "brechas.es, Patagonia",
+        "Registro especializado",
+        "https://brechas.es/brecha/patagonia-2026-12-19/"
       ]
     ],
     "dominio": "tmlewin.co.uk",
@@ -713,6 +718,14 @@
         "kmart.com.au",
         "Comercio",
         "AU",
+        "Cliente de Yotpo"
+      ],
+      [
+        "patagonia",
+        "Patagonia",
+        "patagonia.com",
+        "Moda",
+        "US",
         "Cliente de Yotpo"
       ]
     ],
@@ -2870,7 +2883,7 @@
   },
   {
     "id": "VG-130",
-    "revision": "2026-12-25",
+    "revision": "2026-12-27",
     "entidad": "Orlando Health",
     "slug": "orlando-health",
     "dominio": "orlandohealth.com",
@@ -2882,7 +2895,7 @@
     "grado": "indeterminado",
     "categorias": [],
     "resumen": "Orlando Health comunicó que desconectó sistemas como precaución el 20 de diciembre tras un ciberataque. Persisten interrupciones de servicios digitales.",
-    "estado": "Los servicios de urgencias de Florida siguen abiertos, se presta atención y se recuperan funciones de manera gradual.",
+    "estado": "El 26 Orlando Health indicó que considera contenido el incidente y trabaja con expertos para validar la seguridad y planificar el restablecimiento con proveedores. Las urgencias siguen abiertas.",
     "datos": "No se ha confirmado sustracción de datos de pacientes. Algunas funciones de MyChart, agenda, facturas y recetas permanecen limitadas.",
     "consejo": "Comprueba las citas y peticiones de pago directamente con el centro sanitario.",
     "fuentes": [
@@ -2895,6 +2908,11 @@
         "FOX 35 Orlando",
         "Prensa",
         "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
+      ],
+      [
+        "BleepingComputer",
+        "Prensa",
+        "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
       ]
     ],
     "cifra": null,
@@ -2907,7 +2925,15 @@
       "nivel": 2,
       "texto": "Interrupción parcial de portal de pacientes y comunicaciones; urgencias operativas.",
       "evidencia": "VG-130-1"
-    }
+    },
+    "fechaEstado": "2026-12-26",
+    "hitos": [
+      {
+        "fecha": "2026-12-26",
+        "titulo": "Recuperación",
+        "texto": "El hospital considera contenido el incidente y prepara la restauración de sistemas."
+      }
+    ]
   },
   {
     "id": "VG-131",
@@ -3462,7 +3488,7 @@
   },
   {
     "id": "VG-144",
-    "revision": "2026-12-25",
+    "revision": "2026-12-27",
     "entidad": "Electrolux Australia · Westinghouse, AEG, BeefEater y Unilux",
     "slug": "electrolux-au",
     "dominio": "electrolux.com.au",
@@ -3470,14 +3496,15 @@
     "sector": "Comercio",
     "referencia": "2026-12-25",
     "tipo": "Sustracción de datos de pago",
-    "fase": "En investigación",
+    "fase": "Cifra actualizada",
     "grado": "posible",
     "categorias": [
-      "financiero"
+      "financiero",
+      "contacto"
     ],
-    "resumen": "Investigadores detectaron código de captura de datos de pago en cinco tiendas australianas del grupo. ABC obtuvo confirmación de Electrolux de que investiga el incidente.",
-    "estado": "La empresa desactivó los accesos a pasarelas de pago de las tiendas afectadas; no ha confirmado la duración ni la captura de datos.",
-    "datos": "Información de tarjetas potencialmente expuesta; no hay cifra confirmada ni evidencia pública de tarjetas sustraídas.",
+    "resumen": "Investigadores detectaron código de captura de datos de pago en cinco tiendas australianas del grupo. ABC obtuvo confirmación de Electrolux de que investiga el incidente. El 27 de diciembre la empresa amplió el periodo potencialmente afectado: del 1 de septiembre al 25 de diciembre.",
+    "estado": "Según el comunicado recogido por Reuters y ABC el 27, el problema se resolvió el sábado 26, los pagos se restablecieron y se han reforzado las medidas y la vigilancia. Se prepara el aviso a posibles afectados.",
+    "datos": "Datos de tarjeta, nombre, correo, dirección postal y teléfono introducidos en la compra. Posible captura, sin confirmación individual.",
     "consejo": "Si compraste en las tiendas, revisa cargos y contacta con tu banco ante movimientos desconocidos.",
     "fuentes": [
       [
@@ -3489,9 +3516,25 @@
         "OzBreach",
         "Registro especializado",
         "https://ozbreach.com/incidents/electrolux-card-skimming-december-2026"
+      ],
+      [
+        "Reuters",
+        "Prensa",
+        "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
+      ],
+      [
+        "ABC News, actualización",
+        "Prensa",
+        "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"
       ]
     ],
-    "cifra": null,
+    "cifra": [
+      18000,
+      "personas",
+      "Potencial",
+      "Estimación de clientes que podrían verse afectados, no extracción individual confirmada.",
+      "≈"
+    ],
     "otros": [
       [
         "westinghouse-au",
@@ -3525,7 +3568,10 @@
         "AU",
         "Entidad afectada"
       ]
-    ]
+    ],
+    "fechaEstado": "2026-12-27",
+    "inicio": "2026-09-01",
+    "cifraEvidencia": "VG-144-3"
   },
   {
     "id": "VG-145",
@@ -4978,5 +5024,493 @@
       "≈"
     ],
     "inicio": "2026-12-21"
+  },
+  {
+    "id": "VG-183",
+    "revision": "2026-12-27",
+    "entidad": "videoedicion.org",
+    "slug": "videoedicion",
+    "dominio": "videoedicion.org",
+    "pais": "ES",
+    "sector": "Tecnología",
+    "referencia": "2026-12-20",
+    "tipo": "Acceso no autorizado",
+    "fase": "Notificado",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "credenciales",
+      "personal"
+    ],
+    "resumen": "El foro detectó una intrusión el 20 de diciembre tras actividad iniciada el día 10. Se revisó el aviso en el registro público el 26. No se ha confirmado copia de la base de datos.",
+    "estado": "Según brechas.es, reinstaló el foro desde una copia limpia, invalidó contraseñas y notificó a la AEPD.",
+    "datos": "Nombres de usuario, correos y campos opcionales de perfiles; contraseñas protegidas de unas 5.331 cuentas podrían haber estado expuestas.",
+    "consejo": "Renueva la contraseña desde el sitio oficial y cambia cualquier contraseña reutilizada.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/videoedicion-2026-12-20/"
+      ]
+    ],
+    "cifra": [
+      57700,
+      "cuentas",
+      "Potencial",
+      "Número aproximado de cuentas potencialmente expuestas, no extracción acreditada.",
+      "≈"
+    ],
+    "inicio": "2026-12-10",
+    "deteccion": "2026-12-20"
+  },
+  {
+    "id": "VG-184",
+    "revision": "2026-12-27",
+    "entidad": "La Fábrica · Clientify",
+    "slug": "la-fabrica",
+    "dominio": "lafabrica.com",
+    "pais": "ES",
+    "sector": "Entretenimiento",
+    "referencia": "2026-12-21",
+    "tipo": "Incidente en un proveedor",
+    "fase": "Contenido",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "comunicaciones"
+    ],
+    "resumen": "El registro documenta que los días 16 y 17 de diciembre hubo accesos a cuentas de clientes de Clientify. Desde la cuenta de La Fábrica se enviaron correos fraudulentos. El aviso fue recibido el 21; fecha exacta de emisión desconocida.",
+    "estado": "Según el aviso recopilado, el proveedor revocó claves y sesiones y renovó integraciones. La Fábrica evalúa el alcance.",
+    "datos": "Identificación, contacto y mensajes de la plataforma, con extracción de bases de datos aún sin confirmar.",
+    "consejo": "Verifica ofertas y avisos directamente con la entidad; no abras enlaces sospechosos.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/lafabrica-2026-12-21/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-16",
+    "rol": "Entidad vinculada al proveedor",
+    "otros": [
+      [
+        "clientify",
+        "Clientify",
+        "clientify.com",
+        "Tecnología",
+        "ES",
+        "Proveedor implicado"
+      ]
+    ]
+  },
+  {
+    "id": "VG-185",
+    "revision": "2026-12-27",
+    "entidad": "Blackboard LMS",
+    "slug": "blackboard",
+    "dominio": "blackboard.com",
+    "pais": "US",
+    "sector": "Educación",
+    "referencia": "2026-12-26",
+    "tipo": "Incidente de seguridad",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "Blackboard desconectó de forma preventiva su plataforma de aprendizaje en todas las regiones al investigar un problema de seguridad el día 26. La entidad cree que la afectación directa se limita a un subconjunto de clientes.",
+    "estado": "La actualización oficial del 26 mantiene el servicio fuera de línea y prevé al menos 24 horas adicionales para recuperarlo. Se contactará a clientes si se identifica exposición de información.",
+    "datos": "No se ha confirmado qué datos se consultaron o copiaron ni cuántas instituciones sufrieron acceso a información.",
+    "consejo": "Consulta el estado oficial y los canales de tu universidad para alternativas de docencia.",
+    "fuentes": [
+      [
+        "Blackboard Status",
+        "Entidad",
+        "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+      ],
+      [
+        "Boston University",
+        "Entidad",
+        "https://www.bu.edu/tech/2026/12/26/blackboard-is-down/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-26",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Plataforma LMS suspendida en múltiples regiones; recuperación en investigación.",
+      "evidencia": "VG-185-1"
+    }
+  },
+  {
+    "id": "VG-186",
+    "revision": "2026-12-27",
+    "entidad": "Rogers Communications",
+    "slug": "rogers",
+    "dominio": "rogers.com",
+    "pais": "CA",
+    "sector": "Telecomunicaciones",
+    "referencia": "2026-12-26",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "resumen": "La compañía canadiense comunicó acceso no autorizado a una plataforma interna utilizada por empleados que atienden a clientes de televisión e internet en Ontario, Nuevo Brunswick y Terranova y Labrador.",
+    "estado": "Según Reuters, la empresa aseguró la plataforma e inició investigación y notificaciones a posibles afectados.",
+    "datos": "Nombres, domicilios, correos, teléfonos y referencias de cuenta. La portavoz excluyó datos de pago, contraseñas y fechas de nacimiento.",
+    "consejo": "Confirma cualquier solicitud sobre tu cuenta desde la aplicación o web oficial.",
+    "fuentes": [
+      [
+        "Reuters",
+        "Prensa",
+        "https://www.reuters.com/legal/litigation/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-2026-12-26/"
+      ],
+      [
+        "Global News",
+        "Prensa",
+        "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-187",
+    "revision": "2026-12-27",
+    "entidad": "A2A",
+    "slug": "a2a",
+    "dominio": "gruppoa2a.it",
+    "pais": "IT",
+    "sector": "Energía",
+    "referencia": "2026-12-24",
+    "tipo": "Interrupción operativa",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "La empresa italiana suspendió preventivamente la web comercial, área de clientes y aplicación MyA2A tras un intento de ataque en Nochebuena.",
+    "estado": "El comunicado del 24 ofrece canales alternativos de atención; el día 26 seguían indisponibles los servicios digitales según la prensa.",
+    "datos": "No se ha confirmado robo de datos ni afectación del suministro de energía.",
+    "consejo": "Utiliza los canales oficiales y evita mensajes de pago inesperados.",
+    "fuentes": [
+      [
+        "A2A",
+        "Entidad",
+        "https://www.gruppoa2a.it/it/media/news/avviso-clienti-24-dicembre-2026"
+      ],
+      [
+        "Giornale di Brescia",
+        "Prensa",
+        "https://www.giornaledibrescia.it/cronaca/attacco-hacker-a2a-sito-internet-app-iw1yiuzd"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-24",
+    "fechaEstado": "2026-12-26",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Web, área cliente y aplicación suspendidas; atención alternativa.",
+      "evidencia": "VG-187-2"
+    }
+  },
+  {
+    "id": "VG-188",
+    "revision": "2026-12-27",
+    "entidad": "HelloFresh Group",
+    "slug": "hellofresh",
+    "dominio": "hellofreshgroup.com",
+    "pais": "DE",
+    "sector": "Alimentación y bebidas",
+    "referencia": "2026-12-24",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "compras"
+    ],
+    "resumen": "El grupo alemán informó de acceso no autorizado a información de determinados clientes de sus marcas. Detectó el incidente el 21 de diciembre y comunicó el caso el 24; atribuye el acceso a métodos asistidos por IA.",
+    "estado": "Según el comunicado y la prensa, aseguró sistemas, contrató expertos e inició avisos individuales; la actividad comercial continúa.",
+    "datos": "Según avisos a clientes recogidos en Canadá, nombres, direcciones de envío y facturación, contacto y pedidos. Se excluyen contraseñas y datos de pago completos.",
+    "consejo": "Comprueba avisos de entregas y reembolsos desde la cuenta oficial.",
+    "fuentes": [
+      [
+        "HelloFresh Group",
+        "Entidad",
+        "https://www.hellofreshgroup.com/en/newsroom/press-releases/"
+      ],
+      [
+        "Global News",
+        "Prensa",
+        "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/"
+      ],
+      [
+        "The Canadian Press / CityNews",
+        "Prensa",
+        "https://vancouver.citynews.ca/2026/12/25/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-21",
+    "areas": [
+      "CA"
+    ]
+  },
+  {
+    "id": "VG-189",
+    "revision": "2026-12-27",
+    "entidad": "Darrois Villey Maillot Brochier",
+    "slug": "darrois",
+    "dominio": "darrois.com",
+    "pais": "FR",
+    "sector": "Servicios jurídicos",
+    "referencia": "2026-12-26",
+    "tipo": "Incidente de seguridad",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "El despacho francés de derecho empresarial confirmó a AFP el 26 de diciembre haber sufrido un incidente de seguridad. Las afirmaciones de terceros sobre documentos y volumen no han sido verificadas.",
+    "estado": "El despacho indica que ha tomado medidas de respuesta, presentado denuncia y está informando a clientes.",
+    "datos": "No se han confirmado copia de información, categorías concretas ni clientes afectados.",
+    "consejo": "Si recibes una petición inesperada en nombre del despacho, compruébala por un canal conocido.",
+    "fuentes": [
+      [
+        "Le Parisien / AFP",
+        "Prensa",
+        "https://www.leparisien.fr/faits-divers/nicolas-sarkozy-et-pavel-durov-en-sont-clients-un-grand-cabinet-davocats-parisien-victime-dune-cyberattaque-26-12-2026-A7LMZFT2PNCGNFE5YR5WBAGMNQ.php"
+      ],
+      [
+        "TF1 / AFP",
+        "Prensa",
+        "https://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-190",
+    "revision": "2026-12-27",
+    "entidad": "adesso SE",
+    "slug": "adesso",
+    "dominio": "adesso.de",
+    "pais": "DE",
+    "sector": "Tecnología",
+    "referencia": "2026-12-24",
+    "tipo": "Incidente de seguridad",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "corporativo"
+    ],
+    "resumen": "El proveedor tecnológico detectó el 21 de diciembre un ataque a aplicaciones de su división Mobile Solutions. Las primeras señales se remontan al 18. Afecta a herramientas de gestión de proyectos alojadas por un tercero y a una aplicación propia.",
+    "estado": "Desactivó cuentas y desconectó Jira, Confluence y Aurum afectados. Notificó a autoridades y a empleados y clientes; el resto de sistemas internos continúa funcionando.",
+    "datos": "La investigación forense sigue determinando qué información se consultó o extrajo. No hay cifra confirmada.",
+    "consejo": "Los clientes deben seguir las instrucciones de su contacto habitual y verificar cualquier solicitud de acceso.",
+    "fuentes": [
+      [
+        "adesso SE",
+        "Entidad",
+        "https://www.adesso.de/en/news/presse/adesso-provides-information-on-a-security-incident-relating-to-project-tools.jsp"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-18",
+    "deteccion": "2026-12-21",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Herramientas de proyectos de Mobile Solutions fuera de servicio; otras divisiones operativas.",
+      "evidencia": "VG-190-1"
+    }
+  },
+  {
+    "id": "VG-191",
+    "revision": "2026-12-27",
+    "entidad": "Chaos Computer Club",
+    "slug": "chaos-computer-club",
+    "dominio": "ccc.de",
+    "pais": "DE",
+    "sector": "Tecnología",
+    "referencia": "2026-12-25",
+    "tipo": "Acceso no autorizado",
+    "fase": "Contenido",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "El sistema de comunicación de la organización fue utilizado sin autorización para enviar avisos falsos a personas vinculadas a sus eventos.",
+    "estado": "La organización detuvo el envío, vació la cola, informó a posibles destinatarios y reforzó la eliminación de registros antiguos. La actualización del 26 no encuentra indicios de extracción.",
+    "datos": "Se enviaron mensajes a 5.144 direcciones, algunas más de una vez; según el comunicado no se pudo acceder al contenido de comunicaciones ni a direcciones por esta vía. Es una cifra de destinatarios, no de personas cuyos datos fueron robados.",
+    "consejo": "Ignora los mensajes falsos y verifica los avisos del evento en el sitio oficial.",
+    "fuentes": [
+      [
+        "Chaos Computer Club",
+        "Entidad",
+        "https://www.ccc.de/disclosure/2026-12-25-request-tracker-incident"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-25",
+    "fechaEstado": "2026-12-26"
+  },
+  {
+    "id": "VG-192",
+    "revision": "2026-12-27",
+    "entidad": "Impress Holdings · PUBFUN",
+    "slug": "impress-holdings",
+    "dominio": "impressholdings.com",
+    "pais": "JP",
+    "sector": "Medios de comunicación",
+    "referencia": "2026-12-18",
+    "tipo": "Extracción de datos",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "credenciales"
+    ],
+    "resumen": "La editorial tecnológica japonesa detectó accesos no autorizados el 16 de diciembre. Tras avisos del 18 y 24, la tercera comunicación del 25 confirma también fuga de información del servicio empresarial de PUBFUN.",
+    "estado": "Aisló servidores, reforzó la vigilancia y continúa investigación y avisos individuales; notificó a las autoridades competentes.",
+    "datos": "En PUBFUN se confirmó filtración de nombres, correo profesional y contraseñas con hash de contactos comerciales. El alcance total del incidente no está confirmado.",
+    "consejo": "Cambia credenciales reutilizadas y verifica las comunicaciones de PUBFUN desde sus canales oficiales.",
+    "fuentes": [
+      [
+        "Impress Holdings y PUBFUN",
+        "Entidad",
+        "https://www.impressholdings.com/pdf.php?neid=960"
+      ],
+      [
+        "Impress Holdings",
+        "Entidad",
+        "https://www.impressholdings.com/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-16",
+    "fechaEstado": "2026-12-25",
+    "otros": [
+      [
+        "pubfun",
+        "PUBFUN",
+        "pubfun.jp",
+        "Medios de comunicación",
+        "JP",
+        "Entidad afectada"
+      ]
+    ]
+  },
+  {
+    "id": "VG-193",
+    "revision": "2026-12-27",
+    "entidad": "Australia Post",
+    "slug": "australia-post",
+    "dominio": "auspost.com.au",
+    "pais": "AU",
+    "sector": "Logística",
+    "referencia": "2026-12-23",
+    "tipo": "Extracción de datos",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal",
+      "laboral"
+    ],
+    "resumen": "El operador postal identificó el 4 de diciembre un acceso a información de clientes y personal; el 23 publicó avisos detallados y se amplió la medida cautelar judicial sobre los datos sustraídos. No se trata de un nuevo ataque.",
+    "estado": "El incidente está contenido, las operaciones siguen normales y las autoridades australianas han sido notificadas. Continúa la investigación y la notificación a afectados.",
+    "datos": "Clientes: contacto e instrucciones de entrega. Personal: también datos de empleo, identidad interna, salario, características personales y visado cuando proceda. No se identificaron datos bancarios, tarjetas ni documentos de identidad oficiales.",
+    "consejo": "Verifica cualquier aviso de entrega o empleo por los canales oficiales.",
+    "fuentes": [
+      [
+        "Australia Post, aviso clientes",
+        "Entidad",
+        "https://auspost.com.au/content/dam/auspost/documents/service-updates/customer-statement-of-notification.pdf"
+      ],
+      [
+        "Australia Post, aviso personal",
+        "Entidad",
+        "https://auspost.com.au/content/dam/auspost/documents/service-updates/team-member-statement-of-notification.pdf"
+      ],
+      [
+        "Australia Post",
+        "Entidad",
+        "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-04"
+  },
+  {
+    "id": "VG-194",
+    "revision": "2026-12-27",
+    "entidad": "Bunnings",
+    "slug": "bunnings",
+    "dominio": "bunnings.com.au",
+    "pais": "AU",
+    "sector": "Comercio",
+    "referencia": "2026-12-26",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "compras"
+    ],
+    "resumen": "Dos accesos a sistemas distintos con causa común afectan a clientes y proveedores en Australia y Nueva Zelanda. El primero fue detectado el 9 de diciembre; el 26 y 27 la empresa amplió el aviso a clientes en línea por no poder descartar más afectados.",
+    "estado": "La web oficial declara que se corrigió el problema, notificó a reguladores y mantiene ventas en tiendas y web; la comunicación posterior no confirma alcance total.",
+    "datos": "Contacto e información de pedidos y, según el aviso reciente a clientes, números de fidelización. El comunicado anterior excluye contraseñas, fechas de nacimiento y tarjetas.",
+    "consejo": "Desconfía de solicitudes de pago, devoluciones o códigos que aparezcan en mensajes no esperados.",
+    "fuentes": [
+      [
+        "Bunnings",
+        "Entidad",
+        "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident"
+      ],
+      [
+        "The Guardian",
+        "Prensa",
+        "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+      ]
+    ],
+    "cifra": [
+      70000,
+      "registros",
+      "Confirmado",
+      "Primera fase: unos 70.000 registros vinculados a clientes y proveedores; no suma de ambas fases ni personas únicas.",
+      "≈"
+    ],
+    "deteccion": "2026-12-09",
+    "fechaEstado": "2026-12-27",
+    "areas": [
+      "NZ"
+    ]
+  },
+  {
+    "id": "VG-195",
+    "revision": "2026-12-27",
+    "entidad": "L’Humanité",
+    "slug": "humanite",
+    "dominio": "humanite.fr",
+    "pais": "FR",
+    "sector": "Medios de comunicación",
+    "referencia": "2026-12-21",
+    "tipo": "Extracción de datos",
+    "fase": "Aviso",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal",
+      "financiero"
+    ],
+    "resumen": "El periódico francés informó a sus lectores de que se habían copiado sin permiso datos de suscripción y facturación el viernes 18 de diciembre, según recogió Le Monde el 22. No se presupone que otros medios afectados por interrupciones hayan perdido datos.",
+    "estado": "El medio notificó a sus abonados; no se ha establecido una cifra ni la recuperación completa.",
+    "datos": "Identificación, datos de suscripción y de sus pagos; no consta qué información financiera concreta se copió.",
+    "consejo": "Verifica las solicitudes sobre suscripciones y facturas directamente con el periódico.",
+    "fuentes": [
+      [
+        "Le Monde",
+        "Prensa",
+        "https://www.lemonde.fr/pixels/article/2026/12/22/cyberattaques-dans-les-medias-francais-le-jdd-charlie-hebdo-et-l-humanite-parmi-les-nombreux-titres-touches_6824555_4408996.html"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-18"
   }
 ]
