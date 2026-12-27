@@ -16,6 +16,24 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "titulo": "Vodafone data breach exposes banking details of some UK customers",
+      "fecha": "2026-12-27T16:40:59+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "vodafone data breach exposes banking details of some uk customers-2026-12-27"
+    },
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "titulo": "Rogers warns of data breach impacting internet and TV customers",
+      "fecha": "2026-12-27T15:37:46+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "rogers warns of data breach impacting internet and tv customers-2026-12-27"
+    },
+    {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/empresas-y-economia/oleada-ciberataques-deja-como-ganadora-inesperada-a-empresa-120-anos-historia-xerox-sus-impresoras",
       "titulo": "La oleada de ciberataques deja como ganadora inesperada a una empresa con 120 años de historia: Xerox y sus impresoras",
@@ -2749,19 +2767,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-27T14:45:43+00:00",
+  "sincronizado": "2026-12-27T16:47:49+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-27T14:45:43+00:00",
-    "RedesZone": "2026-12-27T14:45:43+00:00",
-    "Infosecurity Magazine": "2026-12-27T14:45:43+00:00",
-    "Security.NL": "2026-12-27T14:45:43+00:00",
-    "CCB Bélgica": "2026-12-27T14:45:43+00:00",
-    "Have I Been Pwned": "2026-12-27T14:45:43+00:00",
-    "brechas.es": "2026-12-27T14:45:43+00:00",
-    "INCIBE-CERT": "2026-12-27T14:45:43+00:00",
-    "INCIBE Ciudadanía": "2026-12-27T14:45:43+00:00",
-    "The Record": "2026-12-27T14:45:43+00:00",
-    "BleepingComputer": "2026-12-27T14:45:43+00:00",
-    "SecurityWeek": "2026-12-27T14:45:43+00:00"
+    "Xataka": "2026-12-27T16:47:49+00:00",
+    "RedesZone": "2026-12-27T16:47:49+00:00",
+    "Infosecurity Magazine": "2026-12-27T16:47:49+00:00",
+    "Security.NL": "2026-12-27T16:47:49+00:00",
+    "CCB Bélgica": "2026-12-27T16:47:49+00:00",
+    "Have I Been Pwned": "2026-12-27T16:47:49+00:00",
+    "brechas.es": "2026-12-27T16:47:49+00:00",
+    "INCIBE-CERT": "2026-12-27T16:47:49+00:00",
+    "INCIBE Ciudadanía": "2026-12-27T16:47:49+00:00",
+    "The Record": "2026-12-27T16:47:49+00:00",
+    "BleepingComputer": "2026-12-27T16:47:49+00:00",
+    "SecurityWeek": "2026-12-27T16:47:49+00:00"
   }
 }

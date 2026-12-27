@@ -934,6 +934,11 @@
   "fuente": "BleepingComputer",
   "titulo": "Redis suffers security breach exposing customer database backups"
  },
+ "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/": {
+  "fecha": "2026-12-27T15:37:46+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Rogers warns of data breach impacting internet and TV customers"
+ },
  "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/": {
   "fecha": "2026-12-24T20:35:45+00:00",
   "fuente": "BleepingComputer",
@@ -948,6 +953,11 @@
   "fecha": "2026-12-22T15:36:47+00:00",
   "fuente": "BleepingComputer",
   "titulo": "USPS confirms cyberattack after 'The Cabal' claims data theft"
+ },
+ "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/": {
+  "fecha": "2026-12-27T16:40:59+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Vodafone data breach exposes banking details of some UK customers"
  },
  "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": {
   "fecha": "2026-12-23T10:40:05+00:00",
