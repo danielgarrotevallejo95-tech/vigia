@@ -29,6 +29,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://antigua.uah.es/es/tablon-anuncios": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://assets.laliga.com/assets/2026/12/11/originals/2bc4486b3f4129521227e5b8ea1ad0ad.pdf#page=1": {
   "fecha": "2026-12-27T10:45:57+00:00",
   "codigo": 200,
@@ -69,6 +74,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/adt-2026-12-27/": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/aeol-2026-12-22/": {
   "fecha": "2026-12-27T16:47:49+00:00",
   "codigo": 200,
@@ -91,6 +101,16 @@
  },
  "https://brechas.es/brecha/atib-2026-12-15/": {
   "fecha": "2026-12-27T12:59:52+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/barcelo-2026-12-26/": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/beneste-2026-12-27/": {
+  "fecha": "2026-12-27T17:10:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -166,6 +186,11 @@
  },
  "https://brechas.es/brecha/heymondo-2026-12-23/": {
   "fecha": "2026-12-26T16:47:13+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/hornby-2026-12-26/": {
+  "fecha": "2026-12-27T17:10:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -364,6 +389,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://cash.nl/knowledge/datalek-bij-een-server-van-microloon-en-cashlonen": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://casiouksupport.zendesk.com/hc/en-gb/articles/32780360370716-Yotpo-Security-Incident": {
   "fecha": "2026-12-26T18:54:58+00:00",
   "codigo": 403,
@@ -411,6 +441,11 @@
  },
  "https://cybersecuritynews.es/la-financiera-de-carrefour-sufre-un-ciberataque-que-roba-informacion-personal-de-sus-clientes/": {
   "fecha": "2026-12-26T08:52:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://datalekradar.nl/datalek/Visma-Cash": {
+  "fecha": "2026-12-27T17:10:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -499,6 +534,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://frenchbreaches.com/alertes/seine-saint-denis-piratage-vol-donnees-aides-sociales-isoskele-la-poste-my0c40klgaetolz7nk": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h": {
   "fecha": "2026-12-27T01:13:46+00:00",
   "codigo": 200,
@@ -584,6 +624,26 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://jp.toto.com/importantnews/info20261225_2/": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://links.sgx.com/FileOpen/2026-12-20-ALL-Cybersecurity%20Incident.ashx?App=Announcement&FileID=916659": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://links.sgx.com/FileOpen/General%20Announcement%20-%20Cybersecurity%20Incident.ashx?App=Announcement&FileID=913460": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://links.sgx.com/FileOpen/General%20Announcement%20-%20Update%20on%20Cybersecurity%20Incident.ashx?App=Announcement&FileID=916885": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://maldita.es/desinfo/20261123/renfe-viajeros-informo-publicamente-de-un-incidente-de-ciberseguridad-el-28-de-septiembre-de-2026-y-advierte-de-posibles-estafas-a-sus-clientes/": {
   "fecha": "2026-12-26T20:46:13+00:00",
   "codigo": 200,
@@ -591,6 +651,11 @@
  },
  "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze": {
   "fecha": "2026-12-26T20:46:13+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://mtalvernia.sg/news/it-security-incident/": {
+  "fecha": "2026-12-27T17:10:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -994,6 +1059,11 @@
   "codigo": 0,
   "veces": 0
  },
+ "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/december/notice-regarding-unauthorised-access-involving-capitastar-platform.html": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.casio.co.jp/release/2024/1008-incident/": {
   "fecha": "2026-12-27T02:58:11+00:00",
   "codigo": 200,
@@ -1011,6 +1081,11 @@
  },
  "https://www.ccc.de/disclosure/2026-12-25-request-tracker-incident": {
   "fecha": "2026-12-27T08:08:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371": {
+  "fecha": "2026-12-27T17:10:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1134,6 +1209,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.elespanol.com/invertia/empresas/20261227/adt-sufre-incidente-seguridad-traves-proveedor-externo-compromete-datos-usuarios/1003744508055_0.html": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.elespanol.com/invertia/empresas/distribucion/20250303/corte-ingles-informa-acceso-no-autorizado-datos-clientes-sin-riesgo-fraude/928407229_0.html": {
   "fecha": "2026-12-27T07:06:41+00:00",
   "codigo": 200,
@@ -1141,6 +1221,11 @@
  },
  "https://www.elperiodicodeceuta.es/endesa-alerta-de-un-ciberataque-en-un-proveedor-que-deja-al-descubierto-nombres-telefonos-y-dni-de-clientes-de-endesa-energia-y-energia-xxi/": {
   "fecha": "2026-12-26T19:20:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.eneco.nl/klantenservice/nepberichten-herkennen/": {
+  "fecha": "2026-12-27T17:10:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1342,6 +1427,11 @@
  "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./": {
   "fecha": "2026-12-26T19:20:29+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://www.ispreview.co.uk/index.php/2026/12/vodafone-uk-confirms-data-breach-of-some-customer-details.html": {
+  "fecha": "2026-12-27T17:10:00+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.itpro.com/cyber-resilience/cyber-attacks/sainsburys-cyber-attack-supermarket-chain-confirms-customer-data-stolen-in-cyber-attack-heres-what-we-know-so-far": {

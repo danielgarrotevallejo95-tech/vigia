@@ -2011,6 +2011,48 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Resumen",
+    "Fuentes",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Un mismo incidente en el proveedor de marketing y valoraciones Yotpo motivó avisos de varias marcas. Esta semana se añadieron comunicaciones de Casio, Brico Dépôt y Emma; no son ataques independientes a cada empresa. Ingka Group confirma que el mismo proveedor sufrió una brecha que afecta al servicio de reseñas de IKEA. Dos marcas adicionales, Ledger y reMarkable, comunicaron el mismo incidente a clientes el 17 de diciembre según los avisos publicados por el registro especializado. Se incorporan los avisos de Coop Norge, Alpinestars, Yepoda y Kmart Australia; todos vinculados al proveedor. IKEA notificó también a clientes en España. También se documenta el aviso de Patagonia a clientes del 19 de diciembre, incluidos avisos en español. El 26 de diciembre Hornby notificó a clientes de sus tiendas, incluida Electrotren, según brechas.es.",
+    "estado": "Casio comunicó la contención del incidente por Yotpo y suspendió las funciones de reseñas y marketing; mantiene ventas. Brico Dépôt y Emma avisaron a clientes según las fuentes secundarias. Coop confirma que el acceso cesó y avisó al regulador noruego. Patagonia renovó credenciales de integración y avisó al regulador neerlandés según el registro.",
+    "oficial": "Casio confirmó que Yotpo había contenido el acceso y que no se identificaba intrusión en sus propios sistemas; suspendió las funciones de reseñas y marketing del proveedor. Este aviso se refiere a Casio, no al conjunto de marcas.",
+    "fuentes": [
+     "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+     "https://world.casio.com/news/2026/1222-yotpo/",
+     "https://facua.org/noticias/una-brecha-de-seguridad-en-brico-depot-expone-los-datos-personales-de-sus-clientes/",
+     "https://brechas.es/brecha/emma-2026-12-23/",
+     "https://www.cyberattaque.org/les-commandes-des-clients-demma-exposees-apres-le-piratage-de-yotpo/",
+     "https://store.liverpoolfc.com/customer-services/yotpo-data-security-notice",
+     "https://casiouksupport.zendesk.com/hc/en-gb/articles/32780360370716-Yotpo-Security-Incident",
+     "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/",
+     "https://es.euronews.com/2026/12/21/ikea-confirma-brecha-de-datos-de-clientes-en-su-proveedor-yotpo",
+     "https://brechas.es/brecha/ledger-2026-12-17/",
+     "https://brechas.es/brecha/remarkable-2026-12-17/",
+     "https://unchainedcrypto.com/ledger-says-yotpo-breach-reached-some-customer-order-records/",
+     "https://borncity.com/blog/2026/12/20/sicherheits-news-sammelbeitrag-zum-20-12-2026/",
+     "https://www.coop.no/informasjon-til-vaare-kunder",
+     "https://brechas.es/brecha/alpinestars-2026-12-22/",
+     "https://brechas.es/brecha/yepoda-2026-12-21/",
+     "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+     "https://www.casio.co.jp/release/2026/1222-yotpo/",
+     "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+     "https://brechas.es/brecha/patagonia-2026-12-19/",
+     "https://brechas.es/brecha/hornby-2026-12-26/"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países. Ledger y reMarkable: contacto y detalles de pedidos; los avisos excluyen sus sistemas propios, datos de pago y, respectivamente, frases de recuperación y documentos o notas. Coop: nombre, correo, número y fecha de pedido y productos, excluye claves y datos bancarios. Alpinestars y Yepoda: contacto y compras. Kmart: nombre, correo y pedidos. IKEA en España: contacto y datos relacionados con compras y reseñas; alcance nacional sin cifra. Casio precisó en su comunicado japonés hasta 1.350.867 registros potencialmente afectados, que no equivalen a personas únicas ni al total de clientes de Yotpo. Para Patagonia, nombre, correo, país y detalles de pedidos; no se conoce el número o países precisos. Hornby: nombres, correos y pedidos anteriores, sin cantidad publicada."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-073": [
@@ -4159,6 +4201,30 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Resumen",
+    "Estado documentado",
+    "Situación oficial",
+    "Fuentes",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "El gestor aeroportuario de Niza confirmó acceso no autorizado a datos de clientes en Isoskèle, filial del grupo La Poste que presta servicios digitales. Un aviso del departamento de Seine-Saint-Denis recogido el 23 por FrenchBreaches confirma copia de información de beneficiarios de ayudas sociales en el mismo proveedor, que informó al departamento el 16.",
+    "estado": "Suspendió intercambios de datos con el proveedor, renovó credenciales interconectadas, notificó CNIL y ANSSI. Servicios aeroportuarios digitales normales. El departamento indica que no afecta al derecho ni al cobro de las ayudas.",
+    "oficial": "Suspendió intercambios de datos con el proveedor, renovó credenciales interconectadas, notificó CNIL y ANSSI. Servicios aeroportuarios digitales normales. El departamento indica que no afecta al derecho ni al cobro de las ayudas.",
+    "fuentes": [
+     "https://www.nice.aeroport.fr/en/news/notice-of-data-breach-involving-a-third-party-service-provider",
+     "https://frenchbreaches.com/alertes/seine-saint-denis-piratage-vol-donnees-aides-sociales-isoskele-la-poste-my0c40klgaetolz7nk"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Posibles nombres, nacimiento, contacto, dirección y referencia de cliente; excluye datos bancarios. Sin número publicado. Para Seine-Saint-Denis, el aviso incluye identificación, contacto y prestaciones sociales, que pueden revelar discapacidad o dependencia. No menciona datos bancarios, historial médico o número de seguridad social. Sin cifra."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-161": [
@@ -4480,6 +4546,33 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Resumen",
+    "Estado documentado",
+    "Situación oficial",
+    "Fuentes",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Las tres aseguradoras neerlandesas confirmaron un incidente en Serrala, proveedor de solicitudes y confirmaciones de pago, el 23 de diciembre. Eneco confirmó el 24 de diciembre que también se extrajeron datos de clientes de su servicio de pagos.",
+    "estado": "Menzis informa a sus clientes y sigue investigando con Serrala; Achmea y DELA comunican cierre del acceso. DELA notificó a la autoridad de protección de datos. No hay un comunicado público del proveedor que cuantifique el conjunto. Eneco confirma que la brecha se cerró.",
+    "oficial": "Menzis informa a sus clientes y sigue investigando con Serrala; Achmea y DELA comunican cierre del acceso. DELA notificó a la autoridad de protección de datos. No hay un comunicado público del proveedor que cuantifique el conjunto. Eneco confirma que la brecha se cerró.",
+    "fuentes": [
+     "https://www.menzis.nl/over-menzis/nieuws-en-blogs/zorg/datalek-bij-leverancier-van-menzis",
+     "https://news.achmea.nl/achmea-asks-group-of-customers-to-be-extra-alert-against-phishing/",
+     "https://www.dela.nl/over-dela/nieuws-en-media/25122026-datalek-bij-leverancier-dela",
+     "https://www.security.nl/posting/967502/Achmea%2C%2BMenzis%2Ben%2BDELA%2Bwaarschuwen%2B350_000%2Bklanten%2Bvoor%2Bdatalek",
+     "https://www.eneco.nl/klantenservice/nepberichten-herkennen/"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Achmea: aproximadamente 198.000 clientes potencialmente afectados; Menzis: unos 115.000 contactos; DELA: 37.000 clientes. No se suman como personas únicas. Correos y referencias, importes y fechas de pagos; según los avisos no hay indicios de acceso a cuentas bancarias, tarjetas ni datos médicos. Eneco: datos extraídos de unos 3.000 clientes con página personal de pagos (incluye Woonenergie); no detalla los campos. No se suma a las estimaciones de aseguradoras."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-175": [
@@ -4734,6 +4827,30 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Resumen",
+    "Estado documentado",
+    "Situación oficial",
+    "Fuentes"
+   ],
+   "version": {
+    "resumen": "Blackboard desconectó de forma preventiva su plataforma de aprendizaje en todas las regiones al investigar un problema de seguridad el día 26. La entidad cree que la afectación directa se limita a un subconjunto de clientes. La Universidad de Alcalá confirmó la interrupción de su plataforma por el incidente de Blackboard, no una filtración propia.",
+    "estado": "La actualización oficial del 26 mantiene el servicio fuera de línea y prevé al menos 24 horas adicionales para recuperarlo. Se contactará a clientes si se identifica exposición de información. La Universidad de Alcalá comunica que no dispone de previsión de recuperación.",
+    "oficial": "La actualización oficial del 26 mantiene el servicio fuera de línea y prevé al menos 24 horas adicionales para recuperarlo. Se contactará a clientes si se identifica exposición de información. La Universidad de Alcalá comunica que no dispone de previsión de recuperación.",
+    "fuentes": [
+     "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+     "https://www.bu.edu/tech/2026/12/26/blackboard-is-down/",
+     "https://antigua.uah.es/es/tablon-anuncios"
+    ],
+    "fechaEstado": "2026-12-26",
+    "exposicion": [
+     "No se ha confirmado qué datos se consultaron o copiaron ni cuántas instituciones sufrieron acceso a información."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-186": [
@@ -4955,6 +5072,257 @@
     "fechaEstado": "2026-12-21",
     "exposicion": [
      "Identificación, datos de suscripción y de sus pagos; no consta qué información financiera concreta se copió."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-196": [
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Vodafone confirmó el 27 de diciembre el acceso indebido a parte de sus sistemas digitales, detectado el día 22. Se trata de un incidente británico y no del caso de Vodafone España.",
+    "estado": "La empresa desconectó los sistemas afectados, informó a clientes y autoridades británicas y no ha detectado nueva actividad sospechosa. Las comunicaciones siguen funcionando.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/",
+     "https://www.ispreview.co.uk/index.php/2026/12/vodafone-uk-confirms-data-breach-of-some-customer-details.html",
+     "https://www.the-independent.com/tech/vodafone-data-breach-cyber-attack-hack-b3108830.html"
+    ],
+    "fechaEstado": "2026-12-27",
+    "exposicion": [
+     "Información limitada de clientes; avisos examinados por ISPreview incluyen contacto, cuenta de cliente, compras, número de cuenta bancaria y código de sucursal y tarjeta parcial. No se conoce la extracción efectiva ni el total oficial."
+    ],
+    "volumen": [
+     [
+      25000,
+      "clientes"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-197": [
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "ADT comunicó un posible acceso indebido a datos de clientes en la plataforma de un antiguo proveedor. La empresa no identifica al proveedor.",
+    "estado": "ADT indica que corrigió el problema, reforzó la identificación de clientes, notificó a la AEPD y no tiene evidencia de uso fraudulento. El funcionamiento de las alarmas no se vio afectado.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.elespanol.com/invertia/empresas/20261227/adt-sufre-incidente-seguridad-traves-proveedor-externo-compromete-datos-usuarios/1003744508055_0.html",
+     "https://brechas.es/brecha/adt-2026-12-27/"
+    ],
+    "fechaEstado": "2026-12-27",
+    "exposicion": [
+     "Nombre, contacto, domicilio, referencia de cliente y palabras de verificación telefónica podrían estar expuestos. El aviso excluye el PIN de desactivación y el acceso remoto a los equipos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-198": [
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Según el aviso público de Barceló recogido por brechas.es el 26 de diciembre, un proveedor de reservas detectó una brecha el día 21. No se conoce si guarda relación con el incidente comunicado anteriormente en diciembre.",
+    "estado": "El proveedor restringió accesos y reforzó sus controles; el grupo atiende consultas de clientes. No se identifica al proveedor.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/barcelo-2026-12-26/"
+    ],
+    "fechaEstado": "2026-12-26",
+    "exposicion": [
+     "Datos identificativos y de contacto potencialmente expuestos. El aviso excluye documentos de identidad, tarjetas y cuentas bancarias; no precisa número ni países de clientes."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-199": [
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El aviso de Beneste recogido el 27 describe descargas de datos alojados en Fideltour el día 18, mediante accesos correspondientes a su proveedor de wifi Hotelinking. No se ha establecido que sea el mismo incidente de contactos comerciales de Fideltour (VG-110), detectado en otro entorno y fecha.",
+    "estado": "Según el aviso reproducido, la cadena identificó el origen, notificó a la AEPD y continúa investigando con sus proveedores. Se han detectado algunos intentos de fraude de reservas.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/beneste-2026-12-27/"
+    ],
+    "fechaEstado": "2026-12-27",
+    "exposicion": [
+     "Pueden incluir nombre, nacimiento, país, contacto, tipo y número de documento y actividad de viajes; no todas las fichas contienen todos los datos. No consta afectación bancaria o de tarjetas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-200": [
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Visma Cash comunicó una intrusión en un servidor utilizado por los programas de nóminas Microloon y CashLonen. El acceso se remonta al 10 de diciembre y la actividad detectada llega al día 23.",
+    "estado": "El día 24 aisló el servidor, renovó credenciales y certificados y comunicó el incidente a sus clientes. Continúa el análisis forense.",
+    "oficial": "El día 24 aisló el servidor, renovó credenciales y certificados y comunicó el incidente a sus clientes. Continúa el análisis forense.",
+    "fuentes": [
+     "https://cash.nl/knowledge/datalek-bij-een-server-van-microloon-en-cashlonen",
+     "https://datalekradar.nl/datalek/Visma-Cash"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Datos de nóminas e identidad, incluidos nombre, dirección, nacimiento, nacionalidad, número de identificación fiscal y salario; CashLonen incluye IBAN. No se ha establecido si fueron consultados, copiados o modificados. Sin cifra; las claves de usuarios no se consideran filtradas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-201": [
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El centro neerlandés de epilepsia y medicina del sueño actualizó el 23 de diciembre el alcance del incidente comunicado el día 4. Su investigación confirmó el 11 de diciembre copia de datos médicos y personales en una plataforma externa.",
+    "estado": "La plataforma se cerró. El centro informó de que considera potencialmente afectados todos los datos de pacientes de esa plataforma; los expedientes clínicos electrónicos principales y la asistencia funcionan normalmente.",
+    "oficial": "La plataforma se cerró. El centro informó de que considera potencialmente afectados todos los datos de pacientes de esa plataforma; los expedientes clínicos electrónicos principales y la asistencia funcionan normalmente.",
+    "fuentes": [
+     "https://www.sein.nl/over-sein/faq-digitale-inbraak/",
+     "https://www.sein.nl/nieuws/2026/gegevens-van-clienten-ingezien-door-derden/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Identidad, dirección, contacto, número de identificación neerlandés, diagnósticos, medicación, fechas de admisión y alta y pruebas solicitadas. No se ha precisado el alcance individual ni se afirma exposición de contraseñas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-202": [
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El hospital de Singapur publicó un comunicado el 26 de diciembre confirmando que gestiona un incidente de seguridad informática.",
+    "estado": "El hospital investiga y está aplicando medidas; la agencia de ciberseguridad de Singapur facilitó asesoramiento según The Straits Times.",
+    "oficial": "El hospital investiga y está aplicando medidas; la agencia de ciberseguridad de Singapur facilitó asesoramiento según The Straits Times.",
+    "fuentes": [
+     "https://mtalvernia.sg/news/it-security-incident/",
+     "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371"
+    ],
+    "fechaEstado": "2026-12-26",
+    "exposicion": [
+     "No se ha anunciado el impacto sobre datos de pacientes ni sobre la actividad asistencial, ni el origen o volumen."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-203": [
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "CapitaLand confirmó acceso no autorizado a la app de fidelización el 20 de diciembre. Separadamente constató canjes de vales digitales no autorizados.",
+    "estado": "La app fue suspendida el 21 y volvió a estar disponible según el aviso del 23. Se notificó a la autoridad y policía, y está restituyéndose el saldo de afectados.",
+    "oficial": "La app fue suspendida el 21 y volvió a estar disponible según el aviso del 23. Se notificó a la autoridad y policía, y está restituyéndose el saldo de afectados.",
+    "fuentes": [
+     "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/december/notice-regarding-unauthorised-access-involving-capitastar-platform.html"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Nombre, correo y número de móvil de algunos usuarios. Sin indicios de afectación de tarjetas o credenciales; no se ha comunicado número de afectados ni copia."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-204": [
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Aspial Lifestyle declaró a la bolsa de Singapur que detectó irregularidades alrededor del 12 de diciembre y que el análisis preliminar del 17 confirmó extracción de datos de aplicaciones y sus usuarios.",
+    "estado": "El grupo contiene e investiga el incidente con especialistas externos. Desconoce todavía su alcance completo.",
+    "oficial": "El grupo contiene e investiga el incidente con especialistas externos. Desconoce todavía su alcance completo.",
+    "fuentes": [
+     "https://links.sgx.com/FileOpen/2026-12-20-ALL-Cybersecurity%20Incident.ashx?App=Announcement&FileID=916659"
+    ],
+    "fechaEstado": "2026-12-21",
+    "exposicion": [
+     "Información de aplicaciones y usuarios; no se ha determinado si incluye datos personales de clientes ni se conoce una cifra."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-205": [
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La intermediaria bursátil actualizó el 22 de diciembre su comunicación del día 3. Identificó clientes adicionales relacionados con la apertura de cuentas.",
+    "estado": "Ha notificado directamente a los nuevos afectados y reforzado los controles. Los sistemas de negociación, custodia y cuentas operan con normalidad; no hay evidencia de movimientos no autorizados de activos.",
+    "oficial": "Ha notificado directamente a los nuevos afectados y reforzado los controles. Los sistemas de negociación, custodia y cuentas operan con normalidad; no hay evidencia de movimientos no autorizados de activos.",
+    "fuentes": [
+     "https://links.sgx.com/FileOpen/General%20Announcement%20-%20Update%20on%20Cybersecurity%20Incident.ashx?App=Announcement&FileID=916885",
+     "https://links.sgx.com/FileOpen/General%20Announcement%20-%20Cybersecurity%20Incident.ashx?App=Announcement&FileID=913460"
+    ],
+    "fechaEstado": "2026-12-22",
+    "exposicion": [
+     "Información vinculada a solicitudes de apertura de cuenta. La declaración excluye indicios de compromiso de credenciales y códigos de un solo uso. La cifra revisada pasa de unos 85.000 a unos 95.000 posibles afectados."
+    ],
+    "volumen": [
+     [
+      95000,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-206": [
+  {
+   "fecha": "2026-12-27",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Nuevas notificaciones de TOTO y Cultural Broadcasting el 25 de diciembre y Zoff el 26 vinculan a sus clientes con la intrusión de septiembre en el sistema de seguimiento de Sagawa Express. No es un nuevo ataque en diciembre.",
+    "estado": "El transportista había reabierto servicios en noviembre tras aplicar medidas. Los clientes empresariales cooperan con Sagawa y comunicarán el alcance al regulador.",
+    "oficial": "El transportista había reabierto servicios en noviembre tras aplicar medidas. Los clientes empresariales cooperan con Sagawa y comunicarán el alcance al regulador.",
+    "fuentes": [
+     "https://www.zoff.com/news/20261226-9415/",
+     "https://jp.toto.com/importantnews/info20261225_2/",
+     "https://www.joqr.co.jp/annai/info20261225/",
+     "https://www2.sagawa-exp.co.jp/information/detail/445"
+    ],
+    "fechaEstado": "2026-12-26",
+    "exposicion": [
+     "Posibles nombres, domicilios y teléfonos de destinatarios de envíos del 21 de junio al 30 de septiembre. Zoff excluye tarjetas y contraseñas. No se publica una cifra de afectados para las tres entidades."
     ],
     "volumen": []
    }
