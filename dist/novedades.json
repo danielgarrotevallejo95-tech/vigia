@@ -16,6 +16,42 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/hornby-2026-12-26/",
+      "titulo": "Descarga de datos de clientes de Hornby y Electrotren a través de Yotpo",
+      "fecha": "2026-12-27T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "descarga de datos de clientes de hornby y electrotren a través de yotpo-2026-12-27"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/blackboard-2026-12-26/",
+      "titulo": "Incidente de seguridad en Blackboard, el campus virtual de varias universidades",
+      "fecha": "2026-12-27T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "incidente de seguridad en blackboard el campus virtual de varias universidades-2026-12-27"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/barcelo-2026-12-26/",
+      "titulo": "Brecha en un proveedor de reservas de Barceló",
+      "fecha": "2026-12-27T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "brecha en un proveedor de reservas de barceló-2026-12-27"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/adt-2026-12-27/",
+      "titulo": "Posible acceso a datos y palabras clave de clientes de ADT",
+      "fecha": "2026-12-27T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "posible acceso a datos y palabras clave de clientes de adt-2026-12-27"
+    },
+    {
       "fuente": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "titulo": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -257,15 +293,6 @@
       "categoria": "Ransomware",
       "pendiente": false,
       "grupo": "ataque de ransomware a la bodega casa rojo que se negó a pagar-2026-12-26"
-    },
-    {
-      "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/blackboard-2026-12-26/",
-      "titulo": "Incidente de seguridad en Blackboard, el campus virtual de varias universidades",
-      "fecha": "2026-12-26T00:00:00+00:00",
-      "categoria": "Otros",
-      "pendiente": false,
-      "grupo": "incidente de seguridad en blackboard el campus virtual de varias universidades-2026-12-26"
     },
     {
       "fuente": "brechas.es",
@@ -2704,19 +2731,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-27T10:45:52+00:00",
+  "sincronizado": "2026-12-27T12:59:52+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-27T10:45:52+00:00",
-    "RedesZone": "2026-12-27T10:45:52+00:00",
-    "Infosecurity Magazine": "2026-12-27T10:45:52+00:00",
-    "Security.NL": "2026-12-27T10:45:52+00:00",
-    "CCB Bélgica": "2026-12-27T10:45:52+00:00",
-    "Have I Been Pwned": "2026-12-27T10:45:52+00:00",
-    "brechas.es": "2026-12-27T10:45:52+00:00",
-    "INCIBE-CERT": "2026-12-27T10:45:52+00:00",
-    "INCIBE Ciudadanía": "2026-12-27T10:45:52+00:00",
-    "The Record": "2026-12-27T10:45:52+00:00",
-    "BleepingComputer": "2026-12-27T10:45:52+00:00",
-    "SecurityWeek": "2026-12-27T10:45:52+00:00"
+    "Xataka": "2026-12-27T12:59:52+00:00",
+    "RedesZone": "2026-12-27T12:59:52+00:00",
+    "Infosecurity Magazine": "2026-12-27T12:59:52+00:00",
+    "Security.NL": "2026-12-27T12:59:52+00:00",
+    "CCB Bélgica": "2026-12-27T12:59:52+00:00",
+    "Have I Been Pwned": "2026-12-27T12:59:52+00:00",
+    "brechas.es": "2026-12-27T12:59:52+00:00",
+    "INCIBE-CERT": "2026-12-27T12:59:52+00:00",
+    "INCIBE Ciudadanía": "2026-12-27T12:59:52+00:00",
+    "The Record": "2026-12-27T12:59:52+00:00",
+    "BleepingComputer": "2026-12-27T12:59:52+00:00",
+    "SecurityWeek": "2026-12-27T12:59:52+00:00"
   }
 }
