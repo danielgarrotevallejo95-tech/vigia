@@ -16,6 +16,15 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "titulo": "Mistral AI discloses breach, asks users to rotate credentials",
+      "fecha": "2026-12-28T15:45:22+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "mistral ai discloses breach asks users to rotate credentials-2026-12-28"
+    },
+    {
       "fuente": "The Record",
       "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
       "titulo": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
@@ -100,6 +109,15 @@
       "grupo": "blackboard breach triggers global learning platform outage-2026-12-28"
     },
     {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe",
+      "titulo": "Mistral AI sufrió una intrusión en noviembre y avisó a los afectados en Nochebuena. Siete semanas después sigue faltando el dato",
+      "fecha": "2026-12-28T08:14:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "mistral ai sufrió una intrusión en noviembre y avisó a los afectados en nochebuena siete semanas después sigue faltando el dato-2026-12-28"
+    },
+    {
       "fuente": "Security.NL",
       "url": "https://www.security.nl/posting/967595/Onderwijsplatform+Blackboard+wereldwijd+offline+wegens+cyberaanval",
       "titulo": "Onderwijsplatform Blackboard wereldwijd offline wegens cyberaanval",
@@ -125,6 +143,15 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "canadian telecom giant rogers discloses second data breach of 2026-2026-12-28"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/tdtprofesional-2026-12-28/",
+      "titulo": "Copia de datos de clientes de la tienda TDTprofesional",
+      "fecha": "2026-12-28T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "copia de datos de clientes de la tienda tdtprofesional-2026-12-28"
     },
     {
       "fuente": "brechas.es",
@@ -155,6 +182,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/elestio-2026-12-28/",
+      "titulo": "Intrusión en Elestio con acceso a servidores de sus clientes",
+      "fecha": "2026-12-28T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "intrusión en elestio con acceso a servidores de sus clientes-2026-12-28"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/ecoarrels-2026-12-24/",
       "titulo": "Copia de datos de familias de los comedores escolares de Ecoarrels",
       "fecha": "2026-12-28T00:00:00+00:00",
@@ -170,6 +206,15 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "acceso a datos de veterinarios en una antigua web de su consell en cataluña-2026-12-28"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/alstom-2026-12-28/",
+      "titulo": "Posible exposición de datos de proveedores de Alstom",
+      "fecha": "2026-12-28T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "posible exposición de datos de proveedores de alstom-2026-12-28"
     },
     {
       "fuente": "BleepingComputer",
@@ -2923,19 +2968,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-28T14:59:48+00:00",
+  "sincronizado": "2026-12-28T17:02:27+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-28T14:59:48+00:00",
-    "RedesZone": "2026-12-28T14:59:48+00:00",
-    "Infosecurity Magazine": "2026-12-28T14:59:48+00:00",
-    "Security.NL": "2026-12-28T14:59:48+00:00",
-    "CCB Bélgica": "2026-12-28T14:59:48+00:00",
-    "Have I Been Pwned": "2026-12-28T14:59:48+00:00",
-    "brechas.es": "2026-12-28T14:59:48+00:00",
-    "INCIBE-CERT": "2026-12-28T14:59:48+00:00",
-    "INCIBE Ciudadanía": "2026-12-28T14:59:48+00:00",
-    "The Record": "2026-12-28T14:59:48+00:00",
-    "BleepingComputer": "2026-12-28T14:59:48+00:00",
-    "SecurityWeek": "2026-12-28T14:59:48+00:00"
+    "Xataka": "2026-12-28T17:02:27+00:00",
+    "RedesZone": "2026-12-28T17:02:27+00:00",
+    "Infosecurity Magazine": "2026-12-28T17:02:27+00:00",
+    "Security.NL": "2026-12-28T17:02:27+00:00",
+    "CCB Bélgica": "2026-12-28T17:02:27+00:00",
+    "Have I Been Pwned": "2026-12-28T17:02:27+00:00",
+    "brechas.es": "2026-12-28T17:02:27+00:00",
+    "INCIBE-CERT": "2026-12-28T17:02:27+00:00",
+    "INCIBE Ciudadanía": "2026-12-28T17:02:27+00:00",
+    "The Record": "2026-12-28T17:02:27+00:00",
+    "BleepingComputer": "2026-12-28T17:02:27+00:00",
+    "SecurityWeek": "2026-12-28T17:02:27+00:00"
   }
 }

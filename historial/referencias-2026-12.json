@@ -34,6 +34,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de compras de clientes de Alpinestars a través de Yotpo"
  },
+ "https://brechas.es/brecha/alstom-2026-12-28/": {
+  "fecha": "2026-12-28T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Posible exposición de datos de proveedores de Alstom"
+ },
  "https://brechas.es/brecha/apartamentos3000-2026-12-22/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -238,6 +243,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Posible acceso a datos de la plantilla del Ayuntamiento de El Ejido"
+ },
+ "https://brechas.es/brecha/elestio-2026-12-28/": {
+  "fecha": "2026-12-28T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Intrusión en Elestio con acceso a servidores de sus clientes"
  },
  "https://brechas.es/brecha/emma-2026-12-23/": {
   "fecha": "2026-12-23T00:00:00+00:00",
@@ -614,6 +624,11 @@
   "fuente": "brechas.es",
   "titulo": "Copia de datos de dos servidores de los supermercados Sorli"
  },
+ "https://brechas.es/brecha/tdtprofesional-2026-12-28/": {
+  "fecha": "2026-12-28T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Copia de datos de clientes de la tienda TDTprofesional"
+ },
  "https://brechas.es/brecha/telde-2022-05-18/": {
   "fecha": "2026-12-26T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -953,6 +968,11 @@
   "fecha": "2026-12-19T15:17:34+00:00",
   "fuente": "BleepingComputer",
   "titulo": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
+ },
+ "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/": {
+  "fecha": "2026-12-28T15:45:22+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Mistral AI discloses breach, asks users to rotate credentials"
  },
  "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": {
   "fecha": "2026-12-21T12:56:24+00:00",
@@ -1418,6 +1438,11 @@
   "fecha": "2026-12-26T07:33:00+00:00",
   "fuente": "Xataka",
   "titulo": "Si eres cliente de Iberia o Ikea, ojo en Navidad: ambos ciberataques han dejado datos personales expuestos"
+ },
+ "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe": {
+  "fecha": "2026-12-28T08:14:00+00:00",
+  "fuente": "Xataka",
+  "titulo": "Mistral AI sufrió una intrusión en noviembre y avisó a los afectados en Nochebuena. Siete semanas después sigue faltando el dato"
  },
  "https://www.xataka.com/seguridad/kutxabank-caixa-geral-depositos-mayor-banco-portugal-victimas-nuevos-ciberataques": {
   "fecha": "2026-12-22T09:08:00+00:00",
