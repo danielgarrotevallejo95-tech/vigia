@@ -3330,6 +3330,29 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Estado documentado",
+    "Fuentes",
+    "Fecha de estado",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Brechas.es recoge un aviso a usuarios de Vibe por acceso indebido a un número limitado de espacios temporales de trabajo creados el 3 y el 4 de noviembre.",
+    "estado": "Mistral confirmó a Reuters el 27 que revocó las credenciales extraídas, retiró todos los entornos afectados y avisó directamente a clientes; la contención se produjo en horas.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/mistral-2026-12-24/",
+     "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+    ],
+    "fechaEstado": "2026-12-27",
+    "exposicion": [
+     "La empresa confirma sustracción de credenciales en un conjunto limitado de entornos. No ha precisado el contenido exacto, volumen ni extracción de otros archivos o código."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-128": [
@@ -3728,6 +3751,28 @@
      "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h"
     ],
     "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "No se ha confirmado exposición de datos ni impacto en el suministro de agua. Los usuarios totales del servicio no equivalen a afectados."
+    ],
+    "volumen": []
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Estado documentado",
+    "Situación oficial",
+    "Fecha de estado"
+   ],
+   "version": {
+    "resumen": "El portal Tout sur mon eau muestra un aviso corporativo de suspensión temporal por un ciberataque. El registro FrenchBreaches constató avisos equivalentes en 24 de 30 portales consultados el 25.",
+    "estado": "SUEZ mantiene atención al cliente y trabaja en recuperar sus servicios digitales. Según FrenchBreaches, la compañía confirmó a France 3 que la aplicación móvil Tout sur mon eau también estaba implicada. El registro identificó 27 portales de agua indisponibles el 27 de diciembre; no equivale a 27 incidentes independientes.",
+    "oficial": "SUEZ mantiene atención al cliente y trabaja en recuperar sus servicios digitales. Según FrenchBreaches, la compañía confirmó a France 3 que la aplicación móvil Tout sur mon eau también estaba implicada. El registro identificó 27 portales de agua indisponibles el 27 de diciembre; no equivale a 27 incidentes independientes.",
+    "fuentes": [
+     "https://www.toutsurmoneau.fr/",
+     "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h"
+    ],
+    "fechaEstado": "2026-12-27",
     "exposicion": [
      "No se ha confirmado exposición de datos ni impacto en el suministro de agua. Los usuarios totales del servicio no equivalen a afectados."
     ],
@@ -4851,6 +4896,29 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Estado documentado",
+    "Situación oficial",
+    "Fecha de estado"
+   ],
+   "version": {
+    "resumen": "Blackboard desconectó de forma preventiva su plataforma de aprendizaje en todas las regiones al investigar un problema de seguridad el día 26. La entidad cree que la afectación directa se limita a un subconjunto de clientes. La Universidad de Alcalá confirmó la interrupción de su plataforma por el incidente de Blackboard, no una filtración propia.",
+    "estado": "Blackboard confirmó acceso no autorizado y el inicio de la recuperación de la mayoría de clientes el 27 por la tarde en EE. UU. (28 en Europa). Estima 24–36 horas para restablecer servicios, con pruebas antes de producción y cambios de configuración en algunas instituciones.",
+    "oficial": "Blackboard confirmó acceso no autorizado y el inicio de la recuperación de la mayoría de clientes el 27 por la tarde en EE. UU. (28 en Europa). Estima 24–36 horas para restablecer servicios, con pruebas antes de producción y cambios de configuración en algunas instituciones.",
+    "fuentes": [
+     "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+     "https://www.bu.edu/tech/2026/12/26/blackboard-is-down/",
+     "https://antigua.uah.es/es/tablon-anuncios"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "No se ha confirmado qué datos se consultaron o copiaron ni cuántas instituciones sufrieron acceso a información."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-186": [
@@ -5325,6 +5393,279 @@
      "Posibles nombres, domicilios y teléfonos de destinatarios de envíos del 21 de junio al 30 de septiembre. Zoff excluye tarjetas y contraseñas. No se publica una cifra de afectados para las tres entidades."
     ],
     "volumen": []
+   }
+  }
+ ],
+ "VG-207": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La presidencia del gobierno de la comunidad francófona belga confirmó un incidente importante detectado el 27 de diciembre, con dificultades de acceso a varios servicios digitales.",
+    "estado": "ETNIC y una célula de crisis investigan y aseguran los sistemas. La presidencia afirma que los pagos a funcionarios y docentes no están amenazados.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.reuters.com/legal/government/belgiums-french-speaking-regions-government-hit-by-major-cybersecurity-incident-2026-12-28/",
+     "https://bx1.be/categories/news/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite/"
+    ],
+    "fechaEstado": "2026-12-27",
+    "exposicion": [
+     "No se conoce el alcance técnico, ni se ha confirmado copia de datos personales."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-208": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La municipalidad francesa reconoció un acto malicioso sobre su web el 25 de diciembre y comunicó su cierre preventivo.",
+    "estado": "El consistorio y su proveedor investigan. La municipalidad no ha confirmado el alcance de la extracción ni una cifra de afectados.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.leparisien.fr/high-tech/cyberattaque-la-ville-de-la-ciotat-victime-dun-piratage-son-site-internet-inaccessible-apres-le-vol-de-milliers-de-donnees-personnelles-26-12-2026-AF54SWRJPBCJZERM4FCQOXLCSY.php",
+     "https://www.aa.com.tr/fr/science-et-technologie/france-une-cyberattaque-revendiqu%C3%A9e-contre-la-ciotat-des-milliers-de-r%C3%A9f%C3%A9rences-%C3%A0-des-documents-d-identit%C3%A9-recens%C3%A9es/4171788"
+    ],
+    "fechaEstado": "2026-12-26",
+    "exposicion": [
+     "Medios especializados describen posibles datos de contacto y documentos identificativos relacionados con trámites municipales; su alcance no está confirmado por la entidad."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-209": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un aviso de Sephora a parte de sus clientes franceses, publicado por Fuites Infos y FrenchBreaches, describe un incidente en un proveedor de normalización de datos.",
+    "estado": "La notificación indica que el sitio y la aplicación propios no están afectados. No se conoce el proveedor ni la fecha de intrusión.",
+    "oficial": null,
+    "fuentes": [
+     "https://fuitesinfos.fr/article/2026-12-27-sephora",
+     "https://frenchbreaches.com/alertes/sephora-cyberattaque-fuite-donnees-clients-francais-my5uczv7yj8g6026i9a"
+    ],
+    "fechaEstado": "2026-12-27",
+    "exposicion": [
+     "Nombre, nacimiento, teléfono, dirección postal y electrónica e identificador de fidelización. Excluye contraseñas, datos bancarios y saldo de puntos. Copia efectiva y número de clientes desconocidos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-210": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La filial de financiación de vehículos de DNB informó de acceso indebido a datos de clientes nórdicos de préstamos y arrendamiento.",
+    "estado": "El acceso fue bloqueado y se ha informado a clientes; la entidad señala que cuentas bancarias, BankID, contraseñas y otros productos de DNB Bank no están implicados.",
+    "oficial": null,
+    "fuentes": [
+     "https://e24.no/boers-og-finans/i/2v3zax/dnb-datter-rammet-av-datainnbrudd",
+     "https://www.digi.no/sikkerhet/datainnbrudd-hos-dnb-kan-ha-fatt-info-om-nesten-10000-kunder/7198164"
+    ],
+    "fechaEstado": "2026-12-27",
+    "exposicion": [
+     "Posibles nombres, identificadores nacionales, contactos y condiciones de financiación. Según la cifra comunicada a medios, menos de 10.000 clientes pudieron estar expuestos; no es una cifra de extracción confirmada."
+    ],
+    "volumen": [
+     [
+      10000,
+      "clientes"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-211": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "KLM confirmó a la prensa un incidente en la plataforma de pedidos de ropa laboral de un proveedor.",
+    "estado": "La compañía declara que sus sistemas propios no están implicados. Se han adoptado medidas de precaución para la plantilla.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.transport-online.nl/149350/persoonsgegevens-klm-medewerkers-buitgemaakt-bij-datalek-leverancier-bedrijfskleding/",
+     "https://www.dpo-partage.fr/briefing-rgpd-2026-12-27/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Según la información publicada, se sustrajeron datos de nombre, domicilio, función, historial de pedidos y talla. No hay cifra confirmada de empleados cuyos datos se copiaron."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-212": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El despacho comunicó acceso a parte de su entorno de trabajo el 14 de diciembre a través de un proveedor; la revisión posterior identificó buzones y datos almacenados accesibles.",
+    "estado": "Cerró el acceso, contrató especialistas y notificó a clientes y autoridades de Países Bajos, Bélgica, Luxemburgo y Reino Unido.",
+    "oficial": null,
+    "fuentes": [
+     "https://nltimes.nl/2026/12/22/dutch-law-firm-nautadutilh-hit-cyberattack-client-data-potentially-exposed",
+     "https://www.advocatie.nl/nieuws/nautadutilh-getroffen-door-cyberaanval-via-externe-leverancier/"
+    ],
+    "fechaEstado": "2026-12-22",
+    "exposicion": [
+     "Correspondencia y datos de clientes pudieron ser consultados; no se conoce si se copiaron ni cuántos clientes están afectados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-213": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El comerciante neerlandés de metales preciosos confirmó el 24 de diciembre una brecha tras un incidente informático que motivó la suspensión preventiva de sitios web.",
+    "estado": "La atención en oficinas se ha reanudado y la actividad está en buena parte restablecida; especialistas externos investigan. No se ha establecido la relación con un incidente de octubre.",
+    "oficial": "La atención en oficinas se ha reanudado y la actividad está en buena parte restablecida; especialistas externos investigan. No se ha establecido la relación con un incidente de octubre.",
+    "fuentes": [
+     "https://www.goudwisselkantoor.be/nieuws/belangrijke-update-over-onze-dienstverlening-en-het-it-beveiligingsincident/",
+     "https://cyberaanval-nederland.nl/nieuws/goudwisselkantoor-datalek-beveiligingsincident-december-2026/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "No se han publicado categorías de datos, cifra de afectados ni confirmación de copia."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-214": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un parlamentario surcoreano, citando a la agencia nacional de ciberseguridad, informó de una intrusión en sistemas de nube de Samsung Electronics a través de un proveedor.",
+    "estado": "La autoridad de protección de datos investiga tras el aviso de Samsung, que espera las conclusiones.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.reuters.com/legal/government/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says-2026-12-28/"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Según el parlamentario, más de 1.600 números telefónicos y 145 nombres de empleados de Device Solutions fueron obtenidos. Son categorías separadas y no un total de personas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-215": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Axis Bank informó de la detección de un incidente de ciberseguridad mediante una comunicación bursátil del 27 de diciembre.",
+    "estado": "Se adoptaron medidas preventivas y correctivas. Según la evaluación preliminar del banco, banca digital, pagos y continuidad operativa no están afectados.",
+    "oficial": "Se adoptaron medidas preventivas y correctivas. Según la evaluación preliminar del banco, banca digital, pagos y continuidad operativa no están afectados.",
+    "fuentes": [
+     "https://nsearchives.nseindia.in/corporate/AXISBANK1_27122026224335_SEIntimation_CyberSecurityIncidentSigned.pdf",
+     "https://www.reuters.com/world/india/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-2026-12-27/"
+    ],
+    "fechaEstado": "2026-12-27",
+    "exposicion": [
+     "No se detallan sistemas, fechas de acceso ni datos comprometidos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-216": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El banco cooperativo indio comunicó la suspensión preventiva de canales digitales por un incidente de seguridad.",
+    "estado": "Banca móvil y por internet, tanto minorista como corporativa, y sitio web quedaron suspendidos. Según el banco no se han visto perjudicadas cuentas de clientes.",
+    "oficial": null,
+    "fuentes": [
+     "https://economictimes.indiatimes.com/industry/banking/finance/banking/cyber-scare-at-saraswat-bank-mumbai-based-lender-suspends-mobile-internet-banking-and-website/articleshow/137081014.cms",
+     "https://indianexpress.com/article/cities/mumbai/saraswat-bank-suspends-digital-banking-services-over-cyber-incident-11023342/"
+    ],
+    "fechaEstado": "2026-12-27",
+    "exposicion": [
+     "No consta naturaleza de la intrusión, datos expuestos ni perjuicio financiero."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-217": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Credit Saison detectó el 24 de diciembre intrusión en un sistema de supervisión interna y confirmó la obtención de registros técnicos. UC Card y Takashimaya avisaron de exposición potencial en los servicios gestionados por Credit Saison.",
+    "estado": "Sistema aislado, credenciales de acceso a ciertos servicios invalidadas y aviso individual desde el 28. No se ha detectado abuso posterior de los accesos vinculados.",
+    "oficial": "Sistema aislado, credenciales de acceso a ciertos servicios invalidadas y aviso individual desde el 28. No se ha detectado abuso posterior de los accesos vinculados.",
+    "fuentes": [
+     "https://www.saisoncard.co.jp/customer-support/information/20261227/",
+     "https://www2.uccard.co.jp/important/pop/20261227_uc.html",
+     "https://www.jr-tgm.com/informations/detail/712"
+    ],
+    "fechaEstado": "2026-12-27",
+    "exposicion": [
+     "Posibles 1.562 identificadores de clientes y 5.919 elementos técnicos de sesión, además de ciertos datos cifrados de contacto e identificación. Categorías solapadas, sin total de personas. No se ha confirmado exposición de números de tarjeta, caducidad, PIN o CVV. UC Card excluye nombres y contactos de su alcance."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-218": [
+  {
+   "fecha": "2026-12-28",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El informe final de Hasegawa del 25 de diciembre confirma la afectación de su proveedor de correo repica, de Arara. El primer aviso fue en noviembre, no es un ataque nuevo de diciembre.",
+    "estado": "Migración a otro proveedor completada el 17 de noviembre, usuarios informados el 5 de noviembre y declaración final al regulador el 5 de diciembre. No constan casos de abuso comunicados.",
+    "oficial": "Migración a otro proveedor completada el 17 de noviembre, usuarios informados el 5 de noviembre y declaración final al regulador el 5 de diciembre. No constan casos de abuso comunicados.",
+    "fuentes": [
+     "https://www.hasegawa.jp/blogs/news/261225s1"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "305 direcciones de correo de envíos entre 10 y 31 de octubre; excluye nombres, domicilios, teléfonos, historial de compras, tarjetas y contenido de mensajes."
+    ],
+    "volumen": [
+     [
+      305,
+      "direcciones de correo"
+     ]
+    ]
    }
   }
  ]
