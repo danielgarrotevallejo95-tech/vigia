@@ -939,6 +939,11 @@
   "fuente": "BleepingComputer",
   "titulo": "Academic publishing giant Springer Nature hit by cyberattack"
  },
+ "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": {
+  "fecha": "2026-12-28T21:37:41+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Blackboard confirms security breach behind global LMS outage"
+ },
  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": {
   "fecha": "2026-12-17T20:19:23+00:00",
   "fuente": "BleepingComputer",
@@ -988,6 +993,11 @@
   "fecha": "2026-12-22T11:11:31+00:00",
   "fuente": "BleepingComputer",
   "titulo": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
+ },
+ "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/": {
+  "fecha": "2026-12-28T22:51:08+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Japan suspends some online services after My Number Portal breach"
  },
  "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
   "fecha": "2026-12-24T14:00:43+00:00",
