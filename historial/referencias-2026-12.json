@@ -794,6 +794,11 @@
   "fuente": "Have I Been Pwned",
   "titulo": "Brecha incorporada a Have I Been Pwned · Fnatic"
  },
+ "https://haveibeenpwned.com/Breach/LeakedCx": {
+  "fecha": "2026-12-28T14:36:58+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · Leaked.cx"
+ },
  "https://haveibeenpwned.com/Breach/Nestle": {
   "fecha": "2026-12-20T07:18:08+00:00",
   "fuente": "Have I Been Pwned",
@@ -823,6 +828,11 @@
   "fecha": "2026-12-23T16:30:00+00:00",
   "fuente": "The Record",
   "titulo": "Fidelity becomes latest UK investment platform to report data breach"
+ },
+ "https://therecord.media/france-cyberattack-ransomware-anubis": {
+  "fecha": "2026-12-28T14:45:00+00:00",
+  "fuente": "The Record",
+  "titulo": "French law firm whose clients include Telegram’s Durov confirms cyberattack"
  },
  "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach": {
   "fecha": "2026-12-22T18:51:00+00:00",

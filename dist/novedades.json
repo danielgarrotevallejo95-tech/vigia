@@ -8,14 +8,34 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "titulo": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "fecha": "2026-12-28T14:45:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "french law firm whose clients include telegram s durov confirms cyberattack-2026-12-28"
+    },
+    {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/LeakedCx",
+      "titulo": "Brecha incorporada a Have I Been Pwned · Leaked.cx",
+      "fecha": "2026-12-28T14:36:58+00:00",
+      "dominio": "leaked.cx",
+      "nombre": "Leaked.cx",
+      "incidente": "2026-12-27",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-LeakedCx"
+    },
     {
       "fuente": "The Record",
       "url": "https://therecord.media/krakow-poland-cyberattack-outages",
@@ -2903,19 +2923,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-28T13:16:14+00:00",
+  "sincronizado": "2026-12-28T14:59:48+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-28T13:16:14+00:00",
-    "RedesZone": "2026-12-28T13:16:14+00:00",
-    "Infosecurity Magazine": "2026-12-28T13:16:14+00:00",
-    "Security.NL": "2026-12-28T13:16:14+00:00",
-    "CCB Bélgica": "2026-12-28T13:16:14+00:00",
-    "Have I Been Pwned": "2026-12-28T13:16:14+00:00",
-    "brechas.es": "2026-12-28T13:16:14+00:00",
-    "INCIBE-CERT": "2026-12-28T13:16:14+00:00",
-    "INCIBE Ciudadanía": "2026-12-28T11:02:52+00:00",
-    "The Record": "2026-12-28T13:16:14+00:00",
-    "BleepingComputer": "2026-12-28T13:16:14+00:00",
-    "SecurityWeek": "2026-12-28T13:16:14+00:00"
+    "Xataka": "2026-12-28T14:59:48+00:00",
+    "RedesZone": "2026-12-28T14:59:48+00:00",
+    "Infosecurity Magazine": "2026-12-28T14:59:48+00:00",
+    "Security.NL": "2026-12-28T14:59:48+00:00",
+    "CCB Bélgica": "2026-12-28T14:59:48+00:00",
+    "Have I Been Pwned": "2026-12-28T14:59:48+00:00",
+    "brechas.es": "2026-12-28T14:59:48+00:00",
+    "INCIBE-CERT": "2026-12-28T14:59:48+00:00",
+    "INCIBE Ciudadanía": "2026-12-28T14:59:48+00:00",
+    "The Record": "2026-12-28T14:59:48+00:00",
+    "BleepingComputer": "2026-12-28T14:59:48+00:00",
+    "SecurityWeek": "2026-12-28T14:59:48+00:00"
   }
 }
