@@ -9,6 +9,7 @@ Bélgica|Bèlgica|Belgium
 Suiza|Suïssa|Switzerland
 Noruega|Noruega|Norway
 Finlandia|Finlàndia|Finland
+India|Índia|India
 Bulgaria|Bulgària|Bulgaria
 Nueva Zelanda|Nova Zelanda|New Zealand
 transacciones|transaccions|transactions
