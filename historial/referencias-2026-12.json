@@ -119,6 +119,11 @@
   "fuente": "brechas.es",
   "titulo": "Ataque de ransomware a la bodega Casa Rojo, que se negó a pagar"
  },
+ "https://brechas.es/brecha/ccvc-2026-12-24/": {
+  "fecha": "2026-12-28T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de veterinarios en una antigua web de su Consell en Cataluña"
+ },
  "https://brechas.es/brecha/cecotec-2026-03-18/": {
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -224,6 +229,11 @@
   "fuente": "brechas.es",
   "titulo": "Descarga de un listado de clientes de la tienda en línea de Druni"
  },
+ "https://brechas.es/brecha/ecoarrels-2026-12-24/": {
+  "fecha": "2026-12-28T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Copia de datos de familias de los comedores escolares de Ecoarrels"
+ },
  "https://brechas.es/brecha/elejido-2026-12-19/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -268,6 +278,11 @@
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso al proveedor de nóminas de Five Guys en España, con datos de su plantilla"
+ },
+ "https://brechas.es/brecha/fnac-2026-12-28/": {
+  "fecha": "2026-12-28T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Posible acceso a datos de clientes de Fnac España a través de su web"
  },
  "https://brechas.es/brecha/forus-2026-12-18/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -824,6 +839,11 @@
   "fuente": "The Record",
   "titulo": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen"
  },
+ "https://therecord.media/krakow-poland-cyberattack-outages": {
+  "fecha": "2026-12-28T13:00:00+00:00",
+  "fuente": "The Record",
+  "titulo": "Christmas cyberattack on Krakow disrupts parking payments, municipal services"
+ },
  "https://therecord.media/moneygram-new-york-state-5-million-settlement": {
   "fecha": "2026-12-23T21:25:00+00:00",
   "fuente": "The Record",
@@ -858,6 +878,11 @@
   "fecha": "2026-12-18T08:13:51+00:00",
   "fuente": "BleepingComputer",
   "titulo": "1Password links November security breach to fake job interview"
+ },
+ "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/": {
+  "fecha": "2026-12-28T12:23:41+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Academic publishing giant Springer Nature hit by cyberattack"
  },
  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": {
   "fecha": "2026-12-17T20:19:23+00:00",
@@ -1234,6 +1259,16 @@
   "fuente": "Security.NL",
   "titulo": "Onderwijsplatform Blackboard wereldwijd offline wegens cyberaanval"
  },
+ "https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen": {
+  "fecha": "2026-12-28T12:13:10+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Bastion Hotels getroffen door datalek: paspoortnummers gasten gestolen"
+ },
+ "https://www.security.nl/posting/967650/Canada+ziet+run+op+contant+geld+na+waarschuwing+over+cyberaanvallen": {
+  "fecha": "2026-12-28T12:31:00+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Canada ziet run op contant geld na waarschuwing over cyberaanvallen"
+ },
  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
   "fecha": "2026-12-22T12:26:58+00:00",
   "fuente": "SecurityWeek",
@@ -1293,6 +1328,11 @@
   "fecha": "2026-12-21T08:26:35+00:00",
   "fuente": "SecurityWeek",
   "titulo": "Konami Data Breach May Affect 2.2 Million Records"
+ },
+ "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/": {
+  "fecha": "2026-12-28T12:15:22+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Mistral AI Discloses Security Breach Affecting Vibe Users"
  },
  "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/": {
   "fecha": "2026-12-21T13:45:35+00:00",

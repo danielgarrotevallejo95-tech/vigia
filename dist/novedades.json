@@ -8,13 +8,59 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
-    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [],
+  "fallos": [
+    "INCIBE Ciudadanía"
+  ],
   "avisos": [
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+      "titulo": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+      "fecha": "2026-12-28T13:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "christmas cyberattack on krakow disrupts parking payments municipal services-2026-12-28"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967650/Canada+ziet+run+op+contant+geld+na+waarschuwing+over+cyberaanvallen",
+      "titulo": "Canada ziet run op contant geld na waarschuwing over cyberaanvallen",
+      "fecha": "2026-12-28T12:31:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "canada ziet run op contant geld na waarschuwing over cyberaanvallen-2026-12-28"
+    },
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "titulo": "Academic publishing giant Springer Nature hit by cyberattack",
+      "fecha": "2026-12-28T12:23:41+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "academic publishing giant springer nature hit by cyberattack-2026-12-28"
+    },
+    {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "titulo": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "fecha": "2026-12-28T12:15:22+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "mistral ai discloses security breach affecting vibe users-2026-12-28"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen",
+      "titulo": "Bastion Hotels getroffen door datalek: paspoortnummers gasten gestolen",
+      "fecha": "2026-12-28T12:13:10+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "bastion hotels getroffen door datalek paspoortnummers gasten gestolen-2026-12-28"
+    },
     {
       "fuente": "SecurityWeek",
       "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
@@ -77,6 +123,33 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "acceso a la base de datos de clientes de housfy con su dni-2026-12-28"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/fnac-2026-12-28/",
+      "titulo": "Posible acceso a datos de clientes de Fnac España a través de su web",
+      "fecha": "2026-12-28T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "posible acceso a datos de clientes de fnac españa a través de su web-2026-12-28"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/ecoarrels-2026-12-24/",
+      "titulo": "Copia de datos de familias de los comedores escolares de Ecoarrels",
+      "fecha": "2026-12-28T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "copia de datos de familias de los comedores escolares de ecoarrels-2026-12-28"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/ccvc-2026-12-24/",
+      "titulo": "Acceso a datos de veterinarios en una antigua web de su Consell en Cataluña",
+      "fecha": "2026-12-28T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de veterinarios en una antigua web de su consell en cataluña-2026-12-28"
     },
     {
       "fuente": "BleepingComputer",
@@ -2830,19 +2903,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-28T11:02:52+00:00",
+  "sincronizado": "2026-12-28T13:16:14+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-28T11:02:52+00:00",
-    "RedesZone": "2026-12-28T11:02:52+00:00",
-    "Infosecurity Magazine": "2026-12-28T11:02:52+00:00",
-    "Security.NL": "2026-12-28T11:02:52+00:00",
-    "CCB Bélgica": "2026-12-28T11:02:52+00:00",
-    "Have I Been Pwned": "2026-12-28T11:02:52+00:00",
-    "brechas.es": "2026-12-28T11:02:52+00:00",
-    "INCIBE-CERT": "2026-12-28T11:02:52+00:00",
+    "Xataka": "2026-12-28T13:16:14+00:00",
+    "RedesZone": "2026-12-28T13:16:14+00:00",
+    "Infosecurity Magazine": "2026-12-28T13:16:14+00:00",
+    "Security.NL": "2026-12-28T13:16:14+00:00",
+    "CCB Bélgica": "2026-12-28T13:16:14+00:00",
+    "Have I Been Pwned": "2026-12-28T13:16:14+00:00",
+    "brechas.es": "2026-12-28T13:16:14+00:00",
+    "INCIBE-CERT": "2026-12-28T13:16:14+00:00",
     "INCIBE Ciudadanía": "2026-12-28T11:02:52+00:00",
-    "The Record": "2026-12-28T11:02:52+00:00",
-    "BleepingComputer": "2026-12-28T11:02:52+00:00",
-    "SecurityWeek": "2026-12-28T11:02:52+00:00"
+    "The Record": "2026-12-28T13:16:14+00:00",
+    "BleepingComputer": "2026-12-28T13:16:14+00:00",
+    "SecurityWeek": "2026-12-28T13:16:14+00:00"
   }
 }
