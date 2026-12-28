@@ -92,7 +92,7 @@
  "https://brechas.es/brecha/blackboard-2026-12-26/": {
   "fecha": "2026-12-27T00:00:00+00:00",
   "fuente": "brechas.es",
-  "titulo": "Incidente de seguridad en Blackboard, el campus virtual de varias universidades"
+  "titulo": "Acceso no autorizado a Blackboard, el campus virtual de varias universidades"
  },
  "https://brechas.es/brecha/bluesea-2026-12-24/": {
   "fecha": "2026-12-24T00:00:00+00:00",
@@ -334,6 +334,11 @@
   "fuente": "brechas.es",
   "titulo": "Datos de clientes de Hoteles Poseidón afectados por un ataque a un proveedor"
  },
+ "https://brechas.es/brecha/housfy-2025-07-06/": {
+  "fecha": "2026-12-28T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a la base de datos de clientes de Housfy, con su DNI"
+ },
  "https://brechas.es/brecha/iberia-2026-12-24/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -468,6 +473,11 @@
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ciberataque a la Organización Nacional de Trasplantes, con alcance aún desconocido"
+ },
+ "https://brechas.es/brecha/onthatass-2026-12-24/": {
+  "fecha": "2026-12-28T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos personales de clientes de On That Ass, la marca de ropa interior"
  },
  "https://brechas.es/brecha/orange-2022-11-07/": {
   "fecha": "2026-12-19T00:00:00+00:00",
@@ -1233,6 +1243,11 @@
   "fecha": "2026-12-22T13:33:46+00:00",
   "fuente": "SecurityWeek",
   "titulo": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks"
+ },
+ "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
+  "fecha": "2026-12-28T09:04:53+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Blackboard Breach Triggers Global Learning Platform Outage"
  },
  "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/": {
   "fecha": "2026-12-21T10:40:10+00:00",

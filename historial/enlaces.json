@@ -475,7 +475,7 @@
   "veces": 0
  },
  "https://efe.com/economia/2026-12-21/kutxabank-incidencia-seguridad-servidores-formularios/": {
-  "fecha": "2026-12-26T19:03:15+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -535,7 +535,7 @@
   "veces": 0
  },
  "https://facua.org/noticias/una-brecha-de-seguridad-en-brico-depot-expone-los-datos-personales-de-sus-clientes/": {
-  "fecha": "2026-12-26T19:03:15+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -625,12 +625,12 @@
   "veces": 0
  },
  "https://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach": {
-  "fecha": "2026-12-26T19:03:15+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US": {
-  "fecha": "2026-12-26T19:03:15+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -650,7 +650,7 @@
   "veces": 0
  },
  "https://itch.io/docs/general/security-incident-2026": {
-  "fecha": "2026-12-26T19:03:15+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1630,7 +1630,7 @@
   "veces": 0
  },
  "https://www.menzis.nl/over-menzis/nieuws-en-blogs/zorg/datalek-bij-leverancier-van-menzis": {
-  "fecha": "2026-12-26T18:54:58+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1640,7 +1640,7 @@
   "veces": 0
  },
  "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740": {
-  "fecha": "2026-12-26T18:54:58+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1764,6 +1764,16 @@
   "codigo": 401,
   "veces": 0
  },
+ "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/": {
+  "fecha": "2026-12-28T09:15:01+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
+ "https://www.reuters.com/legal/government/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says-2026-12-28/": {
+  "fecha": "2026-12-28T09:15:01+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
  "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/": {
   "fecha": "2026-12-27T20:47:05+00:00",
   "codigo": 401,
@@ -1789,13 +1799,18 @@
   "codigo": 401,
   "veces": 0
  },
+ "https://www.reuters.com/world/india/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-2026-12-27/": {
+  "fecha": "2026-12-28T09:15:01+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
  "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/": {
   "fecha": "2026-12-27T02:58:11+00:00",
   "codigo": 401,
   "veces": 0
  },
  "https://www.rtl.fr/actu/justice-faits-divers/amendes-gouv-fr-le-paiement-des-amendes-en-ligne-suspendu-apres-des-soupcons-de-cyberattaque-7900710715": {
-  "fecha": "2026-12-26T18:54:58+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1829,6 +1844,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.saisoncard.co.jp/customer-support/information/20261227/": {
+  "fecha": "2026-12-28T09:15:01+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.santander.com/en/stories/statement": {
   "fecha": "2026-12-27T20:47:05+00:00",
   "codigo": 200,
@@ -1845,7 +1865,7 @@
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/1022079/000094787126001111/ss7181133_8k.htm": {
-  "fecha": "2026-12-26T18:54:58+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -1920,7 +1940,7 @@
   "veces": 0
  },
  "https://www.security.nl/posting/967502/Achmea%2C%2BMenzis%2Ben%2BDELA%2Bwaarschuwen%2B350_000%2Bklanten%2Bvoor%2Bdatalek": {
-  "fecha": "2026-12-26T18:54:58+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1970,7 +1990,7 @@
   "veces": 0
  },
  "https://www.surinenglish.com/malaga/axarquia/velezmalaga-restored-council-20261222000500-nt.html": {
-  "fecha": "2026-12-26T18:54:58+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1985,7 +2005,7 @@
   "veces": 0
  },
  "https://www.tf1info.fr/societe/le-paiement-en-ligne-des-contraventions-suspendu-apres-une-suspicion-de-fuite-de-donnees-2484703.html": {
-  "fecha": "2026-12-26T18:54:58+00:00",
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2017,6 +2037,11 @@
  "https://www.toutsurmoneau.fr/": {
   "fecha": "2026-12-27T02:58:11+00:00",
   "codigo": 502,
+  "veces": 0
+ },
+ "https://www.transport-online.nl/149350/persoonsgegevens-klm-medewerkers-buitgemaakt-bij-datalek-leverancier-bedrijfskleding/": {
+  "fecha": "2026-12-28T09:15:01+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.uab.cat/doc/informe-ciberatac-claustre-des21": {
@@ -2096,6 +2121,11 @@
  },
  "https://www2.sagawa-exp.co.jp/information/detail/445": {
   "fecha": "2026-12-27T18:55:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www2.uccard.co.jp/important/pop/20261227_uc.html": {
+  "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
   "veces": 0
  },

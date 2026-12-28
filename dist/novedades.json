@@ -16,6 +16,15 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "titulo": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "fecha": "2026-12-28T09:04:53+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "blackboard breach triggers global learning platform outage-2026-12-28"
+    },
+    {
       "fuente": "Security.NL",
       "url": "https://www.security.nl/posting/967595/Onderwijsplatform+Blackboard+wereldwijd+offline+wegens+cyberaanval",
       "titulo": "Onderwijsplatform Blackboard wereldwijd offline wegens cyberaanval",
@@ -41,6 +50,24 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "canadian telecom giant rogers discloses second data breach of 2026-2026-12-28"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/onthatass-2026-12-24/",
+      "titulo": "Acceso a datos personales de clientes de On That Ass, la marca de ropa interior",
+      "fecha": "2026-12-28T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos personales de clientes de on that ass la marca de ropa interior-2026-12-28"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/housfy-2025-07-06/",
+      "titulo": "Acceso a la base de datos de clientes de Housfy, con su DNI",
+      "fecha": "2026-12-28T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a la base de datos de clientes de housfy con su dni-2026-12-28"
     },
     {
       "fuente": "BleepingComputer",
@@ -81,11 +108,11 @@
     {
       "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/blackboard-2026-12-26/",
-      "titulo": "Incidente de seguridad en Blackboard, el campus virtual de varias universidades",
+      "titulo": "Acceso no autorizado a Blackboard, el campus virtual de varias universidades",
       "fecha": "2026-12-27T00:00:00+00:00",
-      "categoria": "Otros",
+      "categoria": "Acceso",
       "pendiente": false,
-      "grupo": "incidente de seguridad en blackboard el campus virtual de varias universidades-2026-12-27"
+      "grupo": "acceso no autorizado a blackboard el campus virtual de varias universidades-2026-12-27"
     },
     {
       "fuente": "brechas.es",
@@ -2794,19 +2821,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-28T08:08:45+00:00",
+  "sincronizado": "2026-12-28T09:15:01+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-28T08:08:45+00:00",
-    "RedesZone": "2026-12-28T08:08:45+00:00",
-    "Infosecurity Magazine": "2026-12-28T08:08:45+00:00",
-    "Security.NL": "2026-12-28T08:08:45+00:00",
-    "CCB Bélgica": "2026-12-28T08:08:45+00:00",
-    "Have I Been Pwned": "2026-12-28T08:08:45+00:00",
-    "brechas.es": "2026-12-28T08:08:45+00:00",
-    "INCIBE-CERT": "2026-12-28T08:08:45+00:00",
-    "INCIBE Ciudadanía": "2026-12-28T08:08:45+00:00",
-    "The Record": "2026-12-28T08:08:45+00:00",
-    "BleepingComputer": "2026-12-28T08:08:45+00:00",
-    "SecurityWeek": "2026-12-28T08:08:45+00:00"
+    "Xataka": "2026-12-28T09:15:01+00:00",
+    "RedesZone": "2026-12-28T09:15:01+00:00",
+    "Infosecurity Magazine": "2026-12-28T09:15:01+00:00",
+    "Security.NL": "2026-12-28T09:15:01+00:00",
+    "CCB Bélgica": "2026-12-28T09:15:01+00:00",
+    "Have I Been Pwned": "2026-12-28T09:15:01+00:00",
+    "brechas.es": "2026-12-28T09:15:01+00:00",
+    "INCIBE-CERT": "2026-12-28T09:15:01+00:00",
+    "INCIBE Ciudadanía": "2026-12-28T09:15:01+00:00",
+    "The Record": "2026-12-28T09:15:01+00:00",
+    "BleepingComputer": "2026-12-28T09:15:01+00:00",
+    "SecurityWeek": "2026-12-28T09:15:01+00:00"
   }
 }
