@@ -5883,20 +5883,24 @@
   },
   {
     "id": "VG-202",
-    "revision": "2026-12-27",
+    "revision": "2026-12-28",
     "entidad": "Mount Alvernia Hospital",
     "slug": "mount-alvernia",
     "dominio": "mtalvernia.sg",
     "pais": "SG",
     "sector": "Salud",
     "referencia": "2026-12-26",
-    "tipo": "Incidente de seguridad",
-    "fase": "En investigación",
-    "grado": "indeterminado",
-    "categorias": [],
+    "tipo": "Acceso no autorizado",
+    "fase": "Cifra actualizada",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "personal"
+    ],
     "resumen": "El hospital de Singapur publicó un comunicado el 26 de diciembre confirmando que gestiona un incidente de seguridad informática.",
-    "estado": "El hospital investiga y está aplicando medidas; la agencia de ciberseguridad de Singapur facilitó asesoramiento según The Straits Times.",
-    "datos": "No se ha anunciado el impacto sobre datos de pacientes ni sobre la actividad asistencial, ni el origen o volumen.",
+    "estado": "El 28 el hospital informó de que aseguró el portal e investiga con especialistas externos. Atención clínica y operaciones principales no afectadas; autoridades informadas.",
+    "datos": "Investigación preliminar: unos 12.300 registros de pacientes pudieron ser consultados; nombres, teléfonos, documento nacional cifrado y fecha de nacimiento. Sin evidencia de acceso a historiales clínicos ni información financiera; no hay confirmación de copia ni número de personas.",
     "consejo": "Consulta directamente con el hospital la información sobre citas o comunicaciones inesperadas.",
     "fuentes": [
       [
@@ -5908,9 +5912,37 @@
         "CNA",
         "Prensa",
         "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371"
+      ],
+      [
+        "CNA · actualización del hospital",
+        "Prensa",
+        "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411"
+      ],
+      [
+        "Lianhe Zaobao",
+        "Prensa",
+        "https://www.zaobao.com.sg/en/news/singapore/about-12300-patient-records-accessed-without-authorisation-mount-alvernia-hospital-cyber-incident"
       ]
     ],
-    "cifra": null
+    "cifra": [
+      12300,
+      "registros",
+      "Posible",
+      "Estimación preliminar de registros, no pacientes únicos ni copia confirmada.",
+      "≈"
+    ],
+    "fechaEstado": "2026-12-28",
+    "deteccion": "2026-12-24",
+    "cifraEvidencia": "VG-202-3",
+    "hitos": [
+      {
+        "fecha": "2026-12-28",
+        "texto": "El hospital comunica a la prensa un alcance preliminar de registros potencialmente consultados y ausencia de indicios de acceso a historiales clínicos.",
+        "evidencia": "VG-202-3",
+        "titulo": "Actualización del alcance"
+      }
+    ],
+    "evidenciaDatos": "VG-202-3"
   },
   {
     "id": "VG-203",
@@ -6540,6 +6572,508 @@
         "arara.com",
         "Tecnología",
         "JP",
+        "Proveedor implicado"
+      ]
+    ]
+  },
+  {
+    "id": "VG-219",
+    "revision": "2026-12-28",
+    "entidad": "Fnac España",
+    "slug": "fnac-espana",
+    "dominio": "fnac.es",
+    "pais": "ES",
+    "sector": "Comercio",
+    "referencia": "2026-12-28",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "resumen": "Un aviso a clientes publicado el 28 de diciembre, recogido por brechas.es, describe un acceso no autorizado a una interfaz de fnac.es.",
+    "estado": "Fecha del acceso, número y alcance definitivo no publicados. Se investiga si guarda relación con el incidente comunicado por Fnac Darty en Francia el 21 de diciembre.",
+    "datos": "Posibles nombre, correo y número de socio según el aviso recogido por el registro; no se ha establecido una copia de datos.",
+    "consejo": "Verifica mediante la web oficial cualquier aviso de socio o solicitud de pago.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/fnac-2026-12-28/"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-220",
+    "revision": "2026-12-28",
+    "entidad": "Fnac Darty",
+    "slug": "fnac-darty",
+    "dominio": "fnacdarty.com",
+    "pais": "FR",
+    "sector": "Comercio",
+    "referencia": "2026-12-21",
+    "tipo": "Extracción de datos",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "resumen": "El grupo francés confirmó el 21 de diciembre la extracción de datos de un servidor propio en una comunicación a clientes recogida por AFP.",
+    "estado": "Servidores aislados y protegidos; notificación a afectados y denuncia. No se ha establecido que sea el mismo incidente que el aviso español del 28 de diciembre.",
+    "datos": "Datos de contacto, nombres, correo y dirección postal; el grupo excluyó datos bancarios, historial de pedidos y contraseñas. Número no publicado.",
+    "consejo": "Comprueba mensajes sobre entregas y servicio posventa entrando directamente en el sitio oficial.",
+    "fuentes": [
+      [
+        "AFP · TV5Monde",
+        "Prensa",
+        "https://information.tv5monde.com/economie/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-detre-compromises-2849972?amp="
+      ],
+      [
+        "TF1 Info",
+        "Prensa",
+        "https://www.tf1info.fr/conso/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-de-clients-susceptibles-detre-compromises-2483982.html"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-221",
+    "revision": "2026-12-28",
+    "entidad": "On That Ass",
+    "slug": "on-that-ass",
+    "dominio": "onthatass.com",
+    "pais": "NL",
+    "sector": "Moda",
+    "referencia": "2026-12-24",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "posible",
+    "categorias": [],
+    "resumen": "La marca neerlandesa de suscripción de ropa interior comunicó un acceso no autorizado a datos de clientes, incluidos destinatarios en España, según una notificación parcial recogida por brechas.es.",
+    "estado": "El 24 de diciembre es la fecha en que el registro recibió parte del aviso, publicado el 28; fecha del incidente, medidas y número no establecidos.",
+    "datos": "No se conoce qué campos personales se vieron afectados ni si se copiaron.",
+    "consejo": "Desconfía de solicitudes inesperadas de actualizar tu suscripción.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/onthatass-2026-12-24/"
+      ]
+    ],
+    "cifra": null,
+    "areas": [
+      "ES"
+    ],
+    "fechaEstado": "2026-12-28"
+  },
+  {
+    "id": "VG-222",
+    "revision": "2026-12-28",
+    "entidad": "Ecoarrels · Duma Next",
+    "slug": "ecoarrels",
+    "dominio": "ecoarr3ls.cat",
+    "pais": "ES",
+    "sector": "Alimentación y bebidas",
+    "referencia": "2026-12-24",
+    "tipo": "Extracción de datos en proveedor",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "personal",
+      "financiero",
+      "salud"
+    ],
+    "resumen": "El registro brechas.es recoge una comunicación sobre copia de datos de familias usuarias de comedores escolares gestionados por Ecoarrels a través de Duma.",
+    "estado": "Según el registro, el proveedor cerró el acceso y reforzó medidas. Ecoarrels solicitó más información y anunció notificación a familias y a la AEPD.",
+    "datos": "El registro identifica categorías bancarias y de salud; no consta número ni detalle de registros individuales. No extrapolar a todos los centros.",
+    "consejo": "Verifica comunicaciones de comedor escolar con el centro o empresa por los canales habituales.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/ecoarrels-2026-12-24/"
+      ],
+      [
+        "brechas.es · historial",
+        "Registro especializado",
+        "https://brechas.es/empresa/ecoarrels/"
+      ]
+    ],
+    "cifra": null,
+    "otros": [
+      [
+        "duma-next",
+        "Duma Next",
+        "dumainteractiva.com",
+        "Tecnología",
+        "ES",
+        "Proveedor implicado"
+      ]
+    ],
+    "fechaEstado": "2026-12-28"
+  },
+  {
+    "id": "VG-223",
+    "revision": "2026-12-28",
+    "entidad": "Consell de Col·legis Veterinaris de Catalunya",
+    "slug": "ccvc",
+    "dominio": "veterinaris.cat",
+    "pais": "ES",
+    "sector": "Salud",
+    "referencia": "2026-12-24",
+    "tipo": "Acceso no autorizado",
+    "fase": "Notificado",
+    "grado": "posible",
+    "categorias": [
+      "laboral",
+      "personal"
+    ],
+    "resumen": "El registro brechas.es recoge el acceso a datos profesionales en un sitio web antiguo del Consell, comunicado el 24 de diciembre.",
+    "estado": "Según el registro, el sitio fue cerrado; denuncia ante Mossos d’Esquadra y notificación a APDCAT por el Consell y el colegio de Barcelona. Prevén contactar con afectados localizables.",
+    "datos": "Datos de veterinarios; no consta número, copia confirmada ni detalle suficiente para afirmar campos concretos.",
+    "consejo": "Desconfía de avisos de colegiación y solicitudes de datos que lleguen por vías no habituales.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/ccvc-2026-12-24/"
+      ],
+      [
+        "brechas.es · historial",
+        "Registro especializado",
+        "https://brechas.es/empresa/ccvc/"
+      ]
+    ],
+    "cifra": null,
+    "fechaEstado": "2026-12-28"
+  },
+  {
+    "id": "VG-224",
+    "revision": "2026-12-28",
+    "entidad": "Ayuntamiento de Cracovia",
+    "slug": "krakow",
+    "dominio": "krakow.pl",
+    "pais": "PL",
+    "sector": "Administración pública",
+    "referencia": "2026-12-27",
+    "tipo": "Interrupción operativa",
+    "fase": "Recuperación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "El ayuntamiento informó de un ciberataque del 23 al 24 de diciembre; desconectó sistemas de forma preventiva y continúa la recuperación.",
+    "estado": "Comunicado municipal actualizado el 28: trámites, pagos y sistemas electrónicos limitados; cooperación con CSIRT NASK y Policía. Sin cifrado ni destrucción masiva de datos constatados.",
+    "datos": "No hay confirmación de si la información transmitida contenía datos personales de ciudadanos.",
+    "consejo": "Consulta la lista municipal de servicios disponibles antes de desplazarte.",
+    "fuentes": [
+      [
+        "Ayuntamiento de Cracovia",
+        "Autoridad",
+        "https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_i_dostepnosci_uslug_miejskich.html"
+      ],
+      [
+        "The Record",
+        "Prensa",
+        "https://therecord.media/krakow-poland-cyberattack-outages"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-23",
+    "deteccion": "2026-12-24",
+    "fechaEstado": "2026-12-28",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Servicios municipales electrónicos y algunos trámites presenciales limitados.",
+      "evidencia": "VG-224-1"
+    }
+  },
+  {
+    "id": "VG-225",
+    "revision": "2026-12-28",
+    "entidad": "Springer Nature",
+    "slug": "springer-nature",
+    "dominio": "springernature.com",
+    "pais": "DE",
+    "sector": "Medios de comunicación",
+    "referencia": "2026-12-27",
+    "tipo": "Interrupción operativa",
+    "fase": "Recuperación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "La editorial científica detectó indicios de un incidente el 24 de diciembre y suspendió sistemas de publicación y webs como precaución.",
+    "estado": "En el comunicado corporativo del 27 se anunció una recuperación por fases durante la semana siguiente, tras la investigación con expertos externos.",
+    "datos": "No se han constatado daños en los registros de investigación ni una extracción confirmada de datos de clientes.",
+    "consejo": "Consulta los canales oficiales de la editorial para acceder a artículos y gestionar envíos.",
+    "fuentes": [
+      [
+        "Springer Nature · Investor Relations",
+        "Entidad",
+        "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
+      ],
+      [
+        "BleepingComputer",
+        "Prensa",
+        "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-24",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Webs y sistemas editoriales suspendidos mientras se investiga.",
+      "evidencia": "VG-225-1"
+    }
+  },
+  {
+    "id": "VG-226",
+    "revision": "2026-12-28",
+    "entidad": "Bastion Hotels",
+    "slug": "bastion-hotels",
+    "dominio": "bastionhotels.com",
+    "pais": "NL",
+    "sector": "Hostelería",
+    "referencia": "2026-12-24",
+    "tipo": "Extracción de datos",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "viajes",
+      "financiero"
+    ],
+    "resumen": "La cadena hotelera neerlandesa informó de un incidente de la noche del 22 al 23 de diciembre; medios del 28 detallan los datos sustraídos.",
+    "estado": "Contraseñas de cuentas restablecidas de forma preventiva; aviso a clientes. Se han recibido alertas de mensajes fraudulentos.",
+    "datos": "Documentos de identidad, contacto, referencias de reserva, fechas de estancia, precios, estado o método de pago según Security.NL. No hay cifra ni confirmación de copia de tarjetas.",
+    "consejo": "No pagues una reserva a través de enlaces inesperados; comprueba con el hotel.",
+    "fuentes": [
+      [
+        "Bastion Hotels",
+        "Entidad",
+        "https://www.bastionhotels.com/nl-nl/nieuws"
+      ],
+      [
+        "Security.NL",
+        "Prensa",
+        "https://www.security.nl/posting/967647/Bastion%2BHotels%2Bgetroffen%2Bdoor%2Bdatalek%3A%2Bpaspoortnummers%2Bgasten%2Bgestolen"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-22",
+    "fechaEstado": "2026-12-28"
+  },
+  {
+    "id": "VG-227",
+    "revision": "2026-12-28",
+    "entidad": "Maybank Singapore",
+    "slug": "maybank-singapore",
+    "dominio": "maybank2u.com.sg",
+    "pais": "SG",
+    "sector": "Banca",
+    "referencia": "2026-12-27",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "financiero"
+    ],
+    "resumen": "Maybank Singapore detectó actividad anómala en cuentas de particulares el 24 de diciembre y restringió la banca web el 25.",
+    "estado": "Banco contacta a afectados y ofrece reembolso de transferencias no autorizadas. Aplicación, tarjetas y cajeros disponibles; límites temporales de transferencias y supervisión reforzada.",
+    "datos": "Unos 1.160 clientes sufrieron actividad no autorizada, de los que 138 registraron transferencias por un total de 227.000 SGD. No se han publicado categorías de datos extraídos.",
+    "consejo": "Verifica operaciones en la app oficial; nunca compartas códigos de un solo uso.",
+    "fuentes": [
+      [
+        "Maybank Singapore",
+        "Entidad",
+        "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+      ],
+      [
+        "Reuters",
+        "Prensa",
+        "https://www.reuters.com/world/asia-pacific/singapore-cyber-breach-led-to-unauthorised-transfers-says-malayan-banking-2026-12-28/"
+      ]
+    ],
+    "cifra": [
+      1160,
+      "clientes",
+      "Confirmado",
+      "Aproximación de clientes con actividad no autorizada; 138 con transferencias, no cifra de extracción.",
+      "≈"
+    ],
+    "deteccion": "2026-12-24",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Banca web restringida; banca móvil sujeta a límites.",
+      "evidencia": "VG-227-1"
+    }
+  },
+  {
+    "id": "VG-228",
+    "revision": "2026-12-28",
+    "entidad": "2nd RETAILING · 2nd STREET",
+    "slug": "2nd-retailing",
+    "dominio": "2ndstreet.jp",
+    "pais": "JP",
+    "sector": "Comercio",
+    "referencia": "2026-12-25",
+    "tipo": "Sustracción de datos de pago",
+    "fase": "Declaración regulatoria",
+    "grado": "confirmado",
+    "categorias": [
+      "financiero",
+      "contacto",
+      "compras",
+      "personal"
+    ],
+    "resumen": "El distribuidor japonés confirmó la extracción de información introducida en pedidos de 2nd STREET Online entre el 22 de junio y el 21 de diciembre.",
+    "estado": "Detectado el día 21; apps y webs de varias marcas suspendidas, tiendas abiertas. Aviso individual, sustitución de tarjetas y evaluación de impacto.",
+    "datos": "54.059 registros: nombres, direcciones, teléfonos y correos, además de números completos de tarjeta, titular, caducidad y códigos de seguridad. No se confirma afectación de tiendas físicas ni otros servicios.",
+    "consejo": "Si recibes aviso, contacta con tu banco mediante canales oficiales para sustituir la tarjeta y revisar cargos.",
+    "fuentes": [
+      [
+        "2nd RETAILING · TDnet",
+        "Declaración regulatoria",
+        "https://tdnet-pdf.kabutan.jp/20261225/140120261225503581.pdf"
+      ],
+      [
+        "WWD Japan",
+        "Prensa",
+        "https://www.wwdjapan.com/articles/2584045"
+      ]
+    ],
+    "cifra": [
+      54059,
+      "registros",
+      "Confirmado",
+      "Según informe del 25 de diciembre; registros de pedidos, no personas únicas.",
+      ""
+    ],
+    "deteccion": "2026-12-21",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Servicios de venta online suspendidos; tiendas físicas abiertas.",
+      "evidencia": "VG-228-1"
+    }
+  },
+  {
+    "id": "VG-229",
+    "revision": "2026-12-28",
+    "entidad": "Spark New Zealand",
+    "slug": "spark-nz",
+    "dominio": "spark.co.nz",
+    "pais": "NZ",
+    "sector": "Telecomunicaciones",
+    "referencia": "2026-12-28",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "resumen": "Spark detectó actividad sospechosa el 26 de diciembre y suspendió preventivamente sus sitios Spark y Skinny; el 28 confirmó el acceso a datos de clientes.",
+    "estado": "Servicios restablecidos el mismo día, sistemas centrales no comprometidos según la compañía. Notificación al regulador y a afectados.",
+    "datos": "Aproximadamente 85.000 clientes: nombre, correo, teléfono y referencia de cuenta; dirección postal en un subconjunto de unos 2.000. Excluye contraseñas, documentos de identidad y datos bancarios o de tarjetas.",
+    "consejo": "Verifica con tu operador cualquier solicitud de cambio de cuenta o datos de facturación.",
+    "fuentes": [
+      [
+        "1News · declaración de Spark",
+        "Prensa",
+        "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/"
+      ]
+    ],
+    "cifra": [
+      85000,
+      "clientes",
+      "Confirmado",
+      "Aproximación comunicada por Spark; 2.000 direcciones postales incluidas.",
+      "≈"
+    ],
+    "deteccion": "2026-12-26"
+  },
+  {
+    "id": "VG-230",
+    "revision": "2026-12-28",
+    "entidad": "Booster",
+    "slug": "booster",
+    "dominio": "booster.co.nz",
+    "pais": "NZ",
+    "sector": "Servicios financieros",
+    "referencia": "2026-12-28",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "personal"
+    ],
+    "resumen": "La gestora neozelandesa de inversión y KiwiSaver confirmó a 1News un acceso no autorizado a información histórica de clientes.",
+    "estado": "Incidente contenido según la compañía; clientes y autoridades informados. No se accedió a cuentas individuales ni a fondos.",
+    "datos": "No se han detallado los campos concretos ni el número de afectados.",
+    "consejo": "Consulta directamente con Booster cualquier solicitud de información y activa la verificación en dos pasos.",
+    "fuentes": [
+      [
+        "1News · declaración de Booster",
+        "Prensa",
+        "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-231",
+    "revision": "2026-12-28",
+    "entidad": "Toss · Nightfall AI",
+    "slug": "toss",
+    "dominio": "toss.im",
+    "pais": "KR",
+    "sector": "Servicios financieros",
+    "referencia": "2026-12-27",
+    "tipo": "Extracción de datos en proveedor",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal",
+      "laboral"
+    ],
+    "resumen": "Toss informó el 27 de diciembre de un acceso a sistemas de trabajo tras una intrusión en su proveedor de seguridad Nightfall AI el 24.",
+    "estado": "Acceso del proveedor revocado y actividad bloqueada; notificación a PIPC, KISA y afectados. No se han encontrado indicios de afectación de aplicaciones o servicios financieros para clientes.",
+    "datos": "4.507 empleados de filiales y empresas colaboradoras: nombres, empresa, correo profesional, fotografías de perfil y posibles identificadores internos; alcance variable según persona.",
+    "consejo": "No confíes en correos inesperados de soporte o de identidad corporativa.",
+    "fuentes": [
+      [
+        "ChosunBiz",
+        "Prensa",
+        "https://biz.chosun.com/en/en-finance/2026/12/27/LNZ2EIBAIFCV7CLPQVNGKYL2VQ/"
+      ],
+      [
+        "The Elec",
+        "Prensa",
+        "https://www.thelec.net/news/articleView.html?idxno=16787"
+      ],
+      [
+        "Aju Press",
+        "Prensa",
+        "https://www.ajupress.com/view/20261227191670283"
+      ]
+    ],
+    "cifra": [
+      4507,
+      "personas",
+      "Confirmado",
+      "Cifra reportada de empleados y colaboradores; no clientes financieros.",
+      ""
+    ],
+    "inicio": "2026-12-24",
+    "otros": [
+      [
+        "nightfall-ai",
+        "Nightfall AI",
+        "nightfall.ai",
+        "Tecnología",
+        "US",
         "Proveedor implicado"
       ]
     ]
