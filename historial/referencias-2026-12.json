@@ -834,6 +834,11 @@
   "fuente": "The Record",
   "titulo": "British tax agency was hacked and never told 8.5 million people their data was stolen"
  },
+ "https://therecord.media/cyberattack-targets-hamburg-hacker-conference": {
+  "fecha": "2026-12-28T17:15:00+00:00",
+  "fuente": "The Record",
+  "titulo": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees"
+ },
  "https://therecord.media/eurostar-cyberattack-europe-trains": {
   "fecha": "2026-12-21T13:15:00+00:00",
   "fuente": "The Record",
@@ -867,7 +872,7 @@
  "https://therecord.media/krakow-poland-cyberattack-outages": {
   "fecha": "2026-12-28T13:00:00+00:00",
   "fuente": "The Record",
-  "titulo": "Christmas cyberattack on Krakow disrupts parking payments, municipal services"
+  "titulo": "Cyberattack on Krakow disrupts parking payments, municipal services"
  },
  "https://therecord.media/moneygram-new-york-state-5-million-settlement": {
   "fecha": "2026-12-23T21:25:00+00:00",

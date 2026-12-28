@@ -305,7 +305,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/procomobel-2026-12-22/": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -385,12 +385,12 @@
   "veces": 0
  },
  "https://brechas.es/brecha/wecity-2026-12-22/": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://brechas.es/brecha/yepoda-2026-12-21/": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -540,7 +540,7 @@
   "veces": 0
  },
  "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -855,7 +855,7 @@
   "veces": 0
  },
  "https://store.liverpoolfc.com/customer-services/yotpo-data-security-notice": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -865,7 +865,7 @@
   "veces": 0
  },
  "https://therecord.media/british-brands-report-wave-of-christmas-breaches": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -880,7 +880,7 @@
   "veces": 0
  },
  "https://therecord.media/italy-fashion-ransomware-cyberattacks": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -895,7 +895,7 @@
   "veces": 0
  },
  "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -935,7 +935,7 @@
   "veces": 0
  },
  "https://veja.abril.com.br/saude/conectesus-volta-a-funcionar-apos-13-dias-diz-ministerio-da-saude/": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -945,7 +945,7 @@
   "veces": 0
  },
  "https://world.casio.com/news/2025/0107-incident/": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -955,7 +955,7 @@
   "veces": 0
  },
  "https://www.01net.com/actualites/passeports-cartes-didentite-et-selfies-booking-com-alerte-ses-utilisateurs-apres-un-piratage.html": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -970,7 +970,7 @@
   "veces": 0
  },
  "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-laliga-robo-datos-dni-aficionados_7074573_0.html": {
-  "fecha": "2026-12-26T22:45:11+00:00",
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1889,6 +1889,11 @@
   "codigo": 401,
   "veces": 0
  },
+ "https://www.reuters.com/world/asia-pacific/singapore-cyber-breach-led-to-unauthorised-transfers-says-malayan-banking-2026-12-28/": {
+  "fecha": "2026-12-28T19:01:03+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
  "https://www.reuters.com/world/india/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-2026-12-27/": {
   "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 401,
@@ -2034,6 +2039,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.security.nl/posting/967647/Bastion%2BHotels%2Bgetroffen%2Bdoor%2Bdatalek%3A%2Bpaspoortnummers%2Bgasten%2Bgestolen": {
+  "fecha": "2026-12-28T19:01:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/": {
   "fecha": "2026-12-28T05:20:37+00:00",
   "codigo": 200,
@@ -2089,6 +2099,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.tf1info.fr/conso/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-de-clients-susceptibles-detre-compromises-2483982.html": {
+  "fecha": "2026-12-28T19:01:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html": {
   "fecha": "2026-12-27T08:53:24+00:00",
   "codigo": 200,
@@ -2121,6 +2136,11 @@
  },
  "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked": {
   "fecha": "2026-12-27T08:53:24+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.thelec.net/news/articleView.html?idxno=16787": {
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2174,6 +2194,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.wwdjapan.com/articles/2584045": {
+  "fecha": "2026-12-28T19:01:03+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones": {
   "fecha": "2026-12-28T14:59:49+00:00",
   "codigo": 200,
@@ -2191,6 +2216,11 @@
  },
  "https://www.xataka.com/seguridad/kutxabank-caixa-geral-depositos-mayor-banco-portugal-victimas-nuevos-ciberataques": {
   "fecha": "2026-12-26T22:45:11+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.zaobao.com.sg/en/news/singapore/about-12300-patient-records-accessed-without-authorisation-mount-alvernia-hospital-cyber-incident": {
+  "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
   "veces": 0
  },
