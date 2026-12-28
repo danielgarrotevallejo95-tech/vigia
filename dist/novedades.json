@@ -17,6 +17,24 @@
   "avisos": [
     {
       "fuente": "The Record",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai",
+      "titulo": "University of Arizona delays classes after cyberattack",
+      "fecha": "2026-12-28T19:15:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "university of arizona delays classes after cyberattack-2026-12-28"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "titulo": "Cyberattack disrupts access to hundreds of scientific journals",
+      "fecha": "2026-12-28T18:59:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "cyberattack disrupts access to hundreds of scientific journals-2026-12-28"
+    },
+    {
+      "fuente": "The Record",
       "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
       "titulo": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
       "fecha": "2026-12-28T17:15:00+00:00",
@@ -173,6 +191,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/newskill-2026-12-28/",
+      "titulo": "Código malicioso en la antigua tienda en línea de Newskill",
+      "fecha": "2026-12-28T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "código malicioso en la antigua tienda en línea de newskill-2026-12-28"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/housfy-2025-07-06/",
       "titulo": "Acceso a la base de datos de clientes de Housfy, con su DNI",
       "fecha": "2026-12-28T00:00:00+00:00",
@@ -182,12 +209,30 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/freshdesk-2026-12-23/",
+      "titulo": "Acceso a datos de empresas que usan Freshdesk",
+      "fecha": "2026-12-28T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de empresas que usan freshdesk-2026-12-28"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/fnac-2026-12-28/",
       "titulo": "Posible acceso a datos de clientes de Fnac España a través de su web",
       "fecha": "2026-12-28T00:00:00+00:00",
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "posible acceso a datos de clientes de fnac españa a través de su web-2026-12-28"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/exoticca-2026-12-14/",
+      "titulo": "Ciberataque a las reservas de la agencia de viajes Exoticca",
+      "fecha": "2026-12-28T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a las reservas de la agencia de viajes exoticca-2026-12-28"
     },
     {
       "fuente": "brechas.es",
@@ -2977,19 +3022,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-28T19:01:00+00:00",
+  "sincronizado": "2026-12-28T20:53:36+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-28T19:01:00+00:00",
-    "RedesZone": "2026-12-28T19:01:00+00:00",
-    "Infosecurity Magazine": "2026-12-28T19:01:00+00:00",
-    "Security.NL": "2026-12-28T19:01:00+00:00",
-    "CCB Bélgica": "2026-12-28T19:01:00+00:00",
-    "Have I Been Pwned": "2026-12-28T19:01:00+00:00",
-    "brechas.es": "2026-12-28T19:01:00+00:00",
-    "INCIBE-CERT": "2026-12-28T19:01:00+00:00",
-    "INCIBE Ciudadanía": "2026-12-28T19:01:00+00:00",
-    "The Record": "2026-12-28T19:01:00+00:00",
-    "BleepingComputer": "2026-12-28T19:01:00+00:00",
-    "SecurityWeek": "2026-12-28T19:01:00+00:00"
+    "Xataka": "2026-12-28T20:53:36+00:00",
+    "RedesZone": "2026-12-28T20:53:36+00:00",
+    "Infosecurity Magazine": "2026-12-28T20:53:36+00:00",
+    "Security.NL": "2026-12-28T20:53:36+00:00",
+    "CCB Bélgica": "2026-12-28T20:53:36+00:00",
+    "Have I Been Pwned": "2026-12-28T20:53:36+00:00",
+    "brechas.es": "2026-12-28T20:53:36+00:00",
+    "INCIBE-CERT": "2026-12-28T20:53:36+00:00",
+    "INCIBE Ciudadanía": "2026-12-28T20:53:36+00:00",
+    "The Record": "2026-12-28T20:53:36+00:00",
+    "BleepingComputer": "2026-12-28T20:53:36+00:00",
+    "SecurityWeek": "2026-12-28T20:53:36+00:00"
   }
 }

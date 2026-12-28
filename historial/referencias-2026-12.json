@@ -269,6 +269,11 @@
   "fuente": "brechas.es",
   "titulo": "Incidente en un proveedor de recompensas de Eventbrite con datos de su plantilla"
  },
+ "https://brechas.es/brecha/exoticca-2026-12-14/": {
+  "fecha": "2026-12-28T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a las reservas de la agencia de viajes Exoticca"
+ },
  "https://brechas.es/brecha/fideltour-2026-12-23/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -298,6 +303,11 @@
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso al DNI y la cuenta bancaria de clientes de Forus"
+ },
+ "https://brechas.es/brecha/freshdesk-2026-12-23/": {
+  "fecha": "2026-12-28T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de empresas que usan Freshdesk"
  },
  "https://brechas.es/brecha/gls-2026-12-18/": {
   "fecha": "2026-12-19T00:00:00+00:00",
@@ -473,6 +483,11 @@
   "fecha": "2026-12-26T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de empleados, consumidores y socios de Nestlé"
+ },
+ "https://brechas.es/brecha/newskill-2026-12-28/": {
+  "fecha": "2026-12-28T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Código malicioso en la antigua tienda en línea de Newskill"
  },
  "https://brechas.es/brecha/nuek-2026-12-15/": {
   "fecha": "2026-12-22T00:00:00+00:00",
@@ -824,6 +839,11 @@
   "fuente": "Have I Been Pwned",
   "titulo": "Brecha incorporada a Have I Been Pwned · Stanley Black & Decker"
  },
+ "https://therecord.media/arizona-cyberattack-university-ai": {
+  "fecha": "2026-12-28T19:15:00+00:00",
+  "fuente": "The Record",
+  "titulo": "University of Arizona delays classes after cyberattack"
+ },
  "https://therecord.media/british-brands-report-wave-of-christmas-breaches": {
   "fecha": "2026-12-18T11:26:00+00:00",
   "fuente": "The Record",
@@ -833,6 +853,11 @@
   "fecha": "2026-12-18T15:22:00+00:00",
   "fuente": "The Record",
   "titulo": "British tax agency was hacked and never told 8.5 million people their data was stolen"
+ },
+ "https://therecord.media/cyberattack-disrupts-access-to-science-journals": {
+  "fecha": "2026-12-28T18:59:00+00:00",
+  "fuente": "The Record",
+  "titulo": "Cyberattack disrupts access to hundreds of scientific journals"
  },
  "https://therecord.media/cyberattack-targets-hamburg-hacker-conference": {
   "fecha": "2026-12-28T17:15:00+00:00",
