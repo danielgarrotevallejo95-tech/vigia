@@ -24,6 +24,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de autoescuelas, alumnos y profesores en AEOL Service"
  },
+ "https://brechas.es/brecha/agenciatributaria-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Nuevos accesos a domicilios y fechas de nacimiento en la web de la Agencia Tributaria"
+ },
  "https://brechas.es/brecha/alda-2026-12-15/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -274,6 +279,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de clientes de Endesa en su proveedor de firma digital"
  },
+ "https://brechas.es/brecha/energiaviva-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a un servidor de la comercializadora eléctrica Energía Viva"
+ },
  "https://brechas.es/brecha/eurail-2026-01-13/": {
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -404,6 +414,16 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de clientes en el sistema de equipaje extraviado de Iberia"
  },
+ "https://brechas.es/brecha/icam-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque al servicio de impresión del Colegio de la Abogacía de Madrid"
+ },
+ "https://brechas.es/brecha/icav-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque al Colegio de Abogados de Valencia, con el alcance por confirmar"
+ },
  "https://brechas.es/brecha/ikea-2026-12-17/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -423,6 +443,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ciberataque a Institut Marquès en octubre de 2026, con alcance sin aclarar"
+ },
+ "https://brechas.es/brecha/intelier-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a la base de datos de clientes de Intelier Hotels & Suites"
  },
  "https://brechas.es/brecha/ionos-2026-12-07/": {
   "fecha": "2026-12-23T00:00:00+00:00",
@@ -644,6 +669,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de clientes de Rolex, con su DNI y su dirección"
  },
+ "https://brechas.es/brecha/ruaabogados-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Accesos a la web de Rúa Abogados para reclamar a Dell"
+ },
  "https://brechas.es/brecha/salvamentomaritimo-2026-11-10/": {
   "fecha": "2026-12-26T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -658,6 +688,11 @@
   "fecha": "2026-12-29T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Robo de reservas de campings de España, Francia e Italia en Secureholiday"
+ },
+ "https://brechas.es/brecha/sercotel-2026-10-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Posible acceso a datos de clientes de Sercotel a través de su proveedor de reservas"
  },
  "https://brechas.es/brecha/sevibe-2026-12-24/": {
   "fecha": "2026-12-24T00:00:00+00:00",
@@ -828,6 +863,11 @@
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a correos y contraseñas protegidas de cuentas de Wizz Air"
+ },
+ "https://brechas.es/brecha/wonderbox-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a Wonderbox Connect, la web para registrar cofres regalo"
  },
  "https://brechas.es/brecha/xtralife-2026-12-14/": {
   "fecha": "2026-12-20T00:00:00+00:00",

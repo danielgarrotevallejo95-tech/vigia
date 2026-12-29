@@ -7,14 +7,13 @@
     "CCB Bélgica",
     "Have I Been Pwned",
     "brechas.es",
+    "INCIBE-CERT",
     "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE-CERT"
-  ],
+  "fallos": [],
   "avisos": [
     {
       "fuente": "The Record",
@@ -135,6 +134,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/wonderbox-2026-12-29/",
+      "titulo": "Ciberataque a Wonderbox Connect, la web para registrar cofres regalo",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a wonderbox connect la web para registrar cofres regalo-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/teruel-2026-12-23/",
       "titulo": "Brecha en Teruel Contigo, la aplicación del Ayuntamiento de Teruel",
       "fecha": "2026-12-29T00:00:00+00:00",
@@ -144,12 +152,30 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/sercotel-2026-10-29/",
+      "titulo": "Posible acceso a datos de clientes de Sercotel a través de su proveedor de reservas",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "posible acceso a datos de clientes de sercotel a través de su proveedor de reservas-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/secureholiday-2026-07-15/",
       "titulo": "Robo de reservas de campings de España, Francia e Italia en Secureholiday",
       "fecha": "2026-12-29T00:00:00+00:00",
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "robo de reservas de campings de españa francia e italia en secureholiday-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/ruaabogados-2026-12-29/",
+      "titulo": "Accesos a la web de Rúa Abogados para reclamar a Dell",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "accesos a la web de rúa abogados para reclamar a dell-2026-12-29"
     },
     {
       "fuente": "brechas.es",
@@ -180,12 +206,39 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/intelier-2026-12-29/",
+      "titulo": "Acceso a la base de datos de clientes de Intelier Hotels & Suites",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a la base de datos de clientes de intelier hotels suites-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/impress-2026-12-29/",
       "titulo": "Acceso a una herramienta interna de Impress, la cadena de clínicas de ortodoncia",
       "fecha": "2026-12-29T00:00:00+00:00",
       "categoria": "Acceso",
       "pendiente": false,
       "grupo": "acceso a una herramienta interna de impress la cadena de clínicas de ortodoncia-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/icav-2026-12-29/",
+      "titulo": "Ciberataque al Colegio de Abogados de Valencia, con el alcance por confirmar",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque al colegio de abogados de valencia con el alcance por confirmar-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/icam-2026-12-29/",
+      "titulo": "Ciberataque al servicio de impresión del Colegio de la Abogacía de Madrid",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque al servicio de impresión del colegio de la abogacía de madrid-2026-12-29"
     },
     {
       "fuente": "brechas.es",
@@ -204,6 +257,15 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "incidente de seguridad en el banco de cordón umbilical famicordon ivida-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/energiaviva-2026-12-29/",
+      "titulo": "Acceso a un servidor de la comercializadora eléctrica Energía Viva",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a un servidor de la comercializadora eléctrica energía viva-2026-12-29"
     },
     {
       "fuente": "brechas.es",
@@ -231,6 +293,15 @@
       "categoria": "Acceso",
       "pendiente": false,
       "grupo": "acceso a reservas de varias aerolíneas en los sistemas de amadeus-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/agenciatributaria-2026-12-29/",
+      "titulo": "Nuevos accesos a domicilios y fechas de nacimiento en la web de la Agencia Tributaria",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "nuevos accesos a domicilios y fechas de nacimiento en la web de la agencia tributaria-2026-12-29"
     },
     {
       "fuente": "BleepingComputer",
@@ -3257,19 +3328,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-29T19:05:28+00:00",
+  "sincronizado": "2026-12-29T20:54:36+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-29T19:05:28+00:00",
-    "RedesZone": "2026-12-29T19:05:28+00:00",
-    "Infosecurity Magazine": "2026-12-29T19:05:28+00:00",
-    "Security.NL": "2026-12-29T19:05:28+00:00",
-    "CCB Bélgica": "2026-12-29T19:05:28+00:00",
-    "Have I Been Pwned": "2026-12-29T19:05:28+00:00",
-    "brechas.es": "2026-12-29T19:05:28+00:00",
-    "INCIBE-CERT": "2026-12-29T16:59:01+00:00",
-    "INCIBE Ciudadanía": "2026-12-29T19:05:28+00:00",
-    "The Record": "2026-12-29T19:05:28+00:00",
-    "BleepingComputer": "2026-12-29T19:05:28+00:00",
-    "SecurityWeek": "2026-12-29T19:05:28+00:00"
+    "Xataka": "2026-12-29T20:54:36+00:00",
+    "RedesZone": "2026-12-29T20:54:36+00:00",
+    "Infosecurity Magazine": "2026-12-29T20:54:36+00:00",
+    "Security.NL": "2026-12-29T20:54:36+00:00",
+    "CCB Bélgica": "2026-12-29T20:54:36+00:00",
+    "Have I Been Pwned": "2026-12-29T20:54:36+00:00",
+    "brechas.es": "2026-12-29T20:54:36+00:00",
+    "INCIBE-CERT": "2026-12-29T20:54:36+00:00",
+    "INCIBE Ciudadanía": "2026-12-29T20:54:36+00:00",
+    "The Record": "2026-12-29T20:54:36+00:00",
+    "BleepingComputer": "2026-12-29T20:54:36+00:00",
+    "SecurityWeek": "2026-12-29T20:54:36+00:00"
   }
 }
