@@ -1,6 +1,6 @@
 {
  "https://about.att.com/ecms/dam/snrdocs/pdf/2024/addressing-illegal-download.pdf": {
-  "fecha": "2026-12-27T10:45:57+00:00",
+  "fecha": "2026-12-29T09:06:07+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -10,12 +10,12 @@
   "veces": 0
  },
  "https://agenciabrasil.ebc.com.br/saude/noticia/2021-12/sites-e-aplicativo-do-ministerio-da-saude-sofrem-ataque-cibernetico": {
-  "fecha": "2026-12-27T10:45:57+00:00",
+  "fecha": "2026-12-29T09:06:07+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://amp.rtve.es/noticias/20221107/orange-sufre-ciberataque-expone-informacion-clientes/2408267.shtml": {
-  "fecha": "2026-12-27T10:45:57+00:00",
+  "fecha": "2026-12-29T09:06:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1244,6 +1244,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.blick.ch/fr/suisse/romande/le-temps-noms-prenoms-et-adresses-e-mail-derobes-apres-une-cyberattaque/ce831jq": {
+  "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0": {
   "fecha": "2026-12-28T13:16:15+00:00",
   "codigo": 200,
@@ -1324,6 +1329,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.city.shizuoka.lg.jp/documents/59843/20261228004.pdf": {
+  "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.city.shizuoka.lg.jp/s4283/s012233.html": {
+  "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.clinicbarcelona.org/noticias/ataque-informatico-a-la-frcb-idibaps": {
   "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
@@ -1341,6 +1356,11 @@
  },
  "https://www.clinicbarcelona.org/prensa/ultima-hora/ciberataque-al-hospital-clinic-de-barcelona": {
   "fecha": "2026-12-29T02:01:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.cna.com.tw/news/afe/202612280283.aspx": {
+  "fecha": "2026-12-29T09:06:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1474,6 +1494,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.equans.be/en/basware-security-incident": {
+  "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://www.escudodigital.com/ciberseguridad/aseguradoras-mapfre-occident-brechas-datos.html": {
   "fecha": "2026-12-28T13:16:15+00:00",
   "codigo": 200,
@@ -1564,9 +1589,19 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.golf.co.nz/?clubid=433": {
+  "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.goudwisselkantoor.be/nieuws/belangrijke-update-over-onze-dienstverlening-en-het-it-beveiligingsincident/": {
   "fecha": "2026-12-28T08:08:46+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://www.gov.pl/web/instytut-lacznosci/zawiadomienie-o-naruszeniu-ochrony-danych-osobowych": {
+  "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.gov.za/news/media-statements/minister-pravin-gordhan-commends-transnet-restoring-full-ports-operations-29": {
@@ -1581,6 +1616,11 @@
  },
  "https://www.gruppoa2a.it/it/media/news/avviso-clienti-24-dicembre-2026": {
   "fecha": "2026-12-29T07:32:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.hameenlinna.fi/en/Latest%20news/city-of-hameenlinna-investigates-impact-of-basware-data-breach/": {
+  "fecha": "2026-12-29T09:06:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1744,6 +1784,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.lematin.ch/story/cyberattque-des-pirates-disent-detenir-des-donnees-de-la-ville-de-lausanne-103692989": {
+  "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.lemonde.fr/pixels/article/2026/12/22/cyberattaques-dans-les-medias-francais-le-jdd-charlie-hebdo-et-l-humanite-parmi-les-nombreux-titres-touches_6824555_4408996.html": {
   "fecha": "2026-12-29T07:32:04+00:00",
   "codigo": 200,
@@ -1761,6 +1806,11 @@
  },
  "https://www.leparisien.fr/high-tech/cyberattaque-la-ville-de-la-ciotat-victime-dun-piratage-son-site-internet-inaccessible-apres-le-vol-de-milliers-de-donnees-personnelles-26-12-2026-AF54SWRJPBCJZERM4FCQOXLCSY.php": {
   "fecha": "2026-12-28T08:08:46+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.letemps.ch/cyber/cybersecurite/le-temps-a-aussi-ete-victime-d-une-cyberattaque": {
+  "fecha": "2026-12-29T09:06:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1887,6 +1937,11 @@
  "https://www.orlandohealth.com/updates": {
   "fecha": "2026-12-28T02:58:54+00:00",
   "codigo": 429,
+  "veces": 0
+ },
+ "https://www.paymove.io/blog/incydent-bezpieczenstwa-danych-w-paymove": {
+  "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.proximus.com/news/2026/202612-news-incident-related-to-certain-customer-data.html": {
@@ -2189,6 +2244,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.swissinfo.ch/fre/la-ville-de-lausanne-vis%C3%A9e-par-une-attaque-informatique/92606354": {
+  "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.tf1info.fr/conso/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-de-clients-susceptibles-detre-compromises-2483982.html": {
   "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
@@ -2225,7 +2285,7 @@
   "veces": 0
  },
  "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked": {
-  "fecha": "2026-12-27T08:53:24+00:00",
+  "fecha": "2026-12-29T09:06:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2309,6 +2369,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.yna.co.kr/view/AKR20261228105700017?section=industry%2Fall": {
+  "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.zaobao.com.sg/en/news/singapore/about-12300-patient-records-accessed-without-authorisation-mount-alvernia-hospital-cyber-incident": {
   "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
@@ -2341,6 +2406,11 @@
  },
  "https://www3.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html": {
   "fecha": "2026-12-28T05:20:37+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://z-umbraco-nzb-frontend-lin-as-ae-pr.azurewebsites.net/news/national/pak-nsave-new-world-coastguard-nz-websites-down-after-xmas-cyber-attacks-kiwisaver-accounts-also-accessed/": {
+  "fecha": "2026-12-29T09:06:07+00:00",
   "codigo": 200,
   "veces": 0
  }

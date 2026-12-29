@@ -954,6 +954,11 @@
   "fuente": "BleepingComputer",
   "titulo": "Casio says Yotpo breach exposed 1.35 million customer records"
  },
+ "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/": {
+  "fecha": "2026-12-29T08:14:58+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Citrix discloses breach, urges customers to rotate credentials"
+ },
  "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/": {
   "fecha": "2026-12-21T15:26:55+00:00",
   "fuente": "BleepingComputer",
@@ -1388,6 +1393,11 @@
   "fecha": "2026-12-25T12:33:46+00:00",
   "fuente": "SecurityWeek",
   "titulo": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
+ },
+ "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/": {
+  "fecha": "2026-12-29T08:22:46+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack"
  },
  "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/": {
   "fecha": "2026-12-22T09:44:41+00:00",
