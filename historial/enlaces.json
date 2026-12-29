@@ -750,7 +750,7 @@
   "veces": 0
  },
  "https://nebraskaexaminer.com/2026/12/22/omaha-and-douglas-county-confirm-data-stolen-and-ransom-demanded-in-criminal-cyberattack/": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -820,9 +820,9 @@
   "veces": 0
  },
  "https://press.eurostar.com/information-on-data-security-incident/?country=UK&lang=eng": {
-  "fecha": "2026-12-27T04:59:14+00:00",
-  "codigo": 200,
-  "veces": 0
+  "fecha": "2026-12-29T02:01:12+00:00",
+  "codigo": 404,
+  "veces": 1
  },
  "https://roams.es/actualidad/alarmas-seguridad/ciberataque-renfe-datos-pudieron-exponerse-como-proteger-cuenta/": {
   "fecha": "2026-12-28T14:59:49+00:00",
@@ -840,7 +840,7 @@
   "veces": 0
  },
  "https://status.cloud.scylladb.com/": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -890,7 +890,7 @@
   "veces": 0
  },
  "https://therecord.media/omaha-cyberattack-ransomware-nebraska": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -940,7 +940,7 @@
   "veces": 0
  },
  "https://vlada.gov.cz/cz/media-centrum/aktualne/na-reseni-dusledku-kybernetickeho-utoku-na-systemy-statu-se-budou-podilet-i-armadni-specialiste--rozhodla-vlada-230827/": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -960,7 +960,7 @@
   "veces": 0
  },
  "https://www.1twente.nl/artikel/6492598/gemeente-oldenzaal-waarschuwt-inwoners-na-datalek": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1070,17 +1070,17 @@
   "veces": 0
  },
  "https://www.axpo.com/group/en/news-and-stories/media-releases/2026/cyberattack-update--customer-data-in-poland-and-data-of-axpo-gro.html": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.axpo.com/pl/en/legal-information.html": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.axpo.com/pl/en/newsroom/media-releases/2026/cyberattack-update.html": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1125,7 +1125,7 @@
   "veces": 0
  },
  "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1235,37 +1235,37 @@
   "veces": 0
  },
  "https://www.clinicbarcelona.org/noticias/ataque-informatico-a-la-frcb-idibaps": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.clinicbarcelona.org/noticias/comunciado-ciberataque-hospital-clinic-barcelona": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.clinicbarcelona.org/noticias/el-incidente-de-filtracion-de-datos-no-ha-supuesto-la-perdida-de-datos-y-por-tanto-el-hospital-clinic-de-barcelona-no-pedira-informacion-a-los-pacientes": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.clinicbarcelona.org/prensa/ultima-hora/ciberataque-al-hospital-clinic-de-barcelona": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.cnil.fr/en/sanction-free-2026": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.cnil.fr/fr/france-travail-la-cnil-enquete-sur-la-fuite-de-donnees-et-donne-des-conseils-pour-se-proteger": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.cnil.fr/fr/violation-de-donnees-sanction-5millions-france-travail": {
-  "fecha": "2026-12-27T04:59:14+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2145,7 +2145,7 @@
   "veces": 0
  },
  "https://www.toutsurmoneau.fr/": {
-  "fecha": "2026-12-27T02:58:11+00:00",
+  "fecha": "2026-12-29T02:01:12+00:00",
   "codigo": 502,
   "veces": 0
  },
