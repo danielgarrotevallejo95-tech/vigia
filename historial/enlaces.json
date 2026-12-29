@@ -59,6 +59,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://bazaarwatch.com/announcement/408127/creditaccess-grameen-limited-general-updates": {
+  "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://bellcrier.com/news/guitar-center-data-breach/": {
   "fecha": "2026-12-27T22:46:37+00:00",
   "codigo": 200,
@@ -96,6 +101,11 @@
  },
  "https://brechas.es/brecha/alpinestars-2026-12-22/": {
   "fecha": "2026-12-28T14:59:49+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/amadeus-2026-12-29/": {
+  "fecha": "2026-12-29T17:04:42+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -169,6 +179,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/ekp-2026-12-28/": {
+  "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/elejido-2026-12-19/": {
   "fecha": "2026-12-29T10:59:51+00:00",
   "codigo": 200,
@@ -186,6 +201,11 @@
  },
  "https://brechas.es/brecha/eventbrite-2026-12-21/": {
   "fecha": "2026-12-29T16:59:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/famicordon-2026-12-29/": {
+  "fecha": "2026-12-29T17:04:42+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -236,6 +256,16 @@
  },
  "https://brechas.es/brecha/iberia-2026-12-24/": {
   "fecha": "2026-12-28T01:22:33+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/impress-2026-12-29/": {
+  "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/kioskoymas-2026-12-29/": {
+  "fecha": "2026-12-29T17:04:42+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -296,6 +326,11 @@
  },
  "https://brechas.es/brecha/olivera-2026-12-22/": {
   "fecha": "2026-12-28T05:20:37+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/omnia-2026-12-29/": {
+  "fecha": "2026-12-29T17:04:42+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -439,6 +474,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://cadenaser.com/aragon/2026/12/29/el-ciberataque-a-la-dgt-paraliza-las-matriculaciones-y-en-pleno-cierre-del-ano-afecta-a-los-concesionarios-de-huesca-radio-huesca/": {
+  "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://cadenaser.com/euskadi/2026/12/17/seur-confirma-una-filtracion-de-datos-de-clientes-y-alerta-del-riesgo-de-estafas-con-falsos-mensajes-de-entrega-radio-bilbao/": {
   "fecha": "2026-12-29T13:10:18+00:00",
   "codigo": 200,
@@ -524,6 +564,21 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://datasport.com/en/cyberangriff": {
+  "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://docs.frappe.io/cloud/security-incident-2026-12-23": {
+  "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://docs.frappe.io/cloud/security-incident-2026-12-26": {
+  "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://e24.no/boers-og-finans/i/2v3zax/dnb-datter-rammet-av-datainnbrudd": {
   "fecha": "2026-12-28T08:08:46+00:00",
   "codigo": 200,
@@ -604,6 +659,21 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://fixer.co.jp/news/2026/12/2026_1224_001_information/": {
+  "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://fixer.co.jp/news/2026/12/2026_1225_001_information/": {
+  "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://frappe.io/blog/frappe-cloud/security-incident-23-12-2026": {
+  "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://frenchbreaches.com/alertes/bemove-figaro-cyberattaque-basware-fuite-donnees-bancaires-my32nyd9s249r4ja": {
   "fecha": "2026-12-29T16:59:02+00:00",
   "codigo": 200,
@@ -676,6 +746,11 @@
  },
  "https://gls-group.com/ES/es/gls-informa/avisos/aviso.html/": {
   "fecha": "2026-12-28T11:02:53+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://gujarati.indianexpress.com/files/indian-express-gujarati/media/files/2026/12/29/info-edge-cyber-2026-12-29-09-31-37.pdf": {
+  "fecha": "2026-12-29T17:04:42+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -764,6 +839,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://jysk.cz/b2b": {
+  "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_i_dostepnosci_uslug_miejskich.html": {
   "fecha": "2026-12-28T17:02:32+00:00",
   "codigo": 200,
@@ -846,6 +926,11 @@
  },
  "https://nltimes.nl/2026/12/22/dutch-law-firm-nautadutilh-hit-cyberattack-client-data-potentially-exposed": {
   "fecha": "2026-12-28T08:08:46+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://nsearchives.nseindia.com/corporate/BANDHANBNK_28122026233042_SE_Disclosure_CyberAttack_28122026_sd.pdf": {
+  "fecha": "2026-12-29T17:04:42+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1151,6 +1236,11 @@
  },
  "https://www.aragonhoy.es/vicepresidencia-presidencia-economia-justicia/consejos-direccion-general-consumidores-incidente-seguridad-endesa-103532": {
   "fecha": "2026-12-28T20:53:36+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.asiaone.com/singapore/action-for-aids-ransom-demand-data-breach": {
+  "fecha": "2026-12-29T17:04:42+00:00",
   "codigo": 200,
   "veces": 0
  },

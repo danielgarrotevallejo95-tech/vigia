@@ -2444,6 +2444,31 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Estado documentado",
+    "Situación oficial",
+    "Fuentes",
+    "Fecha de estado"
+   ],
+   "version": {
+    "resumen": "El Ministerio del Interior confirmó un incidente que provocó restricciones temporales de servicios digitales de la DGT.",
+    "estado": "La DGT coordina la recuperación progresiva con CCN y COCS y ha informado a las autoridades. No ha confirmado extracción de datos. El 29 Cadena SER informó de persistencia de dificultades en matriculaciones y gestiones relacionadas; sin fecha oficial de normalización.",
+    "oficial": "La DGT coordina la recuperación progresiva con CCN y COCS y ha informado a las autoridades. No ha confirmado extracción de datos. El 29 Cadena SER informó de persistencia de dificultades en matriculaciones y gestiones relacionadas; sin fecha oficial de normalización.",
+    "fuentes": [
+     "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./",
+     "https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones",
+     "https://www.rtve.es/noticias/20261224/dgt-amplia-plazos-tramites-telematicos-tras-ciberataque/17373605.shtml",
+     "https://cadenaser.com/aragon/2026/12/29/el-ciberataque-a-la-dgt-paraliza-las-matriculaciones-y-en-pleno-cierre-del-ano-afecta-a-los-concesionarios-de-huesca-radio-huesca/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "No consta alcance de datos. Se han comunicado limitaciones de miDGT, sede electrónica y trámites de matriculación. El 24 de diciembre se comunicó una ampliación de plazos de trámites con efecto desde el 22."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-090": [
@@ -3285,6 +3310,28 @@
     "fechaEstado": "2026-12-24",
     "exposicion": [
      "Identificación, contacto y contratación de servicios; se desconoce si incluye información clínica o de menores."
+    ],
+    "volumen": []
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Estado documentado",
+    "Fuentes",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Brechas.es recibió el 24 de diciembre el texto de un aviso de Sevibe Cells sobre una incidencia del día 8, con acceso potencial a información personal.",
+    "estado": "Según ese aviso, no consta uso indebido; no se ha localizado comunicación pública. El 29 se conoció otro aviso de Famicordon (Ivida), también del grupo FamiCord y con incidente fechado el 8; no está establecido si es el mismo episodio.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/sevibe-2026-12-24/",
+     "https://brechas.es/brecha/famicordon-2026-12-29/"
+    ],
+    "fechaEstado": "2026-12-24",
+    "exposicion": [
+     "Identificación, contacto y contratación de servicios; se desconoce si incluye información clínica o de menores. El aviso de Ivida menciona identificación, contacto y contratación, sin confirmar copia ni datos sanitarios."
     ],
     "volumen": []
    }
@@ -6425,6 +6472,380 @@
     "fechaEstado": "2026-12-28",
     "exposicion": [
      "Registros de retiradas y liquidaciones de enero a agosto de 2024 y algunas conversaciones de julio de 2025, que podrían contener datos de contacto escritos por usuarios. No se hallaron números de tarjeta, códigos ni contraseñas; sin prueba de publicación o mal uso ni cifra."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-249": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un aviso a hoteles recogido por brechas.es el 29 describe dos episodios de actividad sospechosa en iHotelier los días 24 y 27 de diciembre; distintos del incidente de septiembre.",
+    "estado": "Según el aviso, tráfico bloqueado el 24 y servidores aislados el 27; renovación de credenciales y corrección de fallos. No se localizó comunicado público.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/amadeus-2026-12-29/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Posibles datos de reservas y contacto de huéspedes. El aviso excluye información financiera, contraseñas, pasaportes y datos especialmente protegidos. Sin volumen ni países identificados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-250": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Según el aviso a clientes publicado por brechas.es, el 28 se produjo una extracción no autorizada de información de la base de datos.",
+    "estado": "Acceso bloqueado, claves y tokens de la plataforma anulados y servicio desconectado durante la investigación según dicho aviso.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/omnia-2026-12-29/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Nombres y correos de usuarios de las organizaciones; en el aviso de una organización, algunas conversaciones con el asistente Omnia Agent. No se conoce cifra ni alcance de otras conversaciones."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-251": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Brechas.es recibió el 29 una notificación a clientes sobre acceso no autorizado detectado el 16 de diciembre en una herramienta interna de informes.",
+    "estado": "Según el aviso, se bloqueó el acceso, renovaron credenciales y reforzó vigilancia con apoyo externo. Fecha exacta del envío desconocida.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/impress-2026-12-29/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Posible exposición de información básica de contacto, sin desglose ni cifra. Se excluyen historias clínicas, imágenes, escaneos, contraseñas y pagos según el aviso."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-252": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Brechas.es recibió el 29 un aviso sobre intrusión detectada el 27 en sistemas de suscripciones y facturación.",
+    "estado": "De acuerdo con el aviso, se bloqueó el acceso, revocaron credenciales y notificó a la AEPD. Fecha del correo no precisada.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/kioskoymas-2026-12-29/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Nombre, direcciones postal y electrónica; para facturas de 2026, NIF y empresa; en ciertos casos teléfono, fecha de nacimiento y sexo. Sin cifra ni confirmación de copia."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-253": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "EKP confirmó el 28 a DonostiTik un ciberataque del 21 contra un proveedor no identificado, que interrumpió la red Tritón de agua y electricidad de puertos deportivos.",
+    "estado": "Se permite utilizar las torretas sin tarjeta mientras dure la incidencia; sin fecha de recuperación. El proveedor avisó el 22.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.donostitik.com/ekp-confirma-que-un-ciberataque-provoco-la-caida-de-la-red-triton-en-los-puertos-deportivos-vascos/",
+     "https://brechas.es/brecha/ekp-2026-12-28/"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "No hay confirmación de acceso a datos personales; EKP ha solicitado información al proveedor."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-254": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Phoenix Contact confirmó un ataque del 26 de diciembre, extracción de datos y desconexión preventiva de parte de sus sistemas informáticos.",
+    "estado": "Investigación con especialistas externos y medidas de protección. No se ha confirmado despliegue de ransomware ni impacto en productos industriales.",
+    "oficial": "Investigación con especialistas externos y medidas de protección. No se ha confirmado despliegue de ransomware ni impacto en productos industriales.",
+    "fuentes": [
+     "https://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact",
+     "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Extracción confirmada; contenido y volumen en investigación. No está confirmado qué datos de clientes se vieron afectados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-255": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Campus France informó de una intrusión a través del contratista técnico de France Alumni entre el 17 y el 20, con extracción de información de miembros.",
+    "estado": "Vulnerabilidades corregidas, accesos técnicos renovados y plataforma restablecida el 28.",
+    "oficial": "Vulnerabilidades corregidas, accesos técnicos renovados y plataforma restablecida el 28.",
+    "fuentes": [
+     "https://www.campusfrance.org/fr/incident-de-securite-france-alumni-information-sur-vos-donnees-personnelles",
+     "https://www.cyberattaque.org/campus-france-alumni-cyberattaque/"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Identidad y en ocasiones nacimiento para muchos afectados; para otros, contacto y contraseñas protegidas mediante hash insuficiente. Los 687.000 miembros de la red no representan la cifra de afectados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-256": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Datasport confirmó una intrusión el 28 con copia de registros de inscripciones deportivas y de su base myDS. Es distinta del incidente de enero de 2024.",
+    "estado": "Portal de inscripción temporalmente desconectado; investigación externa, denuncia y comunicación a la autoridad suiza de protección de datos.",
+    "oficial": "Portal de inscripción temporalmente desconectado; investigación externa, denuncia y comunicación a la autoridad suiza de protección de datos.",
+    "fuentes": [
+     "https://datasport.com/en/cyberangriff",
+     "https://www.swissinfo.ch/eng/various/over-a-million-records-stolen-from-datasport/92608758"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Más de un millón de entradas en myDS y aproximadamente 100.000 inscripciones, conjuntos distintos y potencialmente solapados; contacto, datos demográficos, detalles de competición y respuestas a organizadores. Quedan fuera tarjetas y credenciales de acceso."
+    ],
+    "volumen": [
+     [
+      1000000,
+      "registros"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-257": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Frappe confirmó una intrusión en su infraestructura cloud el 23, actualizada el 28, con obtención de credenciales de miles de sitios de clientes.",
+    "estado": "Contención, restricciones de acceso, revocación y rotación de credenciales, correcciones y avisos. Investigación continúa.",
+    "oficial": "Contención, restricciones de acceso, revocación y rotación de credenciales, correcciones y avisos. Investigación continúa.",
+    "fuentes": [
+     "https://docs.frappe.io/cloud/security-incident-2026-12-23",
+     "https://frappe.io/blog/frappe-cloud/security-incident-23-12-2026"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Credenciales de integraciones, tokens de GitHub y claves de cifrado de miles de sitios y equipos; no se puede descartar lectura de datos de negocio. No se ha encontrado ransomware o borrado de bases de datos. Sin cifra exacta."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-258": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Frappe informó de otra intrusión detectada el 27, con control no autorizado de un servidor en Virginia desde el 26. No ha establecido conexión con su incidente del 23.",
+    "estado": "Servidor retirado, sitios activos migrados y restaurados el 28; aviso a equipos de otros servidores con claves potencialmente expuestas.",
+    "oficial": "Servidor retirado, sitios activos migrados y restaurados el 28; aviso a equipos de otros servidores con claves potencialmente expuestas.",
+    "fuentes": [
+     "https://docs.frappe.io/cloud/security-incident-2026-12-26"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Posibles contraseñas y claves alojadas en ese servidor, y datos de sitios que pudieron consultarse o copiarse; sin cifras ni exfiltración de datos de negocio confirmadas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-259": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "En comunicación bursátil fechada el 28, Info Edge notificó accesos no autorizados en la plataforma matrimonial Jeevansathi y en la filial de selección Zwayam. No establece una causa común.",
+    "estado": "Ambas plataformas operan normalmente; correcciones y comunicación a CERT-In en curso. No se informa impacto material ni en Naukri.",
+    "oficial": "Ambas plataformas operan normalmente; correcciones y comunicación a CERT-In en curso. No se informa impacto material ni en Naukri.",
+    "fuentes": [
+     "https://gujarati.indianexpress.com/files/indian-express-gujarati/media/files/2026/12/29/info-edge-cyber-2026-12-29-09-31-37.pdf",
+     "https://www.financialexpress.com/business/industry-info-edge-flags-cybersecurity-incidents-at-jeevansathi-zwayam-says-no-impact-on-naukri-4421208/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Naturaleza de información y alcance pendientes de evaluación; esas plataformas no almacenan datos bancarios o de tarjetas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-260": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Declaración a la bolsa india fechada el 28 comunica la detección de un incidente ese mismo día.",
+    "estado": "Evaluación inicial sin impacto en continuidad; servicios bancarios, digitales y pagos operativos. Investigación y medidas correctoras.",
+    "oficial": "Evaluación inicial sin impacto en continuidad; servicios bancarios, digitales y pagos operativos. Investigación y medidas correctoras.",
+    "fuentes": [
+     "https://nsearchives.nseindia.com/corporate/BANDHANBNK_28122026233042_SE_Disclosure_CyberAttack_28122026_sd.pdf"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "No se especifica acceso ni extracción de información o volumen."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-261": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La entidad de microfinanzas comunicó a las bolsas indias la detección de un incidente el 28.",
+    "estado": "Según la declaración reproducida por BazaarWatch, evaluación inicial sin impacto financiero en la entidad o sus clientes y operaciones normales.",
+    "oficial": null,
+    "fuentes": [
+     "https://bazaarwatch.com/announcement/408127/creditaccess-grameen-limited-general-updates",
+     "https://www.moneycontrol.com/news/business/markets/creditaccess-grameen-bandhan-bank-info-edge-shares-under-pressure-after-flagging-cybersecurity-incidents-here-s-what-companies-said-14112896.html"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "No se ha especificado afectación de datos, sistemas concretos ni cifra."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-262": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "ESMT comunicó en su web una intrusión en parte de sus sistemas y confirmó afectación de cierta información tras investigarla.",
+    "estado": "Controles de riesgo y medidas de protección reforzadas. Pendiente conocer contenido y alcance.",
+    "oficial": "Controles de riesgo y medidas de protección reforzadas. Pendiente conocer contenido y alcance.",
+    "fuentes": [
+     "https://www.esmt.com.tw/en/press-room/2026122602"
+    ],
+    "fechaEstado": "2026-12-26",
+    "exposicion": [
+     "Datos comprometidos confirmados por la compañía; sin desglose ni volumen; no se valida la afirmación de terceros sobre el alcance."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-263": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "FIXER comunicó accesos externos no autorizados a herramientas de informes de cloud.config y al entorno GaiXer, con actualización el 25.",
+    "estado": "Herramientas suspendidas y controles revisados. Se investiga si otros accesos a Azure guardan relación; no se confirmó acceso indebido a la infraestructura de producción GaiXer en los registros revisados.",
+    "oficial": "Herramientas suspendidas y controles revisados. Se investiga si otros accesos a Azure guardan relación; no se confirmó acceso indebido a la infraestructura de producción GaiXer en los registros revisados.",
+    "fuentes": [
+     "https://fixer.co.jp/news/2026/12/2026_1224_001_information/",
+     "https://fixer.co.jp/news/2026/12/2026_1225_001_information/"
+    ],
+    "fechaEstado": "2026-12-25",
+    "exposicion": [
+     "Se obtuvo una lista del entorno de desarrollo: 84 registros con correo de empleados y 918 datos de prueba no vinculados a personas concretas. También hay indicios de lectura de informes y proyectos; alcance de clientes por determinar."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-264": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La organización informó el 29 de una amenaza de extorsión recibida el 28 que afirma extracción no autorizada de datos de servicios de pruebas.",
+    "estado": "Investigación con proveedor y notificaciones a policía, agencia de enfermedades transmisibles y Ministerio de Salud. Comienza aviso a clientes potencialmente afectados.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.straitstimes.com/singapore/test-results-sexual-history-potentially-extracted-in-data-breach-says-action-for-aids-singapore",
+     "https://www.asiaone.com/singapore/action-for-aids-ransom-demand-data-breach"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Posible información de salud y datos de registro. No se ha confirmado la extracción ni el volumen alegado."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-265": [
+  {
+   "fecha": "2026-12-29",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "JYSK notificó una intrusión del 2 de diciembre en su tienda B2B. Avisos previos en España y nuevos detalles de Chequia y Eslovaquia el 29 corresponden al mismo segmento y fecha.",
+    "estado": "Acceso al área afectada bloqueado, autoridades informadas y contacto directo con clientes. Resto de tienda no afectado según portavoz.",
+    "oficial": "Acceso al área afectada bloqueado, autoridades informadas y contacto directo con clientes. Resto de tienda no afectado según portavoz.",
+    "fuentes": [
+     "https://jysk.cz/b2b",
+     "https://www.novinky.cz/clanek/ekonomika-hackeri-se-mohli-dostat-k-nekterym-udajum-klientu-spolecnosti-jysk-40615936",
+     "https://www.teraz.sk/najnovsie/firma-jysk-zaznamenala-bezpecnostny-in/1018687-clanok.html",
+     "https://www.redeszone.net/noticias/seguridad/incidente-seguridad-jysk-clientes-empresas/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Contacto y copias de facturas de clientes empresa. Sin cifra consolidada; alcance español no precisado."
     ],
     "volumen": []
    }
