@@ -130,7 +130,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/beneste-2026-12-27/": {
-  "fecha": "2026-12-27T17:10:00+00:00",
+  "fecha": "2026-12-29T19:05:28+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -245,7 +245,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/hornby-2026-12-26/": {
-  "fecha": "2026-12-27T17:10:00+00:00",
+  "fecha": "2026-12-29T19:05:28+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -495,7 +495,7 @@
   "veces": 0
  },
  "https://cash.nl/knowledge/datalek-bij-een-server-van-microloon-en-cashlonen": {
-  "fecha": "2026-12-27T17:10:00+00:00",
+  "fecha": "2026-12-29T19:05:28+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -560,7 +560,7 @@
   "veces": 0
  },
  "https://datalekradar.nl/datalek/Visma-Cash": {
-  "fecha": "2026-12-27T17:10:00+00:00",
+  "fecha": "2026-12-29T19:05:28+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -700,7 +700,7 @@
   "veces": 0
  },
  "https://frenchbreaches.com/alertes/seine-saint-denis-piratage-vol-donnees-aides-sociales-isoskele-la-poste-my0c40klgaetolz7nk": {
-  "fecha": "2026-12-27T17:10:00+00:00",
+  "fecha": "2026-12-29T19:05:28+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1369,6 +1369,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.campusfrance.org/fr/incident-de-securite-france-alumni-information-sur-vos-donnees-personnelles": {
+  "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html": {
   "fecha": "2026-12-28T20:53:36+00:00",
   "codigo": 0,
@@ -1494,6 +1499,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.cyberattaque.org/campus-france-alumni-cyberattaque/": {
+  "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/": {
   "fecha": "2026-12-28T07:40:47+00:00",
   "codigo": 200,
@@ -1536,6 +1546,11 @@
  },
  "https://www.digital.go.jp/press/20261225_01/FAQ": {
   "fecha": "2026-12-27T18:55:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.donostitik.com/ekp-confirma-que-un-ciberataque-provoco-la-caida-de-la-red-triton-en-los-puertos-deportivos-vascos/": {
+  "fecha": "2026-12-29T19:05:28+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1604,6 +1619,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.esmt.com.tw/en/press-room/2026122602": {
+  "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://www.europapress.es/economia/finanzas-00340/noticia-occident-sufre-acceso-no-autorizado-datos-personales-tipos-poliza-contratados-20261222132007.html": {
   "fecha": "2026-12-28T13:16:15+00:00",
   "codigo": 403,
@@ -1642,6 +1662,11 @@
  "https://www.fidelity.co.uk/customer-communication/": {
   "fecha": "2026-12-28T13:16:15+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.financialexpress.com/business/industry-info-edge-flags-cybersecurity-incidents-at-jeevansathi-zwayam-says-no-impact-on-naukri-4421208/": {
+  "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update": {
@@ -1959,6 +1984,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.moneycontrol.com/news/business/markets/creditaccess-grameen-bandhan-bank-info-edge-shares-under-pressure-after-flagging-cybersecurity-incidents-here-s-what-companies-said-14112896.html": {
+  "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740": {
   "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
@@ -1986,6 +2016,11 @@
  },
  "https://www.nice.aeroport.fr/en/news/notice-of-data-breach-involving-a-third-party-service-provider": {
   "fecha": "2026-12-27T18:55:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.novinky.cz/clanek/ekonomika-hackeri-se-mohli-dostat-k-nekterym-udajum-klientu-spolecnosti-jysk-40615936": {
+  "fecha": "2026-12-29T19:05:28+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2034,6 +2069,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact": {
+  "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 0,
+  "veces": 0
+ },
  "https://www.proximus.com/news/2026/202612-news-incident-related-to-certain-customer-data.html": {
   "fecha": "2026-12-27T20:47:05+00:00",
   "codigo": 200,
@@ -2061,6 +2101,11 @@
  },
  "https://www.red.es/es/actualidad/noticias/comunicado_institucional": {
   "fecha": "2026-12-29T14:59:49+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.redeszone.net/noticias/seguridad/incidente-seguridad-jysk-clientes-empresas/": {
+  "fecha": "2026-12-29T19:05:28+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2284,6 +2329,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/": {
+  "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
   "fecha": "2026-12-29T07:32:04+00:00",
   "codigo": 200,
@@ -2319,6 +2369,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.straitstimes.com/singapore/test-results-sexual-history-potentially-extracted-in-data-breach-says-action-for-aids-singapore": {
+  "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.suntory.co.jp/note/detail/261223_008220.html": {
   "fecha": "2026-12-28T14:59:49+00:00",
   "codigo": 403,
@@ -2334,8 +2389,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.swissinfo.ch/eng/various/over-a-million-records-stolen-from-datasport/92608758": {
+  "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.swissinfo.ch/fre/la-ville-de-lausanne-vis%C3%A9e-par-une-attaque-informatique/92606354": {
   "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.teraz.sk/najnovsie/firma-jysk-zaznamenala-bezpecnostny-in/1018687-clanok.html": {
+  "fecha": "2026-12-29T19:05:28+00:00",
   "codigo": 200,
   "veces": 0
  },

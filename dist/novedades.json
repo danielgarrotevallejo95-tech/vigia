@@ -17,6 +17,15 @@
   ],
   "avisos": [
     {
+      "fuente": "The Record",
+      "url": "https://therecord.media/starlink-hack-vienna-students",
+      "titulo": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "fecha": "2026-12-29T16:45:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "two vienna students hacked a starlink dish netting 100 000 spacex bounty-2026-12-29"
+    },
+    {
       "fuente": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
       "titulo": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -3248,19 +3257,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-29T17:04:42+00:00",
+  "sincronizado": "2026-12-29T19:05:28+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-29T17:04:42+00:00",
-    "RedesZone": "2026-12-29T17:04:42+00:00",
-    "Infosecurity Magazine": "2026-12-29T17:04:42+00:00",
-    "Security.NL": "2026-12-29T17:04:42+00:00",
-    "CCB Bélgica": "2026-12-29T17:04:42+00:00",
-    "Have I Been Pwned": "2026-12-29T17:04:42+00:00",
-    "brechas.es": "2026-12-29T17:04:42+00:00",
+    "Xataka": "2026-12-29T19:05:28+00:00",
+    "RedesZone": "2026-12-29T19:05:28+00:00",
+    "Infosecurity Magazine": "2026-12-29T19:05:28+00:00",
+    "Security.NL": "2026-12-29T19:05:28+00:00",
+    "CCB Bélgica": "2026-12-29T19:05:28+00:00",
+    "Have I Been Pwned": "2026-12-29T19:05:28+00:00",
+    "brechas.es": "2026-12-29T19:05:28+00:00",
     "INCIBE-CERT": "2026-12-29T16:59:01+00:00",
-    "INCIBE Ciudadanía": "2026-12-29T17:04:42+00:00",
-    "The Record": "2026-12-29T17:04:42+00:00",
-    "BleepingComputer": "2026-12-29T17:04:42+00:00",
-    "SecurityWeek": "2026-12-29T17:04:42+00:00"
+    "INCIBE Ciudadanía": "2026-12-29T19:05:28+00:00",
+    "The Record": "2026-12-29T19:05:28+00:00",
+    "BleepingComputer": "2026-12-29T19:05:28+00:00",
+    "SecurityWeek": "2026-12-29T19:05:28+00:00"
   }
 }
