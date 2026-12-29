@@ -909,6 +909,11 @@
   "fuente": "The Record",
   "titulo": "British tax agency was hacked and never told 8.5 million people their data was stolen"
  },
+ "https://therecord.media/citrix-cyberattack-breach-cloud": {
+  "fecha": "2026-12-29T13:30:00+00:00",
+  "fuente": "The Record",
+  "titulo": "Citrix says breach exposed customers’ device management credentials"
+ },
  "https://therecord.media/cyberattack-disrupts-access-to-science-journals": {
   "fecha": "2026-12-28T18:59:00+00:00",
   "fuente": "The Record",
@@ -983,6 +988,11 @@
   "fecha": "2026-12-22T15:30:00+00:00",
   "fuente": "The Record",
   "titulo": "USPS says it contained cyberattack after finding suspicious activity on servers"
+ },
+ "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach": {
+  "fecha": "2026-12-29T13:27:00+00:00",
+  "fuente": "The Record",
+  "titulo": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach"
  },
  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": {
   "fecha": "2026-12-18T08:13:51+00:00",
