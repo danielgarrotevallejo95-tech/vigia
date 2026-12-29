@@ -16,6 +16,24 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "titulo": "Red Hat takes Ansible Galaxy offline following security breach",
+      "fecha": "2026-12-29T12:28:42+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "red hat takes ansible galaxy offline following security breach-2026-12-29"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967811/Gestolen+gegevens+van+leden+Belgische+politieke+partij+MR+online+gelekt",
+      "titulo": "Gestolen gegevens van leden Belgische politieke partij MR online gelekt",
+      "fecha": "2026-12-29T12:24:15+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "gestolen gegevens van leden belgische politieke partij mr online gelekt-2026-12-29"
+    },
+    {
       "fuente": "SecurityWeek",
       "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
       "titulo": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
@@ -59,6 +77,105 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "citrix discloses breach urges customers to rotate credentials-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/teruel-2026-12-23/",
+      "titulo": "Brecha en Teruel Contigo, la aplicación del Ayuntamiento de Teruel",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "brecha en teruel contigo la aplicación del ayuntamiento de teruel-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/secureholiday-2026-07-15/",
+      "titulo": "Robo de reservas de campings de España, Francia e Italia en Secureholiday",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "robo de reservas de campings de españa francia e italia en secureholiday-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/omnia-2026-12-29/",
+      "titulo": "Descarga de datos de los usuarios de Omnia, una herramienta de marketing con IA",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "descarga de datos de los usuarios de omnia una herramienta de marketing con ia-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/mcgrawhill-2026-04-16/",
+      "titulo": "Filtración de 13,5 millones de cuentas de la editorial McGraw Hill",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "filtración de 13 5 millones de cuentas de la editorial mcgraw hill-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/kioskoymas-2026-12-29/",
+      "titulo": "Acceso a datos de suscriptores de Kiosko y Más, la plataforma de prensa digital",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de suscriptores de kiosko y más la plataforma de prensa digital-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/impress-2026-12-29/",
+      "titulo": "Acceso a una herramienta interna de Impress, la cadena de clínicas de ortodoncia",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a una herramienta interna de impress la cadena de clínicas de ortodoncia-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/fundingbox-2026-12-28/",
+      "titulo": "Posible robo de datos de FundingBox, gestora de ayudas europeas para empresas emergentes",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "posible robo de datos de fundingbox gestora de ayudas europeas para empresas emergentes-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/famicordon-2026-12-29/",
+      "titulo": "Incidente de seguridad en el banco de cordón umbilical Famicordon (Ivida)",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "incidente de seguridad en el banco de cordón umbilical famicordon ivida-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/ekp-2026-12-28/",
+      "titulo": "Ciberataque a un proveedor de los puertos deportivos vascos",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a un proveedor de los puertos deportivos vascos-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/amadeus-2026-12-29/",
+      "titulo": "Acceso a reservas de hoteles en iHotelier, la plataforma de Amadeus",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a reservas de hoteles en ihotelier la plataforma de amadeus-2026-12-29"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/amadeus-2026-10-30/",
+      "titulo": "Acceso a reservas de varias aerolíneas en los sistemas de Amadeus",
+      "fecha": "2026-12-29T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a reservas de varias aerolíneas en los sistemas de amadeus-2026-12-29"
     },
     {
       "fuente": "BleepingComputer",
@@ -362,6 +479,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/videoedicion-2026-12-20/",
+      "titulo": "Intrusión en el foro videoedicion.org, sin robo de datos confirmado",
+      "fecha": "2026-12-27T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "intrusión en el foro videoedicion org sin robo de datos confirmado-2026-12-27"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/hornby-2026-12-26/",
       "titulo": "Descarga de datos de clientes de Hornby y Electrotren a través de Yotpo",
       "fecha": "2026-12-27T00:00:00+00:00",
@@ -431,15 +557,6 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "si eres cliente de iberia o ikea ojo en navidad ambos ciberataques han dejado datos personales expuestos-2026-12-26"
-    },
-    {
-      "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/videoedicion-2026-12-20/",
-      "titulo": "Intrusión en el foro videoedicion.org, sin robo de datos confirmado",
-      "fecha": "2026-12-26T00:00:00+00:00",
-      "categoria": "Datos",
-      "pendiente": false,
-      "grupo": "intrusión en el foro videoedicion org sin robo de datos confirmado-2026-12-26"
     },
     {
       "fuente": "brechas.es",
@@ -3085,19 +3202,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-29T10:59:50+00:00",
+  "sincronizado": "2026-12-29T13:10:14+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-29T10:59:50+00:00",
-    "RedesZone": "2026-12-29T10:59:50+00:00",
-    "Infosecurity Magazine": "2026-12-29T10:59:50+00:00",
-    "Security.NL": "2026-12-29T10:59:50+00:00",
-    "CCB Bélgica": "2026-12-29T10:59:50+00:00",
-    "Have I Been Pwned": "2026-12-29T10:59:50+00:00",
-    "brechas.es": "2026-12-29T10:59:50+00:00",
-    "INCIBE-CERT": "2026-12-29T10:59:50+00:00",
-    "INCIBE Ciudadanía": "2026-12-29T10:59:50+00:00",
-    "The Record": "2026-12-29T10:59:50+00:00",
-    "BleepingComputer": "2026-12-29T10:59:50+00:00",
-    "SecurityWeek": "2026-12-29T10:59:50+00:00"
+    "Xataka": "2026-12-29T13:10:14+00:00",
+    "RedesZone": "2026-12-29T13:10:14+00:00",
+    "Infosecurity Magazine": "2026-12-29T13:10:14+00:00",
+    "Security.NL": "2026-12-29T13:10:14+00:00",
+    "CCB Bélgica": "2026-12-29T13:10:14+00:00",
+    "Have I Been Pwned": "2026-12-29T13:10:14+00:00",
+    "brechas.es": "2026-12-29T13:10:14+00:00",
+    "INCIBE-CERT": "2026-12-29T13:10:14+00:00",
+    "INCIBE Ciudadanía": "2026-12-29T13:10:14+00:00",
+    "The Record": "2026-12-29T13:10:14+00:00",
+    "BleepingComputer": "2026-12-29T13:10:14+00:00",
+    "SecurityWeek": "2026-12-29T13:10:14+00:00"
   }
 }

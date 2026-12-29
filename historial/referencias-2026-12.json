@@ -39,6 +39,16 @@
   "fuente": "brechas.es",
   "titulo": "Posible exposición de datos de proveedores de Alstom"
  },
+ "https://brechas.es/brecha/amadeus-2026-10-30/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a reservas de varias aerolíneas en los sistemas de Amadeus"
+ },
+ "https://brechas.es/brecha/amadeus-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a reservas de hoteles en iHotelier, la plataforma de Amadeus"
+ },
  "https://brechas.es/brecha/apartamentos3000-2026-12-22/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -239,6 +249,11 @@
   "fuente": "brechas.es",
   "titulo": "Copia de datos de familias de los comedores escolares de Ecoarrels"
  },
+ "https://brechas.es/brecha/ekp-2026-12-28/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a un proveedor de los puertos deportivos vascos"
+ },
  "https://brechas.es/brecha/elejido-2026-12-19/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -274,6 +289,11 @@
   "fuente": "brechas.es",
   "titulo": "Ciberataque a las reservas de la agencia de viajes Exoticca"
  },
+ "https://brechas.es/brecha/famicordon-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Incidente de seguridad en el banco de cordón umbilical Famicordon (Ivida)"
+ },
  "https://brechas.es/brecha/fideltour-2026-12-23/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -308,6 +328,11 @@
   "fecha": "2026-12-28T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de empresas que usan Freshdesk"
+ },
+ "https://brechas.es/brecha/fundingbox-2026-12-28/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Posible robo de datos de FundingBox, gestora de ayudas europeas para empresas emergentes"
  },
  "https://brechas.es/brecha/gls-2026-12-18/": {
   "fecha": "2026-12-19T00:00:00+00:00",
@@ -384,6 +409,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de clientes de IKEA en España a través de Yotpo"
  },
+ "https://brechas.es/brecha/impress-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a una herramienta interna de Impress, la cadena de clínicas de ortodoncia"
+ },
  "https://brechas.es/brecha/indra-2026-07-01/": {
   "fecha": "2026-12-26T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -403,6 +433,11 @@
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Notas de una oposición que revelaban la discapacidad"
+ },
+ "https://brechas.es/brecha/kioskoymas-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de suscriptores de Kiosko y Más, la plataforma de prensa digital"
  },
  "https://brechas.es/brecha/kutxabank-2026-12-21/": {
   "fecha": "2026-12-21T00:00:00+00:00",
@@ -438,6 +473,11 @@
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de clientes de Mapfre con claves de corredurías"
+ },
+ "https://brechas.es/brecha/mcgrawhill-2026-04-16/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Filtración de 13,5 millones de cuentas de la editorial McGraw Hill"
  },
  "https://brechas.es/brecha/mgs-2026-03-09/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -508,6 +548,11 @@
   "fecha": "2026-12-26T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ciberataque a la web de L’Olivera con posible acceso a datos de clientes"
+ },
+ "https://brechas.es/brecha/omnia-2026-12-29/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Descarga de datos de los usuarios de Omnia, una herramienta de marketing con IA"
  },
  "https://brechas.es/brecha/ont-2026-12-11/": {
   "fecha": "2026-12-22T00:00:00+00:00",
@@ -609,6 +654,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de clientes de Scicon Sports a través de un proveedor"
  },
+ "https://brechas.es/brecha/secureholiday-2026-07-15/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de reservas de campings de España, Francia e Italia en Secureholiday"
+ },
  "https://brechas.es/brecha/sevibe-2026-12-24/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -648,6 +698,11 @@
   "fecha": "2026-12-26T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ataque de ransomware al Ayuntamiento de Telde"
+ },
+ "https://brechas.es/brecha/teruel-2026-12-23/": {
+  "fecha": "2026-12-29T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Brecha en Teruel Contigo, la aplicación del Ayuntamiento de Teruel"
  },
  "https://brechas.es/brecha/thatsenglish-2026-12-19/": {
   "fecha": "2026-12-20T00:00:00+00:00",
@@ -750,7 +805,7 @@
   "titulo": "Robo de datos de reservas de Vértice Hoteles en un proveedor"
  },
  "https://brechas.es/brecha/videoedicion-2026-12-20/": {
-  "fecha": "2026-12-26T00:00:00+00:00",
+  "fecha": "2026-12-27T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Intrusión en el foro videoedicion.org, sin robo de datos confirmado"
  },
@@ -1038,6 +1093,11 @@
   "fecha": "2026-12-18T22:41:27+00:00",
   "fuente": "BleepingComputer",
   "titulo": "Quest Diagnostics breach exposes health data of 2.45 million patients"
+ },
+ "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/": {
+  "fecha": "2026-12-29T12:28:42+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Red Hat takes Ansible Galaxy offline following security breach"
  },
  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": {
   "fecha": "2026-12-17T19:24:00+00:00",
@@ -1348,6 +1408,11 @@
   "fecha": "2026-12-29T10:01:00+00:00",
   "fuente": "Security.NL",
   "titulo": "Citrix gehackt via Apache-lek, gevoelige gegevens van klanten gestolen"
+ },
+ "https://www.security.nl/posting/967811/Gestolen+gegevens+van+leden+Belgische+politieke+partij+MR+online+gelekt": {
+  "fecha": "2026-12-29T12:24:15+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Gestolen gegevens van leden Belgische politieke partij MR online gelekt"
  },
  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
   "fecha": "2026-12-22T12:26:58+00:00",
