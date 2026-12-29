@@ -17,6 +17,33 @@
   "avisos": [
     {
       "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "titulo": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "fecha": "2026-12-29T10:50:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "citrix cloud service hacked via known apache vulnerability-2026-12-29"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen",
+      "titulo": "Citrix gehackt via Apache-lek, gevoelige gegevens van klanten gestolen",
+      "fecha": "2026-12-29T10:01:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "citrix gehackt via apache lek gevoelige gegevens van klanten gestolen-2026-12-29"
+    },
+    {
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
+      "titulo": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
+      "fecha": "2026-12-29T09:27:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "madrid tiene un plan de 878 millones de euros para digitalizar su administración más ia menos papeleo y un escudo contra ciberataques-2026-12-29"
+    },
+    {
+      "fuente": "SecurityWeek",
       "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
       "titulo": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
       "fecha": "2026-12-29T08:22:46+00:00",
@@ -3058,19 +3085,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-29T09:06:07+00:00",
+  "sincronizado": "2026-12-29T10:59:50+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-29T09:06:07+00:00",
-    "RedesZone": "2026-12-29T09:06:07+00:00",
-    "Infosecurity Magazine": "2026-12-29T09:06:07+00:00",
-    "Security.NL": "2026-12-29T09:06:07+00:00",
-    "CCB Bélgica": "2026-12-29T09:06:07+00:00",
-    "Have I Been Pwned": "2026-12-29T09:06:07+00:00",
-    "brechas.es": "2026-12-29T09:06:07+00:00",
-    "INCIBE-CERT": "2026-12-29T09:06:07+00:00",
-    "INCIBE Ciudadanía": "2026-12-29T09:06:07+00:00",
-    "The Record": "2026-12-29T09:06:07+00:00",
-    "BleepingComputer": "2026-12-29T09:06:07+00:00",
-    "SecurityWeek": "2026-12-29T09:06:07+00:00"
+    "Xataka": "2026-12-29T10:59:50+00:00",
+    "RedesZone": "2026-12-29T10:59:50+00:00",
+    "Infosecurity Magazine": "2026-12-29T10:59:50+00:00",
+    "Security.NL": "2026-12-29T10:59:50+00:00",
+    "CCB Bélgica": "2026-12-29T10:59:50+00:00",
+    "Have I Been Pwned": "2026-12-29T10:59:50+00:00",
+    "brechas.es": "2026-12-29T10:59:50+00:00",
+    "INCIBE-CERT": "2026-12-29T10:59:50+00:00",
+    "INCIBE Ciudadanía": "2026-12-29T10:59:50+00:00",
+    "The Record": "2026-12-29T10:59:50+00:00",
+    "BleepingComputer": "2026-12-29T10:59:50+00:00",
+    "SecurityWeek": "2026-12-29T10:59:50+00:00"
   }
 }
