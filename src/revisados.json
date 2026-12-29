@@ -3440,8 +3440,8 @@
   },
   {
     "id": "VG-143",
-    "revision": "2026-12-26",
-    "entidad": "Basware · Ramirent, ENGIE Bélgica y Bemove",
+    "revision": "2026-12-29",
+    "entidad": "Basware · Ramirent, ENGIE Bélgica, Bemove, GEODIS, Equans y administraciones finlandesas",
     "slug": "basware",
     "dominio": "basware.com",
     "pais": "FI",
@@ -3451,11 +3451,13 @@
     "fase": "En investigación",
     "grado": "confirmado",
     "categorias": [
-      "corporativo"
+      "corporativo",
+      "contacto",
+      "financiero"
     ],
     "resumen": "Ramirent comunicó que su proveedor de facturación Basware había informado el 21 de diciembre de acceso no autorizado a datos de clientes. ENGIE Bélgica confirma que el incidente del proveedor ocurrió el 18; Bemove avisó a socios según FrenchBreaches.",
-    "estado": "El 24 Ramirent confirmó que se afectó una cantidad muy limitada de información empresarial propia, sin cambios detectados ni indicios de uso indebido. ENGIE restableció la facturación Peppol el 24 y analiza si sus clientes están afectados; Bemove investiga posible exposición.",
-    "datos": "Alcance general de Basware no cuantificado. Ramirent excluye su maestro de proveedores del servidor afectado; no detalla los registros implicados. ENGIE: alcance de datos por determinar. Bemove: posible información profesional, facturas, pedidos y cuentas bancarias según registro especializado, no confirmación directa.",
+    "estado": "El 24 Ramirent confirmó que se afectó una cantidad muy limitada de información empresarial propia, sin cambios detectados ni indicios de uso indebido. ENGIE restableció la facturación Peppol el 24 y analiza si sus clientes están afectados; Bemove investiga posible exposición. GEODIS reforzó los controles de pago tras confirmación de extracción de sus datos el 24 según aviso recogido por FrenchBreaches el 28. Equans Belux investiga posible exposición y Hämeenlinna comunica retrasos en pagos el 28.",
+    "datos": "Alcance general de Basware no cuantificado. Ramirent excluye su maestro de proveedores del servidor afectado; no detalla los registros implicados. ENGIE: alcance de datos por determinar. Bemove: posible información profesional, facturas, pedidos y cuentas bancarias según registro especializado, no confirmación directa. GEODIS: posible contacto de socios, datos bancarios y facturación, sin identificación individual; Equans: datos de proveedores y clientes potencialmente afectados. Hämeenlinna: facturas, proveedores y posibles datos personales en anexos, sin alcance confirmado.",
     "consejo": "Confirma por un contacto conocido cualquier cambio de cuenta de pago.",
     "fuentes": [
       [
@@ -3472,6 +3474,21 @@
         "FrenchBreaches",
         "Registro especializado",
         "https://frenchbreaches.com/alertes/bemove-figaro-cyberattaque-basware-fuite-donnees-bancaires-my32nyd9s249r4ja"
+      ],
+      [
+        "FrenchBreaches - GEODIS",
+        "Registro especializado",
+        "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj"
+      ],
+      [
+        "Equans Belux",
+        "Entidad",
+        "https://www.equans.be/en/basware-security-incident"
+      ],
+      [
+        "Ciudad de Hämeenlinna",
+        "Entidad",
+        "https://www.hameenlinna.fi/en/Latest%20news/city-of-hameenlinna-investigates-impact-of-basware-data-breach/"
       ]
     ],
     "cifra": null,
@@ -3500,9 +3517,41 @@
         "Tecnología",
         "FR",
         "Entidad vinculada al proveedor"
+      ],
+      [
+        "geodis",
+        "GEODIS",
+        "geodis.com",
+        "Logística",
+        "FR",
+        "Entidad vinculada al proveedor"
+      ],
+      [
+        "equans-be",
+        "Equans Belux",
+        "equans.be",
+        "Servicios empresariales",
+        "BE",
+        "Entidad vinculada al proveedor"
+      ],
+      [
+        "hameenlinna",
+        "Ciudad de Hämeenlinna",
+        "hameenlinna.fi",
+        "Administración pública",
+        "FI",
+        "Entidad vinculada al proveedor"
+      ],
+      [
+        "provincia",
+        "Provincia Oy",
+        "provincia.fi",
+        "Servicios empresariales",
+        "FI",
+        "Entidad vinculada al proveedor"
       ]
     ],
-    "fechaEstado": "2026-12-25",
+    "fechaEstado": "2026-12-28",
     "hito": {
       "fecha": "2026-12-21",
       "titulo": "Aviso del proveedor",
@@ -3511,7 +3560,8 @@
     "inicio": "2026-12-18",
     "precision": "Día",
     "areas": [
-      "BE"
+      "BE",
+      "FR"
     ],
     "hitos": [
       {
@@ -3525,6 +3575,12 @@
         "titulo": "Aviso atribuido a Bemove",
         "texto": "FrenchBreaches recoge posible afectación de datos de proveedores de esta empresa.",
         "evidencia": "VG-143-3"
+      },
+      {
+        "fecha": "2026-12-28",
+        "titulo": "Nuevas entidades vinculadas",
+        "texto": "GEODIS comunica extracción confirmada en Basware y Hämeenlinna investiga posible exposición a través de Provincia.",
+        "evidencia": "VG-143-4"
       }
     ]
   },
@@ -4475,7 +4531,7 @@
   },
   {
     "id": "VG-167",
-    "revision": "2026-12-26",
+    "revision": "2026-12-29",
     "entidad": "Foodstuffs · New World, PAK’nSAVE y Four Square",
     "slug": "foodstuffs",
     "dominio": "foodstuffs.co.nz",
@@ -4484,28 +4540,44 @@
     "referencia": "2026-12-25",
     "tipo": "Interrupción operativa",
     "fase": "Recuperación",
-    "grado": "indeterminado",
-    "categorias": [],
+    "grado": "posible",
+    "categorias": [
+      "compras"
+    ],
     "resumen": "Foodstuffs confirmó intentos de intrusión en sus sistemas el 24 de diciembre. Suspendió preventivamente webs de clientes.",
-    "estado": "El comunicado del 26 confirma que tiendas físicas operan; compras web temporalmente no disponibles y algunos pedidos pendientes no se pueden servir.",
-    "datos": "La compañía declara que no hubo pérdida ni brecha de datos de clientes.",
+    "estado": "Actualización oficial del 28: tiendas físicas abiertas, compras en línea y Club+ por internet no disponibles. Sin fecha confirmada de retorno.",
+    "datos": "El 25 descartó pérdida de datos de clientes. El 26 explicó a 1News que investigaba un aparente intento de acceso a un número pequeño de facturas con información básica de transacciones. No está confirmado el acceso efectivo ni copia; no hay indicios de datos personales sensibles o credenciales.",
     "consejo": "Consulta el estado de pedidos en la tienda habitual; no hagas pagos adicionales sin verificar.",
     "fuentes": [
       [
         "Foodstuffs",
         "Entidad",
         "https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update"
+      ],
+      [
+        "1News - declaraciones de Foodstuffs",
+        "Prensa",
+        "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/"
       ]
     ],
     "cifra": null,
     "inicio": "2026-12-24",
     "precision": "Día",
-    "fechaEstado": "2026-12-26",
+    "fechaEstado": "2026-12-28",
     "servicio": {
       "nivel": 2,
       "texto": "Compras por internet temporalmente suspendidas; tiendas abiertas.",
       "evidencia": "VG-167-1"
-    }
+    },
+    "evidenciaDatos": "VG-167-2",
+    "hitos": [
+      {
+        "fecha": "2026-12-26",
+        "titulo": "Investigación de facturas",
+        "texto": "La compañía comunica a 1News un aparente intento de acceso; no acredita pérdida.",
+        "evidencia": "VG-167-2"
+      }
+    ]
   },
   {
     "id": "VG-168",
@@ -7077,5 +7149,599 @@
         "Proveedor implicado"
       ]
     ]
+  },
+  {
+    "id": "VG-232",
+    "revision": "2026-12-29",
+    "entidad": "TDTprofesional",
+    "slug": "tdtprofesional",
+    "dominio": "tdtprofesional.com",
+    "pais": "ES",
+    "sector": "Comercio",
+    "referencia": "2026-12-28",
+    "tipo": "Extracción de datos",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "compras",
+      "credenciales"
+    ],
+    "resumen": "Según una comunicación a clientes recogida por brechas.es el 28 de diciembre, se accedió a los servidores de la tienda malagueña el día 19 y se copiaron datos de compradores y suscriptores.",
+    "estado": "La empresa bloqueó el acceso, restauró la tienda y anuló las contraseñas de clientes. Fecha exacta del correo y alcance individual no publicados.",
+    "datos": "Según el cliente: nombre, contacto, domicilio, NIF/CIF, pedidos y contraseña protegida. No se conoce el número de afectados.",
+    "consejo": "Cambia las contraseñas que hayas reutilizado y verifica cualquier aviso de pedido por un canal conocido.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/tdtprofesional-2026-12-28/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-19"
+  },
+  {
+    "id": "VG-233",
+    "revision": "2026-12-29",
+    "entidad": "Newskill",
+    "slug": "newskill",
+    "dominio": "newskillgaming.com",
+    "pais": "ES",
+    "sector": "Comercio",
+    "referencia": "2026-12-28",
+    "tipo": "Acceso no autorizado",
+    "fase": "Contenido",
+    "grado": "posible",
+    "categorias": [
+      "credenciales",
+      "contacto",
+      "identidad"
+    ],
+    "resumen": "Un aviso a clientes publicado por brechas.es el 28 describe acceso a la antigua tienda de Newskill y alteración de su página de inicio de sesión.",
+    "estado": "El 23 de diciembre dejó fuera de servicio la tienda antigua y otras páginas afectadas. No hay indicios comunicados de afectación de la tienda actual.",
+    "datos": "Posible exposición de contraseña, nombre, DNI y datos de contacto. No consta que se extrajeran ni cuántas personas podrían estar afectadas.",
+    "consejo": "Cambia las contraseñas antiguas reutilizadas y verifica solicitudes de garantía o pago.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/newskill-2026-12-28/"
+      ]
+    ],
+    "cifra": null,
+    "fechaEstado": "2026-12-23"
+  },
+  {
+    "id": "VG-234",
+    "revision": "2026-12-29",
+    "entidad": "Elestio",
+    "slug": "elestio",
+    "dominio": "elest.io",
+    "pais": "IE",
+    "sector": "Tecnología",
+    "referencia": "2026-12-28",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "credenciales",
+      "contacto",
+      "corporativo"
+    ],
+    "resumen": "El proveedor de alojamiento gestionado comunicó a clientes un incidente del 26 de diciembre, según el registro especializado que recibió el aviso el 28. Hubo accesos a infraestructura propia y servidores de clientes.",
+    "estado": "Se revisan los servidores afectados y el alcance. No se ha localizado aviso público directo de la empresa.",
+    "datos": "En servidores revisados se abrieron archivos con credenciales; posible acceso adicional a datos de cuenta, contacto, facturación y soporte, sin prueba de copia de esa base. No se almacenan tarjetas. Volumen desconocido.",
+    "consejo": "Revoca y sustituye los secretos de servicios afectados, comprueba los registros y avisa a los responsables de datos.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/elestio-2026-12-28/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-26"
+  },
+  {
+    "id": "VG-235",
+    "revision": "2026-12-29",
+    "entidad": "Freshworks · Freshdesk",
+    "slug": "freshworks",
+    "dominio": "freshworks.com",
+    "pais": "US",
+    "sector": "Tecnología",
+    "referencia": "2026-12-23",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "credenciales",
+      "comunicaciones",
+      "corporativo"
+    ],
+    "resumen": "Freshworks publicó preguntas y respuestas el 23 tras detectar el 20–21 de diciembre acceso no autorizado a bases de datos del entorno Freshdesk. Confirma consultas para recuperar información de clientes.",
+    "estado": "Se corrigió la vulnerabilidad identificada, continúa la investigación y comunica hallazgos a organizaciones afectadas.",
+    "datos": "Posibles credenciales e información de autenticación, asuntos y contenido de tickets de soporte y conversaciones asociadas. Sin evidencia de publicación o extracción demostrada, pero recomienda tratar los datos consultados como potencialmente copiados. Sin cifra.",
+    "consejo": "Revisa integraciones y sustituye credenciales conforme a la guía oficial; activa doble factor y desconfía de mensajes que reproduzcan tickets.",
+    "fuentes": [
+      [
+        "Freshdesk",
+        "Entidad",
+        "https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/freshdesk-2026-12-23/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-20"
+  },
+  {
+    "id": "VG-236",
+    "revision": "2026-12-29",
+    "entidad": "Le Temps",
+    "slug": "le-temps",
+    "dominio": "letemps.ch",
+    "pais": "CH",
+    "sector": "Medios de comunicación",
+    "referencia": "2026-12-28",
+    "tipo": "Extracción de datos",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "contratos"
+    ],
+    "resumen": "El periódico suizo informó directamente el 28 de diciembre que terceros extrajeron información de cuentas de una plataforma digital el día 27.",
+    "estado": "La brecha se corrigió, se reforzaron las protecciones y se avisó a personas potencialmente afectadas y a las autoridades de Suiza y Francia.",
+    "datos": "Nombres y, en algunos casos, correos; también se consultó el tipo de suscripción. Excluye contraseñas, domicilio y datos bancarios. Sin cifra de afectados.",
+    "consejo": "Comprueba las renovaciones y pagos desde tu cuenta oficial.",
+    "fuentes": [
+      [
+        "Le Temps",
+        "Entidad",
+        "https://www.letemps.ch/cyber/cybersecurite/le-temps-a-aussi-ete-victime-d-une-cyberattaque"
+      ],
+      [
+        "Blick / Keystone-ATS",
+        "Prensa",
+        "https://www.blick.ch/fr/suisse/romande/le-temps-noms-prenoms-et-adresses-e-mail-derobes-apres-une-cyberattaque/ce831jq"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-27"
+  },
+  {
+    "id": "VG-237",
+    "revision": "2026-12-29",
+    "entidad": "Ciudad de Lausana",
+    "slug": "lausanne",
+    "dominio": "lausanne.ch",
+    "pais": "CH",
+    "sector": "Administración pública",
+    "referencia": "2026-12-28",
+    "tipo": "Interrupción operativa",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "El municipio confirmó el 28, en un comunicado recogido por Keystone-ATS, la detección de un ataque informático el domingo 27.",
+    "estado": "Activó el equipo de crisis con expertos cantonales y externos. La web y las consignas Velobox estaban fuera de servicio el 28, sin plazo confirmado de recuperación.",
+    "datos": "Se evalúa el alcance para la población y los servicios. No hay confirmación de copia de información ni cifras.",
+    "consejo": "Consulta los avisos municipales a través de canales alternativos oficiales.",
+    "fuentes": [
+      [
+        "swissinfo / Keystone-ATS",
+        "Prensa",
+        "https://www.swissinfo.ch/fre/la-ville-de-lausanne-vis%C3%A9e-par-une-attaque-informatique/92606354"
+      ],
+      [
+        "Le Matin",
+        "Prensa",
+        "https://www.lematin.ch/story/cyberattque-des-pirates-disent-detenir-des-donnees-de-la-ville-de-lausanne-103692989"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-27",
+    "fechaEstado": "2026-12-28"
+  },
+  {
+    "id": "VG-238",
+    "revision": "2026-12-29",
+    "entidad": "Neoteem · Lojii",
+    "slug": "neoteem",
+    "dominio": "neoteem.fr",
+    "pais": "FR",
+    "sector": "Tecnología",
+    "referencia": "2026-12-28",
+    "tipo": "Extracción de datos en proveedor",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto"
+    ],
+    "resumen": "Una notificación de un cliente del software inmobiliario Lojii consultada por FrenchBreaches el 28 identifica un incidente en Neoteem durante la noche del 21 al 22.",
+    "estado": "Según el aviso citado, se investigó la intrusión, se denunció y se informó a la CNIL el 23. Se han recibido avisos de fraude de alquiler, sin vínculo demostrado con el ataque.",
+    "datos": "Correos de cuentas de extranet utilizadas al menos una vez; no se ha observado extracción de contraseñas u otros datos. No hay cifra.",
+    "consejo": "Confirma por teléfono cualquier cambio de cuenta para alquiler o comunidad.",
+    "fuentes": [
+      [
+        "FrenchBreaches",
+        "Registro especializado",
+        "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq"
+      ],
+      [
+        "Fuites Infos",
+        "Registro especializado",
+        "https://fuitesinfos.fr/article/2026-12-28-neoteem"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-21"
+  },
+  {
+    "id": "VG-239",
+    "revision": "2026-12-29",
+    "entidad": "University of Arizona",
+    "slug": "university-arizona",
+    "dominio": "arizona.edu",
+    "pais": "US",
+    "sector": "Educación",
+    "referencia": "2026-12-26",
+    "tipo": "Interrupción operativa",
+    "fase": "Recuperación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "La universidad comunicó un incidente del 24 de diciembre. Suspendió preventivamente sistemas de acceso universitario y servicios de docencia y administración.",
+    "estado": "El 28 seguía investigando y restaurando servicios, con alternativas para clases de invierno y un equipo de respuesta dedicado. No hay plazo definitivo.",
+    "datos": "La universidad no puede confirmar si se sustrajo información financiera personal; no se han publicado cifras de afectados.",
+    "consejo": "Verifica las indicaciones universitarias y no apruebes solicitudes de autenticación inesperadas.",
+    "fuentes": [
+      [
+        "University of Arizona UITS",
+        "Entidad",
+        "https://it.arizona.edu/incident"
+      ],
+      [
+        "Daily Wildcat",
+        "Prensa",
+        "https://wildcat.arizona.edu/167791/news/ua-cyber-attack-causes-ongoing-outage-of-university-systems/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-24",
+    "fechaEstado": "2026-12-28",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Accesos universitarios y plataformas suspendidos; alternativas para docencia.",
+      "evidencia": "VG-239-1"
+    }
+  },
+  {
+    "id": "VG-240",
+    "revision": "2026-12-29",
+    "entidad": "Kernel KiwiSaver",
+    "slug": "kernel",
+    "dominio": "kernelwealth.co.nz",
+    "pais": "NZ",
+    "sector": "Servicios financieros",
+    "referencia": "2026-12-24",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "credenciales"
+    ],
+    "resumen": "Kernel avisó el día 24 de accesos a un número muy reducido de cuentas mediante contraseñas presuntamente filtradas en otros servicios.",
+    "estado": "Según la comunicación citada por NZCSRA, contactó directamente con afectados y no encontró evidencia de intrusión en sus propios sistemas; las retiradas solo van a cuentas bancarias verificadas.",
+    "datos": "Acceso a cuentas sin doble factor; cifra y campos concretos no publicados. No hay pérdida de fondos confirmada.",
+    "consejo": "Activa doble factor y utiliza contraseñas únicas en tus cuentas financieras.",
+    "fuentes": [
+      [
+        "NZCSRA",
+        "Registro especializado",
+        "https://nzcsra.org.nz/news/2026-12-28-police-intelligence-system-hacked"
+      ],
+      [
+        "Newstalk ZB",
+        "Prensa",
+        "https://z-umbraco-nzb-frontend-lin-as-ae-pr.azurewebsites.net/news/national/pak-nsave-new-world-coastguard-nz-websites-down-after-xmas-cyber-attacks-kiwisaver-accounts-also-accessed/"
+      ]
+    ],
+    "cifra": null,
+    "fechaEstado": "2026-12-28"
+  },
+  {
+    "id": "VG-241",
+    "revision": "2026-12-29",
+    "entidad": "Golf New Zealand",
+    "slug": "golf-nz",
+    "dominio": "golf.co.nz",
+    "pais": "NZ",
+    "sector": "Deporte",
+    "referencia": "2026-12-28",
+    "tipo": "Extracción de datos en proveedor",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "resumen": "Golf New Zealand confirmó un ataque a su proveedor internacional de tecnología de gestión de clubes y hándicap el día 25. Conoció el posible incidente el 26.",
+    "estado": "La entidad está respondiendo al incidente y el proveedor confirmó acceso no autorizado. La investigación continúa.",
+    "datos": "Nombres, correos, números de socio e información de hándicap según NZCSRA. No se ha publicado una cifra.",
+    "consejo": "Verifica cualquier solicitud de renovación o pago con tu club por sus canales habituales.",
+    "fuentes": [
+      [
+        "NZCSRA",
+        "Registro especializado",
+        "https://nzcsra.org.nz/incidents/golf-nz-details-stolen-from-software-provider"
+      ],
+      [
+        "Golf New Zealand",
+        "Entidad",
+        "https://www.golf.co.nz/?clubid=433"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-25",
+    "deteccion": "2026-12-26"
+  },
+  {
+    "id": "VG-242",
+    "revision": "2026-12-29",
+    "entidad": "GC Biopharma",
+    "slug": "gc-biopharma",
+    "dominio": "gcbiopharma.com",
+    "pais": "KR",
+    "sector": "Salud",
+    "referencia": "2026-12-28",
+    "tipo": "Extracción de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "corporativo"
+    ],
+    "resumen": "La farmacéutica surcoreana confirmó el 28 de diciembre a Yonhap y otros medios la extracción de documentos internos durante un ataque externo.",
+    "estado": "La empresa afirmó haber corregido las debilidades de seguridad y trabaja con especialistas para determinar alcance y evitar nuevos daños.",
+    "datos": "Documentación laboral interna de uso ordinario. La compañía no ha hallado evidencias de filtración de datos personales, tecnologías esenciales de fabricación o investigación ni material confidencial de socios. Rechaza las cifras no verificadas difundidas por terceros.",
+    "consejo": "Verifica por canales conocidos cualquier solicitud de información o documentación comercial.",
+    "fuentes": [
+      [
+        "Yonhap",
+        "Prensa",
+        "https://www.yna.co.kr/view/AKR20261228105700017?section=industry%2Fall"
+      ],
+      [
+        "ChosunBiz",
+        "Prensa",
+        "https://biz.chosun.com/en/en-science/2026/12/28/PVSSE2EWKBHFVNH4OMQBQPTJ7I/"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-243",
+    "revision": "2026-12-29",
+    "entidad": "Shizuoka · Tenchijin",
+    "slug": "shizuoka",
+    "dominio": "city.shizuoka.lg.jp",
+    "pais": "JP",
+    "sector": "Agua y saneamiento",
+    "referencia": "2026-12-28",
+    "tipo": "Incidente en un proveedor",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "personal",
+      "corporativo"
+    ],
+    "resumen": "La ciudad de Shizuoka anunció acceso no autorizado entre el 9 y el 11 de diciembre a almacenamiento de un contratista que realizaba trabajos de agua y alcantarillado.",
+    "estado": "El contratista aisló el servidor el 11; la ciudad investiga la causa, alcance y eventual uso indebido y exige medidas de prevención.",
+    "datos": "Posible exposición de ubicación de fugas y apellidos de residentes, datos de informantes, registros de mantenimiento e información de establecimientos. No está confirmada la copia.",
+    "consejo": "Comprueba con el municipio cualquier llamada o visita relacionada con fugas o saneamiento.",
+    "fuentes": [
+      [
+        "Ciudad de Shizuoka",
+        "Entidad",
+        "https://www.city.shizuoka.lg.jp/s4283/s012233.html"
+      ],
+      [
+        "Comunicado municipal",
+        "Entidad",
+        "https://www.city.shizuoka.lg.jp/documents/59843/20261228004.pdf"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-09",
+    "otros": [
+      [
+        "tenchijin",
+        "Tenchijin",
+        "tenchijin.co.jp",
+        "Tecnología",
+        "JP",
+        "Proveedor implicado"
+      ]
+    ]
+  },
+  {
+    "id": "VG-244",
+    "revision": "2026-12-29",
+    "entidad": "Instytut Łączności",
+    "slug": "instytut-lacznosci",
+    "dominio": "itl.waw.pl",
+    "pais": "PL",
+    "sector": "Telecomunicaciones",
+    "referencia": "2026-12-28",
+    "tipo": "Ransomware",
+    "fase": "Notificado",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "laboral",
+      "financiero",
+      "corporativo"
+    ],
+    "resumen": "El instituto estatal polaco de telecomunicaciones notificó el 28 de diciembre que un proveedor de su sistema financiero sufrió una intrusión en septiembre; el atacante cifró una copia de la base contable el día 18.",
+    "estado": "La actividad del instituto no se interrumpió y no se detectaron alteraciones de su contabilidad. Notificó a la autoridad de protección de datos y a CSIRT NASK.",
+    "datos": "La copia podría contener datos identificativos, profesionales, cuentas y movimientos, remuneraciones o facturas, según relación con el instituto. No se ha confirmado copia o uso indebido ni cifra.",
+    "consejo": "Verifica por separado las instrucciones de pago y las solicitudes de cambio de cuenta.",
+    "fuentes": [
+      [
+        "Instytut Łączności",
+        "Entidad",
+        "https://www.gov.pl/web/instytut-lacznosci/zawiadomienie-o-naruszeniu-ochrony-danych-osobowych"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-09-15"
+  },
+  {
+    "id": "VG-245",
+    "revision": "2026-12-29",
+    "entidad": "Policía de Nueva Zelanda",
+    "slug": "police-nz",
+    "dominio": "police.govt.nz",
+    "pais": "NZ",
+    "sector": "Administración pública",
+    "referencia": "2026-12-28",
+    "tipo": "Incidente en un proveedor",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [],
+    "resumen": "Según declaraciones policiales recogidas por RNZ y NZCSRA, se detectó actividad sospechosa el 24 de diciembre en un sistema gestionado por un proveedor.",
+    "estado": "El proveedor y la Policía aislaron el sistema y contuvieron el incidente; sistemas operativos centrales sin afectación comunicada.",
+    "datos": "La Policía cree que se obtuvo cierta información y está determinando su alcance. No se conocen categorías ni cifras confirmadas.",
+    "consejo": "Comprueba avisos públicos de la Policía en sus canales oficiales.",
+    "fuentes": [
+      [
+        "NZCSRA",
+        "Registro especializado",
+        "https://nzcsra.org.nz/news/2026-12-28-police-intelligence-system-hacked"
+      ],
+      [
+        "Newswire NZ",
+        "Prensa",
+        "https://newswire.co.nz/2026/12/new-zealand-police-hackers-supplier-system-christmas-eve/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-24"
+  },
+  {
+    "id": "VG-246",
+    "revision": "2026-12-29",
+    "entidad": "Adventure · skyticket",
+    "slug": "skyticket",
+    "dominio": "skyticket.jp",
+    "pais": "JP",
+    "sector": "Viajes",
+    "referencia": "2026-12-28",
+    "tipo": "Incidente en un proveedor",
+    "fase": "Aviso a clientes",
+    "grado": "posible",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "viajes",
+      "personal"
+    ],
+    "resumen": "Adventure comunicó el 28 de diciembre un incidente distinto de los anteriores de skyticket, en el sistema externo de solicitudes de viajes internacionales y estudios. Detectado el día 6, primera actividad sospechosa el 2.",
+    "estado": "Corregida la vulnerabilidad el 7, credenciales cambiadas, notificación al regulador e inicio de avisos el 25. Plataforma de viajes internacionales suspendida preventivamente para evitar cancelaciones fraudulentas.",
+    "datos": "Posibles datos de identidad, pasaporte, contacto, itinerario, solicitudes y contactos de emergencia de unas 3.450 personas (no extracción confirmada); se excluyen datos de pago.",
+    "consejo": "Verifica cambios de reserva o reembolsos por los canales oficiales sin usar enlaces inesperados.",
+    "fuentes": [
+      [
+        "Adventure",
+        "Entidad",
+        "https://jp.adventurekk.com/news/skyticket-overseas-tour-study-abroad-unauthorized-access-notice/"
+      ]
+    ],
+    "cifra": [
+      3450,
+      "personas",
+      "Posible",
+      "Total aproximado de solicitantes, acompañantes y otros registrados potencialmente afectados.",
+      "≈"
+    ],
+    "inicio": "2026-12-02",
+    "deteccion": "2026-12-06"
+  },
+  {
+    "id": "VG-247",
+    "revision": "2026-12-29",
+    "entidad": "Paymove",
+    "slug": "paymove",
+    "dominio": "paymove.io",
+    "pais": "PL",
+    "sector": "Pagos",
+    "referencia": "2026-12-28",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "financiero",
+      "compras",
+      "corporativo"
+    ],
+    "resumen": "El operador confirmó acceso indebido a datos de pagadores y socios el 11 de diciembre; CyberDefence24 difundió el comunicado el 28.",
+    "estado": "La empresa bloqueó el acceso, renovó credenciales y certificados y reforzó la vigilancia. Informa a usuarios y socios.",
+    "datos": "Correos, importes, pedidos, ubicación de estacionamiento y matrícula en pagos de aparcamiento; información empresarial, cuentas e historial de operaciones de socios. Excluye datos de tarjetas de aparcamiento. Sin volumen publicado.",
+    "consejo": "Comprueba supuestas multas y cambios de cuenta con el operador o el comercio.",
+    "fuentes": [
+      [
+        "Paymove",
+        "Entidad",
+        "https://www.paymove.io/blog/incydent-bezpieczenstwa-danych-w-paymove"
+      ],
+      [
+        "CyberDefence24",
+        "Prensa",
+        "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-polskiego-operatora-platnosci-wyciekly-dane-klientow"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-11"
+  },
+  {
+    "id": "VG-248",
+    "revision": "2026-12-29",
+    "entidad": "Shopee Taiwán",
+    "slug": "shopee-tw",
+    "dominio": "shopee.tw",
+    "pais": "TW",
+    "sector": "Comercio",
+    "referencia": "2026-12-28",
+    "tipo": "Acceso no autorizado",
+    "fase": "Aviso a clientes",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "comunicaciones",
+      "financiero"
+    ],
+    "resumen": "Shopee Taiwán informó el 28 de diciembre, según CNA, de accesos anómalos a dos conjuntos históricos de datos en almacenamiento en la nube.",
+    "estado": "Refuerzo de acceso y vigilancia, conservación de registros, aviso a afectados y notificación al Ministerio de Asuntos Digitales.",
+    "datos": "Registros de retiradas y liquidaciones de enero a agosto de 2024 y algunas conversaciones de julio de 2025, que podrían contener datos de contacto escritos por usuarios. No se hallaron números de tarjeta, códigos ni contraseñas; sin prueba de publicación o mal uso ni cifra.",
+    "consejo": "No compartas códigos de verificación ni datos bancarios con supuestos agentes de soporte.",
+    "fuentes": [
+      [
+        "CNA",
+        "Prensa",
+        "https://www.cna.com.tw/news/afe/202612280283.aspx"
+      ],
+      [
+        "United Daily News",
+        "Prensa",
+        "https://udn.com/news/story/7270/9966722?from=udn-catebreaknews_ch2"
+      ]
+    ],
+    "cifra": null
   }
 ]
