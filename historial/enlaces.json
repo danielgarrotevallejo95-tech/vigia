@@ -69,6 +69,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://biz.chosun.com/en/en-science/2026/12/28/PVSSE2EWKBHFVNH4OMQBQPTJ7I/": {
+  "fecha": "2026-12-29T08:05:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://blog.nacex.es/2026/incidente-de-ciberseguridad-en-nacex/": {
   "fecha": "2026-12-28T01:22:33+00:00",
   "codigo": 200,
@@ -169,6 +174,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/elestio-2026-12-28/": {
+  "fecha": "2026-12-29T08:05:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/emma-2026-12-23/": {
   "fecha": "2026-12-28T02:58:54+00:00",
   "codigo": 200,
@@ -196,6 +206,11 @@
  },
  "https://brechas.es/brecha/forus-2026-12-18/": {
   "fecha": "2026-12-27T12:59:52+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/freshdesk-2026-12-23/": {
+  "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -261,6 +276,11 @@
  },
  "https://brechas.es/brecha/nacex-2026-12-22/": {
   "fecha": "2026-12-28T07:40:47+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/newskill-2026-12-28/": {
+  "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -336,6 +356,11 @@
  },
  "https://brechas.es/brecha/somenergia-2026-12-24/": {
   "fecha": "2026-12-28T22:52:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/tdtprofesional-2026-12-28/": {
+  "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -484,6 +509,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-polskiego-operatora-platnosci-wyciekly-dane-klientow": {
+  "fecha": "2026-12-29T08:05:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://cybersecuritynews.es/la-financiera-de-carrefour-sufre-un-ciberataque-que-roba-informacion-personal-de-sus-clientes/": {
   "fecha": "2026-12-27T18:55:03+00:00",
   "codigo": 200,
@@ -579,8 +609,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj": {
+  "fecha": "2026-12-29T08:05:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://frenchbreaches.com/alertes/kaliti-piratage-fuite-donnees-acheteurs-logements-immobilier-my1m6k1findjzem8uzd": {
   "fecha": "2026-12-27T16:47:49+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq": {
+  "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -616,6 +656,11 @@
  },
  "https://fuitesinfos.fr/article/2026-12-27-sephora": {
   "fecha": "2026-12-28T08:08:46+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://fuitesinfos.fr/article/2026-12-28-neoteem": {
+  "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -694,6 +739,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://it.arizona.edu/incident": {
+  "fecha": "2026-12-29T08:05:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://itch.io/docs/general/security-incident-2026": {
   "fecha": "2026-12-28T09:15:01+00:00",
   "codigo": 200,
@@ -701,6 +751,11 @@
  },
  "https://japan.kfc.co.jp/news_release/8208": {
   "fecha": "2026-12-28T22:52:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://jp.adventurekk.com/news/skyticket-overseas-tour-study-abroad-unauthorized-access-notice/": {
+  "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -784,6 +839,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://newswire.co.nz/2026/12/new-zealand-police-hackers-supplier-system-christmas-eve/": {
+  "fecha": "2026-12-29T08:05:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://nltimes.nl/2026/12/22/dutch-law-firm-nautadutilh-hit-cyberattack-client-data-potentially-exposed": {
   "fecha": "2026-12-28T08:08:46+00:00",
   "codigo": 200,
@@ -794,8 +854,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://nzcsra.org.nz/incidents/golf-nz-details-stolen-from-software-provider": {
+  "fecha": "2026-12-29T08:05:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://nzcsra.org.nz/news/2026-12-26-coastguard-database-breach": {
   "fecha": "2026-12-28T05:20:37+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://nzcsra.org.nz/news/2026-12-28-police-intelligence-system-hacked": {
+  "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -856,6 +926,11 @@
  },
  "https://store.liverpoolfc.com/customer-services/yotpo-data-security-notice": {
   "fecha": "2026-12-28T19:01:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq": {
+  "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -924,6 +999,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://udn.com/news/story/7270/9966722?from=udn-catebreaknews_ch2": {
+  "fecha": "2026-12-29T08:05:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://unchainedcrypto.com/ledger-says-yotpo-breach-reached-some-customer-order-records/": {
   "fecha": "2026-12-28T02:58:54+00:00",
   "codigo": 200,
@@ -944,6 +1024,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://wildcat.arizona.edu/167791/news/ua-cyber-attack-causes-ongoing-outage-of-university-systems/": {
+  "fecha": "2026-12-29T08:05:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://world.casio.com/news/2025/0107-incident/": {
   "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
@@ -956,6 +1041,11 @@
  },
  "https://www.01net.com/actualites/passeports-cartes-didentite-et-selfies-booking-com-alerte-ses-utilisateurs-apres-un-piratage.html": {
   "fecha": "2026-12-28T19:01:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/": {
+  "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
   "veces": 0
  },
