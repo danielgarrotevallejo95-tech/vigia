@@ -16,6 +16,33 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "titulo": "Wyoming declares state of emergency after flood of cyberattacks",
+      "fecha": "2026-12-29T16:32:43+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "wyoming declares state of emergency after flood of cyberattacks-2026-12-29"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders",
+      "titulo": "Datalek Visma Cash raakt salarisgegevens van Nederlanders",
+      "fecha": "2026-12-29T16:32:10+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "datalek visma cash raakt salarisgegevens van nederlanders-2026-12-29"
+    },
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "titulo": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "fecha": "2026-12-29T15:00:16+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "google confirms hackers stole gemini 4 ai model code in breach-2026-12-29"
+    },
+    {
       "fuente": "The Record",
       "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
       "titulo": "Citrix says breach exposed customers’ device management credentials",
@@ -3220,19 +3247,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-29T14:59:48+00:00",
+  "sincronizado": "2026-12-29T16:59:01+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-29T14:59:48+00:00",
-    "RedesZone": "2026-12-29T14:59:48+00:00",
-    "Infosecurity Magazine": "2026-12-29T14:59:48+00:00",
-    "Security.NL": "2026-12-29T14:59:48+00:00",
-    "CCB Bélgica": "2026-12-29T14:59:48+00:00",
-    "Have I Been Pwned": "2026-12-29T14:59:48+00:00",
-    "brechas.es": "2026-12-29T14:59:48+00:00",
-    "INCIBE-CERT": "2026-12-29T14:59:48+00:00",
-    "INCIBE Ciudadanía": "2026-12-29T14:59:48+00:00",
-    "The Record": "2026-12-29T14:59:48+00:00",
-    "BleepingComputer": "2026-12-29T14:59:48+00:00",
-    "SecurityWeek": "2026-12-29T14:59:48+00:00"
+    "Xataka": "2026-12-29T16:59:01+00:00",
+    "RedesZone": "2026-12-29T16:59:01+00:00",
+    "Infosecurity Magazine": "2026-12-29T16:59:01+00:00",
+    "Security.NL": "2026-12-29T16:59:01+00:00",
+    "CCB Bélgica": "2026-12-29T16:59:01+00:00",
+    "Have I Been Pwned": "2026-12-29T16:59:01+00:00",
+    "brechas.es": "2026-12-29T16:59:01+00:00",
+    "INCIBE-CERT": "2026-12-29T16:59:01+00:00",
+    "INCIBE Ciudadanía": "2026-12-29T16:59:01+00:00",
+    "The Record": "2026-12-29T16:59:01+00:00",
+    "BleepingComputer": "2026-12-29T16:59:01+00:00",
+    "SecurityWeek": "2026-12-29T16:59:01+00:00"
   }
 }

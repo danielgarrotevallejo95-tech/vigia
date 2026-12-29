@@ -1049,6 +1049,11 @@
   "fuente": "BleepingComputer",
   "titulo": "Game marketplace itch.io discloses data breach affecting early users"
  },
+ "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/": {
+  "fecha": "2026-12-29T15:00:16+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Google confirms hackers stole Gemini 4 AI model code in breach"
+ },
  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/": {
   "fecha": "2026-12-22T21:25:12+00:00",
   "fuente": "BleepingComputer",
@@ -1148,6 +1153,11 @@
   "fecha": "2026-12-23T18:33:14+00:00",
   "fuente": "BleepingComputer",
   "titulo": "W3C resets all account passwords after hackers breach its systems"
+ },
+ "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/": {
+  "fecha": "2026-12-29T16:32:43+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Wyoming declares state of emergency after flood of cyberattacks"
  },
  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
   "fecha": "2026-12-21T23:00:16+00:00",
@@ -1423,6 +1433,11 @@
   "fecha": "2026-12-29T12:24:15+00:00",
   "fuente": "Security.NL",
   "titulo": "Gestolen gegevens van leden Belgische politieke partij MR online gelekt"
+ },
+ "https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders": {
+  "fecha": "2026-12-29T16:32:10+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Datalek Visma Cash raakt salarisgegevens van Nederlanders"
  },
  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
   "fecha": "2026-12-22T12:26:58+00:00",
