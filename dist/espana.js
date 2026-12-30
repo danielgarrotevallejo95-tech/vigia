@@ -15,7 +15,7 @@ function espana(anio,indicador){
  const suma=ls=>ls.reduce((a,b)=>a+b[k],0);
  const total=suma(actual),antes=suma(previo),dif=antes?(total/antes-1)*100:null;
  const max=Math.max(...actual.concat(previo).map(o=>o[k]),1)*1.18;
- const ed=actual.at(-1),fin=meses[actual.length-1],rango=meses[0]+(idioma==='es'?' a ':' – ')+fin;
+ const fin=meses[actual.length-1],rango=meses[0]+(idioma==='es'?' a ':' – ')+fin;
  const multiple=['acceso_no_autorizado','phishing','cifrado_secuestro'].includes(k);
  const contexto=global?'La AEPD registra notificaciones de brechas de datos personales. Un expediente puede generar varios trámites.':multiple?'Formularios presentados en la sede electrónica de la AEPD que mencionan este medio. Un mismo formulario puede indicar varios medios.':'Desglose de los formularios recibidos en la sede electrónica de la AEPD. No incluye los trámites presentados por otros canales.';
  main.innerHTML='<section class="aviso-area"><div class="analisis-top"><h1>España <em>en cifras</em></h1>'+tabsSerie(false)+'</div><p class="contexto-us">'+contexto+'</p>'+
@@ -28,7 +28,7 @@ function espana(anio,indicador){
  let label=meses[i]+' '+y+' · '+fmt(val)+(vin!=null?' frente a '+fmt(vin)+' en '+(+y-1):'');
  return '<button class="col" title="'+label+'" aria-label="'+label+'" data-m="'+i+'"><span class="mes">'+meses[i].slice(0,3)+'</span>'+(vin!=null?'<span class="bar ant" style="height:'+vin/max*100+'%"></span>':'')+'<span class="bar" style="height:'+val/max*100+'%"></span><span class="num" style="bottom:calc('+alto+'% + 3px)">'+fmt(val)+'</span></button>';
  }).join('')+'</div><p class="meta">Selecciona un mes para consultar el desglose y el informe original.</p></div><aside id="mes" aria-live="polite"></aside></section>'+
- '<div class="texto"><h3>Cómo leer esta serie</h3><p style="margin-top:15px">'+(global?'La gráfica usa las ediciones de diciembre de 2020 a 2025 y la de noviembre de 2026. El desglose procede del informe de cada mes y puede cambiar si la AEPD revisa los datos.':'Los desgloses están disponibles de enero de 2025 a noviembre de 2026. Se usa el informe original de cada mes. Una revisión posterior del total puede diferir de esas primeras cifras.')+' La comparación interanual abarca los mismos meses de ambos años cuando hay datos. Las notificaciones incluyen errores y otras causas ajenas a un ciberataque.</p><p class="meta">Datos de la <a target="_blank" rel="noopener noreferrer" href="https://www.aepd.es/la-agencia/datos-abiertos">Agencia Española de Protección de Datos</a>. Consulta del 20 de diciembre de 2026. Elaboración propia.</p></div>'+
+ '<div class="texto"><h3>Cómo leer esta serie</h3><p style="margin-top:15px">'+(global?'Cada fila enlaza a la edición usada para la serie; el desglose cita el informe original del mes. Los totales pueden cambiar si la AEPD revisa los datos.':'Los desgloses están disponibles de enero de 2025 a noviembre de 2026. Se usa el informe original de cada mes. Una revisión posterior del total puede diferir de esas primeras cifras.')+' La comparación interanual abarca los mismos meses de ambos años cuando hay datos. Las notificaciones incluyen errores y otras causas ajenas a un ciberataque.</p><p class="meta">Datos de la <a target="_blank" rel="noopener noreferrer" href="https://www.aepd.es/la-agencia/datos-abiertos">Agencia Española de Protección de Datos</a>. Elaboración propia a partir de las ediciones enlazadas.</p></div>'+
  '<div class="tabla"><table><thead><tr><th>Mes</th>'+(previo.length?'<th>'+(+y-1)+'</th>':'')+'<th>'+y+'</th><th>Informe de '+y+'</th></tr></thead><tbody>'+actual.map((m,i)=>'<tr><td>'+meses[i]+'</td>'+(previo.length?'<td>'+fmt(previo[i][k])+'</td>':'')+'<td>'+fmt(m[k])+'</td><td><a href="'+e(m.url)+'" target="_blank" rel="noopener noreferrer">'+(global?dia(m.edicion)+' · pág. '+m.pagina:dia(m.periodo))+'</a></td></tr>').join('')+'</tbody></table></div></section>';
  function href(year,metric){return '#espana/'+year+(metric==='notificaciones'?'':'?indicador='+metric)}
  $('#anio').onchange=ev=>location.hash=href(ev.target.value,k);
@@ -38,7 +38,7 @@ function espana(anio,indicador){
   document.querySelectorAll('.col').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
   $('#mes').innerHTML='<div class="ceja">Mes seleccionado</div><h3>'+meses[i][0].toUpperCase()+meses[i].slice(1)+' '+y+'</h3><dl>'+field(global?'Total en la serie':titulo,fmt(m[k]))+(previo[i]?field('Mismo mes de '+(+y-1),fmt(previo[i][k])):'')+'</dl>'+
   (detalle?'<p class="meta">Según el informe del mes</p><dl>'+field('Trámites recibidos',fmt(detalle.total))+field('Por sede electrónica',fmt(detalle.sede))+field('Nuevas en sede',fmt(detalle.nuevas))+field('Modificaciones en sede',fmt(detalle.modificaciones))+field('Por otros canales',fmt(detalle.otros))+'</dl>'+(global&&m.notificaciones!==detalle.total?'<p class="info">El total cambió en una edición posterior.</p>':'')+fuenteMes(detalle.url,'Informe del mes'):'<p class="info">Este mes se incluye sin desglose por canal.</p>')+
-  (global&&m.url!==detalle?.url?fuenteMes(ed.url,'Informe de la serie'):'');
+  (global&&m.url!==detalle?.url?fuenteMes(m.url,'Informe de la serie'):'');
  }
  document.querySelectorAll('.col').forEach(b=>b.onclick=()=>{elegir(+b.dataset.m);traducir($('#mes'))});
  elegir(actual.length-1);
