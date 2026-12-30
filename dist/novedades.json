@@ -16,6 +16,45 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/Breach/Vail",
+      "titulo": "Brecha incorporada a Have I Been Pwned · Vail Resorts",
+      "fecha": "2026-12-30T14:30:42+00:00",
+      "dominio": "vail.com",
+      "nombre": "Vail Resorts",
+      "incidente": "2026-12-01",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "hibp-Vail"
+    },
+    {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "titulo": "Apache Software Foundation discloses breach, resets credentials",
+      "fecha": "2026-12-30T13:58:29+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "apache software foundation discloses breach resets credentials-2026-12-30"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/slovakia-cyberattack-government-office",
+      "titulo": "Slovakia confirms cyberattack on government systems",
+      "fecha": "2026-12-30T13:15:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "slovakia confirms cyberattack on government systems-2026-12-30"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "titulo": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "fecha": "2026-12-30T13:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "ai agents breached dozens of systems in uzbekistan hacking campaign-2026-12-30"
+    },
+    {
       "fuente": "Security.NL",
       "url": "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen",
       "titulo": "Efteling getroffen door datalek, persoonsgegevens bezoekers gestolen",
@@ -61,13 +100,22 @@
       "grupo": "eztaxreturn data breach impacts 2 6 million people-2026-12-30"
     },
     {
-      "fuente": "The Record",
-      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-      "titulo": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/timonhotel-2026-12-30/",
+      "titulo": "Acceso a la nube de Timón Hotel, un programa de gestión para hoteles",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a la nube de timón hotel un programa de gestión para hoteles-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/suomalainen-2026-12-15/",
+      "titulo": "Copia de datos de clientes de Suomalainen Kirjakauppa a través de Yotpo",
       "fecha": "2026-12-30T00:00:00+00:00",
       "categoria": "Datos",
       "pendiente": false,
-      "grupo": "ai agents breached dozens of systems in uzbekistan hacking campaign-2026-12-30"
+      "grupo": "copia de datos de clientes de suomalainen kirjakauppa a través de yotpo-2026-12-30"
     },
     {
       "fuente": "brechas.es",
@@ -77,6 +125,15 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "copia de datos de clientes y pagos de metricool-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/linktree-2026-12-27/",
+      "titulo": "Acceso a datos de usuarios de Linktree en su proveedor Intercom",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de usuarios de linktree en su proveedor intercom-2026-12-30"
     },
     {
       "fuente": "brechas.es",
@@ -3436,19 +3493,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-30T13:07:32+00:00",
+  "sincronizado": "2026-12-30T15:00:25+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-30T13:07:32+00:00",
-    "RedesZone": "2026-12-30T13:07:32+00:00",
-    "Infosecurity Magazine": "2026-12-30T13:07:32+00:00",
-    "Security.NL": "2026-12-30T13:07:32+00:00",
-    "CCB Bélgica": "2026-12-30T13:07:32+00:00",
-    "Have I Been Pwned": "2026-12-30T13:07:32+00:00",
-    "brechas.es": "2026-12-30T13:07:32+00:00",
-    "INCIBE-CERT": "2026-12-30T13:07:32+00:00",
-    "INCIBE Ciudadanía": "2026-12-30T13:07:32+00:00",
-    "The Record": "2026-12-30T13:07:32+00:00",
-    "BleepingComputer": "2026-12-30T13:07:32+00:00",
-    "SecurityWeek": "2026-12-30T13:07:32+00:00"
+    "Xataka": "2026-12-30T15:00:25+00:00",
+    "RedesZone": "2026-12-30T15:00:25+00:00",
+    "Infosecurity Magazine": "2026-12-30T15:00:25+00:00",
+    "Security.NL": "2026-12-30T15:00:25+00:00",
+    "CCB Bélgica": "2026-12-30T15:00:25+00:00",
+    "Have I Been Pwned": "2026-12-30T15:00:25+00:00",
+    "brechas.es": "2026-12-30T15:00:25+00:00",
+    "INCIBE-CERT": "2026-12-30T15:00:25+00:00",
+    "INCIBE Ciudadanía": "2026-12-30T15:00:25+00:00",
+    "The Record": "2026-12-30T15:00:25+00:00",
+    "BleepingComputer": "2026-12-30T15:00:25+00:00",
+    "SecurityWeek": "2026-12-30T15:00:25+00:00"
   }
 }

@@ -509,6 +509,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de pedidos de clientes de Ledger a través de Yotpo"
  },
+ "https://brechas.es/brecha/linktree-2026-12-27/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de usuarios de Linktree en su proveedor Intercom"
+ },
  "https://brechas.es/brecha/mancomunidadcentrosur-2025-12-02/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -749,6 +754,11 @@
   "fuente": "brechas.es",
   "titulo": "Copia de datos de dos servidores de los supermercados Sorli"
  },
+ "https://brechas.es/brecha/suomalainen-2026-12-15/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Copia de datos de clientes de Suomalainen Kirjakauppa a través de Yotpo"
+ },
  "https://brechas.es/brecha/tdtprofesional-2026-12-28/": {
   "fecha": "2026-12-28T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -768,6 +778,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Correos con una oferta falsa enviados en nombre de That’s English!"
+ },
+ "https://brechas.es/brecha/timonhotel-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a la nube de Timón Hotel, un programa de gestión para hoteles"
  },
  "https://brechas.es/brecha/toyota-2026-12-16/": {
   "fecha": "2026-12-20T00:00:00+00:00",
@@ -959,8 +974,13 @@
   "fuente": "Have I Been Pwned",
   "titulo": "Brecha incorporada a Have I Been Pwned · Stanley Black & Decker"
  },
+ "https://haveibeenpwned.com/Breach/Vail": {
+  "fecha": "2026-12-30T14:30:42+00:00",
+  "fuente": "Have I Been Pwned",
+  "titulo": "Brecha incorporada a Have I Been Pwned · Vail Resorts"
+ },
  "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": {
-  "fecha": "2026-12-30T00:00:00+00:00",
+  "fecha": "2026-12-30T13:00:00+00:00",
   "fuente": "The Record",
   "titulo": "AI agents breached dozens of systems in Uzbekistan hacking campaign"
  },
@@ -1054,6 +1074,11 @@
   "fuente": "The Record",
   "titulo": "Suspected cyberattack disrupts major Russian pharmacy chains"
  },
+ "https://therecord.media/slovakia-cyberattack-government-office": {
+  "fecha": "2026-12-30T13:15:00+00:00",
+  "fuente": "The Record",
+  "titulo": "Slovakia confirms cyberattack on government systems"
+ },
  "https://therecord.media/starlink-hack-vienna-students": {
   "fecha": "2026-12-29T16:45:00+00:00",
   "fuente": "The Record",
@@ -1083,6 +1108,11 @@
   "fecha": "2026-12-28T12:23:41+00:00",
   "fuente": "BleepingComputer",
   "titulo": "Academic publishing giant Springer Nature hit by cyberattack"
+ },
+ "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/": {
+  "fecha": "2026-12-30T13:58:29+00:00",
+  "fuente": "BleepingComputer",
+  "titulo": "Apache Software Foundation discloses breach, resets credentials"
  },
  "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": {
   "fecha": "2026-12-28T21:37:41+00:00",
