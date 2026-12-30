@@ -105,7 +105,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/alpinestars-2026-12-22/": {
-  "fecha": "2026-12-28T14:59:49+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -240,7 +240,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/fiveguys-2026-12-21/": {
-  "fecha": "2026-12-28T14:59:49+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -315,7 +315,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/labsmobile-2026-12-22/": {
-  "fecha": "2026-12-28T14:59:49+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -350,12 +350,12 @@
   "veces": 0
  },
  "https://brechas.es/brecha/muchocamping-2026-12-22/": {
-  "fecha": "2026-12-28T14:59:49+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://brechas.es/brecha/muziker-2026-12-22/": {
-  "fecha": "2026-12-28T14:59:49+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1085,7 +1085,7 @@
   "veces": 0
  },
  "https://newsroom.odido.nl/odido-informeert-klanten-over-cyberaanval/": {
-  "fecha": "2026-12-28T14:59:49+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1140,7 +1140,7 @@
   "veces": 0
  },
  "https://pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=null&nttId=3071": {
-  "fecha": "2026-12-28T14:59:49+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1150,12 +1150,12 @@
   "veces": 2
  },
  "https://roams.es/actualidad/alarmas-seguridad/ciberataque-renfe-datos-pudieron-exponerse-como-proteger-cuenta/": {
-  "fecha": "2026-12-28T14:59:49+00:00",
-  "codigo": 403,
+  "fecha": "2026-12-30T20:54:14+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://secure.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/files/DB-Year-to-Date-Report-2025.pdf#page=10": {
-  "fecha": "2026-12-28T14:59:49+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 0,
   "veces": 0
  },
@@ -1865,8 +1865,8 @@
   "veces": 0
  },
  "https://www.europapress.es/economia/finanzas-00340/noticia-occident-sufre-acceso-no-autorizado-datos-personales-tipos-poliza-contratados-20261222132007.html": {
-  "fecha": "2026-12-28T13:16:15+00:00",
-  "codigo": 403,
+  "fecha": "2026-12-30T20:54:14+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.europapress.es/economia/noticia-air-europa-sufre-ciberataque-expone-datos-bancarios-clientes-20231010101627.html": {
@@ -1905,7 +1905,7 @@
   "veces": 0
  },
  "https://www.fidelity.co.uk/customer-communication/": {
-  "fecha": "2026-12-28T13:16:15+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1995,7 +1995,7 @@
   "veces": 0
  },
  "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/21/ataque-informatico-provoca-afecciones-aplicacion-avanza-zaragoza-como-afecta-los-usuarios-2078878.html": {
-  "fecha": "2026-12-28T13:16:15+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2080,7 +2080,7 @@
   "veces": 0
  },
  "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./": {
-  "fecha": "2026-12-28T13:16:15+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -2120,13 +2120,13 @@
   "veces": 0
  },
  "https://www.konami.com/games/corporate/ja/news/notice/20261217/": {
-  "fecha": "2026-12-28T13:16:15+00:00",
-  "codigo": 200,
+  "fecha": "2026-12-30T20:54:14+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.konami.com/games/corporate/ja/news/notice/20261223faq/": {
-  "fecha": "2026-12-28T14:59:49+00:00",
-  "codigo": 200,
+  "fecha": "2026-12-30T20:54:14+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.laliga.com/noticias/laliga-ha-sido-victima-de-un-ciberataque-que-ha-afectado-a-datos-personales-de-aficionados?trk=public_post_comment-text": {
@@ -2500,7 +2500,7 @@
   "veces": 0
  },
  "https://www.rtve.es/noticias/20261222/kutxabank-detecta-ciberataque-acceso-datos-personales-clientes-formularios-contacto/17370691.shtml": {
-  "fecha": "2026-12-28T14:59:49+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2545,7 +2545,7 @@
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm": {
-  "fecha": "2026-12-28T14:59:49+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -2600,7 +2600,7 @@
   "veces": 0
  },
  "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27": {
-  "fecha": "2026-12-28T14:59:49+00:00",
+  "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
   "veces": 0
  },
