@@ -1430,7 +1430,7 @@
   "veces": 0
  },
  "https://www.aragondigital.es/articulo/zaragoza/ciberataque-colapsa-avanza-caida-app-deja-viajeros-poder-recargar-abonos/202612211115501029679.html": {
-  "fecha": "2026-12-28T11:02:53+00:00",
+  "fecha": "2026-12-30T18:04:19+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1624,6 +1624,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.channelnewsasia.com/business/slovak-government-office-hit-cyberattack-basic-services-unaffected-6741936": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411": {
   "fecha": "2026-12-28T17:02:32+00:00",
   "codigo": 200,
@@ -1631,6 +1636,11 @@
  },
  "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371": {
   "fecha": "2026-12-29T20:54:40+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.checkout.ie/retail/woodies-joins-yotpo-linked-retailers-in-reporting-data-breach-230262": {
+  "fecha": "2026-12-30T18:04:19+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1784,6 +1794,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.dutchnews.nl/2026/12/hackers-steal-personal-data-from-efteling-theme-park/": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.eldiario.es/tecnologia/audiencia-nacional-confirma-multa-air-europa-grave-robo-datos-personales-similar-2023_1_11562773.html": {
   "fecha": "2026-12-29T04:10:07+00:00",
   "codigo": 200,
@@ -1857,6 +1872,11 @@
  "https://www.europapress.es/economia/noticia-air-europa-sufre-ciberataque-expone-datos-bancarios-clientes-20231010101627.html": {
   "fecha": "2026-12-29T04:10:07+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.europapress.es/economia/noticia-credito-caucion-sufre-incidente-ciberseguridad-afecta-sistemas-espana-portugal-20261229205852.html": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.europapress.es/economia/noticia-hackeo-expone-datos-personales-bancarios-numero-limitado-clientes-vodafone-espana-20231122142438.html": {
@@ -1989,6 +2009,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.hioscar.com/datasecuritynotice": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://www.homeaffairs.gov.au/": {
   "fecha": "2026-12-28T22:52:19+00:00",
   "codigo": 200,
@@ -2059,6 +2084,16 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.irishexaminer.com/business/companies/arid-41951680.html": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.irishtimes.com/business/2026/12/29/dunnes-stores-customers-warned-of-data-breach-as-retailer-hit-by-cyberattack/": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.ispreview.co.uk/index.php/2026/12/vodafone-uk-confirms-data-breach-of-some-customer-details.html": {
   "fecha": "2026-12-29T20:54:40+00:00",
   "codigo": 200,
@@ -2066,6 +2101,11 @@
  },
  "https://www.itpro.com/cyber-resilience/cyber-attacks/sainsburys-cyber-attack-supermarket-chain-confirms-customer-data-stolen-in-cyber-attack-heres-what-we-know-so-far": {
   "fecha": "2026-12-29T10:59:51+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.jamstec.go.jp/j/about/press_release/20261228/": {
+  "fecha": "2026-12-30T18:04:19+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2157,6 +2197,11 @@
  "https://www.londonstockexchange.com/en/news/article/MKS/cyber-incident-update/16999905": {
   "fecha": "2026-12-29T13:10:18+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.lse.co.uk/rns/RS1/statement-regarding-cyber-security-incident-q5a1s8i6f3apxpw.html": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.lyonmag.com/article/155644/lyon-cyberattaque-contre-service-stationnement-ville-donnees-personnelles-volees": {
@@ -2414,6 +2459,21 @@
   "codigo": 401,
   "veces": 0
  },
+ "https://www.rte.ie/news/2026/1229/1604258-dunnes-stores-data-breach/": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.rte.ie/news/business/2026/1215/1603021-brown-thomas-cyber/": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.rte.ie/news/business/2026/1228/1604154-myhome-website/": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.rtl.fr/actu/justice-faits-divers/amendes-gouv-fr-le-paiement-des-amendes-en-ligne-suspendu-apres-des-soupcons-de-cyberattaque-7900710715": {
   "fecha": "2026-12-30T15:00:26+00:00",
   "codigo": 200,
@@ -2564,6 +2624,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/": {
   "fecha": "2026-12-30T09:00:00+00:00",
   "codigo": 200,
@@ -2571,6 +2636,11 @@
  },
  "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/": {
   "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/": {
+  "fecha": "2026-12-30T18:04:19+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2694,6 +2764,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.thejournal.ie/myhome-data-breach-cyberattack-7270198-Dec2026/": {
+  "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.thelec.net/news/articleView.html?idxno=16787": {
   "fecha": "2026-12-28T19:01:03+00:00",
   "codigo": 200,
@@ -2706,6 +2781,11 @@
  },
  "https://www.transport-online.nl/149350/persoonsgegevens-klm-medewerkers-buitgemaakt-bij-datalek-leverancier-bedrijfskleding/": {
   "fecha": "2026-12-30T16:57:45+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.transport-online.nl/149799/datalek-bij-efteling-persoonsgegevens-van-bezoekers-en-medewerkers-buitgemaakt/": {
+  "fecha": "2026-12-30T18:04:19+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2736,6 +2816,11 @@
  },
  "https://www.unitedhealthgroup.com/newsroom/2024/2024-04-22-uhg-updates-on-change-healthcare-cyberattack.html": {
   "fecha": "2026-12-30T05:06:48+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.vaildaily.com/news/current-and-former-vail-resorts-employees-should-be-on-high-alert-following-data-breach/": {
+  "fecha": "2026-12-30T18:04:19+00:00",
   "codigo": 200,
   "veces": 0
  },
