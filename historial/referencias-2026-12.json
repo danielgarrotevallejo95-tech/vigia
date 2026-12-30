@@ -79,6 +79,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de contribuyentes de la agencia tributaria balear"
  },
+ "https://brechas.es/brecha/avantio-2026-10-11/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a las reservas de Avantio, un programa de alquiler vacacional"
+ },
  "https://brechas.es/brecha/avanzazaragoza-2026-12-21/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -519,6 +524,11 @@
   "fuente": "brechas.es",
   "titulo": "Filtración de 13,5 millones de cuentas de la editorial McGraw Hill"
  },
+ "https://brechas.es/brecha/metricool-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Copia de datos de clientes y pagos de Metricool"
+ },
  "https://brechas.es/brecha/mgs-2026-03-09/": {
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -948,6 +958,11 @@
   "fecha": "2026-12-23T18:38:13+00:00",
   "fuente": "Have I Been Pwned",
   "titulo": "Brecha incorporada a Have I Been Pwned · Stanley Black & Decker"
+ },
+ "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "The Record",
+  "titulo": "AI agents breached dozens of systems in Uzbekistan hacking campaign"
  },
  "https://therecord.media/arizona-cyberattack-university-ai": {
   "fecha": "2026-12-28T19:15:00+00:00",
@@ -1503,6 +1518,16 @@
   "fecha": "2026-12-29T16:32:10+00:00",
   "fuente": "Security.NL",
   "titulo": "Datalek Visma Cash raakt salarisgegevens van Nederlanders"
+ },
+ "https://www.security.nl/posting/967980/Tilburg+haalt+dienstverlening+deels+offline+wegens+risico+op+cyberaanvallen": {
+  "fecha": "2026-12-30T11:28:57+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Tilburg haalt dienstverlening deels offline wegens risico op cyberaanvallen"
+ },
+ "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen": {
+  "fecha": "2026-12-30T12:44:49+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Efteling getroffen door datalek, persoonsgegevens bezoekers gestolen"
  },
  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
   "fecha": "2026-12-22T12:26:58+00:00",

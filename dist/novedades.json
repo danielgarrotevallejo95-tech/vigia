@@ -16,6 +16,24 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen",
+      "titulo": "Efteling getroffen door datalek, persoonsgegevens bezoekers gestolen",
+      "fecha": "2026-12-30T12:44:49+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "efteling getroffen door datalek persoonsgegevens bezoekers gestolen-2026-12-30"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/967980/Tilburg+haalt+dienstverlening+deels+offline+wegens+risico+op+cyberaanvallen",
+      "titulo": "Tilburg haalt dienstverlening deels offline wegens risico op cyberaanvallen",
+      "fecha": "2026-12-30T11:28:57+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "tilburg haalt dienstverlening deels offline wegens risico op cyberaanvallen-2026-12-30"
+    },
+    {
       "fuente": "SecurityWeek",
       "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
       "titulo": "Oscar Health Data Breaches Impact 8.1 Million People",
@@ -41,6 +59,24 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "eztaxreturn data breach impacts 2 6 million people-2026-12-30"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "titulo": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "ai agents breached dozens of systems in uzbekistan hacking campaign-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/metricool-2026-12-30/",
+      "titulo": "Copia de datos de clientes y pagos de Metricool",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "copia de datos de clientes y pagos de metricool-2026-12-30"
     },
     {
       "fuente": "brechas.es",
@@ -77,6 +113,15 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "incidente en un proveedor tecnológico de banco big-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/avantio-2026-10-11/",
+      "titulo": "Acceso a las reservas de Avantio, un programa de alquiler vacacional",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a las reservas de avantio un programa de alquiler vacacional-2026-12-30"
     },
     {
       "fuente": "The Record",
@@ -3391,19 +3436,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-30T10:56:14+00:00",
+  "sincronizado": "2026-12-30T13:07:32+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-30T10:56:14+00:00",
-    "RedesZone": "2026-12-30T10:56:14+00:00",
-    "Infosecurity Magazine": "2026-12-30T10:56:14+00:00",
-    "Security.NL": "2026-12-30T10:56:14+00:00",
-    "CCB Bélgica": "2026-12-30T10:56:14+00:00",
-    "Have I Been Pwned": "2026-12-30T10:56:14+00:00",
-    "brechas.es": "2026-12-30T10:56:14+00:00",
-    "INCIBE-CERT": "2026-12-30T10:56:14+00:00",
-    "INCIBE Ciudadanía": "2026-12-30T10:56:14+00:00",
-    "The Record": "2026-12-30T10:56:14+00:00",
-    "BleepingComputer": "2026-12-30T10:56:14+00:00",
-    "SecurityWeek": "2026-12-30T10:56:14+00:00"
+    "Xataka": "2026-12-30T13:07:32+00:00",
+    "RedesZone": "2026-12-30T13:07:32+00:00",
+    "Infosecurity Magazine": "2026-12-30T13:07:32+00:00",
+    "Security.NL": "2026-12-30T13:07:32+00:00",
+    "CCB Bélgica": "2026-12-30T13:07:32+00:00",
+    "Have I Been Pwned": "2026-12-30T13:07:32+00:00",
+    "brechas.es": "2026-12-30T13:07:32+00:00",
+    "INCIBE-CERT": "2026-12-30T13:07:32+00:00",
+    "INCIBE Ciudadanía": "2026-12-30T13:07:32+00:00",
+    "The Record": "2026-12-30T13:07:32+00:00",
+    "BleepingComputer": "2026-12-30T13:07:32+00:00",
+    "SecurityWeek": "2026-12-30T13:07:32+00:00"
   }
 }
