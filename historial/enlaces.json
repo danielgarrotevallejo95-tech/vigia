@@ -800,7 +800,7 @@
   "veces": 0
  },
  "https://fuitesinfos.fr/article/2026-12-25-diviamobilites": {
-  "fecha": "2026-12-28T05:20:37+00:00",
+  "fecha": "2026-12-30T09:00:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -975,7 +975,7 @@
   "veces": 0
  },
  "https://news.achmea.nl/achmea-asks-group-of-customers-to-be-extra-alert-against-phishing/": {
-  "fecha": "2026-12-28T05:20:37+00:00",
+  "fecha": "2026-12-30T09:00:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1030,7 +1030,7 @@
   "veces": 0
  },
  "https://nzcsra.org.nz/news/2026-12-26-coastguard-database-breach": {
-  "fecha": "2026-12-28T05:20:37+00:00",
+  "fecha": "2026-12-30T09:00:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1079,6 +1079,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://shopserve.estore.jp/sps-news/20261224/": {
+  "fecha": "2026-12-30T09:00:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://status.blackboard.com/incidents/c35ypdd8l8zq": {
   "fecha": "2026-12-29T05:59:04+00:00",
   "codigo": 200,
@@ -1101,6 +1106,11 @@
  },
  "https://store.liverpoolfc.com/customer-services/yotpo-data-security-notice": {
   "fecha": "2026-12-28T19:01:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html": {
+  "fecha": "2026-12-30T09:00:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1159,6 +1169,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://therecord.media/wyoming-state-government-cyberattacks": {
+  "fecha": "2026-12-30T09:00:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://totalenergies.be/fr/particuliers/aide-et-contact/contacter-totalenergies": {
   "fecha": "2026-12-29T16:59:02+00:00",
   "codigo": 200,
@@ -1199,6 +1214,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://web.icam.es/el-icam-informa-de-un-incidente-de-ciberseguridad-en-su-servicio-de-impresion-y-reprografia/": {
+  "fecha": "2026-12-30T09:00:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://wildcat.arizona.edu/167791/news/ua-cyber-attack-causes-ongoing-outage-of-university-systems/": {
   "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
@@ -1226,6 +1246,11 @@
  },
  "https://www.1twente.nl/artikel/6492598/gemeente-oldenzaal-waarschuwt-inwoners-na-datalek": {
   "fecha": "2026-12-29T02:01:12+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.20minutos.es/comunidad-valenciana/colegio-abogados-valencia-denuncia-un-ciberataque-que-puede-haber-comprometido-informacion-colegiados_7078900_0.html": {
+  "fecha": "2026-12-30T09:00:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1364,6 +1389,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.bfmtv.com/tech/cybersecurite/des-donnees-bancaires-de-fournisseurs-d-alstom-et-geodis-ont-fuite-apres-la-cyberattaque-contre-le-geant-de-la-facturation-basware_AD-202612290411.html": {
+  "fecha": "2026-12-30T09:00:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/": {
   "fecha": "2026-12-28T17:02:32+00:00",
   "codigo": 200,
@@ -1427,6 +1457,11 @@
  "https://www.blick.ch/fr/suisse/romande/le-temps-noms-prenoms-et-adresses-e-mail-derobes-apres-une-cyberattaque/ce831jq": {
   "fecha": "2026-12-29T09:06:07+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.bngbank.nl/en/news/temporary-disruption-to-my-bng-access": {
+  "fecha": "2026-12-30T09:00:00+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0": {
@@ -1511,6 +1546,11 @@
  },
  "https://www.chollometro.com/temas/aviso-importante-de-seguridad-por-un-acceso-no-autorizado-a-datos-de-usuarios-de-chollometro-2122111": {
   "fecha": "2026-12-28T22:52:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.city.fukushima.fukushima.jp/suido/important-info/21143.html": {
+  "fecha": "2026-12-30T09:00:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1636,6 +1676,11 @@
  },
  "https://www.digital.go.jp/press/20261225_01/FAQ": {
   "fecha": "2026-12-29T20:54:40+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315": {
+  "fecha": "2026-12-30T09:00:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2114,6 +2159,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.nttpc.co.jp/press/important/2026/12/202612291001.html": {
+  "fecha": "2026-12-30T09:00:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus": {
   "fecha": "2026-12-29T13:10:18+00:00",
   "codigo": 403,
@@ -2354,6 +2404,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm": {
+  "fecha": "2026-12-30T09:00:00+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm": {
   "fecha": "2026-12-30T02:59:18+00:00",
   "codigo": 403,
@@ -2414,13 +2469,23 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.security.nl/posting/967881/Datalek%2BVisma%2BCash%2Braakt%2Bsalarisgegevens%2Bvan%2BNederlanders": {
+  "fecha": "2026-12-30T09:00:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/": {
-  "fecha": "2026-12-28T05:20:37+00:00",
+  "fecha": "2026-12-30T09:00:00+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/": {
   "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/": {
+  "fecha": "2026-12-30T09:00:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2491,6 +2556,11 @@
  },
  "https://www.teraz.sk/najnovsie/firma-jysk-zaznamenala-bezpecnostny-in/1018687-clanok.html": {
   "fecha": "2026-12-29T19:05:28+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.teruel.es/": {
+  "fecha": "2026-12-30T09:00:00+00:00",
   "codigo": 200,
   "veces": 0
  },
