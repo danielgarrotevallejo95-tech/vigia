@@ -16,6 +16,15 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "titulo": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "fecha": "2026-12-30T09:06:43+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "oscar health data breaches impact 8 1 million people-2026-12-30"
+    },
+    {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/seguridad/hacienda-vuelve-a-sufrir-brecha-seguridad-esta-vez-tambien-han-tenido-acceso-a-domicilios-fechas-nacimiento",
       "titulo": "Hacienda vuelve a sufrir una brecha de seguridad. Esta vez también han tenido acceso a domicilios y fechas de nacimiento",
@@ -32,6 +41,42 @@
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "eztaxreturn data breach impacts 2 6 million people-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/icav-2026-12-29/",
+      "titulo": "Acceso a los servidores del Colegio de Abogados de Valencia",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a los servidores del colegio de abogados de valencia-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/creditoycaucion-2026-12-29/",
+      "titulo": "Ciberataque a Crédito y Caución en España y Portugal",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a crédito y caución en españa y portugal-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/coral-2026-12-29/",
+      "titulo": "Copia de la base de datos de donantes de Coral",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "copia de la base de datos de donantes de coral-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/bancobig-2026-12-30/",
+      "titulo": "Incidente en un proveedor tecnológico de Banco BiG",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "incidente en un proveedor tecnológico de banco big-2026-12-30"
     },
     {
       "fuente": "The Record",
@@ -248,15 +293,6 @@
       "categoria": "Acceso",
       "pendiente": false,
       "grupo": "acceso a una herramienta interna de impress la cadena de clínicas de ortodoncia-2026-12-29"
-    },
-    {
-      "fuente": "brechas.es",
-      "url": "https://brechas.es/brecha/icav-2026-12-29/",
-      "titulo": "Ciberataque al Colegio de Abogados de Valencia, con el alcance por confirmar",
-      "fecha": "2026-12-29T00:00:00+00:00",
-      "categoria": "Otros",
-      "pendiente": false,
-      "grupo": "ciberataque al colegio de abogados de valencia con el alcance por confirmar-2026-12-29"
     },
     {
       "fuente": "brechas.es",
@@ -3355,19 +3391,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-30T09:00:00+00:00",
+  "sincronizado": "2026-12-30T10:56:14+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-30T09:00:00+00:00",
-    "RedesZone": "2026-12-30T09:00:00+00:00",
-    "Infosecurity Magazine": "2026-12-30T09:00:00+00:00",
-    "Security.NL": "2026-12-30T09:00:00+00:00",
-    "CCB Bélgica": "2026-12-30T09:00:00+00:00",
-    "Have I Been Pwned": "2026-12-30T09:00:00+00:00",
-    "brechas.es": "2026-12-30T09:00:00+00:00",
-    "INCIBE-CERT": "2026-12-30T09:00:00+00:00",
-    "INCIBE Ciudadanía": "2026-12-30T09:00:00+00:00",
-    "The Record": "2026-12-30T09:00:00+00:00",
-    "BleepingComputer": "2026-12-30T09:00:00+00:00",
-    "SecurityWeek": "2026-12-30T09:00:00+00:00"
+    "Xataka": "2026-12-30T10:56:14+00:00",
+    "RedesZone": "2026-12-30T10:56:14+00:00",
+    "Infosecurity Magazine": "2026-12-30T10:56:14+00:00",
+    "Security.NL": "2026-12-30T10:56:14+00:00",
+    "CCB Bélgica": "2026-12-30T10:56:14+00:00",
+    "Have I Been Pwned": "2026-12-30T10:56:14+00:00",
+    "brechas.es": "2026-12-30T10:56:14+00:00",
+    "INCIBE-CERT": "2026-12-30T10:56:14+00:00",
+    "INCIBE Ciudadanía": "2026-12-30T10:56:14+00:00",
+    "The Record": "2026-12-30T10:56:14+00:00",
+    "BleepingComputer": "2026-12-30T10:56:14+00:00",
+    "SecurityWeek": "2026-12-30T10:56:14+00:00"
   }
 }

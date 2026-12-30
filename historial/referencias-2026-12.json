@@ -89,6 +89,11 @@
   "fuente": "brechas.es",
   "titulo": "Ciberataque contenido en los sistemas del Ayuntamiento de Murcia"
  },
+ "https://brechas.es/brecha/bancobig-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Incidente en un proveedor tecnológico de Banco BiG"
+ },
  "https://brechas.es/brecha/barcelo-2026-12-16/": {
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -169,10 +174,20 @@
   "fuente": "brechas.es",
   "titulo": "Un ransomware cifra los sistemas del Colegio de Arquitectos de la Región de Murcia"
  },
+ "https://brechas.es/brecha/coral-2026-12-29/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Copia de la base de datos de donantes de Coral"
+ },
  "https://brechas.es/brecha/creditilia-2026-12-11/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso al servidor de Creditilia con datos de solicitantes de préstamos"
+ },
+ "https://brechas.es/brecha/creditoycaucion-2026-12-29/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a Crédito y Caución en España y Portugal"
  },
  "https://brechas.es/brecha/crue-2026-12-02/": {
   "fecha": "2026-12-26T00:00:00+00:00",
@@ -420,9 +435,9 @@
   "titulo": "Ciberataque al servicio de impresión del Colegio de la Abogacía de Madrid"
  },
  "https://brechas.es/brecha/icav-2026-12-29/": {
-  "fecha": "2026-12-29T00:00:00+00:00",
+  "fecha": "2026-12-30T00:00:00+00:00",
   "fuente": "brechas.es",
-  "titulo": "Ciberataque al Colegio de Abogados de Valencia, con el alcance por confirmar"
+  "titulo": "Acceso a los servidores del Colegio de Abogados de Valencia"
  },
  "https://brechas.es/brecha/ikea-2026-12-17/": {
   "fecha": "2026-12-24T00:00:00+00:00",
@@ -1568,6 +1583,11 @@
   "fecha": "2026-12-28T12:15:22+00:00",
   "fuente": "SecurityWeek",
   "titulo": "Mistral AI Discloses Security Breach Affecting Vibe Users"
+ },
+ "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/": {
+  "fecha": "2026-12-30T09:06:43+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "Oscar Health Data Breaches Impact 8.1 Million People"
  },
  "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/": {
   "fecha": "2026-12-21T13:45:35+00:00",
