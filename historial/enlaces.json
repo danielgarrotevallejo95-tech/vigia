@@ -129,6 +129,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/bancobig-2026-12-30/": {
+  "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/barcelo-2026-12-26/": {
   "fecha": "2026-12-29T16:59:02+00:00",
   "codigo": 200,
@@ -151,6 +156,16 @@
  },
  "https://brechas.es/brecha/checkinscan-2026-12-25/": {
   "fecha": "2026-12-29T14:59:49+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/coral-2026-12-29/": {
+  "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/creditoycaucion-2026-12-29/": {
+  "fecha": "2026-12-30T17:09:29+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -314,8 +329,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/linktree-2026-12-27/": {
+  "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/mapfre-2026-12-22/": {
   "fecha": "2026-12-30T10:56:14+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/metricool-2026-12-30/": {
+  "fecha": "2026-12-30T17:09:29+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -434,6 +459,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/suomalainen-2026-12-15/": {
+  "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/tdtprofesional-2026-12-28/": {
   "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
@@ -441,6 +471,11 @@
  },
  "https://brechas.es/brecha/teruel-2026-12-23/": {
   "fecha": "2026-12-30T08:09:31+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/timonhotel-2026-12-30/": {
+  "fecha": "2026-12-30T17:09:29+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -524,6 +559,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://bx1.be/categories/news/une-cyberattaque-frappe-le-mr-les-donnees-de-membres-et-delus-se-retrouvent-en-ligne/": {
+  "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://cadenaser.com/aragon/2026/12/29/el-ciberataque-a-la-dgt-paraliza-las-matriculaciones-y-en-pleno-cierre-del-ano-afecta-a-los-concesionarios-de-huesca-radio-huesca/": {
   "fecha": "2026-12-29T17:04:42+00:00",
   "codigo": 200,
@@ -594,6 +634,11 @@
   "codigo": 404,
   "veces": 11
  },
+ "https://corp.tokium.jp/news/91-ei6pzav/": {
+  "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://corporate.marksandspencer.com/cyber-update": {
   "fecha": "2026-12-29T20:54:40+00:00",
   "codigo": 200,
@@ -621,6 +666,11 @@
  },
  "https://datasport.com/en/cyberangriff": {
   "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://datcp.wi.gov/Pages/Programs_Services/DataBreaches.aspx": {
+  "fecha": "2026-12-30T17:09:29+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -694,6 +744,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://enrsi.stvr.sk/articles/news/474222/government-office-targeted-by-cyberattack": {
+  "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://es.ara.cat/sociedad/ataque-informatico-uab-habria-afectado-650-000-archivos-delincuentes-reclaman-3-m_1_4149340.amp.html": {
   "fecha": "2026-12-30T01:13:33+00:00",
   "codigo": 200,
@@ -736,6 +791,11 @@
  },
  "https://fixer.co.jp/news/2026/12/2026_1225_001_information/": {
   "fecha": "2026-12-29T17:04:42+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://forethreat.com/news/oscar-health-three-data-breaches-member-information-dec-2026/": {
+  "fecha": "2026-12-30T17:09:29+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -844,6 +904,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://haveibeenpwned.com/Breach/MR": {
+  "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://haveibeenpwned.com/Breach/Nestle": {
   "fecha": "2026-12-30T05:06:48+00:00",
   "codigo": 200,
@@ -851,6 +916,11 @@
  },
  "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker": {
   "fecha": "2026-12-30T05:06:48+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://haveibeenpwned.com/Breach/Vail": {
+  "fecha": "2026-12-30T17:09:29+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -887,6 +957,16 @@
  "https://information.tv5monde.com/economie/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-detre-compromises-2849972?amp=": {
   "fecha": "2026-12-28T17:02:32+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://information.tv5monde.com/france/le-site-de-lassemblee-nationale-debranche-apres-une-cyberattaque-2850764": {
+  "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://infra.apache.org/blog/security-notice-2026.html": {
+  "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592": {
@@ -926,6 +1006,11 @@
  },
  "https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_i_dostepnosci_uslug_miejskich.html": {
   "fecha": "2026-12-28T17:02:32+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-une-enquete-a-ete": {
+  "fecha": "2026-12-30T17:09:29+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1396,6 +1481,11 @@
  },
  "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/": {
   "fecha": "2026-12-28T17:02:32+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/": {
+  "fecha": "2026-12-30T17:09:29+00:00",
   "codigo": 200,
   "veces": 0
  },
