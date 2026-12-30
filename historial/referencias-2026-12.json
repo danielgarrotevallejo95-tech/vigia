@@ -1,4 +1,9 @@
 {
+ "https://brechas.es/brecha/abanca-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Posible acceso a datos de clientes de Abanca en los servidores de Confirmsign"
+ },
  "https://brechas.es/brecha/add4u-2026-07-15/": {
   "fecha": "2026-12-18T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -29,6 +34,11 @@
   "fuente": "brechas.es",
   "titulo": "Nuevos accesos a domicilios y fechas de nacimiento en la web de la Agencia Tributaria"
  },
+ "https://brechas.es/brecha/airenetworks-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Obtención de correos de usuarios de Aire Cloud, la nube de Aire Networks"
+ },
  "https://brechas.es/brecha/alda-2026-12-15/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -58,6 +68,11 @@
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a los datos de reservas de clientes de Grupo Apartamentos 3000"
+ },
+ "https://brechas.es/brecha/appian-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de los usuarios de Appian Community, el foro que aloja Gainsight"
  },
  "https://brechas.es/brecha/aquaservice-2026-12-18/": {
   "fecha": "2026-12-18T00:00:00+00:00",
@@ -274,6 +289,11 @@
   "fuente": "brechas.es",
   "titulo": "Copia de datos de familias de los comedores escolares de Ecoarrels"
  },
+ "https://brechas.es/brecha/edelvives-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a una copia con datos de cuentas de Edelvives Digital+"
+ },
  "https://brechas.es/brecha/ekp-2026-12-28/": {
   "fecha": "2026-12-29T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -363,6 +383,11 @@
   "fecha": "2026-12-29T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Posible robo de datos de FundingBox, gestora de ayudas europeas para empresas emergentes"
+ },
+ "https://brechas.es/brecha/funko-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Robo de datos de pedidos de clientes de Funko"
  },
  "https://brechas.es/brecha/gls-2026-12-18/": {
   "fecha": "2026-12-19T00:00:00+00:00",
@@ -544,6 +569,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso no autorizado a datos de usuarios de Milanuncios"
  },
+ "https://brechas.es/brecha/milanuncios-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Segundo acceso no autorizado a datos de usuarios de Milanuncios en diciembre"
+ },
  "https://brechas.es/brecha/mistral-2026-12-24/": {
   "fecha": "2026-12-25T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -594,6 +624,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de asegurados de Occident"
  },
+ "https://brechas.es/brecha/olin-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Incidente de seguridad con datos de clientes de la operadora Olin"
+ },
  "https://brechas.es/brecha/olistic-2026-12-24/": {
   "fecha": "2026-12-25T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -643,6 +678,11 @@
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ciberataque a la tienda de electrónica Pixmania con datos de clientes"
+ },
+ "https://brechas.es/brecha/platanomelon-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Descarga de datos de pedidos de clientes de Platanomelón a través de Yotpo"
  },
  "https://brechas.es/brecha/platjadaro-2026-12-21/": {
   "fecha": "2026-12-24T00:00:00+00:00",
@@ -868,6 +908,11 @@
   "fecha": "2026-12-26T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Ataque a un equipo de investigación de la Universitat de València"
+ },
+ "https://brechas.es/brecha/valladolid-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Incidente de seguridad en el Ayuntamiento de Valladolid, que cerró su sede electrónica"
  },
  "https://brechas.es/brecha/velezmalaga-2026-12-21/": {
   "fecha": "2026-12-26T00:00:00+00:00",
