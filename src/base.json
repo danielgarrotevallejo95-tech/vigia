@@ -2034,7 +2034,7 @@
    "precision": "Día",
    "deteccion": null,
    "tipo": "Consultas no autorizadas",
-   "resumen": "Entre el 4 y el 9 de diciembre, terceros consultaron nombres y apellidos a partir del NIF en un formulario de Hacienda. La AEAT descartó una intrusión en sus sistemas.",
+   "resumen": "Entre el 4 y el 9 de diciembre, terceros consultaron nombres y apellidos a partir del NIF en un formulario de Hacienda. La AEAT descartó una intrusión en sus sistemas. El 29 de diciembre la AEAT actualizó el aviso por nuevos accesos del 26 mediante certificados válidos.",
    "consejo": {
     "texto": "Consulta cualquier devolución en la sede de la Agencia Tributaria, aunque el mensaje incluya tu NIF.",
     "evidencia": "VG-034-3",
@@ -2043,9 +2043,9 @@
    "seguimiento": {
     "estado": {
      "fase": "Contenido",
-     "fecha": "2026-12-17",
-     "texto": "La Agencia Tributaria bloqueó los accesos implicados.",
-     "evidencia": "VG-034-1"
+     "fecha": "2026-12-29",
+     "texto": "La AEAT bloqueó los formularios afectados por los nuevos accesos y reforzó la vigilancia.",
+     "evidencia": "VG-034-5"
     },
     "datos": [
      {
@@ -2062,8 +2062,18 @@
        "financiero",
        "credenciales"
       ],
-      "texto": "La AEAT descartó acceso a cuentas, declaraciones fiscales y contraseñas.",
+      "texto": "En el aviso inicial del 17, la AEAT descartó acceso a cuentas, declaraciones fiscales y contraseñas.",
       "evidencia": "VG-034-1"
+     },
+     {
+      "tipo": "confirmado",
+      "categorias": [
+       "identidad",
+       "contacto",
+       "personal"
+      ],
+      "texto": "En los accesos del 26 se mostraron nombres, domicilio fiscal y fecha de nacimiento. Sin cifra publicada.",
+      "evidencia": "VG-034-5"
      }
     ],
     "servicio": null,
@@ -2086,6 +2096,18 @@
       "titulo": "Publicación de referencia",
       "texto": "Entre el 4 y el 9 de diciembre, terceros consultaron nombres y apellidos a partir del NIF en un formulario de Hacienda. La AEAT descartó una intrusión en sus sistemas.",
       "evidencia": "VG-034-1"
+     },
+     {
+      "fecha": "2026-12-17",
+      "titulo": "Aviso oficial inicial",
+      "texto": "La Agencia Tributaria bloqueó los accesos y cerró el formulario del modelo 289 que permitía las consultas masivas.",
+      "evidencia": "VG-034-oficial"
+     },
+     {
+      "fecha": "2026-12-26",
+      "titulo": "Nuevos accesos",
+      "texto": "La AEAT detectó accesos que mostraban también domicilio fiscal y nacimiento.",
+      "evidencia": "VG-034-5"
      }
     ]
    }
@@ -6237,6 +6259,22 @@
    "clase": "Guía general",
    "url": "https://www.incibe.es/sites/default/files/docs/senior/osi_que-hacer-si-eres-victima-de-un-fraude.pdf#page=1",
    "consulta": "2026-12-19"
+  },
+  {
+   "incidente": "VG-034",
+   "id": "VG-034-oficial",
+   "fuente": "Agencia Tributaria",
+   "clase": "Autoridad",
+   "url": "https://www3.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html",
+   "consulta": "2026-12-20"
+  },
+  {
+   "incidente": "VG-034",
+   "id": "VG-034-5",
+   "fuente": "Agencia Tributaria",
+   "clase": "Autoridad",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/29/actualizacion-aviso-17-diciembre-sobre-electronica.html",
+   "consulta": "2026-12-30"
   }
  ],
  "impacto": [
