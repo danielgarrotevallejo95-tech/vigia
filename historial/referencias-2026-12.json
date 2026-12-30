@@ -1524,6 +1524,11 @@
   "fuente": "SecurityWeek",
   "titulo": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners"
  },
+ "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/": {
+  "fecha": "2026-12-30T07:23:20+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "ezTaxReturn Data Breach Impacts 2.6 Million People"
+ },
  "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/": {
   "fecha": "2026-12-18T14:31:09+00:00",
   "fuente": "SecurityWeek",
@@ -1633,6 +1638,11 @@
   "fecha": "2026-12-24T06:47:00+00:00",
   "fuente": "Xataka",
   "titulo": "Endesa empezó 2026 con un ciberataque. Lo va a cerrar con otro acceso no autorizado: nombre, teléfono y DNI, robados"
+ },
+ "https://www.xataka.com/seguridad/hacienda-vuelve-a-sufrir-brecha-seguridad-esta-vez-tambien-han-tenido-acceso-a-domicilios-fechas-nacimiento": {
+  "fecha": "2026-12-30T07:58:18+00:00",
+  "fuente": "Xataka",
+  "titulo": "Hacienda vuelve a sufrir una brecha de seguridad. Esta vez también han tenido acceso a domicilios y fechas de nacimiento"
  },
  "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes": {
   "fecha": "2026-12-26T07:33:00+00:00",

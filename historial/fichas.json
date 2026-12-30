@@ -882,6 +882,35 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Resumen",
+    "Estado documentado",
+    "Situación oficial",
+    "Fuentes",
+    "Fecha de estado",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Entre el 4 y el 9 de diciembre, terceros consultaron nombres y apellidos a partir del NIF en un formulario de Hacienda. La AEAT descartó una intrusión en sus sistemas. El 29 de diciembre la AEAT actualizó el aviso por nuevos accesos del 26 mediante certificados válidos.",
+    "estado": "La AEAT bloqueó los formularios afectados por los nuevos accesos y reforzó la vigilancia.",
+    "oficial": "La AEAT bloqueó los formularios afectados por los nuevos accesos y reforzó la vigilancia.",
+    "fuentes": [
+     "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
+     "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html",
+     "https://www3.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html",
+     "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/29/actualizacion-aviso-17-diciembre-sobre-electronica.html"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Se consultaron nombres y apellidos asociados a NIF ya conocidos.",
+     "En el aviso inicial del 17, la AEAT descartó acceso a cuentas, declaraciones fiscales y contraseñas.",
+     "En los accesos del 26 se mostraron nombres, domicilio fiscal y fecha de nacimiento. Sin cifra publicada."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-035": [
@@ -3900,6 +3929,36 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Estado documentado",
+    "Situación oficial",
+    "Fuentes",
+    "Fecha de estado",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Ramirent comunicó que su proveedor de facturación Basware había informado el 21 de diciembre de acceso no autorizado a datos de clientes. ENGIE Bélgica confirma que el incidente del proveedor ocurrió el 18; Bemove avisó a socios según FrenchBreaches.",
+    "estado": "El 24 Ramirent confirmó que se afectó una cantidad muy limitada de información empresarial propia, sin cambios detectados ni indicios de uso indebido. ENGIE restableció la facturación Peppol el 24 y analiza si sus clientes están afectados; Bemove investiga posible exposición. GEODIS reforzó los controles de pago tras confirmación de extracción de sus datos el 24 según aviso recogido por FrenchBreaches el 28. Equans Belux investiga posible exposición y Hämeenlinna comunica retrasos en pagos el 28. El 29 Alstom confirmó a AFP que Basware presta el servicio afectado de facturación a proveedores; GEODIS confirmó la afectación del proveedor, pero aún determina socios y datos.",
+    "oficial": "El 24 Ramirent confirmó que se afectó una cantidad muy limitada de información empresarial propia, sin cambios detectados ni indicios de uso indebido. ENGIE restableció la facturación Peppol el 24 y analiza si sus clientes están afectados; Bemove investiga posible exposición. GEODIS reforzó los controles de pago tras confirmación de extracción de sus datos el 24 según aviso recogido por FrenchBreaches el 28. Equans Belux investiga posible exposición y Hämeenlinna comunica retrasos en pagos el 28. El 29 Alstom confirmó a AFP que Basware presta el servicio afectado de facturación a proveedores; GEODIS confirmó la afectación del proveedor, pero aún determina socios y datos.",
+    "fuentes": [
+     "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/",
+     "https://www.engie.be/fr/professionals/support/faq/facture/basware-securite/",
+     "https://frenchbreaches.com/alertes/bemove-figaro-cyberattaque-basware-fuite-donnees-bancaires-my32nyd9s249r4ja",
+     "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj",
+     "https://www.equans.be/en/basware-security-incident",
+     "https://www.hameenlinna.fi/en/Latest%20news/city-of-hameenlinna-investigates-impact-of-basware-data-breach/",
+     "https://www.bfmtv.com/tech/cybersecurite/des-donnees-bancaires-de-fournisseurs-d-alstom-et-geodis-ont-fuite-apres-la-cyberattaque-contre-le-geant-de-la-facturation-basware_AD-202612290411.html",
+     "https://frenchbreaches.com/alertes/alstom-cyberattaque-basware-fuite-donnees-bancaires-fournisseurs-my7gjlvnb4u54usb56"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Alcance general de Basware no cuantificado. Ramirent excluye su maestro de proveedores del servidor afectado; no detalla los registros implicados. ENGIE: alcance de datos por determinar. Bemove: posible información profesional, facturas, pedidos y cuentas bancarias según registro especializado, no confirmación directa. GEODIS: posible contacto de socios, datos bancarios y facturación, sin identificación individual; Equans: datos de proveedores y clientes potencialmente afectados. Hämeenlinna: facturas, proveedores y posibles datos personales en anexos, sin alcance confirmado. Alstom: posibles datos bancarios y profesionales de proveedores, pedidos y facturas; sin recuento publicado."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-144": [
@@ -5356,6 +5415,29 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Fuentes",
+    "Fecha de estado",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Visma Cash comunicó una intrusión en un servidor utilizado por los programas de nóminas Microloon y CashLonen. El acceso se remonta al 10 de diciembre y la actividad detectada llega al día 23.",
+    "estado": "El día 24 aisló el servidor, renovó credenciales y certificados y comunicó el incidente a sus clientes. Continúa el análisis forense.",
+    "oficial": "El día 24 aisló el servidor, renovó credenciales y certificados y comunicó el incidente a sus clientes. Continúa el análisis forense.",
+    "fuentes": [
+     "https://cash.nl/knowledge/datalek-bij-een-server-van-microloon-en-cashlonen",
+     "https://datalekradar.nl/datalek/Visma-Cash",
+     "https://www.security.nl/posting/967881/Datalek%2BVisma%2BCash%2Braakt%2Bsalarisgegevens%2Bvan%2BNederlanders"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Datos de nóminas e identidad, incluidos nombre, dirección, nacimiento, nacionalidad, número de identificación fiscal y salario; CashLonen incluye IBAN. No se ha establecido si fueron consultados, copiados o modificados. Sin cifra; las claves de usuarios no se consideran filtradas. El proveedor aclara que el servidor contenía datos de nóminas sin cifrar y que terceros obtuvieron control completo; no puede determinar su uso posterior."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-201": [
@@ -6362,6 +6444,30 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Estado documentado",
+    "Situación oficial",
+    "Fuentes",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "La ciudad de Shizuoka anunció acceso no autorizado entre el 9 y el 11 de diciembre a almacenamiento de un contratista que realizaba trabajos de agua y alcantarillado.",
+    "estado": "El contratista aisló el servidor el 11; la ciudad investiga la causa, alcance y eventual uso indebido y exige medidas de prevención. Fukushima informó de la misma ventana de acceso del proveedor y sigue investigando.",
+    "oficial": "El contratista aisló el servidor el 11; la ciudad investiga la causa, alcance y eventual uso indebido y exige medidas de prevención. Fukushima informó de la misma ventana de acceso del proveedor y sigue investigando.",
+    "fuentes": [
+     "https://www.city.shizuoka.lg.jp/s4283/s012233.html",
+     "https://www.city.shizuoka.lg.jp/documents/59843/20261228004.pdf",
+     "https://www.city.fukushima.fukushima.jp/suido/important-info/21143.html"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Posible exposición de ubicación de fugas y apellidos de residentes, datos de informantes, registros de mantenimiento e información de establecimientos. No está confirmada la copia. Fukushima: hasta 129.055 registros acumulados (128.758 de usuarios de agua, 216 de contratistas y 81 de personal municipal; con duplicados y sin datos bancarios de recibos); no personas únicas ni copia acreditada."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-244": [
@@ -6846,6 +6952,428 @@
     "fechaEstado": "2026-12-29",
     "exposicion": [
      "Contacto y copias de facturas de clientes empresa. Sin cifra consolidada; alcance español no precisado."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-266": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Aviso remitido el 29 de diciembre, recogido por brechas.es: acceso a la base de clientes entre el 17 y el 18 mediante una conexión de un proveedor no identificado.",
+    "estado": "Detectado el 23; conexión desactivada y comunicación a la AEPD según el aviso. No se ha establecido vínculo con Beneste.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/intelier-2026-12-29/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Posibles datos de identidad, contacto, nacimiento, país e historial de estancias; excluye datos bancarios, tarjetas y contraseñas. Sin recuento."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-267": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El Colegio confirmó una intrusión en el servidor de impresión y reprografía gestionado con un proveedor externo, detectada el 26 de diciembre.",
+    "estado": "Servidor aislado, investigación especializada y trámites para informar a autoridades.",
+    "oficial": "Servidor aislado, investigación especializada y trámites para informar a autoridades.",
+    "fuentes": [
+     "https://web.icam.es/el-icam-informa-de-un-incidente-de-ciberseguridad-en-su-servicio-de-impresion-y-reprografia/",
+     "https://brechas.es/brecha/icam-2026-12-29/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Posibles nombres, correos e identificadores de usuario, incluidos algunos NIF. Sin indicios de acceso a documentos cifrados ni afectación bancaria."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-268": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Según aviso a colegiados recogido por Europa Press, terceros accedieron a servidores del Colegio el 26 de diciembre; alertas al día siguiente.",
+    "estado": "Denuncia policial y comunicación a INCIBE y AEPD según información periodística.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.20minutos.es/comunidad-valenciana/colegio-abogados-valencia-denuncia-un-ciberataque-que-puede-haber-comprometido-informacion-colegiados_7078900_0.html",
+     "https://brechas.es/brecha/icav-2026-12-29/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Información personal y bancaria de colegiados y asociados, así como datos en certificados de antecedentes, potencialmente comprometidos. Sin extracción o número confirmado."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-269": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La comercializadora comunicó a clientes un acceso a un servidor entre el 9 y 11 de diciembre, recogido por brechas.es.",
+    "estado": "Bloqueó el acceso el 11, desconectó sistemas, corrigió el fallo y exige renovar contraseña; notificación a AEPD según aviso.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/energiaviva-2026-12-29/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Datos contractuales y de suministro, contacto, NIF, IBAN y credenciales del área de cliente potencialmente expuestos. No encontró indicios de copia de la base."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-270": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El despacho avisó sobre accesos a una web específica de una reclamación de 2019, detectados al investigar un ataque al alojamiento; actividad entre octubre y diciembre.",
+    "estado": "Página cerrada, contraseñas anuladas, denuncia y comunicación a AEPD según el aviso recogido por brechas.es.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/ruaabogados-2026-12-29/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Nombre, teléfono, correo y contraseña; en fichas completas, DNI, dirección y documentos de la reclamación. No consta copia ni uso de cuentas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-271": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro especializado recoge el aviso de la versión española de Wonderbox Connect: se suspendieron herramientas tras un ciberataque.",
+    "estado": "La empresa afirma haber detenido el incidente y trabaja en restablecer las herramientas; mantiene la validez de los cofres.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/wonderbox-2026-12-29/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "No se ha precisado afectación a datos, fecha exacta ni volumen. No se establece vínculo con otras interrupciones."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-272": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El municipio publicó un aviso relativo a una brecha de Teruel Contigo conocida en septiembre de 2026; no precisa si hubo consulta por terceros.",
+    "estado": "El proveedor informó el 21 de diciembre de medidas reforzadas y el Ayuntamiento solicitó ampliación.",
+    "oficial": "El proveedor informó el 21 de diciembre de medidas reforzadas y el Ayuntamiento solicitó ampliación.",
+    "fuentes": [
+     "https://www.teruel.es/",
+     "https://brechas.es/brecha/teruel-2026-12-23/"
+    ],
+    "fechaEstado": "2026-12-23",
+    "exposicion": [
+     "Datos identificativos, contacto y contraseña de usuarios de la app; sin número ni copia confirmada."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-273": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un aviso a una persona con relación contractual, recogido por brechas.es, indica posible acceso a sistemas detectado el 25 de noviembre.",
+    "estado": "Acceso bloqueado y herramientas suspendidas el mismo día; credenciales renovadas y autoridad polaca informada según aviso.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/fundingbox-2026-12-28/"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Posibles datos identificativos, fiscales, bancarios, profesionales y de contratos. No se sabe si hubo copia, ni cuántas personas o países están afectados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-274": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro publicó el 29 de diciembre un aviso de clientes fechado el 29 de octubre por incidente del proveedor del motor de reservas no identificado.",
+    "estado": "Sercotel supervisó la investigación y refuerzo de seguridad; las reservas siguen confirmadas según el aviso.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/sercotel-2026-10-29/"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Posibles identificación, contacto, nacionalidad, nacimiento y estancias. Datos bancarios excluidos; sin volumen ni extracción confirmados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-275": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Google confirmó acceso a un entorno independiente de pruebas los días 24 y 25 de diciembre y copia de código de Gemini 4 Hydrogen y Carbon.",
+    "estado": "El acceso fue bloqueado y la compañía investiga con autoridades; los productos operan normalmente.",
+    "oficial": "El acceso fue bloqueado y la compañía investiga con autoridades; los productos operan normalmente.",
+    "fuentes": [
+     "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Código de dos modelos disponibles públicamente; no se ha precisado si incluye pesos o cuánto se copió. Sin indicios de alteración de modelos, acceso a datos de clientes, usuarios o entrenamiento ni a otros modelos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-276": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Citrix confirmó acceso a su servicio de gestión de dispositivos en la nube el 24 de diciembre y extracción de datos de algunos clientes.",
+    "estado": "Revocó el acceso, reconstruyó el entorno, rotó secretos y notificó afectados; no hay evidencia de acceso a otros productos.",
+    "oficial": "Revocó el acceso, reconstruyó el entorno, rotó secretos y notificó afectados; no hay evidencia de acceso a otros productos.",
+    "fuentes": [
+     "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/",
+     "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Según cliente: contacto de usuarios, datos de dispositivos e historial de ubicación, configuración y credenciales almacenadas. Se consideran expuestos los secretos de clientes afectados, incluso cifrados. No cifra."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-277": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El equipo de Ansible confirmó un incidente en su registro público de automatizaciones y mantuvo la plataforma fuera de servicio.",
+    "estado": "El equipo anunció rotación de credenciales e invalidación de sesiones mientras investiga.",
+    "oficial": "El equipo anunció rotación de credenciales e invalidación de sesiones mientras investiga.",
+    "fuentes": [
+     "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041?page=2",
+     "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Investigadores externos informan de exposición de secretos administrativos y tokens de usuarios. Alcance y manipulación de paquetes no confirmados por Red Hat."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-278": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El estado declaró una emergencia el 28 de diciembre tras varios incidentes en sistemas públicos durante diciembre, incluidos los del 20 y 25.",
+    "estado": "Sistemas afectados aislados; recuperación con apoyo federal y estatal. Varios trámites siguen afectados.",
+    "oficial": "Sistemas afectados aislados; recuperación con apoyo federal y estatal. Varios trámites siguen afectados.",
+    "fuentes": [
+     "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
+     "https://therecord.media/wyoming-state-government-cyberattacks"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "El gobernador confirmó que se sustrajo cierta información personal a lo largo de la serie; categorías y número no publicados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-279": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El banco neerlandés confirmó un incidente de seguridad que afecta al acceso a Mijn BNG.",
+    "estado": "Desconectó sistemas preventivamente; el 29 seguía trabajando en recuperación y alternativas para clientes, incluidos municipios con pagos pendientes.",
+    "oficial": "Desconectó sistemas preventivamente; el 29 seguía trabajando en recuperación y alternativas para clientes, incluidos municipios con pagos pendientes.",
+    "fuentes": [
+     "https://www.bngbank.nl/en/news/temporary-disruption-to-my-bng-access"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "No se ha identificado públicamente extracción ni categorías de datos afectados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-280": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El Ministerio de Asuntos Digitales comunicó el 29 de diciembre una intrusión que detectó el 16 por actividad anómala en MyData.",
+    "estado": "Notificó a autoridades y dispuso consulta oficial del alcance individual a partir del 30.",
+    "oficial": "Notificó a autoridades y dispuso consulta oficial del alcance individual a partir del 30.",
+    "fuentes": [
+     "https://moda.gov.tw/press/press-releases/21940"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Hasta 458.986 hogares con datos registrales posiblemente consultados o descargados; no incluye móviles, correos, redes sociales ni mensajería según autoridad."
+    ],
+    "volumen": [
+     [
+      458986,
+      "registros"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-281": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Actualización oficial del servicio de intercambio de archivos GSS: accesos fuera de los destinatarios autorizados del 30 de julio al 12 de noviembre. Distinto del incidente de My Number.",
+    "estado": "Servicio suspendido el 12 de noviembre; identificación y avisos individuales en coordinación con las agencias. Sin abuso secundario confirmado.",
+    "oficial": "Servicio suspendido el 12 de noviembre; identificación y avisos individuales en coordinación con las agencias. Sin abuso secundario confirmado.",
+    "fuentes": [
+     "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Aproximadamente 61.000 elementos de información personal posiblemente expuestos de empleados y colaboradores; nombres, contacto y direcciones, con duplicados."
+    ],
+    "volumen": [
+     [
+      61000,
+      "registros"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-282": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "E-Store confirmó un acceso externo a sistemas de sus servicios de tiendas en línea, suspendidos el 24 de diciembre.",
+    "estado": "Seis servicios continúan detenidos, sin fecha de recuperación en el aviso; autoridad y policía informadas.",
+    "oficial": "Seis servicios continúan detenidos, sin fecha de recuperación en el aviso; autoridad y policía informadas.",
+    "fuentes": [
+     "https://estore.jp/press/20261228/",
+     "https://shopserve.estore.jp/sps-news/20261224/"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Información almacenada en los servicios posiblemente expuesta; categorías y volumen no precisados en el aviso principal. No se extiende a filiales en entornos distintos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-283": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La empresa confirmó alteraciones de páginas de pago del 7 al 16 de diciembre en dos tiendas online y lectura de información de un cliente, en un caso distinto de octubre.",
+    "estado": "Corrigió la causa hasta el 26, notificó a la autoridad el 28 y pidió vigilancia de cargos.",
+    "oficial": "Corrigió la causa hasta el 26, notificó a la autoridad el 28 y pidió vigilancia de cargos.",
+    "fuentes": [
+     "https://ec.treasure-f.com/top"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "1.951 pagos potencialmente afectados, incluidos datos de tarjeta; aparte, acceso confirmado a información de un cliente. No son 1.951 personas únicas."
+    ],
+    "volumen": [
+     [
+      1951,
+      "transacciones"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-284": [
+  {
+   "fecha": "2026-12-30",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "NTTPC comunicó un acceso indebido al sistema de administración de WebARENA VPS Cloud el 28 de diciembre.",
+    "estado": "Servicio detenido; investiga alcance y seguridad antes de reabrir, con posibles retrasos en migraciones.",
+    "oficial": "Servicio detenido; investiga alcance y seguridad antes de reabrir, con posibles retrasos en migraciones.",
+    "fuentes": [
+     "https://www.nttpc.co.jp/press/important/2026/12/202612291001.html"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Correos de alertas, credenciales de servicio e información de servidores de clientes potencialmente afectados; sin cifra ni copia confirmadas."
     ],
     "volumen": []
    }
