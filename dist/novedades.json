@@ -16,6 +16,24 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/968067/Datalek+skigigant+Vail+Resorts+raakt+gegevens+van+8%2C9+miljoen+klanten",
+      "titulo": "Datalek skigigant Vail Resorts raakt gegevens van 8,9 miljoen klanten",
+      "fecha": "2026-12-30T16:22:48+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "datalek skigigant vail resorts raakt gegevens van 8 9 miljoen klanten-2026-12-30"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/968050/NCSC+verwacht+grootschalige+cyberaanvallen%2C+geeft+beveiligingstips",
+      "titulo": "NCSC verwacht grootschalige cyberaanvallen, geeft beveiligingstips",
+      "fecha": "2026-12-30T15:58:33+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ncsc verwacht grootschalige cyberaanvallen geeft beveiligingstips-2026-12-30"
+    },
+    {
       "fuente": "Have I Been Pwned",
       "url": "https://haveibeenpwned.com/Breach/Vail",
       "titulo": "Brecha incorporada a Have I Been Pwned · Vail Resorts",
@@ -3493,19 +3511,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-30T15:00:25+00:00",
+  "sincronizado": "2026-12-30T16:57:45+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-30T15:00:25+00:00",
-    "RedesZone": "2026-12-30T15:00:25+00:00",
-    "Infosecurity Magazine": "2026-12-30T15:00:25+00:00",
-    "Security.NL": "2026-12-30T15:00:25+00:00",
-    "CCB Bélgica": "2026-12-30T15:00:25+00:00",
-    "Have I Been Pwned": "2026-12-30T15:00:25+00:00",
-    "brechas.es": "2026-12-30T15:00:25+00:00",
-    "INCIBE-CERT": "2026-12-30T15:00:25+00:00",
-    "INCIBE Ciudadanía": "2026-12-30T15:00:25+00:00",
-    "The Record": "2026-12-30T15:00:25+00:00",
-    "BleepingComputer": "2026-12-30T15:00:25+00:00",
-    "SecurityWeek": "2026-12-30T15:00:25+00:00"
+    "Xataka": "2026-12-30T16:57:45+00:00",
+    "RedesZone": "2026-12-30T16:57:45+00:00",
+    "Infosecurity Magazine": "2026-12-30T16:57:45+00:00",
+    "Security.NL": "2026-12-30T16:57:45+00:00",
+    "CCB Bélgica": "2026-12-30T16:57:45+00:00",
+    "Have I Been Pwned": "2026-12-30T16:57:45+00:00",
+    "brechas.es": "2026-12-30T16:57:45+00:00",
+    "INCIBE-CERT": "2026-12-30T16:57:45+00:00",
+    "INCIBE Ciudadanía": "2026-12-30T16:57:45+00:00",
+    "The Record": "2026-12-30T16:57:45+00:00",
+    "BleepingComputer": "2026-12-30T16:57:45+00:00",
+    "SecurityWeek": "2026-12-30T16:57:45+00:00"
   }
 }
