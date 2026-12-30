@@ -489,7 +489,7 @@
   },
   {
     "id": "VG-072",
-    "revision": "2026-12-27",
+    "revision": "2026-12-30",
     "entidad": "Yotpo · T. M. Lewin, Liverpool FC, Wimbledon, Casio, Brico Dépôt y Emma, IKEA (Ingka Group), Ledger y reMarkable y otras marcas (Coop, Alpinestars, Yepoda, Kmart)",
     "slug": "tm-lewin",
     "pais": "GB",
@@ -498,13 +498,13 @@
     "tipo": "Incidente en un proveedor",
     "resumen": "Un mismo incidente en el proveedor de marketing y valoraciones Yotpo motivó avisos de varias marcas. Esta semana se añadieron comunicaciones de Casio, Brico Dépôt y Emma; no son ataques independientes a cada empresa. Ingka Group confirma que el mismo proveedor sufrió una brecha que afecta al servicio de reseñas de IKEA. Dos marcas adicionales, Ledger y reMarkable, comunicaron el mismo incidente a clientes el 17 de diciembre según los avisos publicados por el registro especializado. Se incorporan los avisos de Coop Norge, Alpinestars, Yepoda y Kmart Australia; todos vinculados al proveedor. IKEA notificó también a clientes en España. También se documenta el aviso de Patagonia a clientes del 19 de diciembre, incluidos avisos en español. El 26 de diciembre Hornby notificó a clientes de sus tiendas, incluida Electrotren, según brechas.es.",
     "fase": "Aviso a clientes",
-    "estado": "Casio comunicó la contención del incidente por Yotpo y suspendió las funciones de reseñas y marketing; mantiene ventas. Brico Dépôt y Emma avisaron a clientes según las fuentes secundarias. Coop confirma que el acceso cesó y avisó al regulador noruego. Patagonia renovó credenciales de integración y avisó al regulador neerlandés según el registro.",
+    "estado": "Casio comunicó la contención del incidente por Yotpo y suspendió las funciones de reseñas y marketing; mantiene ventas. Brico Dépôt y Emma avisaron a clientes según las fuentes secundarias. Coop confirma que el acceso cesó y avisó al regulador noruego. Patagonia renovó credenciales de integración y avisó al regulador neerlandés según el registro. Suomalainen suspendió las encuestas a través de Yotpo. Las tres empresas irlandesas notificaron al regulador, según Irish Examiner; Woodies suspendió el servicio Yotpo.",
     "grado": "posible",
     "categorias": [
       "contacto",
       "compras"
     ],
-    "datos": "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países. Ledger y reMarkable: contacto y detalles de pedidos; los avisos excluyen sus sistemas propios, datos de pago y, respectivamente, frases de recuperación y documentos o notas. Coop: nombre, correo, número y fecha de pedido y productos, excluye claves y datos bancarios. Alpinestars y Yepoda: contacto y compras. Kmart: nombre, correo y pedidos. IKEA en España: contacto y datos relacionados con compras y reseñas; alcance nacional sin cifra. Casio precisó en su comunicado japonés hasta 1.350.867 registros potencialmente afectados, que no equivalen a personas únicas ni al total de clientes de Yotpo. Para Patagonia, nombre, correo, país y detalles de pedidos; no se conoce el número o países precisos. Hornby: nombres, correos y pedidos anteriores, sin cantidad publicada.",
+    "datos": "Casio: nombres, correos y teléfonos potencialmente expuestos en Japón, EE. UU. y Reino Unido; Brico Dépôt y Emma: datos de contacto y pedidos según sus avisos. No hay un total consolidado de personas. IKEA: nombres o alias y correos vinculados a reseñas según información de mercados europeos; no extrapolar alcance a todos los países. Ledger y reMarkable: contacto y detalles de pedidos; los avisos excluyen sus sistemas propios, datos de pago y, respectivamente, frases de recuperación y documentos o notas. Coop: nombre, correo, número y fecha de pedido y productos, excluye claves y datos bancarios. Alpinestars y Yepoda: contacto y compras. Kmart: nombre, correo y pedidos. IKEA en España: contacto y datos relacionados con compras y reseñas; alcance nacional sin cifra. Casio precisó en su comunicado japonés hasta 1.350.867 registros potencialmente afectados, que no equivalen a personas únicas ni al total de clientes de Yotpo. Para Patagonia, nombre, correo, país y detalles de pedidos; no se conoce el número o países precisos. Hornby: nombres, correos y pedidos anteriores, sin cantidad publicada. Suomalainen Kirjakauppa notificó a clientes de su tienda en línea el 15 de diciembre según el registro; no se ha verificado el desglose de datos ni cifra para esta marca. Brown Thomas Arnotts: posibles nombres, correos y pedidos; Woodies: nombres, correos, teléfonos y detalles de pedidos; Inish Pharmacy: datos de clientes y pedidos documentados por prensa, sin desglose propio ni cifra.",
     "consejo": "Comprueba cualquier petición de datos por un canal oficial independiente.",
     "fuentes": [
       [
@@ -616,6 +616,26 @@
         "brechas.es · Hornby",
         "Registro especializado",
         "https://brechas.es/brecha/hornby-2026-12-26/"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/suomalainen-2026-12-15/"
+      ],
+      [
+        "RTÉ",
+        "Prensa",
+        "https://www.rte.ie/news/business/2026/1215/1603021-brown-thomas-cyber/"
+      ],
+      [
+        "Irish Examiner",
+        "Prensa",
+        "https://www.irishexaminer.com/business/companies/arid-41951680.html"
+      ],
+      [
+        "Checkout",
+        "Prensa",
+        "https://www.checkout.ie/retail/woodies-joins-yotpo-linked-retailers-in-reporting-data-breach-230262"
       ]
     ],
     "dominio": "tmlewin.co.uk",
@@ -740,6 +760,38 @@
         "Comercio",
         "GB",
         "Cliente de Yotpo"
+      ],
+      [
+        "suomalainen-kirjakauppa",
+        "Suomalainen Kirjakauppa",
+        "suomalainen.com",
+        "Comercio",
+        "FI",
+        "Cliente de Yotpo"
+      ],
+      [
+        "brown-thomas-arnotts",
+        "Brown Thomas Arnotts",
+        "brownthomas.com",
+        "Comercio",
+        "IE",
+        "Cliente de Yotpo"
+      ],
+      [
+        "woodies",
+        "Woodies",
+        "woodies.ie",
+        "Comercio",
+        "IE",
+        "Cliente de Yotpo"
+      ],
+      [
+        "inish-pharmacy",
+        "Inish Pharmacy",
+        "inishpharmacy.com",
+        "Comercio",
+        "IE",
+        "Cliente de Yotpo"
       ]
     ],
     "hitos": [
@@ -784,6 +836,18 @@
         "titulo": "Aviso de Hornby",
         "texto": "El registro especializado vincula los avisos de Hornby y Electrotren al mismo proveedor.",
         "evidencia": "VG-072-22"
+      },
+      {
+        "fecha": "2026-12-15",
+        "titulo": "Aviso de Suomalainen Kirjakauppa",
+        "texto": "La revisión del 30 incorpora el aviso previo vinculado al mismo proveedor.",
+        "evidencia": "VG-072-23"
+      },
+      {
+        "fecha": "2026-12-16",
+        "titulo": "Avisos de comercios irlandeses",
+        "texto": "Brown Thomas Arnotts, Woodies e Inish Pharmacy confirmaron el vínculo al proveedor; revisión del 30.",
+        "evidencia": "VG-072-25"
       }
     ],
     "areas": [
@@ -791,7 +855,9 @@
       "JP",
       "US",
       "NO",
-      "AU"
+      "AU",
+      "FI",
+      "IE"
     ],
     "fechaEstado": "2026-12-25",
     "inicio": "2026-12-10",
@@ -9091,6 +9157,715 @@
       "nivel": 2,
       "texto": "Servicio WebARENA VPS Cloud suspendido.",
       "evidencia": "VG-284-1"
+    }
+  },
+  {
+    "id": "VG-285",
+    "revision": "2026-12-30",
+    "entidad": "Crédito y Caución",
+    "slug": "credito-caucion",
+    "dominio": "creditoycaucion.es",
+    "pais": "ES",
+    "sector": "Seguros",
+    "referencia": "2026-12-29",
+    "tipo": "Interrupción operativa",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "La aseguradora informó de un incidente detectado el 28 de diciembre que afecta sistemas en España y Portugal.",
+    "estado": "Activó respuesta y contención; avisó a clientes y mediadores y adaptará plazos afectados.",
+    "datos": "Al comunicarlo no había indicios de consulta o extracción de datos de clientes.",
+    "consejo": "Consulta al mediador los plazos aplicables por el canal habitual.",
+    "fuentes": [
+      [
+        "Europa Press",
+        "Prensa",
+        "https://www.europapress.es/economia/noticia-credito-caucion-sufre-incidente-ciberseguridad-afecta-sistemas-espana-portugal-20261229205852.html"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/creditoycaucion-2026-12-29/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-28",
+    "areas": [
+      "PT"
+    ],
+    "servicio": {
+      "nivel": 2,
+      "texto": "Algunas aplicaciones afectadas por la contención.",
+      "evidencia": "VG-285-1"
+    }
+  },
+  {
+    "id": "VG-286",
+    "revision": "2026-12-30",
+    "entidad": "Metricool",
+    "slug": "metricool",
+    "dominio": "metricool.com",
+    "pais": "ES",
+    "sector": "Tecnología",
+    "referencia": "2026-12-30",
+    "tipo": "Extracción de datos",
+    "fase": "Contenido",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "compras",
+      "financiero"
+    ],
+    "resumen": "El registro recoge el aviso del 30 sobre copia de la base de datos de la web de formación, separada del servicio principal, el 15 de diciembre.",
+    "estado": "Según el aviso reproducido, cerró accesos, desconectó el sitio de cursos y revocó claves de acceso a registros de pagos. Sin acceso confirmado a cuentas de la aplicación.",
+    "datos": "Entre los datos de clientes de pago figuran contactos, país, pagos, suscripciones y recibos. Alcance total sin cuantificar.",
+    "consejo": "Verifica los avisos de facturación entrando directamente a tu cuenta.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/metricool-2026-12-30/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-15"
+  },
+  {
+    "id": "VG-287",
+    "revision": "2026-12-30",
+    "entidad": "Timón Hotel",
+    "slug": "timon-hotel",
+    "dominio": "timonhotel.com",
+    "pais": "ES",
+    "sector": "Tecnología",
+    "referencia": "2026-12-30",
+    "tipo": "Acceso en la nube",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [],
+    "resumen": "El registro especializado recoge una notificación a clientes sobre acceso no autorizado a parte de su infraestructura cloud el 27 de diciembre.",
+    "estado": "Trabaja en la contención y análisis. Fecha exacta del correo no publicada; referencia corresponde a la recepción del aviso por el registro.",
+    "datos": "Alcance de datos y hoteles concretos aún no confirmado. El producto gestiona reservas y fichas de huéspedes.",
+    "consejo": "Confirma directamente con tu hotel cualquier nueva solicitud de pago.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/timonhotel-2026-12-30/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-27"
+  },
+  {
+    "id": "VG-288",
+    "revision": "2026-12-30",
+    "entidad": "Banco BiG · España",
+    "slug": "banco-big",
+    "dominio": "bancobig.es",
+    "pais": "ES",
+    "sector": "Banca",
+    "referencia": "2026-12-30",
+    "tipo": "Incidente en un proveedor",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [],
+    "resumen": "El registro de brechas incorpora un aviso de la sucursal española sobre un incidente de un proveedor tecnológico.",
+    "estado": "Analiza su alcance con el proveedor.",
+    "datos": "Sin categorías de datos o cifra verificadas en la información consultada.",
+    "consejo": "Comprueba avisos en el canal oficial del banco; no compartas códigos.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/bancobig-2026-12-30/"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-289",
+    "revision": "2026-12-30",
+    "entidad": "Coral",
+    "slug": "coral",
+    "dominio": "coral.to",
+    "pais": "ES",
+    "sector": "Tecnología",
+    "referencia": "2026-12-29",
+    "tipo": "Extracción de datos",
+    "fase": "Contenido",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "compras",
+      "personal",
+      "comunicaciones"
+    ],
+    "resumen": "Según el aviso a usuarios recogido por el registro, la plataforma de recaudación sufrió una copia de información de donantes.",
+    "estado": "El aviso comunica el cierre del acceso.",
+    "datos": "Incluye causas, fechas e importes de aportaciones incluso anónimas y comunicaciones de la plataforma, con alcance individual variable; no se ha publicado una cifra.",
+    "consejo": "Desconfía de solicitudes inesperadas de donativos o de reembolsos.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/coral-2026-12-29/"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-290",
+    "revision": "2026-12-30",
+    "entidad": "Linktree · Intercom",
+    "slug": "linktree",
+    "dominio": "linktr.ee",
+    "pais": "AU",
+    "sector": "Tecnología",
+    "referencia": "2026-12-27",
+    "tipo": "Incidente en un proveedor",
+    "fase": "Aviso a clientes",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "resumen": "Aviso de acceso indebido a datos de usuarios alojados en la herramienta de atención de Intercom en julio mediante una credencial de Linktree.",
+    "estado": "La empresa dice no tener indicios de uso indebido y comunicará nuevos hallazgos; sin atribuir el incidente a la infraestructura general de Intercom.",
+    "datos": "Datos asociados a usuarios y atención al cliente, sin alcance numérico verificado en la fuente consultada.",
+    "consejo": "Entra en Linktree por su dominio habitual para verificar avisos.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/linktree-2026-12-27/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-07-01",
+    "precision": "Mes"
+  },
+  {
+    "id": "VG-291",
+    "revision": "2026-12-30",
+    "entidad": "Dunnes Stores",
+    "slug": "dunnes-stores",
+    "dominio": "dunnesstores.com",
+    "pais": "IE",
+    "sector": "Comercio",
+    "referencia": "2026-12-29",
+    "tipo": "Sustracción de datos de pago",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "financiero",
+      "contacto",
+      "compras"
+    ],
+    "resumen": "El minorista avisó de actividad indebida en su sitio de moda y hogar durante los días 21 y 22 de diciembre.",
+    "estado": "El proveedor corrigió el problema y la autoridad irlandesa examina la notificación; sitio de alimentación no afectado según prensa.",
+    "datos": "Posible copia de datos de tarjeta, teléfono, correo y valor de pedidos. Sin cifra publicada.",
+    "consejo": "Si compraste en ese intervalo, contacta directamente con tu banco.",
+    "fuentes": [
+      [
+        "RTÉ",
+        "Prensa",
+        "https://www.rte.ie/news/2026/1229/1604258-dunnes-stores-data-breach/"
+      ],
+      [
+        "The Irish Times",
+        "Prensa",
+        "https://www.irishtimes.com/business/2026/12/29/dunnes-stores-customers-warned-of-data-breach-as-retailer-hit-by-cyberattack/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-21"
+  },
+  {
+    "id": "VG-292",
+    "revision": "2026-12-30",
+    "entidad": "MyHome.ie",
+    "slug": "myhome",
+    "dominio": "myhome.ie",
+    "pais": "IE",
+    "sector": "Tecnología",
+    "referencia": "2026-12-28",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto"
+    ],
+    "resumen": "La plataforma inmobiliaria detectó el 26 de diciembre acceso a datos de usuarios que habían consultado inmuebles; se emplearon en correos fraudulentos.",
+    "estado": "Desconectó la web preventivamente, notificó a la autoridad irlandesa y avisó a usuarios.",
+    "datos": "Nombres y direcciones de correo; no se conoce el volumen confirmado de afectados.",
+    "consejo": "Confirma cualquier solicitud de pago con la inmobiliaria por el teléfono habitual.",
+    "fuentes": [
+      [
+        "The Journal",
+        "Prensa",
+        "https://www.thejournal.ie/myhome-data-breach-cyberattack-7270198-Dec2026/"
+      ],
+      [
+        "RTÉ",
+        "Prensa",
+        "https://www.rte.ie/news/business/2026/1228/1604154-myhome-website/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-26",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Portal temporalmente desconectado durante la revisión.",
+      "evidencia": "VG-292-1"
+    }
+  },
+  {
+    "id": "VG-293",
+    "revision": "2026-12-30",
+    "entidad": "Efteling",
+    "slug": "efteling",
+    "dominio": "efteling.com",
+    "pais": "NL",
+    "sector": "Entretenimiento",
+    "referencia": "2026-12-30",
+    "tipo": "Extracción de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "identidad"
+    ],
+    "resumen": "El parque neerlandés notificó la copia de información de visitantes, empleados e invitados a reuniones; detección el 21 de diciembre.",
+    "estado": "Refuerza controles, investiga y notificó al regulador.",
+    "datos": "Nombres, iniciales, direcciones y datos de contacto. Según aviso recogido por prensa, no se accedió a pagos ni contraseñas; entradas recientes y reservas hoteleras no afectadas.",
+    "consejo": "Desconfía de mensajes inesperados sobre entradas y visitas.",
+    "fuentes": [
+      [
+        "DutchNews",
+        "Prensa",
+        "https://www.dutchnews.nl/2026/12/hackers-steal-personal-data-from-efteling-theme-park/"
+      ],
+      [
+        "Transport Online",
+        "Prensa",
+        "https://www.transport-online.nl/149799/datalek-bij-efteling-persoonsgegevens-van-bezoekers-en-medewerkers-buitgemaakt/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-21"
+  },
+  {
+    "id": "VG-294",
+    "revision": "2026-12-30",
+    "entidad": "Oficina del Gobierno de Eslovaquia",
+    "slug": "slovak-government",
+    "dominio": "vlada.gov.sk",
+    "pais": "SK",
+    "sector": "Administración pública",
+    "referencia": "2026-12-29",
+    "tipo": "Interrupción operativa",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "La oficina gubernamental confirmó el 29 un ciberataque a sus sistemas de información.",
+    "estado": "Aisló servicios como precaución; los esenciales para el ciudadano siguen operativos.",
+    "datos": "No se han identificado públicamente datos ni sistemas concretos afectados.",
+    "consejo": "Consulta avisos oficiales si un trámite no está disponible.",
+    "fuentes": [
+      [
+        "STVR",
+        "Prensa",
+        "https://enrsi.stvr.sk/articles/news/474222/government-office-targeted-by-cyberattack"
+      ],
+      [
+        "Reuters vía CNA",
+        "Prensa",
+        "https://www.channelnewsasia.com/business/slovak-government-office-hit-cyberattack-basic-services-unaffected-6741936"
+      ]
+    ],
+    "cifra": null,
+    "servicio": {
+      "nivel": 1,
+      "texto": "Servicios seleccionados desconectados; esenciales disponibles.",
+      "evidencia": "VG-294-1"
+    }
+  },
+  {
+    "id": "VG-295",
+    "revision": "2026-12-30",
+    "entidad": "RS Group",
+    "slug": "rs-group",
+    "dominio": "rsgroup.com",
+    "pais": "GB",
+    "sector": "Comercio",
+    "referencia": "2026-12-30",
+    "tipo": "Interrupción operativa",
+    "fase": "Recuperación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "La declaración bursátil confirma un incidente que afecta operaciones de EMEA y Asia Pacífico.",
+    "estado": "Contención lograda; webs de comercio restauradas, recuperación escalonada de otros servicios. Centros de distribución operativos.",
+    "datos": "La declaración no precisa exposición o extracción de información; calcula un impacto puntual en ingresos de hasta 100 millones GBP, una previsión no una pérdida realizada.",
+    "consejo": "Usa las vías de pedido alternativas comunicadas por RS.",
+    "fuentes": [
+      [
+        "RS Group · RNS",
+        "Entidad",
+        "https://www.lse.co.uk/rns/RS1/statement-regarding-cyber-security-incident-q5a1s8i6f3apxpw.html"
+      ]
+    ],
+    "cifra": null,
+    "servicio": {
+      "nivel": 2,
+      "texto": "Recuperación gradual de servicios, comercio digital ya restaurado.",
+      "evidencia": "VG-295-1"
+    }
+  },
+  {
+    "id": "VG-296",
+    "revision": "2026-12-30",
+    "entidad": "Mouvement Réformateur",
+    "slug": "mr-belgique",
+    "dominio": "mr.be",
+    "pais": "BE",
+    "sector": "Organizaciones políticas",
+    "referencia": "2026-12-25",
+    "tipo": "Extracción de datos",
+    "fase": "Contenido",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "personal",
+      "corporativo"
+    ],
+    "resumen": "El partido belga confirmó una intrusión el 25 de diciembre y comunicó a miembros que había iniciado respuesta. La prensa informa de publicación de datos de simpatizantes, miembros y cargos.",
+    "estado": "Su presidente declaró la contención; anunció acciones judiciales y se retiró la web usada para divulgar datos.",
+    "datos": "Información personal y documentos internos según prensa; no hay una cifra validada por el partido.",
+    "consejo": "Desconfía de mensajes que pidan cotizaciones o donativos a nombre del partido.",
+    "fuentes": [
+      [
+        "BX1",
+        "Prensa",
+        "https://bx1.be/categories/news/une-cyberattaque-frappe-le-mr-les-donnees-de-membres-et-delus-se-retrouvent-en-ligne/"
+      ],
+      [
+        "Have I Been Pwned",
+        "Registro especializado",
+        "https://haveibeenpwned.com/Breach/MR"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-25"
+  },
+  {
+    "id": "VG-297",
+    "revision": "2026-12-30",
+    "entidad": "Apache Software Foundation",
+    "slug": "apache-foundation",
+    "dominio": "apache.org",
+    "pais": "US",
+    "sector": "Tecnología",
+    "referencia": "2026-12-21",
+    "tipo": "Acceso no autorizado",
+    "fase": "Contenido",
+    "grado": "confirmado",
+    "categorias": [
+      "credenciales",
+      "corporativo"
+    ],
+    "resumen": "La fundación publicó el 21 un aviso de acceso no autorizado a infraestructura interna detectado el 8; cobertura adicional el 30 de diciembre.",
+    "estado": "Cerró vías de acceso, desactivó una instancia de demostración y sustituyó credenciales que podían estar expuestas.",
+    "datos": "Acceso a sistemas internos, copias de seguridad y credenciales almacenadas. La entidad no cree afectados código ni publicaciones de sus proyectos.",
+    "consejo": "Sigue las indicaciones oficiales de ASF y evita falsas solicitudes de credenciales.",
+    "fuentes": [
+      [
+        "Apache Infrastructure",
+        "Entidad",
+        "https://infra.apache.org/blog/security-notice-2026.html"
+      ],
+      [
+        "BleepingComputer",
+        "Prensa",
+        "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-08"
+  },
+  {
+    "id": "VG-298",
+    "revision": "2026-12-30",
+    "entidad": "Oscar Health",
+    "slug": "oscar-health",
+    "dominio": "hioscar.com",
+    "pais": "US",
+    "sector": "Seguros",
+    "referencia": "2026-12-23",
+    "tipo": "Extracción de datos",
+    "fase": "Notificado",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "salud",
+      "personal"
+    ],
+    "resumen": "Oscar publicó el 23 una notificación que recoge tres sucesos distintos detectados el 23 y 24 de noviembre y alrededor del 12 de diciembre.",
+    "estado": "Aseguró las cuentas, reinició contraseñas afectadas, revierte reclamaciones fraudulentas y notifica a afectados y autoridades; servicio asistencial sin interrupción.",
+    "datos": "Nombres e información de contacto, identidad, datos clínicos, pólizas y reclamaciones según el caso. SecurityWeek informa el 30 de más de 8,1 millones; la entidad no publica total y la cifra nacional no se ha verificado directamente.",
+    "consejo": "Revisa prestaciones y reclamaciones de salud que no reconozcas; consulta el aviso auténtico.",
+    "fuentes": [
+      [
+        "Oscar Health",
+        "Entidad",
+        "https://www.hioscar.com/datasecuritynotice"
+      ],
+      [
+        "SecurityWeek",
+        "Prensa",
+        "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+      ],
+      [
+        "ForeThreat",
+        "Prensa",
+        "https://forethreat.com/news/oscar-health-three-data-breaches-member-information-dec-2026/"
+      ]
+    ],
+    "cifra": [
+      8100000,
+      "personas",
+      "Estimación externa",
+      "Cifra de los tres incidentes según SecurityWeek, no confirmada directamente en el aviso de Oscar.",
+      ">"
+    ],
+    "inicio": "2026-11-22",
+    "hitos": [
+      {
+        "fecha": "2026-11-23",
+        "titulo": "Primer incidente",
+        "texto": "Acceso indebido a cuenta de empleado y copia de información.",
+        "evidencia": "VG-298-1"
+      },
+      {
+        "fecha": "2026-11-24",
+        "titulo": "Segundo incidente",
+        "texto": "Cuentas de proveedores fraudulentas usadas para obtener datos de elegibilidad.",
+        "evidencia": "VG-298-1"
+      },
+      {
+        "fecha": "2026-12-12",
+        "titulo": "Tercer incidente",
+        "texto": "Uso de credenciales comprometidas de origen externo en portales.",
+        "evidencia": "VG-298-1"
+      }
+    ],
+    "cifraEvidencia": "VG-298-2"
+  },
+  {
+    "id": "VG-299",
+    "revision": "2026-12-30",
+    "entidad": "ezTaxReturn",
+    "slug": "eztaxreturn",
+    "dominio": "eztaxreturn.com",
+    "pais": "US",
+    "sector": "Servicios financieros",
+    "referencia": "2026-12-30",
+    "tipo": "Exposición de datos",
+    "fase": "Notificado",
+    "grado": "posible",
+    "categorias": [
+      "identidad",
+      "financiero",
+      "laboral"
+    ],
+    "resumen": "SecurityWeek recoge registros de autoridades estatales de Oregón y Wisconsin sobre una brecha del 10 de diciembre.",
+    "estado": "El registro de Wisconsin sitúa el aviso al público el 21; no se ha localizado declaración directa de la entidad.",
+    "datos": "Nombres, números de Seguridad Social, ingresos, salarios y documentos tributarios; no se ha determinado si hubo extracción.",
+    "consejo": "Vigila comunicaciones fiscales y solicitudes inesperadas relacionadas con tu declaración.",
+    "fuentes": [
+      [
+        "SecurityWeek",
+        "Prensa",
+        "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+      ],
+      [
+        "Wisconsin DATCP",
+        "Autoridad",
+        "https://datcp.wi.gov/Pages/Programs_Services/DataBreaches.aspx"
+      ]
+    ],
+    "cifra": [
+      2600000,
+      "clientes",
+      "Estimación externa",
+      "Según prensa que cita los registros estatales; cifra aproximada.",
+      "≈"
+    ],
+    "inicio": "2026-12-10"
+  },
+  {
+    "id": "VG-300",
+    "revision": "2026-12-30",
+    "entidad": "Vail Resorts",
+    "slug": "vail-resorts",
+    "dominio": "vail.com",
+    "pais": "US",
+    "sector": "Viajes",
+    "referencia": "2026-12-30",
+    "tipo": "Extracción de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "personal",
+      "financiero",
+      "laboral",
+      "compras"
+    ],
+    "resumen": "La empresa reconoció previamente acceso a parte de sus sistemas; el 30 Have I Been Pwned añadió el incidente de diciembre a su registro.",
+    "estado": "Investiga y refuerza seguridad, alcance individual aún no comunicado públicamente por la entidad.",
+    "datos": "El registro especializado estima 8.945.406 correos únicos; otras categorías variables incluyen contacto, datos de compras de pases, tarjeta parcial y datos de empleo. No representa 8,9 millones de personas únicas.",
+    "consejo": "Verifica avisos de pases, nóminas y reservas por canales oficiales.",
+    "fuentes": [
+      [
+        "Have I Been Pwned",
+        "Registro especializado",
+        "https://haveibeenpwned.com/Breach/Vail"
+      ],
+      [
+        "Vail Daily",
+        "Prensa",
+        "https://www.vaildaily.com/news/current-and-former-vail-resorts-employees-should-be-on-high-alert-following-data-breach/"
+      ]
+    ],
+    "cifra": [
+      8945406,
+      "direcciones de correo",
+      "Estimación externa",
+      "Direcciones únicas según HIBP; no número de personas ni confirmación oficial.",
+      ""
+    ]
+  },
+  {
+    "id": "VG-301",
+    "revision": "2026-12-30",
+    "entidad": "JAMSTEC",
+    "slug": "jamstec",
+    "dominio": "jamstec.go.jp",
+    "pais": "JP",
+    "sector": "Administración pública",
+    "referencia": "2026-12-28",
+    "tipo": "Extracción de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal",
+      "corporativo"
+    ],
+    "resumen": "El organismo japonés de investigación marina confirmó acceso a servidores, incluidos sistemas de información de buques científicos, y exposición de datos.",
+    "estado": "Notificó a la autoridad y policía; cerró servidores de publicación. Navegación de buques y operación del Earth Simulator sin afectación.",
+    "datos": "Datos científicos no publicados y contactos profesionales de 267 personas identificadas en documentación de expediciones; otras categorías bajo revisión.",
+    "consejo": "Sigue las notificaciones directas del organismo si colaboraste en una expedición.",
+    "fuentes": [
+      [
+        "JAMSTEC",
+        "Entidad",
+        "https://www.jamstec.go.jp/j/about/press_release/20261228/"
+      ]
+    ],
+    "cifra": [
+      267,
+      "personas",
+      "Alcance parcial",
+      "Personas identificadas en 17 informes según el aviso; no total del incidente.",
+      ""
+    ]
+  },
+  {
+    "id": "VG-302",
+    "revision": "2026-12-30",
+    "entidad": "TOKIUM",
+    "slug": "tokium",
+    "dominio": "corp.tokium.jp",
+    "pais": "JP",
+    "sector": "Tecnología",
+    "referencia": "2026-12-30",
+    "tipo": "Extracción de datos",
+    "fase": "Contenido",
+    "grado": "confirmado",
+    "categorias": [
+      "corporativo",
+      "contacto",
+      "identidad"
+    ],
+    "resumen": "El proveedor japonés de gestión de facturas confirmó accesos el 20 de diciembre y el 16 de septiembre a listas de empresas remitentes y receptoras.",
+    "estado": "Corrigió el fallo el 20, restauró servicios y notificó al regulador y a empresas afectadas.",
+    "datos": "En septiembre, unas 470.000 filas estimadas de remitentes, de ellas unas 310.000 sin nombre; diciembre 19.930 filas. Son registros con posibles duplicados y solapamiento, no personas ni compañías únicas. Sin facturas originales, datos de contacto propios de remitentes ni credenciales.",
+    "consejo": "Verifica cambios de dirección para facturas mediante tu contacto de confianza.",
+    "fuentes": [
+      [
+        "TOKIUM",
+        "Entidad",
+        "https://corp.tokium.jp/news/91-ei6pzav/"
+      ]
+    ],
+    "cifra": [
+      470000,
+      "registros",
+      "Estimación oficial",
+      "Filas de septiembre estimadas por TOKIUM; no se suman las de diciembre por posibles solapamientos.",
+      "≈"
+    ],
+    "inicio": "2026-09-16",
+    "deteccion": "2026-12-20",
+    "hitos": [
+      {
+        "fecha": "2026-12-20",
+        "titulo": "Segundo acceso y contención",
+        "texto": "Detectó acceso a listas y corrigió el fallo; reanudó servicios ese día.",
+        "evidencia": "VG-302-1"
+      }
+    ]
+  },
+  {
+    "id": "VG-303",
+    "revision": "2026-12-30",
+    "entidad": "Assemblée nationale de Francia",
+    "slug": "assemblee-nationale",
+    "dominio": "assemblee-nationale.fr",
+    "pais": "FR",
+    "sector": "Administración pública",
+    "referencia": "2026-12-30",
+    "tipo": "Interrupción operativa",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "Los portales de la Asamblea Nacional y las elecciones legislativas sufrieron alteración no autorizada y quedaron inaccesibles.",
+    "estado": "La fiscalía de París confirmó a AFP la apertura de una investigación. Los sitios se desconectaron.",
+    "datos": "No hay confirmación de copia de datos ni de afectación de los sistemas electorales o parlamentarios internos.",
+    "consejo": "Consulta únicamente los canales institucionales publicados para información oficial.",
+    "fuentes": [
+      [
+        "LCP",
+        "Prensa",
+        "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-une-enquete-a-ete"
+      ],
+      [
+        "AFP vía TV5MONDE",
+        "Prensa",
+        "https://information.tv5monde.com/france/le-site-de-lassemblee-nationale-debranche-apres-une-cyberattaque-2850764"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-29",
+    "servicio": {
+      "nivel": 2,
+      "texto": "Ambos portales temporalmente inaccesibles.",
+      "evidencia": "VG-303-1"
     }
   }
 ]

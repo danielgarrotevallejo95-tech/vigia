@@ -22,6 +22,7 @@ direcciones de correo|adreces de correu|email addresses
 Singapur|Singapur|Singapore
 Servicios de empleo|Serveis d’ocupació|Employment services
 Servicios jurídicos|Serveis jurídics|Legal services
+Organizaciones políticas|Organitzacions polítiques|Political organizations
 Medios de comunicación|Mitjans de comunicació|Media
 Máximo potencial|Màxim potencial|Potential maximum
 Elegir país|Triar país|Select country
