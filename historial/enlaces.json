@@ -1,6 +1,6 @@
 {
  "https://about.att.com/ecms/dam/snrdocs/pdf/2024/addressing-illegal-download.pdf": {
-  "fecha": "2026-12-29T09:06:07+00:00",
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -1260,7 +1260,7 @@
   "veces": 0
  },
  "https://nzcsra.org.nz/incidents/golf-nz-details-stolen-from-software-provider": {
-  "fecha": "2026-12-29T08:05:56+00:00",
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1270,7 +1270,7 @@
   "veces": 0
  },
  "https://nzcsra.org.nz/news/2026-12-28-police-intelligence-system-hacked": {
-  "fecha": "2026-12-29T08:05:56+00:00",
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1365,7 +1365,7 @@
   "veces": 0
  },
  "https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq": {
-  "fecha": "2026-12-29T08:05:56+00:00",
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1460,7 +1460,7 @@
   "veces": 0
  },
  "https://udn.com/news/story/7270/9966722?from=udn-catebreaknews_ch2": {
-  "fecha": "2026-12-29T08:05:56+00:00",
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1490,7 +1490,7 @@
   "veces": 0
  },
  "https://wildcat.arizona.edu/167791/news/ua-cyber-attack-causes-ongoing-outage-of-university-systems/": {
-  "fecha": "2026-12-29T08:05:56+00:00",
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1510,7 +1510,7 @@
   "veces": 0
  },
  "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/": {
-  "fecha": "2026-12-29T08:05:56+00:00",
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2239,6 +2239,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.highmark.com/newsroom/press-releases/highmark-inc--statement-on-cybersecurity-incident": {
+  "fecha": "2026-12-31T18:57:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.hioscar.com/datasecuritynotice": {
   "fecha": "2026-12-30T18:04:19+00:00",
   "codigo": 403,
@@ -2309,8 +2314,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.interieur.gouv.fr/actualites/communiques-de-presse": {
+  "fecha": "2026-12-31T18:57:04+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion": {
   "fecha": "2026-12-30T07:21:19+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://www.interieur.gouv.fr/actualites/communiques-de-presse/reouverture-des-services-de-telepaiement-des-amendes-et-des-forfais-de-post-stationnement": {
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -2351,6 +2366,11 @@
  },
  "https://www.jamstec.go.jp/j/about/press_release/20261228/": {
   "fecha": "2026-12-30T18:04:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html": {
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2421,6 +2441,11 @@
  },
  "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html": {
   "fecha": "2026-12-29T22:45:45+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html": {
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2579,6 +2604,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.obayashi.co.jp/news/detail/news20261228_3.html": {
+  "fecha": "2026-12-31T18:57:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.ocu.org/tecnologia/ciberseguridad/noticias/filtracion-de-datos-renfe": {
   "fecha": "2026-12-29T14:59:49+00:00",
   "codigo": 200,
@@ -2612,6 +2642,11 @@
  "https://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact": {
   "fecha": "2026-12-29T19:05:28+00:00",
   "codigo": 0,
+  "veces": 0
+ },
+ "https://www.popalpha.co.jp/news/post-5366/": {
+  "fecha": "2026-12-31T18:57:04+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.proximus.com/news/2026/202612-news-incident-related-to-certain-customer-data.html": {
@@ -2694,6 +2729,11 @@
   "codigo": 401,
   "veces": 0
  },
+ "https://www.reuters.com/legal/government/italys-brunello-cucinelli-receives-payment-demand-after-cyberattack-2026-12-31/": {
+  "fecha": "2026-12-31T18:57:04+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
  "https://www.reuters.com/legal/litigation/australias-praemiums-wealth-management-platform-hit-by-cyberattack-2026-12-23/": {
   "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 401,
@@ -2714,8 +2754,18 @@
   "codigo": 401,
   "veces": 0
  },
+ "https://www.reuters.com/technology/maltas-biggest-bank-keeps-online-services-suspended-third-day-over-cyber-fears-2026-12-30/": {
+  "fecha": "2026-12-31T18:57:04+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
  "https://www.reuters.com/world/asia-pacific/singapore-cyber-breach-led-to-unauthorised-transfers-says-malayan-banking-2026-12-28/": {
   "fecha": "2026-12-31T01:10:18+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
+ "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/": {
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 401,
   "veces": 0
  },
@@ -2891,6 +2941,11 @@
  },
  "https://www.security.nl/posting/967881/Datalek%2BVisma%2BCash%2Braakt%2Bsalarisgegevens%2Bvan%2BNederlanders": {
   "fecha": "2026-12-30T09:00:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.security.nl/posting/968134/Datalek%2BGoudwisselkantoor%2Braakt%2Bgegevens%2Bvan%2Btienduizenden%2Bklanten": {
+  "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 200,
   "veces": 0
  },
