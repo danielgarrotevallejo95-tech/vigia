@@ -16,6 +16,42 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "titulo": "Zoho confirms data breach after hackers compromise employee accounts",
+      "fecha": "2026-12-31T14:45:30+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "zoho confirms data breach after hackers compromise employee accounts-2026-12-31"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "titulo": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "fecha": "2026-12-31T14:37:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "italian luxury brand brunello cucinelli confirms data theft ransom demand-2026-12-31"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/968227/Odido+opnieuw+getroffen+door+datalek+na+hack+van+sollicitatiesysteem",
+      "titulo": "Odido opnieuw getroffen door datalek na hack van sollicitatiesysteem",
+      "fecha": "2026-12-31T13:45:21+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "odido opnieuw getroffen door datalek na hack van sollicitatiesysteem-2026-12-31"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/spain-football-rfef-cyberattack",
+      "titulo": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "fecha": "2026-12-31T13:15:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "spanish soccer federation hit by cyberattack ahead of winter transfer window-2026-12-31"
+    },
+    {
       "fuente": "The Record",
       "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
       "titulo": "European banks shut off online services as cyberattacks surge",
@@ -3763,19 +3799,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-31T13:06:17+00:00",
+  "sincronizado": "2026-12-31T15:00:05+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-31T13:06:17+00:00",
-    "RedesZone": "2026-12-31T13:06:17+00:00",
-    "Infosecurity Magazine": "2026-12-31T13:06:17+00:00",
-    "Security.NL": "2026-12-31T13:06:17+00:00",
-    "CCB Bélgica": "2026-12-31T13:06:17+00:00",
-    "Have I Been Pwned": "2026-12-31T13:06:17+00:00",
-    "brechas.es": "2026-12-31T13:06:17+00:00",
-    "INCIBE-CERT": "2026-12-31T13:06:17+00:00",
-    "INCIBE Ciudadanía": "2026-12-31T13:06:17+00:00",
-    "The Record": "2026-12-31T13:06:17+00:00",
-    "BleepingComputer": "2026-12-31T13:06:17+00:00",
-    "SecurityWeek": "2026-12-31T13:06:17+00:00"
+    "Xataka": "2026-12-31T15:00:05+00:00",
+    "RedesZone": "2026-12-31T15:00:05+00:00",
+    "Infosecurity Magazine": "2026-12-31T15:00:05+00:00",
+    "Security.NL": "2026-12-31T15:00:05+00:00",
+    "CCB Bélgica": "2026-12-31T15:00:05+00:00",
+    "Have I Been Pwned": "2026-12-31T15:00:05+00:00",
+    "brechas.es": "2026-12-31T15:00:05+00:00",
+    "INCIBE-CERT": "2026-12-31T15:00:05+00:00",
+    "INCIBE Ciudadanía": "2026-12-31T15:00:05+00:00",
+    "The Record": "2026-12-31T15:00:05+00:00",
+    "BleepingComputer": "2026-12-31T15:00:05+00:00",
+    "SecurityWeek": "2026-12-31T15:00:05+00:00"
   }
 }
