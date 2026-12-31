@@ -1199,6 +1199,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://nzcsra.org.nz/incidents/golf-nz-details-stolen-from-software-provider": {
   "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
@@ -1238,6 +1243,16 @@
   "fecha": "2026-12-29T04:10:07+00:00",
   "codigo": 404,
   "veces": 2
+ },
+ "https://rfef.es/es/noticias/la-rfef-pone-en-conocimiento-de-la-agencia-de-proteccion-de-datos-un-incidente-de": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
+ "https://rhodeislandcurrent.com/2026/12/28/ri-courts-website-emails-down-due-to-cyberattack/": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 200,
+  "veces": 0
  },
  "https://roams.es/actualidad/alarmas-seguridad/ciberataque-renfe-datos-pudieron-exponerse-como-proteger-cuenta/": {
   "fecha": "2026-12-30T20:54:14+00:00",
@@ -1339,6 +1354,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://therecord.media/rhode-island-cancels-court-dates-after-incident": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity": {
   "fecha": "2026-12-30T16:57:45+00:00",
   "codigo": 200,
@@ -1349,8 +1369,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://tilda.tcd.ie/cyberattack-notification/": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://totalenergies.be/fr/particuliers/aide-et-contact/contacter-totalenergies": {
   "fecha": "2026-12-29T16:59:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://tsnmedia.org/bitcoin-tax-backup-breach/": {
+  "fecha": "2026-12-31T08:58:16+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1436,6 +1466,11 @@
  },
  "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-laliga-robo-datos-dni-aficionados_7074573_0.html": {
   "fecha": "2026-12-31T01:10:18+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-platanomelon-robo-datos-clientes-compras-productos-intimos_7079268_0.html": {
+  "fecha": "2026-12-31T08:58:16+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1644,6 +1679,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.boursorama.com/actualite-economique/actualites/monoprix-cible-d-une-cyberattaque-b410b73abaf4b16036b4b570cedae78f": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0": {
   "fecha": "2026-12-30T19:01:16+00:00",
   "codigo": 200,
@@ -1824,6 +1864,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.cyberattaque.org/cyberattaque-chez-funko-les-collectionneurs-de-figurines-pop-cibles/": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/": {
   "fecha": "2026-12-30T13:07:32+00:00",
   "codigo": 200,
@@ -1841,6 +1886,11 @@
  },
  "https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/": {
   "fecha": "2026-12-29T16:59:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.dal-x.com/cybersecurity/incidents/bitcoin-tax-database-backups-accessed-december-2026/": {
+  "fecha": "2026-12-31T08:58:16+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2109,6 +2159,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.impots.gouv.fr/actualite/acces-illegitimes-au-service-de-consultation-du-plan-cadastral": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.impressholdings.com/": {
   "fecha": "2026-12-29T07:32:04+00:00",
   "codigo": 200,
@@ -2172,6 +2227,16 @@
  "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./": {
   "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://www.ipsos.com/sites/default/files/ct/newsroom/documents/2026-11/Press%20Release%20-%20161126%20-%20Final%20version%20-%20Ipsos.pdf": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.ipsosbanda.ie/important-information-on-ipsos-ba-cybersecurity-incident/": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.irishexaminer.com/business/companies/arid-41951680.html": {
@@ -2314,6 +2379,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.mas.gov.sg/news/media-releases/2026/mas-and-csa-work-with-financial-institutions-to-reinforce-cyber-defences": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.matchworks.com.au/news/data-breach-december-2026/": {
   "fecha": "2026-12-29T04:10:07+00:00",
   "codigo": 200,
@@ -2342,6 +2412,11 @@
  "https://www.mk.co.kr/en/economy/12242068": {
   "fecha": "2026-12-31T07:25:23+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.money.pl/gospodarka/wyciek-danych-z-firmy-pozyczkowej-numery-pesel-dowodow-i-kont-7367250991856096a.html": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 204,
   "veces": 0
  },
  "https://www.moneycontrol.com/news/business/markets/creditaccess-grameen-bandhan-bank-info-edge-shares-under-pressure-after-flagging-cybersecurity-incidents-here-s-what-companies-said-14112896.html": {
@@ -2389,6 +2464,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus": {
   "fecha": "2026-12-29T13:10:18+00:00",
   "codigo": 403,
@@ -2427,6 +2507,11 @@
  "https://www.orlandohealth.com/updates": {
   "fecha": "2026-12-30T07:21:19+00:00",
   "codigo": 429,
+  "veces": 0
+ },
+ "https://www.ouest-france.fr/societe/cyberattaque/le-service-de-consultation-du-plan-cadastral-victime-dune-cyberattaque-et-dun-vol-de-donnees-annonce-le-ministere-de-leconomie-8947b81c-02fa-11f2-8655-5e6c9321deed": {
+  "fecha": "2026-12-31T08:58:16+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://www.paymove.io/blog/incydent-bezpieczenstwa-danych-w-paymove": {
@@ -2511,6 +2596,11 @@
  },
  "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/": {
   "fecha": "2026-12-30T01:13:33+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
+ "https://www.reuters.com/legal/government/indias-jio-financial-services-reports-cyber-incident-payments-bank-unit-2026-12-30/": {
+  "fecha": "2026-12-31T08:58:16+00:00",
   "codigo": 401,
   "veces": 0
  },

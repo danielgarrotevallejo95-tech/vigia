@@ -649,6 +649,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de asegurados de Occident"
  },
+ "https://brechas.es/brecha/odeonmulticines-2026-12-30/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Posible copia de datos de clientes de los cines Odeon Multicines"
+ },
  "https://brechas.es/brecha/olin-2026-12-30/": {
   "fecha": "2026-12-30T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -958,6 +963,11 @@
   "fecha": "2026-12-27T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Intrusión en el foro videoedicion.org, sin robo de datos confirmado"
+ },
+ "https://brechas.es/brecha/villarreal-2026-12-31/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Descarga de datos de abonados del Villarreal CF"
  },
  "https://brechas.es/brecha/vincci-2026-12-01/": {
   "fecha": "2026-12-23T00:00:00+00:00",
@@ -1658,6 +1668,16 @@
   "fecha": "2026-12-30T16:22:48+00:00",
   "fuente": "Security.NL",
   "titulo": "Datalek skigigant Vail Resorts raakt gegevens van 8,9 miljoen klanten"
+ },
+ "https://www.security.nl/posting/968129/NS+waarschuwt+tienduizenden+sollicitanten+voor+datalek": {
+  "fecha": "2026-12-31T08:12:10+00:00",
+  "fuente": "Security.NL",
+  "titulo": "NS waarschuwt tienduizenden sollicitanten voor datalek"
+ },
+ "https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten": {
+  "fecha": "2026-12-31T08:35:15+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Datalek Goudwisselkantoor raakt gegevens van tienduizenden klanten"
  },
  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
   "fecha": "2026-12-22T12:26:58+00:00",

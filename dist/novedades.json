@@ -16,6 +16,33 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten",
+      "titulo": "Datalek Goudwisselkantoor raakt gegevens van tienduizenden klanten",
+      "fecha": "2026-12-31T08:35:15+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "datalek goudwisselkantoor raakt gegevens van tienduizenden klanten-2026-12-31"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/968129/NS+waarschuwt+tienduizenden+sollicitanten+voor+datalek",
+      "titulo": "NS waarschuwt tienduizenden sollicitanten voor datalek",
+      "fecha": "2026-12-31T08:12:10+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ns waarschuwt tienduizenden sollicitanten voor datalek-2026-12-31"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/villarreal-2026-12-31/",
+      "titulo": "Descarga de datos de abonados del Villarreal CF",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "descarga de datos de abonados del villarreal cf-2026-12-31"
+    },
+    {
       "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/rfef-2026-12-30/",
       "titulo": "Ciberataque a Fénix, el sistema de licencias de la Federación Española de Fútbol",
@@ -23,6 +50,15 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "ciberataque a fénix el sistema de licencias de la federación española de fútbol-2026-12-31"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/odeonmulticines-2026-12-30/",
+      "titulo": "Posible copia de datos de clientes de los cines Odeon Multicines",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "posible copia de datos de clientes de los cines odeon multicines-2026-12-31"
     },
     {
       "fuente": "brechas.es",
@@ -3673,19 +3709,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-31T08:09:17+00:00",
+  "sincronizado": "2026-12-31T08:58:16+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-31T08:09:17+00:00",
-    "RedesZone": "2026-12-31T08:09:17+00:00",
-    "Infosecurity Magazine": "2026-12-31T08:09:17+00:00",
-    "Security.NL": "2026-12-31T08:09:17+00:00",
-    "CCB Bélgica": "2026-12-31T08:09:17+00:00",
-    "Have I Been Pwned": "2026-12-31T08:09:17+00:00",
-    "brechas.es": "2026-12-31T08:09:17+00:00",
-    "INCIBE-CERT": "2026-12-31T08:09:17+00:00",
-    "INCIBE Ciudadanía": "2026-12-31T08:09:17+00:00",
-    "The Record": "2026-12-31T08:09:17+00:00",
-    "BleepingComputer": "2026-12-31T08:09:17+00:00",
-    "SecurityWeek": "2026-12-31T08:09:17+00:00"
+    "Xataka": "2026-12-31T08:58:16+00:00",
+    "RedesZone": "2026-12-31T08:58:16+00:00",
+    "Infosecurity Magazine": "2026-12-31T08:58:16+00:00",
+    "Security.NL": "2026-12-31T08:58:16+00:00",
+    "CCB Bélgica": "2026-12-31T08:58:16+00:00",
+    "Have I Been Pwned": "2026-12-31T08:58:16+00:00",
+    "brechas.es": "2026-12-31T08:58:16+00:00",
+    "INCIBE-CERT": "2026-12-31T08:58:16+00:00",
+    "INCIBE Ciudadanía": "2026-12-31T08:58:16+00:00",
+    "The Record": "2026-12-31T08:58:16+00:00",
+    "BleepingComputer": "2026-12-31T08:58:16+00:00",
+    "SecurityWeek": "2026-12-31T08:58:16+00:00"
   }
 }
