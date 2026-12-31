@@ -16,6 +16,24 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/rfef-2026-12-30/",
+      "titulo": "Ciberataque a Fénix, el sistema de licencias de la Federación Española de Fútbol",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a fénix el sistema de licencias de la federación española de fútbol-2026-12-31"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/gameria-2026-12-30/",
+      "titulo": "Pagos desviados a una página falsa en la tienda online Gameria",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "pagos desviados a una página falsa en la tienda online gameria-2026-12-31"
+    },
+    {
       "fuente": "The Record",
       "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
       "titulo": "Rhode Island cancels New Year court dates after cyberattack",
@@ -137,6 +155,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/yunbit-2026-12-14/",
+      "titulo": "Acceso a sistemas de Yunbit, un programa de gestión para empresas",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a sistemas de yunbit un programa de gestión para empresas-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/valladolid-2026-12-30/",
       "titulo": "Incidente de seguridad en el Ayuntamiento de Valladolid, que cerró su sede electrónica",
       "fecha": "2026-12-30T00:00:00+00:00",
@@ -218,6 +245,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/hotelinking-2026-12-30/",
+      "titulo": "Acceso no autorizado a Hotelinking, proveedor de tecnología para hoteles",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso no autorizado a hotelinking proveedor de tecnología para hoteles-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/funko-2026-12-30/",
       "titulo": "Robo de datos de pedidos de clientes de Funko",
       "fecha": "2026-12-30T00:00:00+00:00",
@@ -254,6 +290,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/cofrm-2026-12-22/",
+      "titulo": "Ransomware en un servidor del Colegio de Farmacéuticos de la Región de Murcia",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Ransomware",
+      "pendiente": false,
+      "grupo": "ransomware en un servidor del colegio de farmacéuticos de la región de murcia-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/bancobig-2026-12-30/",
       "titulo": "Incidente en un proveedor tecnológico de Banco BiG",
       "fecha": "2026-12-30T00:00:00+00:00",
@@ -272,12 +317,30 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/atrapalo-2026-12-25/",
+      "titulo": "Posible acceso a datos de reservas de Atrápalo",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "posible acceso a datos de reservas de atrápalo-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/appian-2026-12-30/",
       "titulo": "Acceso a datos de los usuarios de Appian Community, el foro que aloja Gainsight",
       "fecha": "2026-12-30T00:00:00+00:00",
       "categoria": "Datos",
       "pendiente": false,
       "grupo": "acceso a datos de los usuarios de appian community el foro que aloja gainsight-2026-12-30"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/amv-2026-12-25/",
+      "titulo": "Código malicioso en la web de la correduría de seguros AMV",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "código malicioso en la web de la correduría de seguros amv-2026-12-30"
     },
     {
       "fuente": "brechas.es",
@@ -3610,19 +3673,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-30T22:50:53+00:00",
+  "sincronizado": "2026-12-31T01:10:17+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-30T22:50:53+00:00",
-    "RedesZone": "2026-12-30T22:50:53+00:00",
-    "Infosecurity Magazine": "2026-12-30T22:50:53+00:00",
-    "Security.NL": "2026-12-30T22:50:53+00:00",
-    "CCB Bélgica": "2026-12-30T22:50:53+00:00",
-    "Have I Been Pwned": "2026-12-30T22:50:53+00:00",
-    "brechas.es": "2026-12-30T22:50:53+00:00",
-    "INCIBE-CERT": "2026-12-30T22:50:53+00:00",
-    "INCIBE Ciudadanía": "2026-12-30T22:50:53+00:00",
-    "The Record": "2026-12-30T22:50:53+00:00",
-    "BleepingComputer": "2026-12-30T22:50:53+00:00",
-    "SecurityWeek": "2026-12-30T22:50:53+00:00"
+    "Xataka": "2026-12-31T01:10:17+00:00",
+    "RedesZone": "2026-12-31T01:10:17+00:00",
+    "Infosecurity Magazine": "2026-12-31T01:10:17+00:00",
+    "Security.NL": "2026-12-31T01:10:17+00:00",
+    "CCB Bélgica": "2026-12-31T01:10:17+00:00",
+    "Have I Been Pwned": "2026-12-31T01:10:17+00:00",
+    "brechas.es": "2026-12-31T01:10:17+00:00",
+    "INCIBE-CERT": "2026-12-31T01:10:17+00:00",
+    "INCIBE Ciudadanía": "2026-12-31T01:10:17+00:00",
+    "The Record": "2026-12-31T01:10:17+00:00",
+    "BleepingComputer": "2026-12-31T01:10:17+00:00",
+    "SecurityWeek": "2026-12-31T01:10:17+00:00"
   }
 }

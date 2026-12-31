@@ -64,6 +64,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a reservas de hoteles en iHotelier, la plataforma de Amadeus"
  },
+ "https://brechas.es/brecha/amv-2026-12-25/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Código malicioso en la web de la correduría de seguros AMV"
+ },
  "https://brechas.es/brecha/apartamentos3000-2026-12-22/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -93,6 +98,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de contribuyentes de la agencia tributaria balear"
+ },
+ "https://brechas.es/brecha/atrapalo-2026-12-25/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Posible acceso a datos de reservas de Atrápalo"
  },
  "https://brechas.es/brecha/avantio-2026-10-11/": {
   "fecha": "2026-12-30T00:00:00+00:00",
@@ -193,6 +203,11 @@
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Un ransomware cifra los sistemas del Colegio de Arquitectos de la Región de Murcia"
+ },
+ "https://brechas.es/brecha/cofrm-2026-12-22/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ransomware en un servidor del Colegio de Farmacéuticos de la Región de Murcia"
  },
  "https://brechas.es/brecha/coral-2026-12-29/": {
   "fecha": "2026-12-30T00:00:00+00:00",
@@ -389,6 +404,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de pedidos de clientes de Funko"
  },
+ "https://brechas.es/brecha/gameria-2026-12-30/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Pagos desviados a una página falsa en la tienda online Gameria"
+ },
  "https://brechas.es/brecha/gls-2026-12-18/": {
   "fecha": "2026-12-19T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -448,6 +468,11 @@
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Datos de clientes de Hoteles Poseidón afectados por un ataque a un proveedor"
+ },
+ "https://brechas.es/brecha/hotelinking-2026-12-30/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso no autorizado a Hotelinking, proveedor de tecnología para hoteles"
  },
  "https://brechas.es/brecha/housfy-2025-07-06/": {
   "fecha": "2026-12-28T00:00:00+00:00",
@@ -729,6 +754,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de usuarios registrados en la web de Renfe"
  },
+ "https://brechas.es/brecha/rfef-2026-12-30/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a Fénix, el sistema de licencias de la Federación Española de Fútbol"
+ },
  "https://brechas.es/brecha/rituals-2026-04-22/": {
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -968,6 +998,11 @@
   "fecha": "2026-12-21T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Descarga de datos de pedidos de clientes de Yepoda a través de Yotpo"
+ },
+ "https://brechas.es/brecha/yunbit-2026-12-14/": {
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a sistemas de Yunbit, un programa de gestión para empresas"
  },
  "https://brechas.es/brecha/zerotier-2026-12-25/": {
   "fecha": "2026-12-25T00:00:00+00:00",
