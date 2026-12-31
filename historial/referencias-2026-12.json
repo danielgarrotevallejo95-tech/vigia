@@ -179,6 +179,11 @@
   "fuente": "brechas.es",
   "titulo": "Ataque de ransomware a la bodega Casa Rojo, que se negó a pagar"
  },
+ "https://brechas.es/brecha/castelldans-2026-12-30/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Incidente de seguridad en el Ayuntamiento de Castelldans"
+ },
  "https://brechas.es/brecha/ccvc-2026-12-24/": {
   "fecha": "2026-12-28T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -594,6 +599,11 @@
   "fuente": "brechas.es",
   "titulo": "Robo de datos de clientes y accionistas de MGS Seguros"
  },
+ "https://brechas.es/brecha/microfusa-2026-12-31/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a sistemas de Microfusa con datos de clientes"
+ },
  "https://brechas.es/brecha/milanuncios-2026-12-16/": {
   "fecha": "2026-12-23T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -733,6 +743,11 @@
   "fecha": "2026-12-22T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a la base de datos de clientes de la tienda de muebles Procomobel"
+ },
+ "https://brechas.es/brecha/properstar-2026-12-30/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Dos accesos no autorizados a datos de usuarios de Properstar"
  },
  "https://brechas.es/brecha/puertovigo-2026-03-24/": {
   "fecha": "2026-12-26T00:00:00+00:00",
@@ -1110,7 +1125,7 @@
   "titulo": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees"
  },
  "https://therecord.media/european-banks-shut-online-services-amid-ai-fears": {
-  "fecha": "2026-12-31T00:00:00+00:00",
+  "fecha": "2026-12-31T11:00:00+00:00",
   "fuente": "The Record",
   "titulo": "European banks shut off online services as cyberattacks surge"
  },

@@ -16,6 +16,15 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "The Record",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "titulo": "European banks shut off online services as cyberattacks surge",
+      "fecha": "2026-12-31T11:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "european banks shut off online services as cyberattacks surge-2026-12-31"
+    },
+    {
       "fuente": "SecurityWeek",
       "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
       "titulo": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
@@ -43,15 +52,6 @@
       "grupo": "ns waarschuwt tienduizenden sollicitanten voor datalek-2026-12-31"
     },
     {
-      "fuente": "The Record",
-      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-      "titulo": "European banks shut off online services as cyberattacks surge",
-      "fecha": "2026-12-31T00:00:00+00:00",
-      "categoria": "Otros",
-      "pendiente": false,
-      "grupo": "european banks shut off online services as cyberattacks surge-2026-12-31"
-    },
-    {
       "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/villarreal-2026-12-31/",
       "titulo": "Descarga de datos de abonados del Villarreal CF",
@@ -71,6 +71,15 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/properstar-2026-12-30/",
+      "titulo": "Dos accesos no autorizados a datos de usuarios de Properstar",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "dos accesos no autorizados a datos de usuarios de properstar-2026-12-31"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/odeonmulticines-2026-12-30/",
       "titulo": "Posible copia de datos de clientes de los cines Odeon Multicines",
       "fecha": "2026-12-31T00:00:00+00:00",
@@ -80,12 +89,30 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/microfusa-2026-12-31/",
+      "titulo": "Acceso a sistemas de Microfusa con datos de clientes",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a sistemas de microfusa con datos de clientes-2026-12-31"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/gameria-2026-12-30/",
       "titulo": "Pagos desviados a una página falsa en la tienda online Gameria",
       "fecha": "2026-12-31T00:00:00+00:00",
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "pagos desviados a una página falsa en la tienda online gameria-2026-12-31"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/castelldans-2026-12-30/",
+      "titulo": "Incidente de seguridad en el Ayuntamiento de Castelldans",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "incidente de seguridad en el ayuntamiento de castelldans-2026-12-31"
     },
     {
       "fuente": "brechas.es",
@@ -3736,19 +3763,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-31T10:57:32+00:00",
+  "sincronizado": "2026-12-31T13:06:17+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-31T10:57:32+00:00",
-    "RedesZone": "2026-12-31T10:57:32+00:00",
-    "Infosecurity Magazine": "2026-12-31T10:57:32+00:00",
-    "Security.NL": "2026-12-31T10:57:32+00:00",
-    "CCB Bélgica": "2026-12-31T10:57:32+00:00",
-    "Have I Been Pwned": "2026-12-31T10:57:32+00:00",
-    "brechas.es": "2026-12-31T10:57:32+00:00",
-    "INCIBE-CERT": "2026-12-31T10:57:32+00:00",
-    "INCIBE Ciudadanía": "2026-12-31T10:57:32+00:00",
-    "The Record": "2026-12-31T10:57:32+00:00",
-    "BleepingComputer": "2026-12-31T10:57:32+00:00",
-    "SecurityWeek": "2026-12-31T10:57:32+00:00"
+    "Xataka": "2026-12-31T13:06:17+00:00",
+    "RedesZone": "2026-12-31T13:06:17+00:00",
+    "Infosecurity Magazine": "2026-12-31T13:06:17+00:00",
+    "Security.NL": "2026-12-31T13:06:17+00:00",
+    "CCB Bélgica": "2026-12-31T13:06:17+00:00",
+    "Have I Been Pwned": "2026-12-31T13:06:17+00:00",
+    "brechas.es": "2026-12-31T13:06:17+00:00",
+    "INCIBE-CERT": "2026-12-31T13:06:17+00:00",
+    "INCIBE Ciudadanía": "2026-12-31T13:06:17+00:00",
+    "The Record": "2026-12-31T13:06:17+00:00",
+    "BleepingComputer": "2026-12-31T13:06:17+00:00",
+    "SecurityWeek": "2026-12-31T13:06:17+00:00"
   }
 }

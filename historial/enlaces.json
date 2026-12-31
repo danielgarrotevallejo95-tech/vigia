@@ -40,17 +40,17 @@
   "veces": 0
  },
  "https://auspost.com.au/content/dam/auspost/documents/service-updates/customer-statement-of-notification.pdf": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://auspost.com.au/content/dam/auspost/documents/service-updates/team-member-statement-of-notification.pdf": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -360,7 +360,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/lafabrica-2026-12-21/": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -450,7 +450,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/patagonia-2026-12-19/": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -580,7 +580,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/videoedicion-2026-12-20/": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -955,12 +955,12 @@
   "veces": 0
  },
  "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1275,7 +1275,7 @@
   "veces": 0
  },
  "https://status.blackboard.com/incidents/c35ypdd8l8zq": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1405,7 +1405,7 @@
   "veces": 0
  },
  "https://vancouver.citynews.ca/2026/12/25/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1505,7 +1505,7 @@
   "veces": 0
  },
  "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1515,7 +1515,7 @@
   "veces": 0
  },
  "https://www.adesso.de/en/news/presse/adesso-provides-information-on-a-security-incident-relating-to-project-tools.jsp": {
-  "fecha": "2026-12-29T05:59:04+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2215,7 +2215,7 @@
   "veces": 0
  },
  "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/": {
-  "fecha": "2026-12-29T04:10:07+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2385,7 +2385,7 @@
   "veces": 0
  },
  "https://www.matchworks.com.au/news/data-breach-december-2026/": {
-  "fecha": "2026-12-29T04:10:07+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2445,7 +2445,7 @@
   "veces": 0
  },
  "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem": {
-  "fecha": "2026-12-29T04:10:07+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 429,
   "veces": 0
  },
@@ -2605,7 +2605,7 @@
   "veces": 0
  },
  "https://www.reuters.com/legal/litigation/australias-praemiums-wealth-management-platform-hit-by-cyberattack-2026-12-23/": {
-  "fecha": "2026-12-29T04:10:07+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 401,
   "veces": 0
  },
@@ -2685,7 +2685,7 @@
   "veces": 0
  },
  "https://www.rtve.es/noticias/20261224/dgt-amplia-plazos-tramites-telematicos-tras-ciberataque/17373605.shtml": {
-  "fecha": "2026-12-29T04:10:07+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2705,7 +2705,7 @@
   "veces": 0
  },
  "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/": {
-  "fecha": "2026-12-29T04:10:07+00:00",
+  "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
   "veces": 0
  },
