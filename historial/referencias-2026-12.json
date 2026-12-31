@@ -144,6 +144,11 @@
   "fuente": "brechas.es",
   "titulo": "Descarga de datos de clientes de Beneste Hoteles a través de Fideltour"
  },
+ "https://brechas.es/brecha/bixoto-2026-12-31/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de compras de clientes de la tienda online Bixoto"
+ },
  "https://brechas.es/brecha/blackboard-2026-12-26/": {
   "fecha": "2026-12-27T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -1104,6 +1109,11 @@
   "fuente": "The Record",
   "titulo": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees"
  },
+ "https://therecord.media/european-banks-shut-online-services-amid-ai-fears": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "The Record",
+  "titulo": "European banks shut off online services as cyberattacks surge"
+ },
  "https://therecord.media/eurostar-cyberattack-europe-trains": {
   "fecha": "2026-12-21T13:15:00+00:00",
   "fuente": "The Record",
@@ -1728,6 +1738,11 @@
   "fecha": "2026-12-21T09:50:31+00:00",
   "fuente": "SecurityWeek",
   "titulo": "Guitar Center Data Breach Hits Nearly 4.4 Million People"
+ },
+ "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/": {
+  "fecha": "2026-12-31T10:47:21+00:00",
+  "fuente": "SecurityWeek",
+  "titulo": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor"
  },
  "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/": {
   "fecha": "2026-12-18T14:36:17+00:00",

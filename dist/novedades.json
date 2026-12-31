@@ -16,6 +16,15 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "SecurityWeek",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "titulo": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "fecha": "2026-12-31T10:47:21+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "in other news anthropic foils cyberattacks 100k starlink hack linux backdoor-2026-12-31"
+    },
+    {
       "fuente": "Security.NL",
       "url": "https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten",
       "titulo": "Datalek Goudwisselkantoor raakt gegevens van tienduizenden klanten",
@@ -32,6 +41,15 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "ns waarschuwt tienduizenden sollicitanten voor datalek-2026-12-31"
+    },
+    {
+      "fuente": "The Record",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "titulo": "European banks shut off online services as cyberattacks surge",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "european banks shut off online services as cyberattacks surge-2026-12-31"
     },
     {
       "fuente": "brechas.es",
@@ -68,6 +86,15 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "pagos desviados a una página falsa en la tienda online gameria-2026-12-31"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/bixoto-2026-12-31/",
+      "titulo": "Acceso a datos de compras de clientes de la tienda online Bixoto",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de compras de clientes de la tienda online bixoto-2026-12-31"
     },
     {
       "fuente": "The Record",
@@ -3709,19 +3736,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-31T08:58:16+00:00",
+  "sincronizado": "2026-12-31T10:57:32+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-31T08:58:16+00:00",
-    "RedesZone": "2026-12-31T08:58:16+00:00",
-    "Infosecurity Magazine": "2026-12-31T08:58:16+00:00",
-    "Security.NL": "2026-12-31T08:58:16+00:00",
-    "CCB Bélgica": "2026-12-31T08:58:16+00:00",
-    "Have I Been Pwned": "2026-12-31T08:58:16+00:00",
-    "brechas.es": "2026-12-31T08:58:16+00:00",
-    "INCIBE-CERT": "2026-12-31T08:58:16+00:00",
-    "INCIBE Ciudadanía": "2026-12-31T08:58:16+00:00",
-    "The Record": "2026-12-31T08:58:16+00:00",
-    "BleepingComputer": "2026-12-31T08:58:16+00:00",
-    "SecurityWeek": "2026-12-31T08:58:16+00:00"
+    "Xataka": "2026-12-31T10:57:32+00:00",
+    "RedesZone": "2026-12-31T10:57:32+00:00",
+    "Infosecurity Magazine": "2026-12-31T10:57:32+00:00",
+    "Security.NL": "2026-12-31T10:57:32+00:00",
+    "CCB Bélgica": "2026-12-31T10:57:32+00:00",
+    "Have I Been Pwned": "2026-12-31T10:57:32+00:00",
+    "brechas.es": "2026-12-31T10:57:32+00:00",
+    "INCIBE-CERT": "2026-12-31T10:57:32+00:00",
+    "INCIBE Ciudadanía": "2026-12-31T10:57:32+00:00",
+    "The Record": "2026-12-31T10:57:32+00:00",
+    "BleepingComputer": "2026-12-31T10:57:32+00:00",
+    "SecurityWeek": "2026-12-31T10:57:32+00:00"
   }
 }
