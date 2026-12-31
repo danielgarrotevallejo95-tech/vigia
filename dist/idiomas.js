@@ -13,6 +13,9 @@ India|Índia|India
 Taiwán|Taiwan|Taiwan
 Bulgaria|Bulgària|Bulgaria
 Nueva Zelanda|Nova Zelanda|New Zealand
+Nueva Caledonia|Nova Caledònia|New Caledonia
+Investigación de mercados|Investigació de mercats|Market research
+Filial afectada|Filial afectada|Affected subsidiary
 transacciones|transaccions|transactions
 Estimación inicial|Estimació inicial|Initial estimate
 Confirmado parcial|Confirmat parcial|Partially confirmed
