@@ -2199,6 +2199,30 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Estado documentado",
+    "Fuentes",
+    "Fecha de estado",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Brunello Cucinelli investigaba un incidente en el servidor de su web de inversores. No confirmó el volumen alegado.",
+    "estado": "Recibió una exigencia de pago por datos sustraídos y sigue evaluando el alcance. No detectó modificaciones y la actividad comercial continúa. La empresa considera posible una relación con la incidencia del 16, sin confirmarla.",
+    "oficial": null,
+    "fuentes": [
+     "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+     "https://investor.brunellocucinelli.com/yep-content/media/Cyber_security_incident_no_impact_on_business_operations.pdf",
+     "https://www.reuters.com/legal/government/italys-brunello-cucinelli-receives-payment-demand-after-cyberattack-2026-12-31/"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Datos corporativos sustraídos; pueden incluir información personal de clientes, empleados y terceros. No se ha publicado una cifra ni alcance por colectivo."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-074": [
@@ -4920,6 +4944,30 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Estado documentado",
+    "Fuentes",
+    "Fecha de estado",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "El Ministerio del Interior francés anunció una suspensión preventiva del portal de pago de sanciones tras una alerta de posible filtración vinculada al servicio de telepago. Es un incidente distinto al de la mensajería profesional.",
+    "estado": "El ministerio informó de restauración completa el 30 tras investigar y aplicar refuerzos. Concede 12 días adicionales a usuarios cuyo plazo de pago vencía durante la suspensión.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.tf1info.fr/societe/le-paiement-en-ligne-des-contraventions-suspendu-apres-une-suspicion-de-fuite-de-donnees-2484703.html",
+     "https://www.rtl.fr/actu/justice-faits-divers/amendes-gouv-fr-le-paiement-des-amendes-en-ligne-suspendu-apres-des-soupcons-de-cyberattaque-7900710715",
+     "https://www.interieur.gouv.fr/actualites/communiques-de-presse/reouverture-des-services-de-telepaiement-des-amendes-et-des-forfais-de-post-stationnement"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "La investigación oficial descarta compromiso de datos personales de usuarios. Información limitada a recibos de pago, sin nombres, direcciones, matrículas ni números completos de tarjeta."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-176": [
@@ -5907,6 +5955,29 @@
     "fechaEstado": "2026-12-24",
     "exposicion": [
      "No se han publicado categorías de datos, cifra de afectados ni confirmación de copia."
+    ],
+    "volumen": []
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Fuentes",
+    "Fecha de estado",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "El comerciante neerlandés de metales preciosos confirmó el 24 de diciembre una brecha tras un incidente informático que motivó la suspensión preventiva de sitios web.",
+    "estado": "La atención en oficinas se ha reanudado y la actividad está en buena parte restablecida; especialistas externos investigan. No se ha establecido la relación con un incidente de octubre.",
+    "oficial": "La atención en oficinas se ha reanudado y la actividad está en buena parte restablecida; especialistas externos investigan. No se ha establecido la relación con un incidente de octubre.",
+    "fuentes": [
+     "https://www.goudwisselkantoor.be/nieuws/belangrijke-update-over-onze-dienstverlening-en-het-it-beveiligingsincident/",
+     "https://cyberaanval-nederland.nl/nieuws/goudwisselkantoor-datalek-beveiligingsincident-december-2026/",
+     "https://www.security.nl/posting/968134/Datalek%2BGoudwisselkantoor%2Braakt%2Bgegevens%2Bvan%2Btienduizenden%2Bklanten"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "La empresa confirmó a RTL Nieuws acceso a nombres y direcciones y, en parte, pedidos e importes de decenas de miles de clientes en Países Bajos, Bélgica y Alemania, según Security.NL. No hay cifra exacta ni confirmación de copia."
     ],
     "volumen": []
    }
@@ -8395,6 +8466,362 @@
     "fechaEstado": "2026-12-29",
     "exposicion": [
      "Posibles datos de cuenta, contraseñas protegidas y factores de autenticación, facturación, registros de operaciones y claves de integración de plataformas. Sin número de clientes; no hay confirmación de retirada de fondos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-323": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro público recoge un aviso del club a abonados acerca de descargas no autorizadas desde la plataforma de devoluciones del abono los días 27 y 28.",
+    "estado": "Bloqueó el acceso el 29, renovó PIN de abonados afectados y suspendió los envíos de esa plataforma. Fecha exacta del correo no publicada; el registro lo recibió el 31.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/villarreal-2026-12-31/"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Nombre, teléfono, correo, número de abonado, identificador y PIN, IBAN y datos de solicitudes. Sin número de personas ni fraude confirmado."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-324": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Aviso de acceso no autorizado a sistemas del portal inmobiliario suizo; detectó dos episodios, el 27 de noviembre y el 21 de diciembre.",
+    "estado": "Bloqueó los accesos, corrigió deficiencias y reforzó la vigilancia. Según prensa, migró el acceso a códigos de un solo uso.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/properstar-2026-12-30/",
+     "https://www.cyberattaque.org/properstar-le-portail-immobilier-suisse-victime-de-deux-cyberattaques-en-moins-dun-mois/"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "Posibles contactos, consultas inmobiliarias y contraseñas protegidas mediante hash. No se confirma copia, países afectados ni volumen. El registro recoge aviso en español."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-325": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Odeon confirmó acceso al sistema de venta entre el 19 y 20 de diciembre; considera probable la copia de datos de clientes de nueve cines (la lista también incluye Illescas, sin ventas).",
+    "estado": "Bloqueó acceso, corrigió el fallo y reforzó vigilancia; notificó a la AEPD y Cineticket denunció a la policía.",
+    "oficial": "Bloqueó acceso, corrigió el fallo y reforzó vigilancia; notificó a la AEPD y Cineticket denunció a la policía.",
+    "fuentes": [
+     "https://odeonmulticines.com/aviso-incidente",
+     "https://brechas.es/brecha/odeonmulticines-2026-12-30/"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "Posibles datos de contacto, sesión, compra y factura. No se hallaron números completos de tarjeta ni indicios de acceso a cuentas web/app. Otros cines podrían estar afectados; sin cifra."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-326": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Según el aviso de clientes recogido por el registro, el comercio y escuela barceloneses sufrieron acceso a sistemas el 9 de diciembre, comunicado por proveedor el 14.",
+    "estado": "Actualizó sistemas el 11, eliminó software malicioso y notificó a la AEPD; no ha acreditado salida de datos ni uso fraudulento.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/microfusa-2026-12-31/"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Posibles DNI/NIF, contactos, facturación e IBAN en algunos casos. La empresa descarta datos de tarjetas según la información técnica disponible. Sin cifra."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-327": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El municipio de Lleida comunicó un incidente que dejó los servicios sin funcionar durante una semana, según el anuncio municipal recogido por el registro.",
+    "estado": "Analizó el incidente y publicó advertencia a vecinos; no consta fecha inicial ni comunicación al regulador.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/castelldans-2026-12-30/",
+     "https://www.castelldans.cat/actualitat/noticies/informacio-important-sobre-la-seguretat-de-les-seves-dades-1"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "No se ha confirmado extracción ni indicado los campos de los sistemas afectados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-328": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro recoge aviso de la tienda sobre acceso a datos de compras el 29 de diciembre a través de su servicio de pagos.",
+    "estado": "Bloqueó accesos, corrigió el fallo, renovó credenciales y notificó a la AEPD; fecha del correo no conocida, recibido por el registro el 31.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/bixoto-2026-12-31/"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Posibles nombres, teléfonos, dirección de envío, correo, referencia e importe de compra y datos parciales de tarjeta. Excluye número completo y CVV; no se cuantifica."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-329": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Ubeeo confirmó el 31 la extracción de datos de clientes de su sistema de selección; detectó el incidente el 24. NS y Odido confirmaron estar afectados.",
+    "estado": "Ubeeo informó a clientes y autoridades; NS desconectó el sistema y avisó el 30 a candidatos. Odido está determinando su alcance.",
+    "oficial": "Ubeeo informó a clientes y autoridades; NS desconectó el sistema y avisó el 30 a candidatos. Odido está determinando su alcance.",
+    "fuentes": [
+     "https://ubeeo.nl/ubeeo-getroffen-door-een-cyberincident/",
+     "https://nieuws.ns.nl/ns-informeert-over-datalek-leverancier/",
+     "https://nieuws.nl/economie/ook-odido-getroffen-door-datalek-bij-recruitmentleverancier"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "NS indica decenas de miles de candidatos y personas interesadas afectadas; no confirma qué se hizo con sus datos. Categorías y cifra de Odido desconocidas; no es la brecha de atención al cliente de febrero."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-330": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Hanseatic Bank confirmó que el incidente en su infraestructura vinculado a un proveedor afectó datos personales de un número limitado de clientes.",
+    "estado": "Suspendió la banca web, app y solicitud de productos; notificó a BaFin, al regulador de privacidad y a la policía. Sigue investigando; no conoce perjuicios financieros.",
+    "oficial": "Suspendió la banca web, app y solicitud de productos; notificó a BaFin, al regulador de privacidad y a la policía. Sigue investigando; no conoce perjuicios financieros.",
+    "fuentes": [
+     "https://www.hanseaticbank.de/services/presse/pressemitteilungen/it-sicherheitsvorfall",
+     "https://www.computerbase.de/news/wirtschaft/hanseatic-bank-nach-cyberangriff-bleiben-app-und-online-banking-offline.101035/"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "Datos personales variables según cliente; se notificó individualmente. No publicó categorías precisas ni cifra de afectados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-331": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El banco maltés comunicó al mercado actividad sospechosa detectada el 27 y afectación de la confidencialidad de cierta información de clientes.",
+    "estado": "Suspendió banca móvil/web; el 30 comunicó avances en pagos, incluidos salarios. Tarjetas y atención en sucursales disponibles; no hay evidencia de alteraciones de saldo ni transacciones no autorizadas.",
+    "oficial": "Suspendió banca móvil/web; el 30 comunicó avances en pagos, incluidos salarios. Tarjetas y atención en sucursales disponibles; no hay evidencia de alteraciones de saldo ni transacciones no autorizadas.",
+    "fuentes": [
+     "https://docs.publicnow.com/viewDoc?filename=135706%5CEXT%5C60C86EF5B9158A67B8E9551576C0867718790BCD_C2E3BAD724B2664491C64B2630470C0222EFD93F.PDF",
+     "https://www.reuters.com/technology/maltas-biggest-bank-keeps-online-services-suspended-third-day-over-cyber-fears-2026-12-30/"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "Información básica de clientes sin cifra; según declaración posterior recogida por Reuters, credenciales, PIN y datos de transacciones no fueron accedidos."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-332": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El Ministerio del Interior anunció un nuevo incidente en la agencia de documentos de identidad y permisos, conocido el 30 de diciembre; confirmó compromiso de datos en su comunicado del 31 según Le Monde.",
+    "estado": "Suspendió preventivamente los servicios en línea e informó a ANSSI. Investiga el alcance y la exposición personal concreta; distinto del episodio de abril.",
+    "oficial": "Suspendió preventivamente los servicios en línea e informó a ANSSI. Investiga el alcance y la exposición personal concreta; distinto del episodio de abril.",
+    "fuentes": [
+     "https://www.interieur.gouv.fr/actualites/communiques-de-presse",
+     "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Posibles datos de identificación y contacto de solicitantes de permisos. Sin cifra verificada ni delimitación oficial completa; no se reproducen cifras alegadas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-333": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El Ministerio de Educación Superior confirmó a Le Monde un ataque al sitio público informativo de Parcoursup.",
+    "estado": "Sitio suspendido como precaución; previsión de recuperación a principios de enero. No se ha indicado afectación de la plataforma de candidaturas.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Nombres y correos profesionales de personal y proveedores del sitio; el ministerio excluye datos de candidatos. Sin cifra."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-334": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Saxo SIM confirmó el 21 de diciembre la copia de archivos en su proveedor de documentación regulatoria Xchanging Italy entre el 30 de septiembre y 2 de octubre. Reuters publicó el alcance sectorial el 30.",
+    "estado": "Xchanging contuvo el incidente sin interrumpir el servicio según Saxo; el regulador italiano confirmó a Reuters que investiga.",
+    "oficial": "Xchanging contuvo el incidente sin interrumpir el servicio según Saxo; el regulador italiano confirmó a Reuters que investiga.",
+    "fuentes": [
+     "https://campaigns.home.saxo/it-it/legal/privacy-policy/notices",
+     "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "Saxo: nombres, código fiscal, fecha de nacimiento, domicilio y datos de identificación potenciales en archivos copiados; cuentas y credenciales no afectadas directamente. Eurizon notificó datos vinculados a fondos, y Reuters identifica Deutsche Bank Italia sin confirmación directa de esta última. Sin cifra total."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-335": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "JETRO confirmó intrusión entre el 20 y el 21 en un servidor subcontratado para su encuesta de empresas japonesas en el exterior.",
+    "estado": "El proveedor detuvo el servidor el 21; JETRO notificó a autoridades y afectados, no conoce uso indebido.",
+    "oficial": "El proveedor detuvo el servidor el 21; JETRO notificó a autoridades y afectados, no conoce uso indebido.",
+    "fuentes": [
+     "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Información de 29.122 personas y respuestas de 6.358 empresas; datos profesionales y de contacto, credenciales de la encuesta, datos de negocio y respuestas. No todos los campos por persona."
+    ],
+    "volumen": [
+     [
+      29122,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-336": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Obayashi confirmó exposición de información en el servidor de desarrollo de su proveedor MultiSoup, comunicado el 21 de diciembre.",
+    "estado": "El proveedor detuvo el servidor y aisló comunicaciones; Obayashi determina afectados y prepara avisos y notificación al regulador.",
+    "oficial": "El proveedor detuvo el servidor y aisló comunicaciones; Obayashi determina afectados y prepara avisos y notificación al regulador.",
+    "fuentes": [
+     "https://www.obayashi.co.jp/news/detail/news20261228_3.html"
+    ],
+    "fechaEstado": "2026-12-28",
+    "exposicion": [
+     "Datos aportados para desarrollo hacia 2013 y 2021: nombres de clientes, direcciones de obras, nombres de trabajadores y antiguos empleados. Sin número publicado."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-337": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Alpha publicó el 28 el resultado preliminar de la investigación forense del acceso a su plataforma de promociones, inicialmente comunicado el 21.",
+    "estado": "Servidor aislado y reconstrucción; revoca credenciales; coopera con autoridades y prevé balance final en enero.",
+    "oficial": "Servidor aislado y reconstrucción; revoca credenciales; coopera con autoridades y prevé balance final en enero.",
+    "fuentes": [
+     "https://www.popalpha.co.jp/news/post-5366/",
+     "https://www.hakutsuru.co.jp/corporate/news/detail/20261229154723.html"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "30.340 personas deduplicadas de 249 campañas; contactos, perfiles, respuestas, imágenes de recibos y códigos regalo (31.759 códigos, algunos utilizados indebidamente). Excluye datos de pago almacenados por el sistema. Hakutsuru notificó 10.000 registros de su campaña, 56 imágenes adicionales y 47 correos de otra campaña; no sumar al total."
+    ],
+    "volumen": [
+     [
+      30340,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-338": [
+  {
+   "fecha": "2026-12-31",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Highmark confirmó que investiga un acceso no autorizado a software de productividad de empleados alojado en la nube.",
+    "estado": "Activó respuesta a incidentes y especialistas externos; notificará a personas si verifica exposición de información personal.",
+    "oficial": "Activó respuesta a incidentes y especialistas externos; notificará a personas si verifica exposición de información personal.",
+    "fuentes": [
+     "https://www.highmark.com/newsroom/press-releases/highmark-inc--statement-on-cybersecurity-incident"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "No confirma acceso a información personal, número de afectados ni otras plataformas."
     ],
     "volumen": []
    }

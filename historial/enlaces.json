@@ -164,8 +164,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/bixoto-2026-12-31/": {
+  "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/bluesea-2026-12-24/": {
   "fecha": "2026-12-31T05:05:22+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/castelldans-2026-12-30/": {
+  "fecha": "2026-12-31T17:03:53+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -384,6 +394,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/microfusa-2026-12-31/": {
+  "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/milanuncios-2026-12-30/": {
   "fecha": "2026-12-31T08:09:17+00:00",
   "codigo": 200,
@@ -416,6 +431,11 @@
  },
  "https://brechas.es/brecha/occident-2026-12-22/": {
   "fecha": "2026-12-30T10:56:14+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/odeonmulticines-2026-12-30/": {
+  "fecha": "2026-12-31T17:03:53+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -471,6 +491,11 @@
  },
  "https://brechas.es/brecha/procomobel-2026-12-22/": {
   "fecha": "2026-12-31T01:10:18+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/properstar-2026-12-30/": {
+  "fecha": "2026-12-31T17:03:53+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -584,6 +609,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/villarreal-2026-12-31/": {
+  "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/visiotech-2026-12-23/": {
   "fecha": "2026-12-31T05:05:22+00:00",
   "codigo": 200,
@@ -646,6 +676,11 @@
  },
  "https://cadenaser.com/nacional/2026/12/19/la-entidad-publica-redes-detecta-un-acceso-no-autorizado-a-sus-sistemas-aunque-descarta-una-filtracion-de-datos-personales-cadena-ser/": {
   "fecha": "2026-12-29T14:59:49+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://campaigns.home.saxo/it-it/legal/privacy-policy/notices": {
+  "fecha": "2026-12-31T17:03:53+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -752,6 +787,11 @@
  "https://docs.frappe.io/cloud/security-incident-2026-12-26": {
   "fecha": "2026-12-29T17:04:42+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://docs.publicnow.com/viewDoc?filename=135706%5CEXT%5C60C86EF5B9158A67B8E9551576C0867718790BCD_C2E3BAD724B2664491C64B2630470C0222EFD93F.PDF": {
+  "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://e24.no/boers-og-finans/i/2v3zax/dnb-datter-rammet-av-datainnbrudd": {
@@ -1059,6 +1099,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://investor.brunellocucinelli.com/yep-content/media/Cyber_security_incident_no_impact_on_business_operations.pdf": {
+  "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 0,
+  "veces": 0
+ },
  "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592": {
   "fecha": "2026-12-30T22:50:53+00:00",
   "codigo": 200,
@@ -1184,6 +1229,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://nieuws.nl/economie/ook-odido-getroffen-door-datalek-bij-recruitmentleverancier": {
+  "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://nieuws.ns.nl/ns-informeert-over-datalek-leverancier/": {
+  "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://nltimes.nl/2026/12/22/dutch-law-firm-nautadutilh-hit-cyberattack-client-data-potentially-exposed": {
   "fecha": "2026-12-30T13:07:32+00:00",
   "codigo": 200,
@@ -1222,6 +1277,11 @@
  "https://oag.ca.gov/system/files/Cover%20Letter%20Attachment%20and%20U.S.%20Individual%20Notice%20Letter%20%28combined%29_0.pdf": {
   "fecha": "2026-12-30T10:56:14+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://odeonmulticines.com/aviso-incidente": {
+  "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://old.canalextremadura.es/noticias/provinciadecaceres/empleados-de-pequenos-municipios-pacenses-no-han-cobrado-la-extra-tras": {
@@ -1391,6 +1451,11 @@
  },
  "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/": {
   "fecha": "2026-12-30T22:50:53+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://ubeeo.nl/ubeeo-getroffen-door-een-cyberincident/": {
+  "fecha": "2026-12-31T17:03:53+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1749,6 +1814,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.castelldans.cat/actualitat/noticies/informacio-important-sobre-la-seguretat-de-les-seves-dades-1": {
+  "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 0,
+  "veces": 0
+ },
  "https://www.ccc.de/disclosure/2026-12-25-request-tracker-incident": {
   "fecha": "2026-12-31T15:00:05+00:00",
   "codigo": 200,
@@ -1849,6 +1919,11 @@
   "codigo": 403,
   "veces": 0
  },
+ "https://www.computerbase.de/news/wirtschaft/hanseatic-bank-nach-cyberangriff-bleiben-app-und-online-banking-offline.101035/": {
+  "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.computerworld.es/article/4264885/mapfre-y-cajamar-engrosan-la-nomina-de-empresas-victimas-de-ciberataques.html": {
   "fecha": "2026-12-30T19:01:16+00:00",
   "codigo": 200,
@@ -1886,6 +1961,11 @@
  },
  "https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/": {
   "fecha": "2026-12-29T16:59:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.cyberattaque.org/properstar-le-portail-immobilier-suisse-victime-de-deux-cyberattaques-en-moins-dun-mois/": {
+  "fecha": "2026-12-31T17:03:53+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2119,8 +2199,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.hakutsuru.co.jp/corporate/news/detail/20261229154723.html": {
+  "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.hameenlinna.fi/en/Latest%20news/city-of-hameenlinna-investigates-impact-of-basware-data-breach/": {
   "fecha": "2026-12-29T09:06:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.hanseaticbank.de/services/presse/pressemitteilungen/it-sicherheitsvorfall": {
+  "fecha": "2026-12-31T17:03:53+00:00",
   "codigo": 200,
   "veces": 0
  },
