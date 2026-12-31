@@ -14,6 +14,8 @@ Taiwán|Taiwan|Taiwan
 Bulgaria|Bulgària|Bulgaria
 Nueva Zelanda|Nova Zelanda|New Zealand
 Nueva Caledonia|Nova Caledònia|New Caledonia
+Malta|Malta|Malta
+Construcción|Construcció|Construction
 Investigación de mercados|Investigació de mercats|Market research
 Filial afectada|Filial afectada|Affected subsidiary
 transacciones|transaccions|transactions
