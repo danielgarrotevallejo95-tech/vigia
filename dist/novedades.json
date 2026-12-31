@@ -116,6 +116,24 @@
     },
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/synergym-2026-12-31/",
+      "titulo": "Acceso a cuentas de socios de Synergym probando contraseñas",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a cuentas de socios de synergym probando contraseñas-2026-12-31"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/skello-2026-12-31/",
+      "titulo": "Acceso a datos de trabajadores en Skello, un programa de turnos",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de trabajadores en skello un programa de turnos-2026-12-31"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/rfef-2026-12-30/",
       "titulo": "Ciberataque a Fénix, el sistema de licencias de la Federación Española de Fútbol",
       "fecha": "2026-12-31T00:00:00+00:00",
@@ -158,6 +176,24 @@
       "categoria": "Otros",
       "pendiente": false,
       "grupo": "pagos desviados a una página falsa en la tienda online gameria-2026-12-31"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/farmaciasdirect-2026-12-31/",
+      "titulo": "Ciberataque a una aplicación interna de Farmaciasdirect",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a una aplicación interna de farmaciasdirect-2026-12-31"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/desigual-2026-12-31/",
+      "titulo": "Acceso a datos de compras de clientes de Desigual",
+      "fecha": "2026-12-31T00:00:00+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de compras de clientes de desigual-2026-12-31"
     },
     {
       "fuente": "brechas.es",
@@ -3817,19 +3853,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2026-12-31T18:57:04+00:00",
+  "sincronizado": "2026-12-31T20:50:49+00:00",
   "ultimaLectura": {
-    "Xataka": "2026-12-31T18:57:04+00:00",
-    "RedesZone": "2026-12-31T18:57:04+00:00",
-    "Infosecurity Magazine": "2026-12-31T18:57:04+00:00",
-    "Security.NL": "2026-12-31T18:57:04+00:00",
-    "CCB Bélgica": "2026-12-31T18:57:04+00:00",
-    "Have I Been Pwned": "2026-12-31T18:57:04+00:00",
-    "brechas.es": "2026-12-31T18:57:04+00:00",
-    "INCIBE-CERT": "2026-12-31T18:57:04+00:00",
-    "INCIBE Ciudadanía": "2026-12-31T18:57:04+00:00",
-    "The Record": "2026-12-31T18:57:04+00:00",
-    "BleepingComputer": "2026-12-31T18:57:04+00:00",
-    "SecurityWeek": "2026-12-31T18:57:04+00:00"
+    "Xataka": "2026-12-31T20:50:49+00:00",
+    "RedesZone": "2026-12-31T20:50:49+00:00",
+    "Infosecurity Magazine": "2026-12-31T20:50:49+00:00",
+    "Security.NL": "2026-12-31T20:50:49+00:00",
+    "CCB Bélgica": "2026-12-31T20:50:49+00:00",
+    "Have I Been Pwned": "2026-12-31T20:50:49+00:00",
+    "brechas.es": "2026-12-31T20:50:49+00:00",
+    "INCIBE-CERT": "2026-12-31T20:50:49+00:00",
+    "INCIBE Ciudadanía": "2026-12-31T20:50:49+00:00",
+    "The Record": "2026-12-31T20:50:49+00:00",
+    "BleepingComputer": "2026-12-31T20:50:49+00:00",
+    "SecurityWeek": "2026-12-31T20:50:49+00:00"
   }
 }

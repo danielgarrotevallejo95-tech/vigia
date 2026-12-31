@@ -249,6 +249,11 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a facturas y datos de compras de clientes de Deichmann"
  },
+ "https://brechas.es/brecha/desigual-2026-12-31/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de compras de clientes de Desigual"
+ },
  "https://brechas.es/brecha/destinia-2026-11-18/": {
   "fecha": "2026-12-24T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -368,6 +373,11 @@
   "fecha": "2026-12-29T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Incidente de seguridad en el banco de cordón umbilical Famicordon (Ivida)"
+ },
+ "https://brechas.es/brecha/farmaciasdirect-2026-12-31/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a una aplicación interna de Farmaciasdirect"
  },
  "https://brechas.es/brecha/fideltour-2026-12-23/": {
   "fecha": "2026-12-24T00:00:00+00:00",
@@ -834,6 +844,11 @@
   "fuente": "brechas.es",
   "titulo": "Descarga de datos de cuentas de Shelly Cloud, la nube de los dispositivos Shelly"
  },
+ "https://brechas.es/brecha/skello-2026-12-31/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de trabajadores en Skello, un programa de turnos"
+ },
  "https://brechas.es/brecha/snipes-2026-11-25/": {
   "fecha": "2026-12-20T00:00:00+00:00",
   "fuente": "brechas.es",
@@ -853,6 +868,11 @@
   "fecha": "2026-12-30T00:00:00+00:00",
   "fuente": "brechas.es",
   "titulo": "Copia de datos de clientes de Suomalainen Kirjakauppa a través de Yotpo"
+ },
+ "https://brechas.es/brecha/synergym-2026-12-31/": {
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a cuentas de socios de Synergym probando contraseñas"
  },
  "https://brechas.es/brecha/tdtprofesional-2026-12-28/": {
   "fecha": "2026-12-28T00:00:00+00:00",
