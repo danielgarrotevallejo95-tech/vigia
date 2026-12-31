@@ -69,6 +69,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://bitcoin.tax/security-incident": {
+  "fecha": "2026-12-31T08:09:17+00:00",
+  "codigo": 520,
+  "veces": 0
+ },
  "https://biz.chosun.com/en/en-finance/2026/12/27/LNZ2EIBAIFCV7CLPQVNGKYL2VQ/": {
   "fecha": "2026-12-30T22:50:53+00:00",
   "codigo": 200,
@@ -94,6 +99,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/abanca-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/adt-2026-12-27/": {
   "fecha": "2026-12-29T16:59:02+00:00",
   "codigo": 200,
@@ -101,6 +111,11 @@
  },
  "https://brechas.es/brecha/aeol-2026-12-22/": {
   "fecha": "2026-12-29T14:59:49+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/airenetworks-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -116,6 +131,11 @@
  },
  "https://brechas.es/brecha/apartamentos3000-2026-12-22/": {
   "fecha": "2026-12-29T14:59:49+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/appian-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -199,6 +219,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/edelvives-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/ekp-2026-12-28/": {
   "fecha": "2026-12-29T17:04:42+00:00",
   "codigo": 200,
@@ -264,6 +289,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/funko-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/gameria-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/gofit-2026-12-22/": {
   "fecha": "2026-12-30T05:06:48+00:00",
   "codigo": 200,
@@ -281,6 +316,11 @@
  },
  "https://brechas.es/brecha/hostelworld-2026-12-16/": {
   "fecha": "2026-12-29T13:10:18+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/hotelinking-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -344,6 +384,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/milanuncios-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/mistral-2026-12-24/": {
   "fecha": "2026-12-30T02:59:18+00:00",
   "codigo": 200,
@@ -371,6 +416,11 @@
  },
  "https://brechas.es/brecha/occident-2026-12-22/": {
   "fecha": "2026-12-30T10:56:14+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/olin-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -409,6 +459,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/platanomelon-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/platjadaro-2026-12-21/": {
   "fecha": "2026-12-30T07:21:19+00:00",
   "codigo": 200,
@@ -426,6 +481,11 @@
  },
  "https://brechas.es/brecha/remarkable-2026-12-17/": {
   "fecha": "2026-12-30T02:59:18+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/rfef-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -506,6 +566,11 @@
  },
  "https://brechas.es/brecha/upv-2026-12-22/": {
   "fecha": "2026-12-30T10:56:14+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/valladolid-2026-12-30/": {
+  "fecha": "2026-12-31T08:09:17+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -649,6 +714,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/cyberatak-na-polska-firme-pozyczkowa-wyciekly-dane-klientow": {
+  "fecha": "2026-12-31T08:09:17+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-polskiego-operatora-platnosci-wyciekly-dane-klientow": {
   "fecha": "2026-12-29T08:05:56+00:00",
   "codigo": 200,
@@ -749,6 +819,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://enterprise.gov.ie/en/publications/publication-files/data-protection-notice-cybersecurity-incident-at-ipsos-b-a.pdf": {
+  "fecha": "2026-12-31T08:09:17+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://es.ara.cat/sociedad/ataque-informatico-uab-habria-afectado-650-000-archivos-delincuentes-reclaman-3-m_1_4149340.amp.html": {
   "fecha": "2026-12-30T01:13:33+00:00",
   "codigo": 200,
@@ -834,6 +909,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://frenchbreaches.com/alertes/monoprix-cyberattaque-fuite-donnees-clients-fidelite-my915lpj4gxs0cn07ly": {
+  "fecha": "2026-12-31T08:09:17+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://frenchbreaches.com/alertes/nexity-cyberattaque-piratage-kaliti-fuite-donnees-clients-my39a21bmalixqwf25": {
   "fecha": "2026-12-29T16:59:02+00:00",
   "codigo": 200,
@@ -886,6 +966,16 @@
  },
  "https://gls-group.com/ES/es/gls-informa/avisos/aviso.html/": {
   "fecha": "2026-12-30T16:57:45+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://gouv.nc/communiques/cyberattaque-contre-des-outils-du-gouvernement-appel-la-vigilance-face-aux-messages": {
+  "fecha": "2026-12-31T08:09:17+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://gouv.nc/cyberattaque-ce-quil-faut-savoir-et-comment-vous-proteger": {
+  "fecha": "2026-12-31T08:09:17+00:00",
   "codigo": 200,
   "veces": 0
  },
