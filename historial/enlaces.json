@@ -39,6 +39,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://assets.ntuchealth.sg/nh/NTUC-Health-Cybersecurity-Incident-Media-Statement_v2.pdf#page=1": {
+  "fecha": "2027-01-01T08:07:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://atomica.co.jp/news/wxwrii5d16a": {
+  "fecha": "2027-01-01T08:07:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://auspost.com.au/content/dam/auspost/documents/service-updates/customer-statement-of-notification.pdf": {
   "fecha": "2026-12-31T13:06:17+00:00",
   "codigo": 200,
@@ -96,6 +106,11 @@
  },
  "https://borncity.com/blog/2026/12/20/sicherheits-news-sammelbeitrag-zum-20-12-2026/": {
   "fecha": "2026-12-30T01:13:33+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://borncity.eu/security/2026/12/31/sicherheits-news-31-12-2026-offgridtec-ag-acp-etc/": {
+  "fecha": "2027-01-01T08:07:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -199,6 +214,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/desigual-2026-12-31/": {
+  "fecha": "2027-01-01T08:07:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/dibaq-2026-12-24/": {
   "fecha": "2026-12-30T01:13:33+00:00",
   "codigo": 200,
@@ -266,6 +286,11 @@
  },
  "https://brechas.es/brecha/famicordon-2026-12-29/": {
   "fecha": "2027-01-01T07:26:10+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/farmaciasdirect-2026-12-31/": {
+  "fecha": "2027-01-01T08:07:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -489,6 +514,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/plaud-2026-12-31/": {
+  "fecha": "2027-01-01T08:07:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/procomobel-2026-12-22/": {
   "fecha": "2026-12-31T01:10:18+00:00",
   "codigo": 200,
@@ -539,6 +569,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/skello-2026-12-31/": {
+  "fecha": "2027-01-01T08:07:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/somenergia-2026-12-24/": {
   "fecha": "2026-12-31T05:05:22+00:00",
   "codigo": 200,
@@ -546,6 +581,11 @@
  },
  "https://brechas.es/brecha/suomalainen-2026-12-15/": {
   "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/synergym-2026-12-31/": {
+  "fecha": "2027-01-01T08:07:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1174,6 +1214,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://mid.sachsen-anhalt.de/ministerium-fuer-infrastruktur-und-digitales/2026/12/30/cyberangriff-auf-itsysteme-des-landes-sachsenanhalt-festgestellt-706331": {
+  "fecha": "2027-01-01T08:07:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://milled.com/offgridtec-com/wichtige-information-zum-sicherheitsvorfall-bei-der-offgridtec-ag-VbdBU32vu6ChgNOy": {
+  "fecha": "2027-01-01T08:07:56+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://moda.gov.tw/press/press-releases/21940": {
   "fecha": "2026-12-30T08:09:31+00:00",
   "codigo": 200,
@@ -1191,6 +1241,16 @@
  },
  "https://nebraskaexaminer.com/2026/12/22/omaha-and-douglas-county-confirm-data-stolen-and-ransom-demanded-in-criminal-cyberattack/": {
   "fecha": "2026-12-31T07:25:23+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://netsight.network/de/outages/fio-webmakler": {
+  "fecha": "2027-01-01T08:07:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://netsight.network/outages/offgridtec": {
+  "fecha": "2027-01-01T08:07:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1216,6 +1276,11 @@
  },
  "https://news.sbs.co.kr/amp/news.amp?news_id=N1008908323": {
   "fecha": "2026-12-31T02:59:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://newsroom.mazda.com/en/publicity/release/2026/202612/261230a.pdf#page=1": {
+  "fecha": "2027-01-01T08:07:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1324,6 +1389,11 @@
   "codigo": 0,
   "veces": 0
  },
+ "https://security.plaud.ai/notice": {
+  "fecha": "2027-01-01T08:07:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/29/actualizacion-aviso-17-diciembre-sobre-electronica.html": {
   "fecha": "2026-12-30T08:09:31+00:00",
   "codigo": 200,
@@ -1366,6 +1436,11 @@
  },
  "https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq": {
   "fecha": "2026-12-31T18:57:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://talentx.co.jp/news/info/n261222": {
+  "fecha": "2027-01-01T08:07:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1634,6 +1709,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.asiaone.com/singapore/pick-network-data-breach": {
+  "fecha": "2027-01-01T08:07:56+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.atg.wa.gov/guitar-center-inc": {
   "fecha": "2026-12-30T07:21:19+00:00",
   "codigo": 200,
@@ -1666,6 +1746,11 @@
  },
  "https://www.bfmtv.com/tech/cybersecurite/des-donnees-bancaires-de-fournisseurs-d-alstom-et-geodis-ont-fuite-apres-la-cyberattaque-contre-le-geant-de-la-facturation-basware_AD-202612290411.html": {
   "fecha": "2026-12-30T09:00:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.binnenlandsbestuur.nl/digitaal/waterschappen-getroffen-door-datalek": {
+  "fecha": "2027-01-01T08:07:56+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2161,6 +2246,11 @@
  },
  "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf": {
   "fecha": "2026-12-31T05:05:22+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.gematik.de/newsroom/news-detail/informationen-zu-einem-gematik-internen-sicherheitsvorfall": {
+  "fecha": "2027-01-01T08:07:56+00:00",
   "codigo": 200,
   "veces": 0
  },
