@@ -1,8 +1,18 @@
 {
+ "https://brechas.es/brecha/baixcamp-2024-10-02/": {
+  "fecha": "2027-01-01T18:22:38+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Un ciberataque paraliza el Consell Comarcal del Baix Camp"
+ },
  "https://brechas.es/brecha/benitatxell-2026-12-30/": {
   "fecha": "2027-01-01T14:43:55+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso al proveedor informático de la Policía Local de Benitatxell"
+ },
+ "https://brechas.es/brecha/fibes-2026-12-31/": {
+  "fecha": "2027-01-01T18:01:35+00:00",
+  "fuente": "brechas.es",
+  "titulo": "FIBES Sevilla avisa de un ataque a su proveedor de venta de entradas"
  },
  "https://brechas.es/brecha/guess-2026-12-31/": {
   "fecha": "2027-01-01T09:56:21+00:00",
@@ -23,6 +33,11 @@
   "fecha": "2027-01-01T14:43:55+00:00",
   "fuente": "brechas.es",
   "titulo": "Copian datos de participantes en los estudios médicos de M3 Global Research"
+ },
+ "https://brechas.es/brecha/maisonsdumonde-2026-12-24/": {
+  "fecha": "2027-01-01T18:16:01+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Maisons du Monde avisa de un acceso no autorizado a cuentas de clientes"
  },
  "https://brechas.es/brecha/nativeinstruments-2026-12-18/": {
   "fecha": "2027-01-01T00:34:14+00:00",
@@ -63,6 +78,16 @@
   "fecha": "2027-01-01T14:43:55+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a una empresa que da servicio informático a la Policía Local de Villena"
+ },
+ "https://brechas.es/brecha/vivaticket-2026-12-31/": {
+  "fecha": "2027-01-01T18:01:35+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ataque a Vivaticket: devoluciones de entradas no autorizadas"
+ },
+ "https://brechas.es/brecha/zapier-2026-12-31/": {
+  "fecha": "2027-01-01T18:01:35+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Zapier confirma un acceso no autorizado a datos de clientes"
  },
  "https://brechas.es/brecha/zoho-2026-12-30/": {
   "fecha": "2027-01-01T09:56:21+00:00",

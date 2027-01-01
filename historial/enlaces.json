@@ -425,7 +425,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/ledger-2026-12-17/": {
-  "fecha": "2026-12-30T02:59:18+00:00",
+  "fecha": "2027-01-01T18:57:43+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -455,7 +455,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/mistral-2026-12-24/": {
-  "fecha": "2026-12-30T02:59:18+00:00",
+  "fecha": "2027-01-01T18:57:43+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -515,7 +515,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/parquesantiago-2026-12-21/": {
-  "fecha": "2026-12-30T02:59:18+00:00",
+  "fecha": "2027-01-01T18:57:43+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -560,7 +560,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/remarkable-2026-12-17/": {
-  "fecha": "2026-12-30T02:59:18+00:00",
+  "fecha": "2027-01-01T18:57:43+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2129,6 +2129,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/": {
+  "fecha": "2027-01-01T18:57:43+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.cyberattaque.org/les-commandes-des-clients-demma-exposees-apres-le-piratage-de-yotpo/": {
   "fecha": "2026-12-30T19:01:16+00:00",
   "codigo": 200,
@@ -2574,6 +2579,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.kimoto.co.jp/news/news_20261230": {
+  "fecha": "2027-01-01T18:57:43+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.konami.com/games/corporate/ja/news/notice/20261217/": {
   "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 403,
@@ -2794,6 +2804,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.nttpc.co.jp/press/info/2026/12/202612302100.html": {
+  "fecha": "2027-01-01T18:57:43+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html": {
   "fecha": "2026-12-31T08:58:16+00:00",
   "codigo": 200,
@@ -2881,6 +2896,11 @@
  },
  "https://www.publico.es/sociedad/sanidad/grupo-privado-hm-hospitales-alerta-robo-datos-pacientes-pide-extremar-precaucion.amp.html": {
   "fecha": "2027-01-01T02:59:03+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.puentework.com/news/security-incident-202612/": {
+  "fecha": "2027-01-01T18:57:43+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2974,6 +2994,11 @@
   "codigo": 401,
   "veces": 0
  },
+ "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/": {
+  "fecha": "2027-01-01T18:57:43+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
  "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/": {
   "fecha": "2027-01-01T02:59:03+00:00",
   "codigo": 401,
@@ -2981,6 +3006,11 @@
  },
  "https://www.reuters.com/legal/litigation/spains-redsys-says-cyberattack-affected-500000-bank-cards-2026-12-15/": {
   "fecha": "2027-01-01T02:59:03+00:00",
+  "codigo": 401,
+  "veces": 0
+ },
+ "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/": {
+  "fecha": "2027-01-01T18:57:43+00:00",
   "codigo": 401,
   "veces": 0
  },
@@ -3105,7 +3135,7 @@
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/1648416/000164841623000064/fnvcyber2032023prex.htm": {
-  "fecha": "2026-12-30T02:59:18+00:00",
+  "fecha": "2027-01-01T18:57:43+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -3115,22 +3145,22 @@
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm": {
-  "fecha": "2026-12-30T02:59:18+00:00",
+  "fecha": "2027-01-01T18:57:43+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/cpng-20251215.htm": {
-  "fecha": "2026-12-30T02:59:18+00:00",
+  "fecha": "2027-01-01T18:57:43+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm": {
-  "fecha": "2026-12-30T02:59:18+00:00",
+  "fecha": "2027-01-01T18:57:43+00:00",
   "codigo": 403,
   "veces": 0
  },
  "https://www.sec.gov/Archives/edgar/data/731766/000073176624000085/unh-20240221.htm": {
-  "fecha": "2026-12-30T02:59:18+00:00",
+  "fecha": "2027-01-01T18:57:43+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -3229,6 +3259,16 @@
   "codigo": 0,
   "veces": 0
  },
+ "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf": {
+  "fecha": "2027-01-01T18:57:43+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.sofmap.co.jp/media/2744": {
+  "fecha": "2027-01-01T18:57:43+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf": {
   "fecha": "2026-12-30T22:50:53+00:00",
   "codigo": 403,
@@ -3288,6 +3328,11 @@
   "fecha": "2027-01-01T08:59:09+00:00",
   "codigo": 403,
   "veces": 0
+ },
+ "https://www.tagesschau.de/inland/regional/nordrhein-westfalen/wdr-bundesbehoerden-betroffen-hackerangriff-auf-dortmunder-it-dienstleister-100.html": {
+  "fecha": "2027-01-01T18:57:43+00:00",
+  "codigo": 404,
+  "veces": 1
  },
  "https://www.teraz.sk/najnovsie/firma-jysk-zaznamenala-bezpecnostny-in/1018687-clanok.html": {
   "fecha": "2027-01-01T10:56:21+00:00",
