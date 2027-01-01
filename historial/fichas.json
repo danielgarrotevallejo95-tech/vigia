@@ -5318,6 +5318,31 @@
     ],
     "volumen": []
    }
+  },
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Estado documentado",
+    "Situación oficial",
+    "Fuentes",
+    "Fecha de estado",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "La empresa italiana suspendió preventivamente la web comercial, área de clientes y aplicación MyA2A tras un intento de ataque en Nochebuena.",
+    "estado": "El 1 de enero confirmó extracción y notificación a clientes; trabaja en restaurar los canales digitales mientras mantiene atención al cliente.",
+    "oficial": "El 1 de enero confirmó extracción y notificación a clientes; trabaja en restaurar los canales digitales mientras mantiene atención al cliente.",
+    "fuentes": [
+     "https://www.gruppoa2a.it/it/media/news/avviso-clienti-24-dicembre-2026",
+     "https://www.giornaledibrescia.it/cronaca/attacco-hacker-a2a-sito-internet-app-iw1yiuzd",
+     "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/"
+    ],
+    "fechaEstado": "2027-01-01",
+    "exposicion": [
+     "A2A confirmó extracción de información personal de algunos clientes: principalmente nombre, identificador fiscal y datos de contacto. No dio cifra ni alcance completo. El suministro no se ha identificado como afectado."
+    ],
+    "volumen": []
+   }
   }
  ],
  "VG-188": [
@@ -5381,6 +5406,28 @@
     "fechaEstado": "2026-12-24",
     "exposicion": [
      "La investigación forense sigue determinando qué información se consultó o extrajo. No hay cifra confirmada."
+    ],
+    "volumen": []
+   }
+  },
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Fuentes",
+    "Fecha de estado",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "El proveedor tecnológico detectó el 21 de diciembre un ataque a aplicaciones de su división Mobile Solutions. Las primeras señales se remontan al 18. Afecta a herramientas de gestión de proyectos alojadas por un tercero y a una aplicación propia.",
+    "estado": "Desactivó cuentas y desconectó Jira, Confluence y Aurum afectados. Notificó a autoridades y a empleados y clientes; el resto de sistemas internos continúa funcionando.",
+    "oficial": "Desactivó cuentas y desconectó Jira, Confluence y Aurum afectados. Notificó a autoridades y a empleados y clientes; el resto de sistemas internos continúa funcionando.",
+    "fuentes": [
+     "https://www.adesso.de/en/news/presse/adesso-provides-information-on-a-security-incident-relating-to-project-tools.jsp",
+     "https://www.tagesschau.de/inland/regional/nordrhein-westfalen/wdr-bundesbehoerden-betroffen-hackerangriff-auf-dortmunder-it-dienstleister-100.html"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "La empresa confirmó extracción de documentación y comunicaciones de proyectos que afectan a clientes empresariales y empleados. Magnitud y categorías personales concretas no comunicadas; no se atribuye afectación a clientes solo por figurar en su cartera."
     ],
     "volumen": []
    }
@@ -5823,6 +5870,30 @@
     "fechaEstado": "2026-12-26",
     "exposicion": [
      "Posibles nombres, domicilios y teléfonos de destinatarios de envíos del 21 de junio al 30 de septiembre. Zoff excluye tarjetas y contraseñas. No se publica una cifra de afectados para las tres entidades."
+    ],
+    "volumen": []
+   }
+  },
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Fuentes",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Nuevas notificaciones de TOTO y Cultural Broadcasting el 25 de diciembre y Zoff el 26 vinculan a sus clientes con la intrusión de septiembre en el sistema de seguimiento de Sagawa Express. No es un nuevo ataque en diciembre.",
+    "estado": "El transportista había reabierto servicios en noviembre tras aplicar medidas. Los clientes empresariales cooperan con Sagawa y comunicarán el alcance al regulador.",
+    "oficial": "El transportista había reabierto servicios en noviembre tras aplicar medidas. Los clientes empresariales cooperan con Sagawa y comunicarán el alcance al regulador.",
+    "fuentes": [
+     "https://www.zoff.com/news/20261226-9415/",
+     "https://jp.toto.com/importantnews/info20261225_2/",
+     "https://www.joqr.co.jp/annai/info20261225/",
+     "https://www2.sagawa-exp.co.jp/information/detail/445",
+     "https://corporate.jp.sharp/info/notices/261225-a.html"
+    ],
+    "fechaEstado": "2026-12-26",
+    "exposicion": [
+     "Posibles nombres, domicilios y teléfonos de destinatarios de envíos del 21 de junio al 30 de septiembre. Zoff excluye tarjetas y contraseñas. No se publicó cifra conjunta para los clientes identificados. Sharp informó el 25 de posible exposición de datos de entrega del 21 de junio al 30 de septiembre mediante Sagawa; excluye envíos por otros transportistas. Sin cifra propia."
     ],
     "volumen": []
    }
@@ -7021,6 +7092,34 @@
     "fechaEstado": "2026-12-29",
     "exposicion": [
      "Más de un millón de entradas en myDS y aproximadamente 100.000 inscripciones, conjuntos distintos y potencialmente solapados; contacto, datos demográficos, detalles de competición y respuestas a organizadores. Quedan fuera tarjetas y credenciales de acceso."
+    ],
+    "volumen": [
+     [
+      1000000,
+      "registros"
+     ]
+    ]
+   }
+  },
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Fuentes",
+    "Fecha de estado",
+    "Datos"
+   ],
+   "version": {
+    "resumen": "Datasport confirmó una intrusión el 28 con copia de registros de inscripciones deportivas y de su base myDS. Es distinta del incidente de enero de 2024.",
+    "estado": "Portal de inscripción temporalmente desconectado; investigación externa, denuncia y comunicación a la autoridad suiza de protección de datos.",
+    "oficial": "Portal de inscripción temporalmente desconectado; investigación externa, denuncia y comunicación a la autoridad suiza de protección de datos.",
+    "fuentes": [
+     "https://datasport.com/en/cyberangriff",
+     "https://www.swissinfo.ch/eng/various/over-a-million-records-stolen-from-datasport/92608758",
+     "https://datasport.com/de/cyberangriff"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Más de un millón de entradas en myDS y aproximadamente 100.000 inscripciones, conjuntos distintos y potencialmente solapados; contacto, datos demográficos, detalles de competición y respuestas a organizadores. Quedan fuera tarjetas y credenciales de acceso. El aviso actualizado el 31 precisa que también se copiaron IBAN de algunos participantes, sin indicar cuántos."
     ],
     "volumen": [
      [
@@ -9281,6 +9380,515 @@
     "fechaEstado": "2026-12-31",
     "exposicion": [
      "Blooming Camp: 137 registros de facturación y 117 imágenes de perfiles (estas obtenidas el 17); nombres, email, contrato, importes y método de pago. No sumar como personas; números de tarjeta no almacenados. Total proveedor desconocido."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-356": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El registro recibió el 1 de enero parte de un aviso de la tienda granadina: acceso a cuentas de clientes entre el 9 y el 24 de noviembre, detectado el 23.",
+    "estado": "La empresa informó a INCIBE, AEPD y policía; corrigió el fallo y rotó claves de su tienda. No se conoce fecha exacta de aviso ni si anuló las claves de clientes.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/joyeriassanchez-2027-01-01/"
+    ],
+    "fechaEstado": "2027-01-01",
+    "exposicion": [
+     "Posibles datos de contacto, pedidos y contraseñas protegidas; no almacena tarjetas. No hay evidencia de descarga masiva, que no puede descartarse. Sin cifra."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-357": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La sala de Granada comunicó un ciberataque el 31 de diciembre y suspendió la venta de entradas en su web.",
+    "estado": "Mantuvo ventas en taquilla. No se conoce el tipo, fecha de inicio ni restauración.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/industrialcopera-2026-12-31/"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Sin confirmación sobre exposición de datos personales."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-358": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un aviso en español recibido el 31 describe la copia de información de clientes desde un proveedor no identificado; GUESS excluye sus propios sistemas.",
+    "estado": "El proveedor desconectó el servicio y revocó accesos; la marca informa a autoridades y cuenta con asesores.",
+    "oficial": null,
+    "fuentes": [
+     "https://brechas.es/brecha/guess-2026-12-31/"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Identidad, contacto, fidelización, preferencias e historial de compra. Excluye tarjeta, IBAN y otros identificadores financieros; sin fecha del ataque, cifra ni países afectados identificados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-359": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Alptis comunicó a sus socios extracción de datos de asegurados particulares y beneficiarios tras detectar el acceso el 27 de diciembre.",
+    "estado": "Bloqueó el acceso, cerró temporalmente portales el 28 y anuncia autenticación reforzada.",
+    "oficial": null,
+    "fuentes": [
+     "https://frenchbreaches.com/alertes/alptis-cyberattaque-donnees-sante-bancaires-mybntx1w3qcywr5l"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Identificación, número de seguridad social, contacto, salud, reembolsos y datos bancarios según cada afectado. Sin cifra; los asegurados totales de la empresa no representan víctimas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-360": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La cadena informó a clientes de un incidente del 29 de diciembre que afecta a datos de pedidos en línea.",
+    "estado": "Afirma haber puesto fin al incidente. No se ha establecido vínculo con el proveedor Oneytrust.",
+    "oficial": null,
+    "fuentes": [
+     "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Nombre, direcciones, teléfono, correo, fidelización e historial de compras; excluye datos bancarios y contraseñas. No se confirma copia ni cantidad."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-361": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Ixina notificó el 29 un ataque del día 9 en un servidor dedicado a su red, alojado por un proveedor sin identificar.",
+    "estado": "Detectado el 11; servidor sustituido, análisis de registros y aviso a CNIL.",
+    "oficial": null,
+    "fuentes": [
+     "https://frenchbreaches.com/alertes/ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Posibles datos de contacto, referencias, importes, modalidad y fechas de pago. Excluye IBAN, tarjeta y CVV; no se confirma lectura o copia ni cantidad."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-362": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Fitness Park avisó de consulta no autorizada de datos de una parte de sus clientes en el sistema de su proveedor Resamania, detectada el 28.",
+    "estado": "Accesos desactivados y vigilancia reforzada. No se ha establecido relación con el incidente de agosto.",
+    "oficial": null,
+    "fuentes": [
+     "https://frenchbreaches.com/alertes/fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Identidad, contacto, fecha de nacimiento, afiliación, identificadores de club y cierta información de asistencia; excluye datos bancarios. Sin cifra ni confirmación de copia."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-363": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La ENAC notificó acceso indebido a fichas de candidatos en su proveedor de selección durante la noche del 15 al 16 de noviembre.",
+    "estado": "Investigación con especialistas; no ha delimitado qué fichas fueron consultadas ni observado publicación de datos.",
+    "oficial": null,
+    "fuentes": [
+     "https://frenchbreaches.com/alertes/enac-aviation-civile-cyberattaque-flatchr-fuite-donnees-mybiiqn8gdxvy3a2"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Nombre, contacto, ofertas de empleo, enlaces a perfiles y etapas de selección. Sin cifra y sin confirmación de copia."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-364": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Dos redes de BPCE notificaron posible exposición de datos de empresas usuarias de la plataforma de facturación iPaidThat tras un ataque del 25 de diciembre.",
+    "estado": "El proveedor suspendió accesos afectados, corrigió el problema y reforzó vigilancia; denuncia y autoridades informadas. Los servicios bancarios seguían disponibles.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Razón social e IBAN de clientes profesionales. Excluye credenciales, saldos, tarjetas y documentos de facturación en el aviso de Banque Populaire. No hay cifra ni copia confirmada."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-365": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El comercio de juguetes notificó el 30 una copia de datos de su tienda en línea el 21 de diciembre, comunicada por su alojamiento web.",
+    "estado": "Avisó a clientes; método de protección de las contraseñas y alcance siguen sin detallarse.",
+    "oficial": null,
+    "fuentes": [
+     "https://frenchbreaches.com/alertes/ekobutiks-cyberattaque-piratage-fuite-donnees-clients-myaj0rwp8ovubh2797l"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "Contacto, compras, intercambios con soporte y contraseñas protegidas. No almacena los números completos de tarjeta; no hay cifra."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-366": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La cooperativa de abonos de esquí informó a clientes el 30 tras detectar acceso no autorizado la noche del 28 al 29.",
+    "estado": "Según el aviso citado, corrigió las debilidades e informó a autoridades; abonos y aplicación continuaban funcionando.",
+    "oficial": null,
+    "fuentes": [
+     "https://frenchbreaches.com/alertes/magic-pass-cyberattaque-fuite-donnees-ski-mybd65jg31lxu0e6xbo"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "Posibles datos de nombre, correo, teléfono y direcciones de envío y facturación. Excluye claves, fecha de nacimiento, QR, números de abono y pagos. Sin cifra o copia verificada; países de la clientela no delimitados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-367": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "El boletín oficial del 31 confirma consultas no autorizadas a registros de clientes y configuraciones de automatización entre el 30 de marzo y el 27 de julio de 2026.",
+    "estado": "Revocó accesos y sesiones y reforzó autenticación interna; sigue notificando organizaciones y analizando el alcance.",
+    "oficial": "Revocó accesos y sesiones y reforzó autenticación interna; sigue notificando organizaciones y analizando el alcance.",
+    "fuentes": [
+     "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Datos de contacto, hashes de contraseñas, parte de comunicaciones de soporte y configuraciones, incluidas automatizaciones eliminadas. Tratar secretos introducidos directamente como expuestos; sin evidencia de acceso a credenciales de conexiones seguras, cargas de ejecución ni cuentas individuales. Sin cifra."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-368": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "37signals confirmó lectura no autorizada de unos 76.000 registros de cuentas el 30 de diciembre en sus productos actuales y antiguos.",
+    "estado": "Desactivó la clave el mismo día y contacta a titulares. Los registros de actividad disponibles solo abarcan aproximadamente un mes; no descarta actividad anterior.",
+    "oficial": "Desactivó la clave el mismo día y contacta a titulares. Los registros de actividad disponibles solo abarcan aproximadamente un mes; no descarta actividad anterior.",
+    "fuentes": [
+     "https://37signals.com/notice/2026-12-30"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "Titular y correo, plan y datos de cuenta; en un subconjunto, facturas, dirección y tarjeta parcial. Excluye claves, tarjetas completas y contenido almacenado en productos. No se observaron modificaciones."
+    ],
+    "volumen": [
+     [
+      76000,
+      "cuentas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-369": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Datadog confirmó a Reuters el 31 una incidencia limitada a algunas cuentas de su red de socios tras la exposición de credenciales de un empleado.",
+    "estado": "La compañía declaró resuelto el incidente y excluyó otros sistemas y clientes.",
+    "oficial": null,
+    "fuentes": [
+     "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Según el aviso a socios citado por The Information, claves de aplicación, ajustes de organización y contactos de usuarios de un socio fueron accesibles. Sin cifra ni países confirmados."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-370": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Avisos a clientes recogidos por FrenchBreaches confirman copia de datos de la plataforma de asistentes conversacionales los días 20 y 21 de diciembre.",
+    "estado": "Revocación de accesos el 23 y suspensión de servicios el 29 según comunicaciones. Registro de Vermont referido el 30; el volumen y alcance siguen abiertos.",
+    "oficial": null,
+    "fuentes": [
+     "https://frenchbreaches.com/en/blog/chatnode-ai-hack-theft-conversations-data-shutdown"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Conversaciones, archivos, claves de acceso e integraciones; archivos descargados en un intervalo más amplio. No se ha determinado cifra ni empresas afectadas por país."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-371": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Sharp confirmó extracción de datos de formularios de su tienda en línea, detectada el 27 de diciembre. Distinto del incidente de 2024 y del proveedor KARTE.",
+    "estado": "Suspendió la tienda el 27 e investiga; reanudación pendiente de comprobar seguridad.",
+    "oficial": "Suspendió la tienda el 27 e investiga; reanudación pendiente de comprobar seguridad.",
+    "fuentes": [
+     "https://corporate.jp.sharp/info/notices/261229-a.html"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Nombre, contacto, características demográficas y respuestas de formularios; en miembros, adjuntos, pedidos y cesta. Excluye tarjetas y contraseñas. 197.279 miembros y 1.187 no miembros."
+    ],
+    "volumen": [
+     [
+      198466,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-372": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "La editorial confirmó acceso a datos de miembros de Shogakukan ID y servicios relacionados, detectado el 25. Distinto del aviso de noviembre sobre Arara.",
+    "estado": "Suspendió servicios el 25, reconstruyó servidores y reabrió Shogakukan ID el 29; sigue investigando y notificará individualmente.",
+    "oficial": "Suspendió servicios el 25, reconstruyó servidores y reabrió Shogakukan ID el 29; sigue investigando y notificará individualmente.",
+    "fuentes": [
+     "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "Identidad, correo y parte de información de compra y envío; no hubo fuga de tarjetas según la empresa. Aproximadamente 2,28 millones de clientes potencialmente afectados, no extracción confirmada."
+    ],
+    "volumen": [
+     [
+      2280000,
+      "clientes"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-373": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Sofmap notificó dos episodios en su proveedor de soporte PKSHA FAQ: adquisición de datos el 6–7 de noviembre y otros accesos el 3 y 9 de diciembre, con un alcance conjunto declarado.",
+    "estado": "Proveedor desactivó accesos y aplicó correcciones; Sofmap notifica progresivamente a clientes y emisores de tarjetas.",
+    "oficial": "Proveedor desactivó accesos y aplicó correcciones; Sofmap notifica progresivamente a clientes y emisores de tarjetas.",
+    "fuentes": [
+     "https://www.sofmap.co.jp/media/2744"
+    ],
+    "fechaEstado": "2026-12-29",
+    "exposicion": [
+     "110.798 registros obtenidos o consultados: nombre, correo y en parte número de fidelización, con 14 posibles números de tarjeta introducidos en ese campo. Excluye CVV, teléfono, dirección y contraseña de tienda."
+    ],
+    "volumen": [
+     [
+      110798,
+      "registros"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-374": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "NTTPC confirmó acceso indebido a contenidos de clientes de SuiteX el 30 y suspendió todos los servidores SuiteX y SuiteS. Distinto del aviso VPS Cloud del 29.",
+    "estado": "Web, correo y herramientas de administración suspendidos preventivamente; se notificará a los clientes identificados.",
+    "oficial": "Web, correo y herramientas de administración suspendidos preventivamente; se notificará a los clientes identificados.",
+    "fuentes": [
+     "https://www.nttpc.co.jp/press/info/2026/12/202612302100.html"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "Se confirmó acceso a contenidos de algunos clientes; no se ha determinado extracción ni datos concretos; no consta fuga de contraseñas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-375": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Puente confirmó acceso indebido a varios servicios el 30, incluida lectura y modificación de datos de usuarios; revisó 16 servicios.",
+    "estado": "Suspendió cuentas implicadas y parte de nuevas altas, corrigió problemas e informó a autoridad y policía.",
+    "oficial": "Suspendió cuentas implicadas y parte de nuevas altas, corrigió problemas e informó a autoridad y policía.",
+    "fuentes": [
+     "https://www.puentework.com/news/security-incident-202612/"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "263 usuarios afectados o potencialmente afectados según aviso del 31; nombres, correos, empresa, modalidades de contrato y resultados de análisis. No conserva tarjetas; salida de contraseñas no confirmada."
+    ],
+    "volumen": [
+     [
+      263,
+      "personas"
+     ]
+    ]
+   }
+  }
+ ],
+ "VG-376": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "KIMOTO detectó el 26 acceso no autorizado y alteración parcial en el servicio de facturación que utiliza; la mayoría de los datos solo se consultaron, pero confirmó descargas de documentos de cuatro empresas.",
+    "estado": "Suspendió el servicio el 28, contacta con esos cuatro clientes y trabaja con el proveedor. Sin pérdidas monetarias conocidas.",
+    "oficial": "Suspendió el servicio el 28, contacta con esos cuatro clientes y trabaja con el proveedor. Sin pérdidas monetarias conocidas.",
+    "fuentes": [
+     "https://www.kimoto.co.jp/news/news_20261230"
+    ],
+    "fechaEstado": "2026-12-30",
+    "exposicion": [
+     "Hasta 1.836 empresas potencialmente expuestas: nombres de empresa, correo, dirección, identificador de acceso. Cuatro empresas con descarga de documentos confirmada; no son personas."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-377": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Cordlife confirmó en un comunicado bursátil del 31 un acceso no autorizado a una aplicación empresarial.",
+    "estado": "Aisló la aplicación, avisó a reguladores y contrató especialistas. Laboratorio, finanzas, custodia de muestras biológicas y otras filiales parecen no afectadas.",
+    "oficial": "Aisló la aplicación, avisó a reguladores y contrató especialistas. Laboratorio, finanzas, custodia de muestras biológicas y otras filiales parecen no afectadas.",
+    "fuentes": [
+     "https://cordlife.listedcompany.com/newsroom/20261231_173050_P8A_NC1XA88DUB0URB5U.1.pdf"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Investiga si se comprometieron datos y su alcance; no hay cifra ni categorías verificadas en la declaración."
+    ],
+    "volumen": []
+   }
+  }
+ ],
+ "VG-378": [
+  {
+   "fecha": "2027-01-01",
+   "campos": [
+    "Primera revisión registrada"
+   ],
+   "version": {
+    "resumen": "Un aviso de Interzero publicado por Borncity el 31 reconoce posible acceso a datos de clientes del comercio sammel-box.de.",
+    "estado": "Adoptó medidas de contención; portal indisponible durante la revisión.",
+    "oficial": "Adoptó medidas de contención; portal indisponible durante la revisión.",
+    "fuentes": [
+     "https://133234.seu2.cleverreach.com/m/17691663/",
+     "https://borncity.eu/security/2026/12/31/sicherheits-news-31-12-2026-offgridtec-ag-acp-etc/"
+    ],
+    "fechaEstado": "2026-12-31",
+    "exposicion": [
+     "Correo, y según los datos facilitados, nombre, dirección, compras y posible información de pago. No consta afectación de contraseñas, fecha ni cifra."
     ],
     "volumen": []
    }

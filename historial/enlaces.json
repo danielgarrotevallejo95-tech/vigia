@@ -1,4 +1,14 @@
 {
+ "https://133234.seu2.cleverreach.com/m/17691663/": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://37signals.com/notice/2026-12-30": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://about.att.com/ecms/dam/snrdocs/pdf/2024/addressing-illegal-download.pdf": {
   "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 403,
@@ -339,6 +349,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/guess-2026-12-31/": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/heymondo-2026-12-23/": {
   "fecha": "2026-12-30T05:06:48+00:00",
   "codigo": 200,
@@ -379,8 +394,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/industrialcopera-2026-12-31/": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/intelier-2026-12-29/": {
   "fecha": "2026-12-30T08:09:31+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/joyeriassanchez-2027-01-01/": {
+  "fecha": "2027-01-01T17:05:02+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -774,8 +799,23 @@
   "codigo": 404,
   "veces": 12
  },
+ "https://cordlife.listedcompany.com/newsroom/20261231_173050_P8A_NC1XA88DUB0URB5U.1.pdf": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 202,
+  "veces": 0
+ },
  "https://corp.tokium.jp/news/91-ei6pzav/": {
   "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://corporate.jp.sharp/info/notices/261225-a.html": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://corporate.jp.sharp/info/notices/261229-a.html": {
+  "fecha": "2027-01-01T17:05:02+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -806,6 +846,11 @@
  },
  "https://datalekradar.nl/datalek/Visma-Cash": {
   "fecha": "2027-01-01T08:59:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://datasport.com/de/cyberangriff": {
+  "fecha": "2027-01-01T17:05:02+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -964,6 +1009,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://frenchbreaches.com/alertes/alptis-cyberattaque-donnees-sante-bancaires-mybntx1w3qcywr5l": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://frenchbreaches.com/alertes/alstom-cyberattaque-basware-fuite-donnees-bancaires-fournisseurs-my7gjlvnb4u54usb56": {
   "fecha": "2026-12-30T08:09:31+00:00",
   "codigo": 200,
@@ -974,8 +1024,33 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://frenchbreaches.com/alertes/ekobutiks-cyberattaque-piratage-fuite-donnees-clients-myaj0rwp8ovubh2797l": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://frenchbreaches.com/alertes/enac-aviation-civile-cyberattaque-flatchr-fuite-donnees-mybiiqn8gdxvy3a2": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://frenchbreaches.com/alertes/fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj": {
   "fecha": "2026-12-31T16:58:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://frenchbreaches.com/alertes/ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26": {
+  "fecha": "2027-01-01T17:05:02+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -986,6 +1061,11 @@
  },
  "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq": {
   "fecha": "2026-12-31T16:58:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://frenchbreaches.com/alertes/magic-pass-cyberattaque-fuite-donnees-ski-mybd65jg31lxu0e6xbo": {
+  "fecha": "2027-01-01T17:05:02+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1016,6 +1096,11 @@
  },
  "https://frenchbreaches.com/alertes/versailles-cyberattaque-fuite-donnees-stationnement-extenso-my0eznipj8v8h85ieyh": {
   "fecha": "2026-12-30T07:21:19+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://frenchbreaches.com/en/blog/chatnode-ai-hack-theft-conversations-data-shutdown": {
+  "fecha": "2027-01-01T17:05:02+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1102,6 +1187,11 @@
  "https://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach": {
   "fecha": "2026-12-30T15:00:26+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool": {
+  "fecha": "2027-01-01T17:05:02+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US": {
