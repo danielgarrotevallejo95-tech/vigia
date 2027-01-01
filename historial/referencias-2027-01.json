@@ -1,4 +1,9 @@
 {
+ "https://brechas.es/brecha/allianz-2027-01-01/": {
+  "fecha": "2027-01-01T22:42:53+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Allianz avisa de un incidente que expuso datos de clientes y pólizas"
+ },
  "https://brechas.es/brecha/baixcamp-2024-10-02/": {
   "fecha": "2027-01-01T18:22:38+00:00",
   "fuente": "brechas.es",
@@ -8,6 +13,11 @@
   "fecha": "2027-01-01T14:43:55+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso al proveedor informático de la Policía Local de Benitatxell"
+ },
+ "https://brechas.es/brecha/costaserra-2027-01-01/": {
+  "fecha": "2027-01-01T22:42:53+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Costa Serra: copian datos de clientes en un proveedor tecnológico"
  },
  "https://brechas.es/brecha/fibes-2026-12-31/": {
   "fecha": "2027-01-01T18:01:35+00:00",
@@ -38,6 +48,16 @@
   "fecha": "2027-01-01T18:16:01+00:00",
   "fuente": "brechas.es",
   "titulo": "Maisons du Monde avisa de un acceso no autorizado a cuentas de clientes"
+ },
+ "https://brechas.es/brecha/michelin-2027-01-01/": {
+  "fecha": "2027-01-01T22:42:53+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Michelin sufre un incidente de ciberseguridad en sus sistemas"
+ },
+ "https://brechas.es/brecha/mysterium-2027-01-01/": {
+  "fecha": "2027-01-01T22:42:53+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Mysterium VPN avisa de un posible acceso a datos de usuarios"
  },
  "https://brechas.es/brecha/nativeinstruments-2026-12-18/": {
   "fecha": "2027-01-01T00:34:14+00:00",

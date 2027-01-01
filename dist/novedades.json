@@ -8,14 +8,49 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/mysterium-2027-01-01/",
+      "titulo": "Mysterium VPN avisa de un posible acceso a datos de usuarios",
+      "fecha": "2027-01-01T22:42:53+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "mysterium vpn avisa de un posible acceso a datos de usuarios-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/michelin-2027-01-01/",
+      "titulo": "Michelin sufre un incidente de ciberseguridad en sus sistemas",
+      "fecha": "2027-01-01T22:42:53+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "michelin sufre un incidente de ciberseguridad en sus sistemas-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/costaserra-2027-01-01/",
+      "titulo": "Costa Serra: copian datos de clientes en un proveedor tecnológico",
+      "fecha": "2027-01-01T22:42:53+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "costa serra copian datos de clientes en un proveedor tecnológico-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/allianz-2027-01-01/",
+      "titulo": "Allianz avisa de un incidente que expuso datos de clientes y pólizas",
+      "fecha": "2027-01-01T22:42:53+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "allianz avisa de un incidente que expuso datos de clientes y pólizas-2027-01-01"
+    },
     {
       "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/baixcamp-2024-10-02/",
@@ -4052,19 +4087,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2027-01-01T20:51:29+00:00",
+  "sincronizado": "2027-01-01T22:46:27+00:00",
   "ultimaLectura": {
-    "Xataka": "2027-01-01T20:51:29+00:00",
-    "RedesZone": "2027-01-01T20:51:29+00:00",
-    "Infosecurity Magazine": "2027-01-01T20:51:29+00:00",
-    "Security.NL": "2027-01-01T20:51:29+00:00",
-    "CCB Bélgica": "2027-01-01T20:51:29+00:00",
-    "Have I Been Pwned": "2027-01-01T20:51:29+00:00",
-    "brechas.es": "2027-01-01T20:51:29+00:00",
-    "INCIBE-CERT": "2027-01-01T20:51:29+00:00",
-    "INCIBE Ciudadanía": "2027-01-01T18:57:43+00:00",
-    "The Record": "2027-01-01T20:51:29+00:00",
-    "BleepingComputer": "2027-01-01T20:51:29+00:00",
-    "SecurityWeek": "2027-01-01T20:51:29+00:00"
+    "Xataka": "2027-01-01T22:46:27+00:00",
+    "RedesZone": "2027-01-01T22:46:27+00:00",
+    "Infosecurity Magazine": "2027-01-01T22:46:27+00:00",
+    "Security.NL": "2027-01-01T22:46:27+00:00",
+    "CCB Bélgica": "2027-01-01T22:46:27+00:00",
+    "Have I Been Pwned": "2027-01-01T22:46:27+00:00",
+    "brechas.es": "2027-01-01T22:46:27+00:00",
+    "INCIBE-CERT": "2027-01-01T22:46:27+00:00",
+    "INCIBE Ciudadanía": "2027-01-01T22:46:27+00:00",
+    "The Record": "2027-01-01T22:46:27+00:00",
+    "BleepingComputer": "2027-01-01T22:46:27+00:00",
+    "SecurityWeek": "2027-01-01T22:46:27+00:00"
   }
 }
