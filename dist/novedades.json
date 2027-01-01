@@ -8,13 +8,12 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
     {
       "fuente": "brechas.es",
@@ -3881,19 +3880,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2027-01-01T08:07:56+00:00",
+  "sincronizado": "2027-01-01T08:59:07+00:00",
   "ultimaLectura": {
-    "Xataka": "2027-01-01T08:07:56+00:00",
-    "RedesZone": "2027-01-01T08:07:56+00:00",
-    "Infosecurity Magazine": "2027-01-01T08:07:56+00:00",
-    "Security.NL": "2027-01-01T08:07:56+00:00",
-    "CCB Bélgica": "2027-01-01T08:07:56+00:00",
-    "Have I Been Pwned": "2027-01-01T08:07:56+00:00",
-    "brechas.es": "2027-01-01T08:07:56+00:00",
-    "INCIBE-CERT": "2027-01-01T08:07:56+00:00",
-    "INCIBE Ciudadanía": "2027-01-01T07:26:10+00:00",
-    "The Record": "2027-01-01T08:07:56+00:00",
-    "BleepingComputer": "2027-01-01T08:07:56+00:00",
-    "SecurityWeek": "2027-01-01T08:07:56+00:00"
+    "Xataka": "2027-01-01T08:59:07+00:00",
+    "RedesZone": "2027-01-01T08:59:07+00:00",
+    "Infosecurity Magazine": "2027-01-01T08:59:07+00:00",
+    "Security.NL": "2027-01-01T08:59:07+00:00",
+    "CCB Bélgica": "2027-01-01T08:59:07+00:00",
+    "Have I Been Pwned": "2027-01-01T08:59:07+00:00",
+    "brechas.es": "2027-01-01T08:59:07+00:00",
+    "INCIBE-CERT": "2027-01-01T08:59:07+00:00",
+    "INCIBE Ciudadanía": "2027-01-01T08:59:07+00:00",
+    "The Record": "2027-01-01T08:59:07+00:00",
+    "BleepingComputer": "2027-01-01T08:59:07+00:00",
+    "SecurityWeek": "2027-01-01T08:59:07+00:00"
   }
 }
