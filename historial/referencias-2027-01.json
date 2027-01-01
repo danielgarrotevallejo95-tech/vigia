@@ -1,4 +1,14 @@
 {
+ "https://brechas.es/brecha/guess-2026-12-31/": {
+  "fecha": "2027-01-01T09:56:21+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Copian datos de clientes de GUESS en uno de sus proveedores"
+ },
+ "https://brechas.es/brecha/industrialcopera-2026-12-31/": {
+  "fecha": "2027-01-01T09:56:21+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Ciberataque a la sala Industrial Copera, que paró la venta de entradas en su web"
+ },
  "https://brechas.es/brecha/nativeinstruments-2026-12-18/": {
   "fecha": "2027-01-01T00:34:14+00:00",
   "fuente": "brechas.es",
@@ -8,5 +18,25 @@
   "fecha": "2027-01-01T00:34:14+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso a grabaciones y transcripciones de clientes de Plaud"
+ },
+ "https://brechas.es/brecha/timp-2026-12-31/": {
+  "fecha": "2027-01-01T09:56:21+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a datos de contacto de TIMP en su proveedor Intercom"
+ },
+ "https://brechas.es/brecha/zoho-2026-12-30/": {
+  "fecha": "2027-01-01T09:56:21+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Copian datos de contacto y facturación de clientes de Zoho"
+ },
+ "https://www.security.nl/posting/968301/AP+ziet+aantal+gemelde+datalekken+door+cyberaanvallen+verdubbelen+naar+5_000": {
+  "fecha": "2027-01-01T08:59:38+00:00",
+  "fuente": "Security.NL",
+  "titulo": "AP ziet aantal gemelde datalekken door cyberaanvallen verdubbelen naar 5.000"
+ },
+ "https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties": {
+  "fecha": "2027-01-01T09:09:00+00:00",
+  "fuente": "Security.NL",
+  "titulo": "Politie getroffen door datalek, stopt tijdelijk met verwerken van sollicitaties"
  }
 }

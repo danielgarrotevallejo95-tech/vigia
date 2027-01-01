@@ -17,6 +17,60 @@
   "avisos": [
     {
       "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/zoho-2026-12-30/",
+      "titulo": "Copian datos de contacto y facturación de clientes de Zoho",
+      "fecha": "2027-01-01T09:56:21+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "copian datos de contacto y facturación de clientes de zoho-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/timp-2026-12-31/",
+      "titulo": "Acceso a datos de contacto de TIMP en su proveedor Intercom",
+      "fecha": "2027-01-01T09:56:21+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de contacto de timp en su proveedor intercom-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/industrialcopera-2026-12-31/",
+      "titulo": "Ciberataque a la sala Industrial Copera, que paró la venta de entradas en su web",
+      "fecha": "2027-01-01T09:56:21+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ciberataque a la sala industrial copera que paró la venta de entradas en su web-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/guess-2026-12-31/",
+      "titulo": "Copian datos de clientes de GUESS en uno de sus proveedores",
+      "fecha": "2027-01-01T09:56:21+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "copian datos de clientes de guess en uno de sus proveedores-2027-01-01"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties",
+      "titulo": "Politie getroffen door datalek, stopt tijdelijk met verwerken van sollicitaties",
+      "fecha": "2027-01-01T09:09:00+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "politie getroffen door datalek stopt tijdelijk met verwerken van sollicitaties-2027-01-01"
+    },
+    {
+      "fuente": "Security.NL",
+      "url": "https://www.security.nl/posting/968301/AP+ziet+aantal+gemelde+datalekken+door+cyberaanvallen+verdubbelen+naar+5_000",
+      "titulo": "AP ziet aantal gemelde datalekken door cyberaanvallen verdubbelen naar 5.000",
+      "fecha": "2027-01-01T08:59:38+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "ap ziet aantal gemelde datalekken door cyberaanvallen verdubbelen naar 5 000-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/plaud-2026-12-31/",
       "titulo": "Acceso a grabaciones y transcripciones de clientes de Plaud",
       "fecha": "2027-01-01T00:34:14+00:00",
@@ -3880,19 +3934,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2027-01-01T08:59:07+00:00",
+  "sincronizado": "2027-01-01T10:56:21+00:00",
   "ultimaLectura": {
-    "Xataka": "2027-01-01T08:59:07+00:00",
-    "RedesZone": "2027-01-01T08:59:07+00:00",
-    "Infosecurity Magazine": "2027-01-01T08:59:07+00:00",
-    "Security.NL": "2027-01-01T08:59:07+00:00",
-    "CCB Bélgica": "2027-01-01T08:59:07+00:00",
-    "Have I Been Pwned": "2027-01-01T08:59:07+00:00",
-    "brechas.es": "2027-01-01T08:59:07+00:00",
-    "INCIBE-CERT": "2027-01-01T08:59:07+00:00",
-    "INCIBE Ciudadanía": "2027-01-01T08:59:07+00:00",
-    "The Record": "2027-01-01T08:59:07+00:00",
-    "BleepingComputer": "2027-01-01T08:59:07+00:00",
-    "SecurityWeek": "2027-01-01T08:59:07+00:00"
+    "Xataka": "2027-01-01T10:56:21+00:00",
+    "RedesZone": "2027-01-01T10:56:21+00:00",
+    "Infosecurity Magazine": "2027-01-01T10:56:21+00:00",
+    "Security.NL": "2027-01-01T10:56:21+00:00",
+    "CCB Bélgica": "2027-01-01T10:56:21+00:00",
+    "Have I Been Pwned": "2027-01-01T10:56:21+00:00",
+    "brechas.es": "2027-01-01T10:56:21+00:00",
+    "INCIBE-CERT": "2027-01-01T10:56:21+00:00",
+    "INCIBE Ciudadanía": "2027-01-01T10:56:21+00:00",
+    "The Record": "2027-01-01T10:56:21+00:00",
+    "BleepingComputer": "2027-01-01T10:56:21+00:00",
+    "SecurityWeek": "2027-01-01T10:56:21+00:00"
   }
 }
