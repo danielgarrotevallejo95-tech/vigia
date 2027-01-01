@@ -75,7 +75,7 @@
   "veces": 0
  },
  "https://bellcrier.com/news/guitar-center-data-breach/": {
-  "fecha": "2026-12-30T01:13:33+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -105,7 +105,7 @@
   "veces": 0
  },
  "https://borncity.com/blog/2026/12/20/sicherheits-news-sammelbeitrag-zum-20-12-2026/": {
-  "fecha": "2026-12-30T01:13:33+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -220,7 +220,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/dibaq-2026-12-24/": {
-  "fecha": "2026-12-30T01:13:33+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -230,7 +230,7 @@
   "veces": 0
  },
  "https://brechas.es/brecha/dogfydiet-2026-12-24/": {
-  "fecha": "2026-12-30T01:13:33+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -875,13 +875,13 @@
   "veces": 0
  },
  "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html": {
-  "fecha": "2026-12-29T22:45:45+00:00",
-  "codigo": 200,
+  "fecha": "2027-01-01T14:59:26+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html": {
-  "fecha": "2026-12-29T22:45:45+00:00",
-  "codigo": 200,
+  "fecha": "2027-01-01T14:59:26+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html": {
@@ -2470,7 +2470,7 @@
   "veces": 0
  },
  "https://www.joqr.co.jp/annai/info20261225/": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2540,7 +2540,7 @@
   "veces": 0
  },
  "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2675,7 +2675,7 @@
   "veces": 0
  },
  "https://www.nexigroup.com/it/media-relations/comunicati-stampa/": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2685,7 +2685,7 @@
   "veces": 0
  },
  "https://www.nice.aeroport.fr/en/news/notice-of-data-breach-involving-a-third-party-service-provider": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2780,7 +2780,7 @@
   "veces": 0
  },
  "https://www.proximus.com/news/2026/202612-news-incident-related-to-certain-customer-data.html": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2800,7 +2800,7 @@
   "veces": 0
  },
  "https://www.rainews.it/articoli/2026/12/nexi-sottratti-dati-delle-carte-di-credito-e-in-alcuni-casi-anche-i-cvv-13b653bb-043e-4039-9865-3897ca0dad53.html": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2835,7 +2835,7 @@
   "veces": 0
  },
  "https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 401,
   "veces": 0
  },
@@ -3125,12 +3125,12 @@
   "veces": 0
  },
  "https://www.sein.nl/nieuws/2026/gegevens-van-clienten-ingezien-door-derden/": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.sein.nl/over-sein/faq-digitale-inbraak/": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -3225,7 +3225,7 @@
   "veces": 0
  },
  "https://www.the-independent.com/tech/vodafone-data-breach-cyber-attack-hack-b3108830.html": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -3360,7 +3360,7 @@
   "veces": 0
  },
  "https://www.zoff.com/news/20261226-9415/": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -3380,7 +3380,7 @@
   "veces": 0
  },
  "https://www2.sagawa-exp.co.jp/information/detail/445": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T14:59:26+00:00",
   "codigo": 200,
   "veces": 0
  },

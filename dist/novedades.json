@@ -8,13 +8,59 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
-    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [],
+  "fallos": [
+    "INCIBE Ciudadanía"
+  ],
   "avisos": [
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/villena-2026-12-31/",
+      "titulo": "Acceso a una empresa que da servicio informático a la Policía Local de Villena",
+      "fecha": "2027-01-01T14:43:55+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso a una empresa que da servicio informático a la policía local de villena-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/qdivzero-2027-01-01/",
+      "titulo": "Acceso a datos de cuentas y a copias de seguridad de QDivZero",
+      "fecha": "2027-01-01T14:43:55+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "acceso a datos de cuentas y a copias de seguridad de qdivzero-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/paiporta-2026-12-31/",
+      "titulo": "Copian datos de VinfoPOL, el programa que usa la Policía Local de Paiporta",
+      "fecha": "2027-01-01T14:43:55+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "copian datos de vinfopol el programa que usa la policía local de paiporta-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/m3globalresearch-2026-12-18/",
+      "titulo": "Copian datos de participantes en los estudios médicos de M3 Global Research",
+      "fecha": "2027-01-01T14:43:55+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "copian datos de participantes en los estudios médicos de m3 global research-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/benitatxell-2026-12-30/",
+      "titulo": "Acceso al proveedor informático de la Policía Local de Benitatxell",
+      "fecha": "2027-01-01T14:43:55+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso al proveedor informático de la policía local de benitatxell-2027-01-01"
+    },
     {
       "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/joyeriassanchez-2027-01-01/",
@@ -3943,19 +3989,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2027-01-01T13:04:57+00:00",
+  "sincronizado": "2027-01-01T14:59:26+00:00",
   "ultimaLectura": {
-    "Xataka": "2027-01-01T13:04:57+00:00",
-    "RedesZone": "2027-01-01T13:04:57+00:00",
-    "Infosecurity Magazine": "2027-01-01T13:04:57+00:00",
-    "Security.NL": "2027-01-01T13:04:57+00:00",
-    "CCB Bélgica": "2027-01-01T13:04:57+00:00",
-    "Have I Been Pwned": "2027-01-01T13:04:57+00:00",
-    "brechas.es": "2027-01-01T13:04:57+00:00",
-    "INCIBE-CERT": "2027-01-01T13:04:57+00:00",
+    "Xataka": "2027-01-01T14:59:26+00:00",
+    "RedesZone": "2027-01-01T14:59:26+00:00",
+    "Infosecurity Magazine": "2027-01-01T14:59:26+00:00",
+    "Security.NL": "2027-01-01T14:59:26+00:00",
+    "CCB Bélgica": "2027-01-01T14:59:26+00:00",
+    "Have I Been Pwned": "2027-01-01T14:59:26+00:00",
+    "brechas.es": "2027-01-01T14:59:26+00:00",
+    "INCIBE-CERT": "2027-01-01T14:59:26+00:00",
     "INCIBE Ciudadanía": "2027-01-01T13:04:57+00:00",
-    "The Record": "2027-01-01T13:04:57+00:00",
-    "BleepingComputer": "2027-01-01T13:04:57+00:00",
-    "SecurityWeek": "2027-01-01T13:04:57+00:00"
+    "The Record": "2027-01-01T14:59:26+00:00",
+    "BleepingComputer": "2027-01-01T14:59:26+00:00",
+    "SecurityWeek": "2027-01-01T14:59:26+00:00"
   }
 }
