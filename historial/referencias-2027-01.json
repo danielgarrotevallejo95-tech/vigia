@@ -1,0 +1,12 @@
+{
+ "https://brechas.es/brecha/nativeinstruments-2026-12-18/": {
+  "fecha": "2027-01-01T00:34:14+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Copian datos de clientes de Native Instruments con una credencial sin anular"
+ },
+ "https://brechas.es/brecha/plaud-2026-12-31/": {
+  "fecha": "2027-01-01T00:34:14+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a grabaciones y transcripciones de clientes de Plaud"
+ }
+}
