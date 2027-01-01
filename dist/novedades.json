@@ -8,14 +8,31 @@
     "Have I Been Pwned",
     "brechas.es",
     "INCIBE-CERT",
+    "INCIBE Ciudadanía",
     "The Record",
     "BleepingComputer",
     "SecurityWeek"
   ],
-  "fallos": [
-    "INCIBE Ciudadanía"
-  ],
+  "fallos": [],
   "avisos": [
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/thingsboard-2027-01-01/",
+      "titulo": "Roban datos de clientes de ThingsBoard Cloud en Estados Unidos",
+      "fecha": "2027-01-01T15:37:28+00:00",
+      "categoria": "Datos",
+      "pendiente": false,
+      "grupo": "roban datos de clientes de thingsboard cloud en estados unidos-2027-01-01"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/sicnova-2027-01-01/",
+      "titulo": "Acceso no autorizado a la tienda online de Sicnova",
+      "fecha": "2027-01-01T15:33:21+00:00",
+      "categoria": "Acceso",
+      "pendiente": false,
+      "grupo": "acceso no autorizado a la tienda online de sicnova-2027-01-01"
+    },
     {
       "fuente": "brechas.es",
       "url": "https://brechas.es/brecha/villena-2026-12-31/",
@@ -3989,19 +4006,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2027-01-01T14:59:26+00:00",
+  "sincronizado": "2027-01-01T16:56:21+00:00",
   "ultimaLectura": {
-    "Xataka": "2027-01-01T14:59:26+00:00",
-    "RedesZone": "2027-01-01T14:59:26+00:00",
-    "Infosecurity Magazine": "2027-01-01T14:59:26+00:00",
-    "Security.NL": "2027-01-01T14:59:26+00:00",
-    "CCB Bélgica": "2027-01-01T14:59:26+00:00",
-    "Have I Been Pwned": "2027-01-01T14:59:26+00:00",
-    "brechas.es": "2027-01-01T14:59:26+00:00",
-    "INCIBE-CERT": "2027-01-01T14:59:26+00:00",
-    "INCIBE Ciudadanía": "2027-01-01T13:04:57+00:00",
-    "The Record": "2027-01-01T14:59:26+00:00",
-    "BleepingComputer": "2027-01-01T14:59:26+00:00",
-    "SecurityWeek": "2027-01-01T14:59:26+00:00"
+    "Xataka": "2027-01-01T16:56:21+00:00",
+    "RedesZone": "2027-01-01T16:56:21+00:00",
+    "Infosecurity Magazine": "2027-01-01T16:56:21+00:00",
+    "Security.NL": "2027-01-01T16:56:21+00:00",
+    "CCB Bélgica": "2027-01-01T16:56:21+00:00",
+    "Have I Been Pwned": "2027-01-01T16:56:21+00:00",
+    "brechas.es": "2027-01-01T16:56:21+00:00",
+    "INCIBE-CERT": "2027-01-01T16:56:21+00:00",
+    "INCIBE Ciudadanía": "2027-01-01T16:56:21+00:00",
+    "The Record": "2027-01-01T16:56:21+00:00",
+    "BleepingComputer": "2027-01-01T16:56:21+00:00",
+    "SecurityWeek": "2027-01-01T16:56:21+00:00"
   }
 }

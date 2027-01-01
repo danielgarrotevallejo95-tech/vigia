@@ -44,6 +44,16 @@
   "fuente": "brechas.es",
   "titulo": "Acceso a datos de cuentas y a copias de seguridad de QDivZero"
  },
+ "https://brechas.es/brecha/sicnova-2027-01-01/": {
+  "fecha": "2027-01-01T15:33:21+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso no autorizado a la tienda online de Sicnova"
+ },
+ "https://brechas.es/brecha/thingsboard-2027-01-01/": {
+  "fecha": "2027-01-01T15:37:28+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Roban datos de clientes de ThingsBoard Cloud en Estados Unidos"
+ },
  "https://brechas.es/brecha/timp-2026-12-31/": {
   "fecha": "2027-01-01T09:56:21+00:00",
   "fuente": "brechas.es",
