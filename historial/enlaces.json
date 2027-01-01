@@ -850,7 +850,7 @@
   "veces": 0
  },
  "https://efe.com/economia/2026-12-15/division-medios-pago-nuek-indra-sufre-ciberataque-afecta-servicios/": {
-  "fecha": "2026-12-29T22:45:45+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -860,18 +860,18 @@
   "veces": 0
  },
  "https://elpais.com/economia/2026-04-15/inditex-sufre-un-ataque-informatico-con-acceso-a-bases-de-datos-de-sus-filiales.html": {
-  "fecha": "2026-12-29T22:45:45+00:00",
-  "codigo": 200,
+  "fecha": "2027-01-01T13:04:58+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html": {
-  "fecha": "2026-12-29T22:45:45+00:00",
-  "codigo": 200,
+  "fecha": "2027-01-01T13:04:58+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html": {
-  "fecha": "2026-12-29T22:45:45+00:00",
-  "codigo": 200,
+  "fecha": "2027-01-01T13:04:58+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html": {
@@ -1170,7 +1170,7 @@
   "veces": 0
  },
  "https://jp.toto.com/importantnews/info20261225_2/": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1190,17 +1190,17 @@
   "veces": 0
  },
  "https://links.sgx.com/FileOpen/2026-12-20-ALL-Cybersecurity%20Incident.ashx?App=Announcement&FileID=916659": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://links.sgx.com/FileOpen/General%20Announcement%20-%20Cybersecurity%20Incident.ashx?App=Announcement&FileID=913460": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://links.sgx.com/FileOpen/General%20Announcement%20-%20Update%20on%20Cybersecurity%20Incident.ashx?App=Announcement&FileID=916885": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1230,7 +1230,7 @@
   "veces": 0
  },
  "https://mtalvernia.sg/news/it-security-incident/": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1880,7 +1880,7 @@
   "veces": 0
  },
  "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/december/notice-regarding-unauthorised-access-involving-capitastar-platform.html": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1920,7 +1920,7 @@
   "veces": 0
  },
  "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2075,12 +2075,12 @@
   "veces": 0
  },
  "https://www.digital.go.jp/press/20261225_01": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.digital.go.jp/press/20261225_01/FAQ": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2120,7 +2120,7 @@
   "veces": 0
  },
  "https://www.elespanol.com/invertia/empresas/20261227/adt-sufre-incidente-seguridad-traves-proveedor-externo-compromete-datos-usuarios/1003744508055_0.html": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2135,12 +2135,12 @@
   "veces": 0
  },
  "https://www.eneco.nl/klantenservice/nepberichten-herkennen/": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
  "https://www.engie.be/fr/professionals/support/faq/facture/basware-securite/": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2220,7 +2220,7 @@
   "veces": 0
  },
  "https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2450,7 +2450,7 @@
   "veces": 0
  },
  "https://www.ispreview.co.uk/index.php/2026/12/vodafone-uk-confirms-data-breach-of-some-customer-details.html": {
-  "fecha": "2026-12-29T20:54:40+00:00",
+  "fecha": "2027-01-01T13:04:58+00:00",
   "codigo": 200,
   "veces": 0
  },

@@ -9,6 +9,11 @@
   "fuente": "brechas.es",
   "titulo": "Ciberataque a la sala Industrial Copera, que paró la venta de entradas en su web"
  },
+ "https://brechas.es/brecha/joyeriassanchez-2027-01-01/": {
+  "fecha": "2027-01-01T11:38:23+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Acceso a las cuentas de clientes de la tienda online de Joyerías Sánchez"
+ },
  "https://brechas.es/brecha/nativeinstruments-2026-12-18/": {
   "fecha": "2027-01-01T00:34:14+00:00",
   "fuente": "brechas.es",
