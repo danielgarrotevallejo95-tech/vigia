@@ -20,6 +20,7 @@ Investigación de mercados|Investigació de mercats|Market research
 Filial afectada|Filial afectada|Affected subsidiary
 transacciones|transaccions|transactions
 Estimación inicial|Estimació inicial|Initial estimate
+Estimación potencial|Estimació potencial|Potential estimate
 Confirmado parcial|Confirmat parcial|Partially confirmed
 Agua y saneamiento|Aigua i sanejament|Water and sanitation
 Servicios empresariales|Serveis empresarials|Business services

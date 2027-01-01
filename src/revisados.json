@@ -2471,7 +2471,7 @@
   },
   {
     "id": "VG-115",
-    "revision": "2026-12-24",
+    "revision": "2027-01-01",
     "entidad": "NHG Health",
     "slug": "nhg-health",
     "dominio": "nhghealth.com.sg",
@@ -2489,13 +2489,18 @@
     ],
     "resumen": "NHG Health y Synapxe comunicaron acceso no autorizado al CRM sanitario, detectado el 22 de diciembre.",
     "estado": "Deshabilitaron la cuenta implicada, desconectaron encuestas de experiencia y notificaron a autoridades y policía.",
-    "datos": "Nombre, contacto, número NRIC, edad y códigos administrativos de enfermedades crónicas. El aviso excluye historias clínicas, tarjetas y datos bancarios.",
+    "datos": "Nombre, contacto, número NRIC, edad y códigos administrativos de enfermedades crónicas. El aviso excluye historias clínicas, tarjetas y datos bancarios. El seguimiento del 30 precisa que unas 246.000 de las 1,1 millones de personas tenían también información del programa Healthier SG consultada; es un subconjunto, no un total adicional.",
     "consejo": "Verifica mensajes sanitarios directamente con los canales oficiales.",
     "fuentes": [
       [
         "NHG Health y Synapxe",
         "Entidad",
         "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem"
+      ],
+      [
+        "Synapxe · actualización",
+        "Entidad",
+        "https://www.synapxe.sg/media-releases/cybersecurity/update-cybersecurity-incident-involving-customer-relationship-management-system"
       ]
     ],
     "cifra": [
@@ -2505,7 +2510,16 @@
       "Personas cuya información fue consultada sin autorización; cifra aproximada, no necesariamente copiada.",
       "≈"
     ],
-    "deteccion": "2026-12-22"
+    "deteccion": "2026-12-22",
+    "fechaEstado": "2026-12-30",
+    "hitos": [
+      {
+        "fecha": "2026-12-30",
+        "titulo": "Alcance actualizado del CRM",
+        "texto": "Se confirma la consulta de datos de Healthier SG para unas 246.000 personas ya incluidas en el total.",
+        "evidencia": "VG-115-2"
+      }
+    ]
   },
   {
     "id": "VG-116",
@@ -9959,7 +9973,7 @@
   },
   {
     "id": "VG-303",
-    "revision": "2026-12-30",
+    "revision": "2027-01-01",
     "entidad": "Assemblée nationale de Francia",
     "slug": "assemblee-nationale",
     "dominio": "assemblee-nationale.fr",
@@ -9968,11 +9982,14 @@
     "referencia": "2026-12-30",
     "tipo": "Interrupción operativa",
     "fase": "En investigación",
-    "grado": "indeterminado",
-    "categorias": [],
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
     "resumen": "Los portales de la Asamblea Nacional y las elecciones legislativas sufrieron alteración no autorizada y quedaron inaccesibles.",
-    "estado": "La fiscalía de París confirmó a AFP la apertura de una investigación. Los sitios se desconectaron.",
-    "datos": "No hay confirmación de copia de datos ni de afectación de los sistemas electorales o parlamentarios internos.",
+    "estado": "La fiscalía de París confirmó a AFP la apertura de una investigación. Los sitios se desconectaron. El 31 la Asamblea confirmó que solo se afectaron los dos sitios externos y excluyó su sistema interno.",
+    "datos": "Posible compromiso de datos personales de visitantes y participantes en actos; el comunicado excluye información sensible de diputados y sistemas internos. No hay cifra ni copia personal confirmada.",
     "consejo": "Consulta únicamente los canales institucionales publicados para información oficial.",
     "fuentes": [
       [
@@ -9984,6 +10001,11 @@
         "AFP vía TV5MONDE",
         "Prensa",
         "https://information.tv5monde.com/france/le-site-de-lassemblee-nationale-debranche-apres-une-cyberattaque-2850764"
+      ],
+      [
+        "Le Monde · comunicado de la Asamblea",
+        "Prensa",
+        "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html"
       ]
     ],
     "cifra": null,
@@ -9992,7 +10014,16 @@
       "nivel": 2,
       "texto": "Ambos portales temporalmente inaccesibles.",
       "evidencia": "VG-303-1"
-    }
+    },
+    "fechaEstado": "2026-12-31",
+    "hitos": [
+      {
+        "fecha": "2026-12-31",
+        "titulo": "Comunicado de la Asamblea",
+        "texto": "Delimita el acceso a los dos sitios y advierte posible exposición de visitantes.",
+        "evidencia": "VG-303-3"
+      }
+    ]
   },
   {
     "id": "VG-304",
@@ -10951,8 +10982,8 @@
   },
   {
     "id": "VG-329",
-    "revision": "2026-12-31",
-    "entidad": "Ubeeo · NS y Odido",
+    "revision": "2027-01-01",
+    "entidad": "Ubeeo · NS, Odido y organismos de agua",
     "slug": "ubeeo",
     "dominio": "ubeeo.nl",
     "pais": "NL",
@@ -10968,7 +10999,7 @@
     ],
     "resumen": "Ubeeo confirmó el 31 la extracción de datos de clientes de su sistema de selección; detectó el incidente el 24. NS y Odido confirmaron estar afectados.",
     "estado": "Ubeeo informó a clientes y autoridades; NS desconectó el sistema y avisó el 30 a candidatos. Odido está determinando su alcance.",
-    "datos": "NS indica decenas de miles de candidatos y personas interesadas afectadas; no confirma qué se hizo con sus datos. Categorías y cifra de Odido desconocidas; no es la brecha de atención al cliente de febrero.",
+    "datos": "NS indica decenas de miles de candidatos y personas interesadas afectadas; no confirma qué se hizo con sus datos. Categorías y cifra de Odido desconocidas; no es la brecha de atención al cliente de febrero. Waterschap Rivierenland advierte posible exposición de datos de candidatos desde comienzos de 2026: identidad, contacto, nacionalidad y CV; no consta uso indebido. Rijnland y De Stichtse Rijnlanden también informaron de afectación. Sin cifra agregada.",
     "consejo": "Verifica ofertas y solicitudes de datos con el empleador.",
     "fuentes": [
       [
@@ -10985,6 +11016,16 @@
         "ANP · Nieuws.nl",
         "Prensa",
         "https://nieuws.nl/economie/ook-odido-getroffen-door-datalek-bij-recruitmentleverancier"
+      ],
+      [
+        "Waterschap Rivierenland",
+        "Entidad",
+        "https://www.waterschaprivierenland.nl/ubeeofaq"
+      ],
+      [
+        "Binnenlands Bestuur",
+        "Prensa",
+        "https://www.binnenlandsbestuur.nl/digitaal/waterschappen-getroffen-door-datalek"
       ]
     ],
     "cifra": null,
@@ -11005,6 +11046,30 @@
         "Telecomunicaciones",
         "NL",
         "Entidad vinculada al proveedor"
+      ],
+      [
+        "waterschap-rivierenland",
+        "Waterschap Rivierenland",
+        "waterschaprivierenland.nl",
+        "Agua y saneamiento",
+        "NL",
+        "Entidad vinculada al proveedor"
+      ],
+      [
+        "rijnland",
+        "Hoogheemraadschap van Rijnland",
+        "rijnland.net",
+        "Agua y saneamiento",
+        "NL",
+        "Entidad vinculada al proveedor"
+      ],
+      [
+        "hdsr",
+        "De Stichtse Rijnlanden",
+        "hdsr.nl",
+        "Agua y saneamiento",
+        "NL",
+        "Entidad vinculada al proveedor"
       ]
     ],
     "hitos": [
@@ -11013,8 +11078,15 @@
         "titulo": "Aviso de NS",
         "texto": "El operador ferroviario informó a candidatos y desconectó el sistema de selección.",
         "evidencia": "VG-329-2"
+      },
+      {
+        "fecha": "2026-12-31",
+        "titulo": "Avisos de organismos de agua",
+        "texto": "Tres organismos informan del mismo proveedor de selección; Rivierenland distingue candidatos desde 2026.",
+        "evidencia": "VG-329-4"
       }
-    ]
+    ],
+    "fechaEstado": "2026-12-31"
   },
   {
     "id": "VG-330",
@@ -11364,5 +11436,676 @@
       ]
     ],
     "cifra": null
+  },
+  {
+    "id": "VG-339",
+    "revision": "2027-01-01",
+    "entidad": "Desigual",
+    "slug": "desigual",
+    "dominio": "desigual.com",
+    "pais": "ES",
+    "sector": "Moda",
+    "referencia": "2026-12-31",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "compras"
+    ],
+    "resumen": "Un aviso recibido por clientes el 31 de diciembre y recogido por el registro describe acceso no autorizado a documentos de su tienda en línea del 25 al 29.",
+    "estado": "Bloqueó el acceso a documentos y notificó a la AEPD, según el aviso. No consta fraude.",
+    "datos": "Nombre, dirección postal y productos comprados; el aviso excluye correo, NIF, contraseñas y datos de pago. Otros países mencionados sin identificar; no hay cifra.",
+    "consejo": "Comprueba avisos de pedidos o devoluciones en la web oficial.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/desigual-2026-12-31/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-25"
+  },
+  {
+    "id": "VG-340",
+    "revision": "2027-01-01",
+    "entidad": "Synergym",
+    "slug": "synergym",
+    "dominio": "synergym.es",
+    "pais": "ES",
+    "sector": "Deporte",
+    "referencia": "2026-12-31",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "personal"
+    ],
+    "resumen": "El registro documenta un aviso a socios sobre accesos a cuentas gestionadas por un proveedor no identificado el 29 de diciembre.",
+    "estado": "Bloqueó los accesos, cerró sesiones y renovó contraseñas. Fecha exacta de aviso no publicada; recibido el 31.",
+    "datos": "Posibles documentos de identidad, contacto y datos de cuenta; no consta acceso a información bancaria ni extracción de contraseñas desde sus sistemas. Sin cifra.",
+    "consejo": "Usa contraseñas distintas y verifica avisos en el área de socios.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/synergym-2026-12-31/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-29"
+  },
+  {
+    "id": "VG-341",
+    "revision": "2027-01-01",
+    "entidad": "Farmaciasdirect",
+    "slug": "farmaciasdirect",
+    "dominio": "farmaciasdirect.com",
+    "pais": "ES",
+    "sector": "Salud",
+    "referencia": "2026-12-31",
+    "tipo": "Extracción de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad",
+      "contacto"
+    ],
+    "resumen": "Según comunicación a clientes recogida por el registro, el 23 detectó y detuvo un acceso a una aplicación interna; el aviso menciona datos extraídos.",
+    "estado": "Desactivó cuentas implicadas y notificó a la AEPD el 25.",
+    "datos": "Nombre, NIF, dirección, teléfono y correo si se facilitaron. Excluye identificación de productos comprados y medios de pago. Sin cifra.",
+    "consejo": "Verifica comunicaciones de pedidos y vigila usos indebidos de tu identidad.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/farmaciasdirect-2026-12-31/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-23"
+  },
+  {
+    "id": "VG-342",
+    "revision": "2027-01-01",
+    "entidad": "Skello",
+    "slug": "skello",
+    "dominio": "skello.io",
+    "pais": "FR",
+    "sector": "Tecnología",
+    "referencia": "2026-12-31",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "financiero",
+      "credenciales",
+      "laboral",
+      "personal",
+      "contratos",
+      "comunicaciones"
+    ],
+    "resumen": "El registro recoge una comunicación en español a empresas usuarias del software de turnos sobre acceso a datos de sus trabajadores el 28.",
+    "estado": "Según el aviso, contuvo el incidente ese día y presentó denuncia el 30. El registro recibió el correo el 31, sin confirmar fecha de envío.",
+    "datos": "Uno o varios datos de identificación, contacto, IBAN, seguridad social, contraseña protegida, contratos, RR. HH. y algunas conversaciones del asistente. Sin cifra ni delimitación de países.",
+    "consejo": "Cambia claves reutilizadas y confirma solicitudes de cambio de cuenta por el canal habitual.",
+    "fuentes": [
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/skello-2026-12-31/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-28"
+  },
+  {
+    "id": "VG-343",
+    "revision": "2027-01-01",
+    "entidad": "Plaud",
+    "slug": "plaud",
+    "dominio": "plaud.ai",
+    "pais": "US",
+    "sector": "Tecnología",
+    "referencia": "2026-12-31",
+    "tipo": "Acceso en la nube",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "comunicaciones"
+    ],
+    "resumen": "Plaud confirmó el 31 que archivos de ciertos espacios de trabajo habían sido accedidos sin autorización en parte de su almacenamiento AWS; detectó actividad el 15.",
+    "estado": "El acceso fue cerrado y notificado a la policía; expertos externos confirman contención. Avisos individuales por tandas; funcionamiento y dispositivos no afectados según Plaud.",
+    "datos": "Grabaciones, transcripciones y resúmenes de IA de un subconjunto de clientes, sin cifra ni países identificados. No hay evidencia de uso indebido ni confirmación de copia.",
+    "consejo": "Verifica el aviso oficial de tu espacio y revisa contenidos sensibles que hayas grabado.",
+    "fuentes": [
+      [
+        "Plaud",
+        "Entidad",
+        "https://security.plaud.ai/notice"
+      ],
+      [
+        "brechas.es",
+        "Registro especializado",
+        "https://brechas.es/brecha/plaud-2026-12-31/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-15"
+  },
+  {
+    "id": "VG-344",
+    "revision": "2027-01-01",
+    "entidad": "Neoness y Keepcool",
+    "slug": "neoness",
+    "dominio": "neoness.fr",
+    "pais": "FR",
+    "sector": "Deporte",
+    "referencia": "2026-12-30",
+    "tipo": "Extracción de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "financiero",
+      "contratos",
+      "personal"
+    ],
+    "resumen": "Ambas cadenas de gimnasios del mismo grupo confirmaron ataques a sus bases de clientes y avisaron el 30; el alcance común y la causa exacta no se han aclarado.",
+    "estado": "Investigación y refuerzo de sistemas, aviso a la CNIL según comunicaciones recogidas por la prensa. Las dos marcas alertan sobre suplantaciones.",
+    "datos": "Neoness: identificación, contacto, suscripción y datos bancarios, incluido IBAN y mandato de domiciliación. Keepcool notificó categorías similares según prensa; no hay cifra conjunta ni fecha de intrusión.",
+    "consejo": "Vigila domiciliaciones y confirma cualquier solicitud de pago directamente con tu gimnasio.",
+    "fuentes": [
+      [
+        "Neoness",
+        "Entidad",
+        "https://www.neoness.fr/information-importante"
+      ],
+      [
+        "Keepcool",
+        "Entidad",
+        "https://www.keepcool.fr/information-importante"
+      ],
+      [
+        "Numerama",
+        "Prensa",
+        "https://www.numerama.com/cyberguerre/2410975-surveillez-les-petits-prelevements-le-piratage-de-keepcool-et-neoness-expose-des-rib-et-des-mandats-sepa-voici-ce-quun-escroc-peut-en-faire.html"
+      ]
+    ],
+    "cifra": null,
+    "otros": [
+      [
+        "keepcool",
+        "Keepcool",
+        "keepcool.fr",
+        "Deporte",
+        "FR",
+        "Entidad vinculada"
+      ]
+    ]
+  },
+  {
+    "id": "VG-345",
+    "revision": "2027-01-01",
+    "entidad": "Sajonia-Anhalt · Oficina de Geoinformación",
+    "slug": "lvermgeo-sachsen-anhalt",
+    "dominio": "sachsen-anhalt.de",
+    "pais": "DE",
+    "sector": "Administración pública",
+    "referencia": "2026-12-30",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "personal"
+    ],
+    "resumen": "El ministerio regional confirmó acceso y recuperación no autorizada de datos en tres servidores de la oficina de cartografía durante las fiestas.",
+    "estado": "Servidores aislados, servicios geográficos suspendidos; investigación forense y autoridades informadas.",
+    "datos": "Datos almacenados recuperados; no se descarta información personal, sin categorías precisas ni cifra.",
+    "consejo": "Consulta avisos oficiales de los servicios geográficos.",
+    "fuentes": [
+      [
+        "Ministerio de Infraestructura y Digitalización",
+        "Autoridad",
+        "https://mid.sachsen-anhalt.de/ministerium-fuer-infrastruktur-und-digitales/2026/12/30/cyberangriff-auf-itsysteme-des-landes-sachsenanhalt-festgestellt-706331"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-346",
+    "revision": "2027-01-01",
+    "entidad": "Rentenbank",
+    "slug": "rentenbank",
+    "dominio": "rentenbank.de",
+    "pais": "DE",
+    "sector": "Banca",
+    "referencia": "2026-12-30",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "financiero"
+    ],
+    "resumen": "El banco de fomento agrícola detectó el 28 un incidente en su portal de solicitudes de subvenciones con acceso no autorizado el 24.",
+    "estado": "Desconectó el portal, notificó a supervisores y autoridades; prevé recuperar la plataforma en la primera semana de enero. El negocio de préstamos no está afectado.",
+    "datos": "Datos personales y bancarios de solicitantes de ayudas desde 2020; sin contraseñas afectadas según información actual. Sin cifra ni perjuicio financiero conocido.",
+    "consejo": "Verifica con el banco los avisos de solicitudes y cambios de cuenta.",
+    "fuentes": [
+      [
+        "Rentenbank",
+        "Entidad",
+        "https://www.rentenbank.de/presse/Cybervorfall-bei-Partner-Portal-der-Rentenbank/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-24",
+    "deteccion": "2026-12-28"
+  },
+  {
+    "id": "VG-347",
+    "revision": "2027-01-01",
+    "entidad": "gematik",
+    "slug": "gematik",
+    "dominio": "gematik.de",
+    "pais": "DE",
+    "sector": "Salud",
+    "referencia": "2026-12-30",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "laboral"
+    ],
+    "resumen": "gematik comunicó que descubrió y detuvo el 24 un acceso limitado a sistemas internos.",
+    "estado": "Informó preventivamente a afectados y autoridades; la infraestructura telemática sanitaria y sus servicios quedan excluidos según la investigación.",
+    "datos": "Nombres y correos profesionales de empleados y socios consultados. Sin cifra; no consta afectación de datos médicos.",
+    "consejo": "Comprueba mensajes sobre servicios sanitarios en fuentes oficiales.",
+    "fuentes": [
+      [
+        "gematik",
+        "Entidad",
+        "https://www.gematik.de/newsroom/news-detail/informationen-zu-einem-gematik-internen-sicherheitsvorfall"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-24"
+  },
+  {
+    "id": "VG-348",
+    "revision": "2027-01-01",
+    "entidad": "FIO Systems · Webmakler",
+    "slug": "fio-systems",
+    "dominio": "fio.de",
+    "pais": "DE",
+    "sector": "Tecnología",
+    "referencia": "2026-12-31",
+    "tipo": "Extracción de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "corporativo",
+      "credenciales",
+      "contacto"
+    ],
+    "resumen": "Una comunicación del proveedor inmobiliario recogida por Borns Cyber-Security-News confirma obtención de archivos técnicos el 21 y 22; detectada el 28.",
+    "estado": "Corrigió deficiencias, notificó al BSI y mantiene la plataforma disponible. No hay indicios de alteración o borrado.",
+    "datos": "Archivos de configuración y programa, credenciales internas y datos de contacto de anuncios inmobiliarios ya publicados en dos regiones. Excluye acceso a bases de datos y credenciales de usuarios. Sin cifra.",
+    "consejo": "Comprueba solicitudes relacionadas con anuncios y evita enviar claves.",
+    "fuentes": [
+      [
+        "Borns Cyber-Security-News · aviso de clientes",
+        "Prensa",
+        "https://borncity.eu/security/2026/12/31/sicherheits-news-31-12-2026-offgridtec-ag-acp-etc/"
+      ],
+      [
+        "NetSight",
+        "Prensa",
+        "https://netsight.network/de/outages/fio-webmakler"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-21",
+    "deteccion": "2026-12-28"
+  },
+  {
+    "id": "VG-349",
+    "revision": "2027-01-01",
+    "entidad": "Offgridtec",
+    "slug": "offgridtec",
+    "dominio": "offgridtec.com",
+    "pais": "DE",
+    "sector": "Comercio",
+    "referencia": "2026-12-30",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "compras",
+      "credenciales"
+    ],
+    "resumen": "El comercio de equipamiento solar informó a clientes de acceso a su tienda en línea y base de clientes; expertos confirmaron recuperación de datos el 21.",
+    "estado": "Reconstruyó y revisó el servidor antes de reabrir el 24 e informó a la autoridad bávara de protección de datos.",
+    "datos": "Datos de clientes y contraseñas protegidas; la empresa no puede verificar individualmente qué datos se consultaron o copiaron. Sin cifra.",
+    "consejo": "Restablece la contraseña en el comercio y verifica cualquier solicitud de pago.",
+    "fuentes": [
+      [
+        "Milled · comunicación de Offgridtec",
+        "Prensa",
+        "https://milled.com/offgridtec-com/wichtige-information-zum-sicherheitsvorfall-bei-der-offgridtec-ag-VbdBU32vu6ChgNOy"
+      ],
+      [
+        "NetSight",
+        "Prensa",
+        "https://netsight.network/outages/offgridtec"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-350",
+    "revision": "2027-01-01",
+    "entidad": "NTUC Health",
+    "slug": "ntuc-health",
+    "dominio": "ntuchealth.sg",
+    "pais": "SG",
+    "sector": "Salud",
+    "referencia": "2026-12-30",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "personal"
+    ],
+    "resumen": "La cooperativa sanitaria confirmó acceso no autorizado a su sistema de registro de visitantes de seis residencias, detectado el 18.",
+    "estado": "Deshabilitó registro autónomo, contrató expertos y notificó a autoridades de salud, ciberseguridad y privacidad.",
+    "datos": "Unos 4.000 perfiles de clientes, visitantes y personal potencialmente expuestos: identidad, teléfono y nacimiento. No contiene historias clínicas ni datos financieros.",
+    "consejo": "Comprueba por canales oficiales los avisos sobre centros asistenciales.",
+    "fuentes": [
+      [
+        "NTUC Health",
+        "Entidad",
+        "https://assets.ntuchealth.sg/nh/NTUC-Health-Cybersecurity-Incident-Media-Statement_v2.pdf#page=1"
+      ],
+      [
+        "Straits Times",
+        "Prensa",
+        "https://www.straitstimes.com/singapore/ntuc-health-hit-by-cybersecurity-incident-4000-profiles-potentially-exposed"
+      ]
+    ],
+    "cifra": [
+      4000,
+      "registros",
+      "Estimación potencial",
+      "Perfiles, no necesariamente personas distintas ni datos copiados.",
+      "≈"
+    ],
+    "deteccion": "2026-12-18"
+  },
+  {
+    "id": "VG-351",
+    "revision": "2027-01-01",
+    "entidad": "MHC Medical Network",
+    "slug": "mhc-medical-network",
+    "dominio": "mhcasia.com",
+    "pais": "SG",
+    "sector": "Salud",
+    "referencia": "2026-12-31",
+    "tipo": "Incidente en un proveedor",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "identidad",
+      "financiero",
+      "salud",
+      "contratos"
+    ],
+    "resumen": "Tres aseguradoras comunicaron una brecha en aplicaciones administrativas del proveedor de prestaciones sanitarias, detectada el 24.",
+    "estado": "MHC y aseguradoras investigan y notificaron a PDPC y autoridades; MSIG confirma continuidad de reclamaciones y reembolsos.",
+    "datos": "Income describe posibles nombres, números de identidad, contacto, cuenta bancaria, pólizas, pagos y datos de visitas/diagnósticos. Prudential confirma brecha de miembros corporativos; no se conoce cifra conjunta.",
+    "consejo": "Confirma reclamaciones y mensajes sanitarios directamente con tu aseguradora.",
+    "fuentes": [
+      [
+        "Income Insurance",
+        "Entidad",
+        "https://www.income.com.sg/about-us/corporate-information/advisory/mhc-medical-network-cyber-incident"
+      ],
+      [
+        "MSIG Singapore",
+        "Entidad",
+        "https://www.msig.com.sg/corporate-news/notice-cyber-incident-involving-healthcare-claims-service-provider"
+      ],
+      [
+        "Prudential Singapore",
+        "Entidad",
+        "https://www.prudential.com.sg/en/others/prusecurity/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-24",
+    "otros": [
+      [
+        "income-insurance",
+        "Income Insurance",
+        "income.com.sg",
+        "Seguros",
+        "SG",
+        "Entidad vinculada al proveedor"
+      ],
+      [
+        "msig-singapore",
+        "MSIG Singapore",
+        "msig.com.sg",
+        "Seguros",
+        "SG",
+        "Entidad vinculada al proveedor"
+      ],
+      [
+        "prudential-singapore",
+        "Prudential Singapore",
+        "prudential.com.sg",
+        "Seguros",
+        "SG",
+        "Entidad vinculada al proveedor"
+      ]
+    ]
+  },
+  {
+    "id": "VG-352",
+    "revision": "2027-01-01",
+    "entidad": "Pick! Network",
+    "slug": "pick-network",
+    "dominio": "picknetwork.com",
+    "pais": "SG",
+    "sector": "Logística",
+    "referencia": "2026-12-31",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto"
+    ],
+    "resumen": "La empresa de taquillas de recogida informó de acceso no autorizado detectado por su proveedor de operaciones el 28.",
+    "estado": "Deshabilitó el portal afectado, reforzó controles y notificó a PDPC; trabaja con IMDA e informa a socios.",
+    "datos": "224 registros de envíos y 50 de repartidores consultados; teléfonos y correos, sin información de pago ni otros datos personales según la declaración.",
+    "consejo": "Verifica notificaciones de entrega y evita enlaces inesperados.",
+    "fuentes": [
+      [
+        "Straits Times · declaración de la empresa",
+        "Prensa",
+        "https://www.straitstimes.com/singapore/pick-network-hit-by-cyberbreach/"
+      ],
+      [
+        "AsiaOne",
+        "Prensa",
+        "https://www.asiaone.com/singapore/pick-network-data-breach"
+      ]
+    ],
+    "cifra": [
+      274,
+      "registros",
+      "Confirmado",
+      "224 transacciones de paquetes y 50 registros de repartidores, no personas únicas.",
+      ""
+    ],
+    "deteccion": "2026-12-28"
+  },
+  {
+    "id": "VG-353",
+    "revision": "2027-01-01",
+    "entidad": "Mazda Motor",
+    "slug": "mazda",
+    "dominio": "mazda.com",
+    "pais": "JP",
+    "sector": "Automoción",
+    "referencia": "2026-12-30",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "credenciales",
+      "laboral"
+    ],
+    "resumen": "Mazda confirmó accesos a un servidor de autenticación interna los días 24 y 25, con intentos de obtener datos de cuentas; detectó nueva comunicación sospechosa el 27.",
+    "estado": "Bloqueó servidores, renovó contraseñas y suspendió algunos sistemas empresariales, con impacto parcial en socios y distribuidores. Notificó al regulador el 29.",
+    "datos": "Hasta 10.831 registros de cuentas con duplicados, de plantilla, grupo, distribuidores y socios. Nombre, correo, identificador y contraseña; excluye clientes y tarjetas.",
+    "consejo": "Cambia claves reutilizadas y verifica avisos corporativos.",
+    "fuentes": [
+      [
+        "Mazda",
+        "Entidad",
+        "https://newsroom.mazda.com/en/publicity/release/2026/202612/261230a.pdf#page=1"
+      ]
+    ],
+    "cifra": [
+      10831,
+      "registros",
+      "Máximo potencial",
+      "Cuentas incluidas duplicidades; no personas únicas ni copia confirmada.",
+      "≤"
+    ],
+    "inicio": "2026-12-24",
+    "deteccion": "2026-12-25"
+  },
+  {
+    "id": "VG-354",
+    "revision": "2027-01-01",
+    "entidad": "TalentX · MyTalent CRM",
+    "slug": "talentx",
+    "dominio": "talentx.co.jp",
+    "pais": "JP",
+    "sector": "Servicios de empleo",
+    "referencia": "2026-12-31",
+    "tipo": "Extracción de datos en proveedor",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "laboral",
+      "personal"
+    ],
+    "resumen": "TalentX confirmó el 22 extracción de datos de candidatos de MyTalent CRM tras detectar acceso el 20. Clientes adicionales publicaron avisos entre el 29 y 31.",
+    "estado": "Restauró servicio el 21 tras medidas de contención y notificó al regulador; las entidades siguen delimitando afectados.",
+    "datos": "Información de contacto, nacimiento, sexo, antecedentes profesionales y datos de solicitud. NSSOL confirma exposición de inscritos en comunicaciones de empleo, no documentos enviados a su propio formulario; Mitsui Sumitomo confirma candidatos afectados. Sin total conjunto.",
+    "consejo": "Confirma comunicaciones de selección en canales oficiales.",
+    "fuentes": [
+      [
+        "TalentX · segundo aviso",
+        "Entidad",
+        "https://talentx.co.jp/news/info/n261222"
+      ],
+      [
+        "Nippon Steel Solutions",
+        "Entidad",
+        "https://www.nssol.nipponsteel.com/press/2026/20261231_170000.html"
+      ],
+      [
+        "Mitsui Sumitomo Insurance",
+        "Entidad",
+        "https://www.ms-ins.com/news/fy2026/pdf/1229_1.pdf#page=1"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-20",
+    "otros": [
+      [
+        "nssol",
+        "Nippon Steel Solutions",
+        "nssol.nipponsteel.com",
+        "Tecnología",
+        "JP",
+        "Entidad vinculada al proveedor"
+      ],
+      [
+        "mitsui-sumitomo-insurance",
+        "Mitsui Sumitomo Insurance",
+        "ms-ins.com",
+        "Seguros",
+        "JP",
+        "Entidad vinculada al proveedor"
+      ]
+    ]
+  },
+  {
+    "id": "VG-355",
+    "revision": "2027-01-01",
+    "entidad": "ATOMica · knotPLACE",
+    "slug": "atomica",
+    "dominio": "atomica.co.jp",
+    "pais": "JP",
+    "sector": "Tecnología",
+    "referencia": "2026-12-31",
+    "tipo": "Extracción de datos en proveedor",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "contratos",
+      "financiero",
+      "personal"
+    ],
+    "resumen": "ATOMica confirmó brecha en su sistema de gestión de espacios de trabajo; Sakura Internet notificó el 31 datos obtenidos de su centro Blooming Camp.",
+    "estado": "Servicio suspendido desde el 29, investigación externa y policía informada. No se verificó acceso a sistemas propios de Sakura.",
+    "datos": "Blooming Camp: 137 registros de facturación y 117 imágenes de perfiles (estas obtenidas el 17); nombres, email, contrato, importes y método de pago. No sumar como personas; números de tarjeta no almacenados. Total proveedor desconocido.",
+    "consejo": "Comprueba solicitudes de facturación con tu espacio de trabajo.",
+    "fuentes": [
+      [
+        "ATOMica",
+        "Entidad",
+        "https://atomica.co.jp/news/wxwrii5d16a"
+      ],
+      [
+        "Sakura Internet",
+        "Entidad",
+        "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-29",
+    "otros": [
+      [
+        "sakura-internet",
+        "Sakura Internet · Blooming Camp",
+        "sakura.ad.jp",
+        "Tecnología",
+        "JP",
+        "Entidad vinculada al proveedor"
+      ]
+    ]
   }
 ]
