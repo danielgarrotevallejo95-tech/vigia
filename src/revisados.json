@@ -1770,16 +1770,16 @@
   },
   {
     "id": "VG-097",
-    "revision": "2026-12-24",
-    "entidad": "Sompo Japan Insurance",
+    "revision": "2027-01-02",
+    "entidad": "Sompo Japan Insurance · Scala Communications",
     "slug": "sompo-japan",
     "pais": "JP",
     "sector": "Seguros",
     "referencia": "2026-12-21",
     "tipo": "Extracción de datos en proveedor",
-    "resumen": "La aseguradora actualizó el alcance del ataque a los servidores de encuestas de Scala Communications, notificado inicialmente el 7 de diciembre.",
+    "resumen": "La aseguradora actualizó el alcance del ataque a los servidores de encuestas de Scala Communications, notificado inicialmente el 7 de diciembre. El 28 de diciembre Scala publicó el segundo informe sobre i-entry, con un máximo agregado de 28.299.546 registros de todas las empresas usuarias.",
     "fase": "Cifra actualizada",
-    "estado": "Sompo sigue identificando afectados para avisos individuales; no ha confirmado acceso a sistemas internos ni uso fraudulento.",
+    "estado": "Sompo sigue identificando afectados para avisos individuales; no ha confirmado acceso a sistemas internos ni uso fraudulento. Scala mantiene i-entry suspendido, sin fecha de reapertura, y prepara investigación forense en enero. No se ha establecido vínculo con su incidente i-ask de octubre.",
     "grado": "posible",
     "categorias": [
       "contacto",
@@ -1787,7 +1787,7 @@
       "laboral",
       "salud"
     ],
-    "datos": "Registros de pólizas, teléfonos, direcciones, fechas de nacimiento, respuestas a encuestas y registros laborales; algunas respuestas podrían incluir salud. No hay evidencia de cuentas bancarias ni tarjetas.",
+    "datos": "Registros de pólizas, teléfonos, direcciones, fechas de nacimiento, respuestas a encuestas y registros laborales; algunas respuestas podrían incluir salud. No hay evidencia de cuentas bancarias ni tarjetas. Scala incluye contacto, respuestas de formularios y en ciertos entornos contraseñas; su cifra incluye los máximos ya anunciados por las empresas, entre ellas Sompo, y otros registros. No sumar los 27.570.000 registros máximos estimados por Sompo.",
     "consejo": "Comprueba los avisos de la aseguradora antes de facilitar datos personales.",
     "fuentes": [
       [
@@ -1799,13 +1799,18 @@
         "Sompo Japan · información",
         "Entidad",
         "https://www.sompo-japan.co.jp/announce/2026/202612_02/"
+      ],
+      [
+        "Scala · segundo informe",
+        "Entidad",
+        "https://scala-com.jp/news/2026/12-2/"
       ]
     ],
     "cifra": [
-      27570000,
+      28299546,
       "registros",
       "Máximo potencial",
-      "Suma de máximos de siete clases del comunicado, no personas únicas ni una cifra de extracción confirmada.",
+      "Cifra máxima del proveedor para i-entry, incluye las estimaciones previas de clientes; no personas únicas.",
       "≤"
     ],
     "dominio": "sompo-japan.co.jp",
@@ -1816,7 +1821,27 @@
       "titulo": "Primer comunicado",
       "texto": "La aseguradora informó de posible filtración desde un proveedor."
     },
-    "rol": "Entidad vinculada al proveedor"
+    "rol": "Entidad vinculada al proveedor",
+    "cifraEvidencia": "VG-097-3",
+    "fechaEstado": "2026-12-28",
+    "otros": [
+      [
+        "scala-communications",
+        "Scala Communications",
+        "scala-com.jp",
+        "Tecnología",
+        "JP",
+        "Proveedor implicado"
+      ]
+    ],
+    "hitos": [
+      {
+        "fecha": "2026-12-28",
+        "titulo": "Segundo informe de Scala",
+        "texto": "Máximo conjunto 28.299.546 registros, no suma adicional a las cifras de empresas; servicio sigue suspendido.",
+        "evidencia": "VG-097-3"
+      }
+    ]
   },
   {
     "id": "VG-098",
@@ -3589,8 +3614,8 @@
   },
   {
     "id": "VG-143",
-    "revision": "2026-12-30",
-    "entidad": "Basware · Ramirent, ENGIE Bélgica, Bemove, GEODIS, Alstom, Equans y administraciones finlandesas",
+    "revision": "2027-01-02",
+    "entidad": "Basware · Ramirent, ENGIE Bélgica, Bemove, GEODIS, Alstom, Equans y administraciones finlandesas y JCDecaux",
     "slug": "basware",
     "dominio": "basware.com",
     "pais": "FI",
@@ -3605,8 +3630,8 @@
       "financiero"
     ],
     "resumen": "Ramirent comunicó que su proveedor de facturación Basware había informado el 21 de diciembre de acceso no autorizado a datos de clientes. ENGIE Bélgica confirma que el incidente del proveedor ocurrió el 18; Bemove avisó a socios según FrenchBreaches.",
-    "estado": "El 24 Ramirent confirmó que se afectó una cantidad muy limitada de información empresarial propia, sin cambios detectados ni indicios de uso indebido. ENGIE restableció la facturación Peppol el 24 y analiza si sus clientes están afectados; Bemove investiga posible exposición. GEODIS reforzó los controles de pago tras confirmación de extracción de sus datos el 24 según aviso recogido por FrenchBreaches el 28. Equans Belux investiga posible exposición y Hämeenlinna comunica retrasos en pagos el 28. El 29 Alstom confirmó a AFP que Basware presta el servicio afectado de facturación a proveedores; GEODIS confirmó la afectación del proveedor, pero aún determina socios y datos.",
-    "datos": "Alcance general de Basware no cuantificado. Ramirent excluye su maestro de proveedores del servidor afectado; no detalla los registros implicados. ENGIE: alcance de datos por determinar. Bemove: posible información profesional, facturas, pedidos y cuentas bancarias según registro especializado, no confirmación directa. GEODIS: posible contacto de socios, datos bancarios y facturación, sin identificación individual; Equans: datos de proveedores y clientes potencialmente afectados. Hämeenlinna: facturas, proveedores y posibles datos personales en anexos, sin alcance confirmado. Alstom: posibles datos bancarios y profesionales de proveedores, pedidos y facturas; sin recuento publicado.",
+    "estado": "El 24 Ramirent confirmó que se afectó una cantidad muy limitada de información empresarial propia, sin cambios detectados ni indicios de uso indebido. ENGIE restableció la facturación Peppol el 24 y analiza si sus clientes están afectados; Bemove investiga posible exposición. GEODIS reforzó los controles de pago tras confirmación de extracción de sus datos el 24 según aviso recogido por FrenchBreaches el 28. Equans Belux investiga posible exposición y Hämeenlinna comunica retrasos en pagos el 28. El 29 Alstom confirmó a AFP que Basware presta el servicio afectado de facturación a proveedores; GEODIS confirmó la afectación del proveedor, pero aún determina socios y datos. JCDecaux confirma el 30 que Basware le comunicó extracción limitada de información empresarial el 28; las facturas siguen tramitándose.",
+    "datos": "Alcance general de Basware no cuantificado. Ramirent excluye su maestro de proveedores del servidor afectado; no detalla los registros implicados. ENGIE: alcance de datos por determinar. Bemove: posible información profesional, facturas, pedidos y cuentas bancarias según registro especializado, no confirmación directa. GEODIS: posible contacto de socios, datos bancarios y facturación, sin identificación individual; Equans: datos de proveedores y clientes potencialmente afectados. Hämeenlinna: facturas, proveedores y posibles datos personales en anexos, sin alcance confirmado. Alstom: posibles datos bancarios y profesionales de proveedores, pedidos y facturas; sin recuento publicado. JCDecaux: facturas depositadas del 15 al 22 de diciembre, posible identificación de proveedores, no credenciales de acceso; sin cifra propia.",
     "consejo": "Confirma por un contacto conocido cualquier cambio de cuenta de pago.",
     "fuentes": [
       [
@@ -3648,6 +3673,11 @@
         "FrenchBreaches · Alstom",
         "Registro especializado",
         "https://frenchbreaches.com/alertes/alstom-cyberattaque-basware-fuite-donnees-bancaires-fournisseurs-my7gjlvnb4u54usb56"
+      ],
+      [
+        "JCDecaux · comunicado",
+        "Entidad",
+        "https://www.jcdecaux.com/security-incident-affecting-basware"
       ]
     ],
     "cifra": null,
@@ -3716,9 +3746,17 @@
         "Transporte",
         "FR",
         "Entidad vinculada al proveedor"
+      ],
+      [
+        "jcdecaux",
+        "JCDecaux",
+        "jcdecaux.com",
+        "Servicios empresariales",
+        "FR",
+        "Entidad vinculada al proveedor"
       ]
     ],
-    "fechaEstado": "2026-12-29",
+    "fechaEstado": "2026-12-30",
     "hito": {
       "fecha": "2026-12-21",
       "titulo": "Aviso del proveedor",
@@ -3754,6 +3792,12 @@
         "titulo": "Alstom vinculado al proveedor",
         "texto": "Alstom confirmó la afectación de Basware a AFP; se investiga el alcance en proveedores.",
         "evidencia": "VG-143-7"
+      },
+      {
+        "fecha": "2026-12-30",
+        "titulo": "JCDecaux confirma extracción",
+        "texto": "El grupo publica alcance limitado de facturas sometidas a Basware entre el 15 y el 22 de diciembre.",
+        "evidencia": "VG-143-9"
       }
     ]
   },
@@ -5281,8 +5325,8 @@
   },
   {
     "id": "VG-180",
-    "revision": "2026-12-26",
-    "entidad": "Coinbase · AU10TIX",
+    "revision": "2027-01-02",
+    "entidad": "Coinbase · AU10TIX · CommSec",
     "slug": "coinbase",
     "dominio": "coinbase.com",
     "pais": "US",
@@ -5295,9 +5339,9 @@
       "identidad",
       "personal"
     ],
-    "resumen": "Aviso regulatorio de diciembre, difundido el día 21, confirma acceso a expedientes de verificación de identidad de Coinbase en AU10TIX, tras detección el 25 de noviembre. Incidente distinto al de mayo de 2025.",
-    "estado": "Coinbase dejó de enviar datos a AU10TIX y trasladó verificaciones a otros proveedores; el proveedor corrigió la vulnerabilidad y cerró el acceso.",
-    "datos": "Nombre, datos del documento de identidad, nacimiento y enlaces a imágenes de identificación. La compañía excluye acceso a sus sistemas y fondos. 17.382 residentes de Texas según declaración citada por prensa; total mundial desconocido.",
+    "resumen": "Aviso regulatorio de diciembre, difundido el día 21, confirma acceso a expedientes de verificación de identidad de Coinbase en AU10TIX, tras detección el 25 de noviembre. Incidente distinto al de mayo de 2025. El 31 de diciembre ABC News confirmó avisos de CommSec a clientes de negociación internacional por el mismo incidente de AU10TIX.",
+    "estado": "Coinbase dejó de enviar datos a AU10TIX y trasladó verificaciones a otros proveedores; el proveedor corrigió la vulnerabilidad y cerró el acceso. AU10TIX confirmó el 5 de diciembre corrección y validación independiente; CommSec fue informada el 21 y notifica clientes, sin afectación de los sistemas propios.",
+    "datos": "Nombre, datos del documento de identidad, nacimiento y enlaces a imágenes de identificación. La compañía excluye acceso a sus sistemas y fondos. 17.382 residentes de Texas según declaración citada por prensa; total mundial desconocido. CommSec: imágenes de pasaporte u otro documento de identidad y, según los avisos individuales, fotografías de verificación; sin cifra. No atribuir el recuento de Coinbase a CommSec.",
     "consejo": "Comprueba avisos en tu cuenta y desconfía de solicitudes de repetir identificación.",
     "fuentes": [
       [
@@ -5309,11 +5353,43 @@
         "BleepingComputer",
         "Prensa",
         "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/amp/"
+      ],
+      [
+        "AU10TIX · informe",
+        "Entidad",
+        "https://www.au10tix.com/blog/security-incident-update/"
+      ],
+      [
+        "ABC News · CommSec",
+        "Prensa",
+        "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
       ]
     ],
     "cifra": null,
     "deteccion": "2026-11-25",
-    "rol": "Entidad vinculada al proveedor"
+    "rol": "Entidad vinculada al proveedor",
+    "otros": [
+      [
+        "commsec",
+        "CommSec",
+        "commsec.com.au",
+        "Servicios financieros",
+        "AU",
+        "Entidad vinculada al proveedor"
+      ]
+    ],
+    "areas": [
+      "AU"
+    ],
+    "fechaEstado": "2026-12-31",
+    "hitos": [
+      {
+        "fecha": "2026-12-31",
+        "titulo": "Avisos de CommSec",
+        "texto": "Se confirma exposición de copias de documentos de identidad de algunos clientes de operaciones internacionales.",
+        "evidencia": "VG-180-4"
+      }
+    ]
   },
   {
     "id": "VG-181",
@@ -12965,5 +13041,788 @@
       ]
     ],
     "cifra": null
+  },
+  {
+    "id": "VG-379",
+    "revision": "2027-01-02",
+    "entidad": "Sicnova",
+    "slug": "sicnova",
+    "dominio": "sicnova3d.com",
+    "pais": "ES",
+    "sector": "Comercio",
+    "referencia": "2027-01-01",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "contacto"
+    ],
+    "resumen": "El registro especializado recoge un aviso de Sicnova por un acceso no autorizado a su tienda en línea, detectado el 27 de diciembre.",
+    "estado": "Bloqueó los accesos, aisló componentes y reforzó permisos; continúa renovando credenciales.",
+    "datos": "Posibles nombres, direcciones de envío y correos; no consta cifra ni extracción confirmada.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "brechas.es · aviso recibido",
+        "Registro especializado",
+        "https://brechas.es/brecha/sicnova-2027-01-01/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-27"
+  },
+  {
+    "id": "VG-380",
+    "revision": "2027-01-02",
+    "entidad": "QDivZero · Valendra Tech",
+    "slug": "qdivzero",
+    "dominio": "qdivzero.com",
+    "pais": "ES",
+    "sector": "Tecnología",
+    "referencia": "2027-01-01",
+    "tipo": "Extracción de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal",
+      "corporativo",
+      "compras"
+    ],
+    "resumen": "Según un aviso parcial recibido por brechas.es, QDivZero detectó el 31 de diciembre acceso a sistemas internos y descarga de copias cifradas.",
+    "estado": "Bloqueó el acceso, revocó credenciales y notificó a AEPD e INCIBE según el aviso.",
+    "datos": "Se consultaron identificadores, correos, configuraciones de cuenta y hasta cinco registros de pagos. No consta descifrado de copias ni indicios de búsqueda de conversaciones o claves API; no hay recuento de clientes.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "brechas.es · aviso recibido",
+        "Registro especializado",
+        "https://brechas.es/brecha/qdivzero-2027-01-01/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-31"
+  },
+  {
+    "id": "VG-381",
+    "revision": "2027-01-02",
+    "entidad": "Costa Serra",
+    "slug": "costa-serra",
+    "dominio": "costaserra.com",
+    "pais": "ES",
+    "sector": "Seguros",
+    "referencia": "2027-01-01",
+    "tipo": "Extracción de datos en proveedor",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "personal",
+      "financiero"
+    ],
+    "resumen": "Costa Serra notificó copia de datos de su cartera por acceso a un proveedor tecnológico no identificado el 3 de noviembre; el registro recibió el aviso el 1 de enero.",
+    "estado": "El proveedor bloqueó el acceso ese día; notificó a Costa Serra el 4. La correduría indica que sus propios sistemas no fueron afectados y avisa individualmente.",
+    "datos": "Clientes, antiguos clientes y solicitantes de presupuesto: identidad, contacto, datos personales y algunas cuentas bancarias. No hay cifra ni confirmación de vínculo con otros casos.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "brechas.es · aviso recibido",
+        "Registro especializado",
+        "https://brechas.es/brecha/costaserra-2027-01-01/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-11-03",
+    "precision": "Día",
+    "fechaEstado": "2027-01-01"
+  },
+  {
+    "id": "VG-382",
+    "revision": "2027-01-02",
+    "entidad": "Allianz España",
+    "slug": "allianz-es",
+    "dominio": "allianz.es",
+    "pais": "ES",
+    "sector": "Seguros",
+    "referencia": "2027-01-01",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "identidad",
+      "contacto",
+      "contratos",
+      "personal"
+    ],
+    "resumen": "Un aviso de Allianz recibido el 1 de enero por brechas.es sitúa un incidente de seguridad el 25 de diciembre.",
+    "estado": "La aseguradora comunica que no conocía uso fraudulento en la fecha del aviso; alcance en investigación.",
+    "datos": "Identidad, contacto, datos de póliza, valor asegurado y posibles siniestros o matrícula. No hay cifra ni evidencia pública de copia.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "brechas.es · aviso recibido",
+        "Registro especializado",
+        "https://brechas.es/brecha/allianz-2027-01-01/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-25",
+    "precision": "Día"
+  },
+  {
+    "id": "VG-383",
+    "revision": "2027-01-02",
+    "entidad": "Vivaticket Ibérica · FIBES",
+    "slug": "vivaticket-es",
+    "dominio": "vivaticket.com",
+    "pais": "ES",
+    "sector": "Entretenimiento",
+    "referencia": "2026-12-31",
+    "tipo": "Incidente de seguridad",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "Vivaticket detectó actividad no autorizada sobre transacciones y devoluciones de entradas el 31; FIBES confirmó el aviso del proveedor.",
+    "estado": "Se han observado devoluciones no solicitadas. FIBES mantiene la programación y la validez de entradas; el proveedor investiga alcance.",
+    "datos": "No se ha determinado si hubo acceso o extracción de datos personales o bancarios; no consta número de transacciones afectadas.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "FIBES · comunicado",
+        "Entidad",
+        "https://fibes.es/evento/reza-sevilla/"
+      ],
+      [
+        "Cadena SER",
+        "Prensa",
+        "https://cadenaser.com/andalucia/2027/01/01/un-incidente-de-ciberseguridad-provoca-devoluciones-masivas-y-venta-de-nuevas-entradas-para-los-espectaculos-de-fibes-radio-sevilla/"
+      ],
+      [
+        "brechas.es · aviso recibido",
+        "Registro especializado",
+        "https://brechas.es/brecha/vivaticket-2026-12-31/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-31",
+    "fechaEstado": "2027-01-01",
+    "otros": [
+      [
+        "fibes",
+        "FIBES (CONTURSA)",
+        "fibes.es",
+        "Entretenimiento",
+        "ES",
+        "Entidad vinculada al proveedor"
+      ]
+    ]
+  },
+  {
+    "id": "VG-384",
+    "revision": "2027-01-02",
+    "entidad": "Mysterium VPN",
+    "slug": "mysterium-vpn",
+    "dominio": "mysteriumvpn.com",
+    "pais": "LT",
+    "sector": "Tecnología",
+    "referencia": "2027-01-01",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "personal"
+    ],
+    "resumen": "El registro especializado recibió un aviso de Mysterium VPN a usuarios sobre un incidente en su infraestructura.",
+    "estado": "La investigación es preliminar; el aviso recomienda cautela ante suplantaciones.",
+    "datos": "Correo, identificador de usuario y fechas de último inicio de sesión potencialmente afectados. No consta cifra ni extracción confirmada.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "brechas.es · aviso recibido",
+        "Registro especializado",
+        "https://brechas.es/brecha/mysterium-2027-01-01/"
+      ],
+      [
+        "Mysterium · términos",
+        "Entidad",
+        "https://www.mysteriumvpn.com/terms-conditions-vpn"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-385",
+    "revision": "2027-01-02",
+    "entidad": "Michelin",
+    "slug": "michelin",
+    "dominio": "michelin.com",
+    "pais": "FR",
+    "sector": "Automoción",
+    "referencia": "2027-01-01",
+    "tipo": "Incidente de seguridad",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "El grupo confirmó un incidente de ciberseguridad que afecta a parte de sus sistemas informáticos.",
+    "estado": "Aisló los sistemas y aplica medidas de protección que podrían alterar servicios; trabaja en recuperación progresiva.",
+    "datos": "La empresa no ha identificado públicamente datos afectados, extracción ni cifra.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "Michelin · comunicado",
+        "Entidad",
+        "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html"
+      ],
+      [
+        "Reuters",
+        "Prensa",
+        "https://www.boursorama.com/bourse/actualites/incident-de-cybersecurite-chez-michelin-annonce-le-groupe-42f02b50f4f60b5a824f37f23d2b834e"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-386",
+    "revision": "2027-01-02",
+    "entidad": "Sellsy",
+    "slug": "sellsy",
+    "dominio": "sellsy.com",
+    "pais": "FR",
+    "sector": "Tecnología",
+    "referencia": "2027-01-01",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "corporativo",
+      "financiero",
+      "credenciales"
+    ],
+    "resumen": "Dos medios especializados reproducen el aviso de Sellsy: acceso a un entorno de pruebas desde el 21 de diciembre y a parte de los datos de informes el 24 y 25, detectado el 30.",
+    "estado": "Sellsy anuncia cierre temporal del 31 al 4 de enero para verificaciones.",
+    "datos": "Identidad y contacto de usuarios, datos comerciales y bancarios de clientes Sellsy; no constan datos bancarios de sus propios clientes o proveedores, ni cifra de afectados.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "Cyberattaque.org · aviso de Sellsy",
+        "Prensa",
+        "https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/"
+      ],
+      [
+        "FrenchBreaches",
+        "Registro especializado",
+        "https://frenchbreaches.com/alertes/sellsy-cyberattaque-fuite-donnees-bancaires-facturation-clients-mydgq8prn9n7dauk2k8"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-21",
+    "precision": "Día",
+    "deteccion": "2026-12-30"
+  },
+  {
+    "id": "VG-387",
+    "revision": "2027-01-02",
+    "entidad": "Accor",
+    "slug": "accor",
+    "dominio": "accor.com",
+    "pais": "FR",
+    "sector": "Hostelería",
+    "referencia": "2027-01-01",
+    "tipo": "Acceso a reservas",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "viajes",
+      "financiero",
+      "compras"
+    ],
+    "resumen": "Aviso a clientes reproducido por dos medios: acceso no autorizado a un conjunto limitado de reservas hoteleras los días 28 y 29 de diciembre, detectado el 29.",
+    "estado": "Desactivó el servicio utilizado, reforzó restricciones y notificó a la autoridad.",
+    "datos": "Contacto, identificadores de cliente y reserva, fidelidad, estancia, importes y datos de pago parcialmente enmascarados. No contraseñas ni números completos de tarjeta; no consta extracción, países ni cifra.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "FrenchBreaches · aviso de Accor",
+        "Registro especializado",
+        "https://frenchbreaches.com/alertes/accor-piratage-reservations-hotels-donnees-clients-myd9jlrtvhazondlky"
+      ],
+      [
+        "Cyberattaque.org",
+        "Prensa",
+        "https://www.cyberattaque.org/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-exposees/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-28",
+    "precision": "Día",
+    "deteccion": "2026-12-29"
+  },
+  {
+    "id": "VG-388",
+    "revision": "2027-01-02",
+    "entidad": "Kuehne+Nagel",
+    "slug": "kuehne-nagel",
+    "dominio": "kuehne-nagel.com",
+    "pais": "CH",
+    "sector": "Logística",
+    "referencia": "2027-01-01",
+    "tipo": "Acceso no autorizado",
+    "fase": "Contenido",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "Kuehne+Nagel confirmó un incidente de acceso no autorizado a datos el 1 de enero.",
+    "estado": "La compañía declara contenido el incidente y operaciones y servicios normales.",
+    "datos": "En investigación el posible alcance de exposición; sin categorías, fecha de acceso ni recuento publicados.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "Kuehne+Nagel · comunicado",
+        "Entidad",
+        "https://newsroom.kuehne-nagel.com/statement-on-contained-unauthorised-third-party-data-access/"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-389",
+    "revision": "2027-01-02",
+    "entidad": "Kela",
+    "slug": "kela",
+    "dominio": "kela.fi",
+    "pais": "FI",
+    "sector": "Administración pública",
+    "referencia": "2026-12-31",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "laboral"
+    ],
+    "resumen": "La institución de seguridad social finlandesa confirmó una intrusión en un sistema interno que afecta a su plantilla.",
+    "estado": "Desactivó el servicio y notificó a policía y autoridad de protección de datos; no vincula el incidente a la interrupción de ayudas del 21 y 22.",
+    "datos": "Nombres y correos profesionales de unos 8.000 trabajadores; excluye contraseñas, datos de clientes y otros expedientes laborales. No consta copia.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "Kela · comunicado",
+        "Entidad",
+        "https://www.kela.fi/ajankohtaista/kelan-sisaiseen-tietojarjestelmaan-tehty-tietomurto-henkiloston-tietoja-vaarantunut"
+      ]
+    ],
+    "cifra": [
+      8000,
+      "personas",
+      "Estimación potencial",
+      "Aproximadamente 8.000 empleados concernidos, no cifra de extracción.",
+      "≈"
+    ]
+  },
+  {
+    "id": "VG-390",
+    "revision": "2027-01-02",
+    "entidad": "PTSB",
+    "slug": "ptsb",
+    "dominio": "ptsb.ie",
+    "pais": "IE",
+    "sector": "Banca",
+    "referencia": "2027-01-01",
+    "tipo": "Incidente de seguridad",
+    "fase": "Recuperación",
+    "grado": "descartado",
+    "categorias": [],
+    "resumen": "El banco informó a medios irlandeses haber detectado actividad sospechosa dirigida a su página informativa y comercial.",
+    "estado": "Retiró temporalmente la web y restableció sus funciones principales.",
+    "datos": "El banco descarta datos de clientes comprometidos y afectación a banca en línea o aplicación.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "The Journal · comunicado del banco",
+        "Prensa",
+        "https://www.thejournal.ie/ptsb-website-targeted-cyberattack-7272390-Jan2027/"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-391",
+    "revision": "2027-01-02",
+    "entidad": "Foxit",
+    "slug": "foxit",
+    "dominio": "foxit.com",
+    "pais": "US",
+    "sector": "Tecnología",
+    "referencia": "2026-12-31",
+    "tipo": "Extracción de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "credenciales",
+      "contacto",
+      "corporativo",
+      "personal"
+    ],
+    "resumen": "Foxit confirmó actividad no autorizada en Admin Console; la detectó el 29 de diciembre. El 1 de enero amplió el alcance a eSign, Foxit Account y sistemas internos.",
+    "estado": "Aplicó una corrección el 30 y notifica clientes; continúa invalidando tokens y revisando la afectación.",
+    "datos": "Credenciales y configuración de integraciones SSO y Entra; acceso a cuentas, descarga de algunos documentos y uso de credenciales eSign, correo y tokens de sesión. El alcance total permanece abierto; no consta cifra.",
+    "consejo": "Sigue el comunicado de Foxit para revocar credenciales y tokens de integraciones afectados.",
+    "fuentes": [
+      [
+        "Foxit · estado",
+        "Entidad",
+        "https://status.foxit.com/history/inci_EjaXR3OZucx42A"
+      ],
+      [
+        "Foxit · actualización del comunicado",
+        "Entidad",
+        "https://via.ritzau.dk/pressemeddelelse/15378145/foxit-provides-update-on-cybersecurity-incident-investigation-identifies-additional-affected-services?lang=en&publisherId=90456"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-29",
+    "fechaEstado": "2027-01-01"
+  },
+  {
+    "id": "VG-392",
+    "revision": "2027-01-02",
+    "entidad": "ThingsBoard Cloud",
+    "slug": "thingsboard",
+    "dominio": "thingsboard.io",
+    "pais": "US",
+    "sector": "Tecnología",
+    "referencia": "2027-01-01",
+    "tipo": "Extracción de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "credenciales",
+      "comunicaciones",
+      "corporativo"
+    ],
+    "resumen": "El proveedor IoT confirma robo de datos de clientes de su región de Estados Unidos el 31 de diciembre.",
+    "estado": "Bloqueó acceso y sustituyó claves internas; desactivó informes como precaución y recuperó el asistente de IA estadounidense.",
+    "datos": "Secretos almacenados y claves de cifrado, credenciales de algunos dispositivos y chats y registros de IA. Posible lectura adicional de nombres, correo, hashes, 2FA, claves API y datos de dispositivos. Excluye clientes de la región UE e instalaciones autogestionadas.",
+    "consejo": "Los clientes de la región estadounidense deben sustituir las credenciales expuestas desde el servicio que las emite.",
+    "fuentes": [
+      [
+        "ThingsBoard · informe oficial",
+        "Entidad",
+        "https://thingsboard.io/blog/thingsboard-cloud-security-incident/"
+      ]
+    ],
+    "cifra": null,
+    "inicio": "2026-12-31",
+    "precision": "Día",
+    "deteccion": "2026-12-31"
+  },
+  {
+    "id": "VG-393",
+    "revision": "2027-01-02",
+    "entidad": "Chemist Warehouse",
+    "slug": "chemist-warehouse",
+    "dominio": "chemistwarehouse.com.au",
+    "pais": "AU",
+    "sector": "Comercio",
+    "referencia": "2027-01-01",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "personal",
+      "financiero"
+    ],
+    "resumen": "La cadena confirmó a medios australianos el acceso ilegal a datos de unos 4.300 clientes de Australia y Nueva Zelanda, detectado y bloqueado el 29 de diciembre.",
+    "estado": "Tienda en línea cerrada mientras refuerza seguridad; avisará a cada cliente afectado.",
+    "datos": "Extracto de pagos rechazados y marcados como potencialmente fraudulentos, datos personales y cuatro últimas cifras y caducidad de tarjeta. Excluye información sanitaria; no consta copia completa de tarjetas.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "7NEWS · declaración de la empresa",
+        "Prensa",
+        "https://7news.com.au/news/cyber-security/chemist-warehouse-website-taken-offline-to-increase-security-concerns-as-wave-of-cyberattacks-hit-aussie-businesses-c-23357801"
+      ],
+      [
+        "AAP",
+        "Prensa",
+        "https://aapnews.aap.com.au/news/chemist-warehouse-shuts-down-website-after-cyberattack"
+      ]
+    ],
+    "cifra": [
+      4300,
+      "clientes",
+      "Estimación oficial",
+      "Clientes de Australia y Nueva Zelanda con datos consultados.",
+      "≈"
+    ],
+    "deteccion": "2026-12-29",
+    "areas": [
+      "NZ"
+    ]
+  },
+  {
+    "id": "VG-394",
+    "revision": "2027-01-02",
+    "entidad": "Gobierno de Virginia",
+    "slug": "virginia",
+    "dominio": "virginia.gov",
+    "pais": "US",
+    "sector": "Administración pública",
+    "referencia": "2026-12-31",
+    "tipo": "Incidente de seguridad",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "La gobernadora declaró estado de emergencia por una serie de ciberataques a organismos estatales; la orden identifica afectación en servicios sociales y otros sistemas.",
+    "estado": "Moviliza recursos de respuesta y recuperación; alcance por organismo en investigación.",
+    "datos": "La declaración no fija categorías de datos afectados o copia ni recuento de personas. Se agrupan los incidentes descritos en la orden para evitar duplicidades.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "Gobernación · orden de emergencia",
+        "Autoridad",
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+      ],
+      [
+        "Orden ejecutiva 27",
+        "Autoridad",
+        "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-395",
+    "revision": "2027-01-02",
+    "entidad": "Murata · my Murata",
+    "slug": "murata",
+    "dominio": "murata.com",
+    "pais": "JP",
+    "sector": "Tecnología",
+    "referencia": "2026-12-29",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "personal"
+    ],
+    "resumen": "Murata comunicó actividad sospechosa detectada el 23 de diciembre en su portal para miembros; la investigación señala posible lectura de información.",
+    "estado": "Suspendió el portal sin fecha confirmada de regreso; compra, producción, distribución y correo normales. Es distinto del acceso comunicado en marzo.",
+    "datos": "Datos personales de registrados potencialmente leídos, sin campos concretados ni cifra o extracción confirmada.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "Murata · comunicado",
+        "Entidad",
+        "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1229"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-23"
+  },
+  {
+    "id": "VG-396",
+    "revision": "2027-01-02",
+    "entidad": "Anicom Insurance",
+    "slug": "anicom",
+    "dominio": "anicom-sompo.co.jp",
+    "pais": "JP",
+    "sector": "Seguros",
+    "referencia": "2026-12-28",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "personal",
+      "contratos",
+      "financiero"
+    ],
+    "resumen": "La aseguradora confirmó acceso no autorizado al sistema usado por clínicas veterinarias para validar pólizas y liquidar prestaciones el 28 de diciembre.",
+    "estado": "Bloqueó el acceso y prepara cambios de contraseña para las clínicas.",
+    "datos": "Datos de algunos asegurados vistos: identidad, contacto, póliza, nombres de mascotas y clínicas, información bancaria parcialmente enmascarada y cuatro últimas cifras de tarjeta. Sin cifra ni alcance completo.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "Anicom · comunicado",
+        "Entidad",
+        "https://www.anicom-sompo.co.jp/news-release/2026/20261228/"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-28"
+  },
+  {
+    "id": "VG-397",
+    "revision": "2027-01-02",
+    "entidad": "Gobierno de Australia Occidental · FuelWatch",
+    "slug": "fuelwatch",
+    "dominio": "fuelwatch.wa.gov.au",
+    "pais": "AU",
+    "sector": "Administración pública",
+    "referencia": "2027-01-01",
+    "tipo": "Interrupción operativa",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "LGIRS detectó actividad cibernética relacionada con FuelWatch y retiró temporalmente el portal y otras funciones del departamento.",
+    "estado": "Cierre preventivo durante el fin de semana; verificaciones de seguridad en curso.",
+    "datos": "No se confirma acceso a información personal ni copia. Afecta envío de formularios, renovación de licencias y pagos en línea.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "Gobierno de Australia Occidental",
+        "Autoridad",
+        "https://www.wa.gov.au/government/announcements/fuelwatch-website-temporarily-closed-other-lgirs-functions-disabled"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-398",
+    "revision": "2027-01-02",
+    "entidad": "Circle Health Group",
+    "slug": "circle-health-group",
+    "dominio": "circlehealthgroup.co.uk",
+    "pais": "GB",
+    "sector": "Salud",
+    "referencia": "2027-01-01",
+    "tipo": "Interrupción operativa",
+    "fase": "En investigación",
+    "grado": "indeterminado",
+    "categorias": [],
+    "resumen": "El grupo hospitalario británico confirma un incidente cibernético y la desconexión de parte de sus sistemas.",
+    "estado": "Hospitales operativos; pide acudir a citas previstas salvo aviso directo y contactará a pacientes con tratamientos en curso.",
+    "datos": "Alcance de información clínica y personal aún en investigación, sin extracción ni cifra confirmada.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "Circle Health Group · aviso",
+        "Entidad",
+        "https://www.circlehealthgroup.co.uk/"
+      ],
+      [
+        "The Times",
+        "Prensa",
+        "https://www.thetimes.com/uk/technology-uk/article/cyberattackers-hack-britains-biggest-private-hospital-group-n3lrqhhm6"
+      ]
+    ],
+    "cifra": null
+  },
+  {
+    "id": "VG-399",
+    "revision": "2027-01-02",
+    "entidad": "Ayuntamiento de Camden",
+    "slug": "camden",
+    "dominio": "camden.gov.uk",
+    "pais": "GB",
+    "sector": "Administración pública",
+    "referencia": "2026-12-25",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "contacto",
+      "financiero"
+    ],
+    "resumen": "Camden notificó un incidente en cuentas en línea el 25. El 27 amplió los datos posibles y el 29 confirmó exposición de información bancaria en parte de los casos.",
+    "estado": "Web segura según el ayuntamiento; contacta por correo y teléfono a residentes con datos financieros expuestos.",
+    "datos": "Datos básicos de contacto y, en un número limitado de casos, datos bancarios de formularios; sin cifra pública ni volumen de copia.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "Camden · comunicado actualizado",
+        "Autoridad",
+        "https://news.camden.gov.uk/security-incident-affecting-camden-online-accounts/"
+      ]
+    ],
+    "cifra": null,
+    "fechaEstado": "2026-12-29",
+    "hitos": [
+      {
+        "fecha": "2026-12-27",
+        "titulo": "Ampliación de alcance",
+        "texto": "Posible exposición de datos financieros de algunos formularios."
+      }
+    ]
+  },
+  {
+    "id": "VG-400",
+    "revision": "2027-01-02",
+    "entidad": "Ardian",
+    "slug": "ardian",
+    "dominio": "ardian.com",
+    "pais": "FR",
+    "sector": "Servicios financieros",
+    "referencia": "2027-01-01",
+    "tipo": "Acceso no autorizado",
+    "fase": "En investigación",
+    "grado": "posible",
+    "categorias": [
+      "contacto",
+      "personal",
+      "financiero",
+      "comunicaciones"
+    ],
+    "resumen": "Ardian confirmó acceso a su CRM detectado el 17 de diciembre; publicó avisos a personas potencialmente afectadas, también en Corea del Sur.",
+    "estado": "Restringió acceso, investiga con especialistas y notificó autoridades.",
+    "datos": "Posibles datos profesionales, personales y bancarios, incluido contacto y correspondencia en aviso coreano; no confirma extracción individual ni cifra. Las cuentas bancarias propias y de fondos no cambiaron.",
+    "consejo": "Contrasta cualquier aviso inesperado con los canales oficiales de la entidad.",
+    "fuentes": [
+      [
+        "Ardian · notificación pública",
+        "Entidad",
+        "https://www.ardian.com/sites/default/files/2026-12/Notice-to-Data-Subjects.pdf"
+      ],
+      [
+        "Ardian · aviso Corea del Sur",
+        "Entidad",
+        "https://www.ardian.com/gaeinjeongbo-yuchul-ganeungseongeul-annaedeulibnida"
+      ]
+    ],
+    "cifra": null,
+    "deteccion": "2026-12-17",
+    "areas": [
+      "KR"
+    ]
+  },
+  {
+    "id": "VG-401",
+    "revision": "2027-01-02",
+    "entidad": "Anthropic · Claude y Sift",
+    "slug": "anthropic",
+    "dominio": "anthropic.com",
+    "pais": "US",
+    "sector": "Tecnología",
+    "referencia": "2026-12-31",
+    "tipo": "Exposición de datos",
+    "fase": "En investigación",
+    "grado": "confirmado",
+    "categorias": [
+      "comunicaciones",
+      "personal"
+    ],
+    "resumen": "Anthropic confirmó transmisión accidental de información de Claude a su proveedor antifraude Sift. Es una exposición por tratamiento indebido, no un ciberataque ni una intrusión de terceros.",
+    "estado": "Corrige el envío de datos y coordina su eliminación con Sift; anuncia auditoría de otros proveedores.",
+    "datos": "Títulos de chats, proyectos y artefactos (no conversaciones completas), algunas URL con texto y posible localización móvil limitada. Web y escritorio junio 2024–diciembre 2026; periodos diferentes en otras superficies. Excluye solicitudes y respuestas API; sin cifra.",
+    "consejo": "Actualiza Claude móvil y reinicia web/escritorio siguiendo el aviso oficial de la compañía.",
+    "fuentes": [
+      [
+        "Claude · aviso oficial",
+        "Entidad",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      ],
+      [
+        "Reuters",
+        "Prensa",
+        "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+      ]
+    ],
+    "cifra": null,
+    "fechaEstado": "2027-01-01"
   }
 ]
