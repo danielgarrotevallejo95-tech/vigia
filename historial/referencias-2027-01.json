@@ -4,6 +4,11 @@
   "fuente": "brechas.es",
   "titulo": "Allianz avisa de un incidente que expuso datos de clientes y pólizas"
  },
+ "https://brechas.es/brecha/alumbra-2026-12-31/": {
+  "fecha": "2027-01-02T09:34:01+00:00",
+  "fuente": "brechas.es",
+  "titulo": "Alumbra Energía avisa de un ciberataque a un proveedor tecnológico"
+ },
  "https://brechas.es/brecha/baixcamp-2024-10-02/": {
   "fecha": "2027-01-01T18:22:38+00:00",
   "fuente": "brechas.es",
@@ -13,6 +18,11 @@
   "fecha": "2027-01-01T14:43:55+00:00",
   "fuente": "brechas.es",
   "titulo": "Acceso al proveedor informático de la Policía Local de Benitatxell"
+ },
+ "https://brechas.es/brecha/centrodramaticonacional-2027-01-01/": {
+  "fecha": "2027-01-02T09:34:01+00:00",
+  "fuente": "brechas.es",
+  "titulo": "El Centro Dramático Nacional suspende la venta de entradas"
  },
  "https://brechas.es/brecha/costaserra-2027-01-01/": {
   "fecha": "2027-01-01T22:42:53+00:00",

@@ -950,8 +950,8 @@
   "veces": 0
  },
  "https://efe.com/economia/2026-12-21/kutxabank-incidencia-seguridad-servidores-formularios/": {
-  "fecha": "2026-12-30T15:00:26+00:00",
-  "codigo": 200,
+  "fecha": "2027-01-02T10:46:00+00:00",
+  "codigo": 403,
   "veces": 0
  },
  "https://elpais.com/economia/2026-04-15/inditex-sufre-un-ataque-informatico-con-acceso-a-bases-de-datos-de-sus-filiales.html": {
@@ -1030,7 +1030,7 @@
   "veces": 0
  },
  "https://facua.org/noticias/una-brecha-de-seguridad-en-brico-depot-expone-los-datos-personales-de-sus-clientes/": {
-  "fecha": "2026-12-30T15:00:26+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1250,7 +1250,7 @@
   "veces": 0
  },
  "https://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach": {
-  "fecha": "2026-12-30T15:00:26+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -1260,7 +1260,7 @@
   "veces": 0
  },
  "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US": {
-  "fecha": "2026-12-30T15:00:26+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1310,7 +1310,7 @@
   "veces": 0
  },
  "https://itch.io/docs/general/security-incident-2026": {
-  "fecha": "2026-12-30T15:00:26+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2300,7 +2300,7 @@
   "veces": 0
  },
  "https://www.dela.nl/over-dela/nieuws-en-media/25122026-datalek-bij-leverancier-dela": {
-  "fecha": "2026-12-30T13:07:32+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -2310,7 +2310,7 @@
   "veces": 0
  },
  "https://www.digi.no/sikkerhet/datainnbrudd-hos-dnb-kan-ha-fatt-info-om-nesten-10000-kunder/7198164": {
-  "fecha": "2026-12-30T13:07:32+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2335,7 +2335,7 @@
   "veces": 0
  },
  "https://www.dpo-partage.fr/briefing-rgpd-2026-12-27/": {
-  "fecha": "2026-12-30T15:00:26+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2440,8 +2440,8 @@
   "veces": 0
  },
  "https://www.europapress.es/extremadura/noticia-diputacion-badajoz-sufre-ciberataque-suspende-forma-preventiva-servicios-informaticos-ayuntamientos-20261221204742.html": {
-  "fecha": "2026-12-30T13:07:32+00:00",
-  "codigo": 403,
+  "fecha": "2027-01-02T10:46:00+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://www.europapress.es/madrid/noticia-ucm-sufre-ciberataque-aplicacion-gestiona-practicas-empresa-podido-exponer-datos-usuarios-20240510155422.html": {
@@ -2510,7 +2510,7 @@
   "veces": 0
  },
  "https://www.goudwisselkantoor.be/nieuws/belangrijke-update-over-onze-dienstverlening-en-het-it-beveiligingsincident/": {
-  "fecha": "2026-12-30T15:00:26+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 403,
   "veces": 0
  },
@@ -2560,7 +2560,7 @@
   "veces": 0
  },
  "https://www.hasegawa.jp/blogs/news/261225s1": {
-  "fecha": "2026-12-30T15:00:26+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2735,7 +2735,7 @@
   "veces": 0
  },
  "https://www.jr-tgm.com/informations/detail/712": {
-  "fecha": "2026-12-30T15:00:26+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2790,7 +2790,7 @@
   "veces": 0
  },
  "https://www.lefigaro.fr/lyon/lyon-le-service-de-stationnement-de-la-ville-vise-par-une-cyberattaque-des-donnees-clients-exposees-20261224": {
-  "fecha": "2026-12-30T13:07:32+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2830,7 +2830,7 @@
   "veces": 0
  },
  "https://www.leparisien.fr/high-tech/cyberattaque-la-ville-de-la-ciotat-victime-dun-piratage-son-site-internet-inaccessible-apres-le-vol-de-milliers-de-donnees-personnelles-26-12-2026-AF54SWRJPBCJZERM4FCQOXLCSY.php": {
-  "fecha": "2026-12-30T15:00:26+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2850,7 +2850,7 @@
   "veces": 0
  },
  "https://www.lyonmag.com/article/155644/lyon-cyberattaque-contre-service-stationnement-ville-donnees-personnelles-volees": {
-  "fecha": "2026-12-30T13:07:32+00:00",
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -3569,8 +3569,18 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.thejournal.ie/ptsb-website-targeted-cyberattack-7272390-Jan2027/": {
+  "fecha": "2027-01-02T10:46:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.thelec.net/news/articleView.html?idxno=16787": {
   "fecha": "2026-12-31T02:59:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.thetimes.com/uk/technology-uk/article/cyberattackers-hack-britains-biggest-private-hospital-group-n3lrqhhm6": {
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -3631,6 +3641,11 @@
  },
  "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/": {
   "fecha": "2026-12-30T22:50:53+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.wa.gov.au/government/announcements/fuelwatch-website-temporarily-closed-other-lgirs-functions-disabled": {
+  "fecha": "2027-01-02T10:46:00+00:00",
   "codigo": 200,
   "veces": 0
  },

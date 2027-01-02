@@ -16,6 +16,24 @@
   "fallos": [],
   "avisos": [
     {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/centrodramaticonacional-2027-01-01/",
+      "titulo": "El Centro Dramático Nacional suspende la venta de entradas",
+      "fecha": "2027-01-02T09:34:01+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "el centro dramático nacional suspende la venta de entradas-2027-01-02"
+    },
+    {
+      "fuente": "brechas.es",
+      "url": "https://brechas.es/brecha/alumbra-2026-12-31/",
+      "titulo": "Alumbra Energía avisa de un ciberataque a un proveedor tecnológico",
+      "fecha": "2027-01-02T09:34:01+00:00",
+      "categoria": "Otros",
+      "pendiente": false,
+      "grupo": "alumbra energía avisa de un ciberataque a un proveedor tecnológico-2027-01-02"
+    },
+    {
       "fuente": "Xataka",
       "url": "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque",
       "titulo": "En Italia varios bancos han apagado su web y sus apps móviles hasta el lunes por miedo a un ciberataque",
@@ -4105,19 +4123,19 @@
       "grupo": "hibp-SberSpasibo"
     }
   ],
-  "sincronizado": "2027-01-02T08:54:01+00:00",
+  "sincronizado": "2027-01-02T10:46:00+00:00",
   "ultimaLectura": {
-    "Xataka": "2027-01-02T08:54:01+00:00",
-    "RedesZone": "2027-01-02T08:54:01+00:00",
-    "Infosecurity Magazine": "2027-01-02T08:54:01+00:00",
-    "Security.NL": "2027-01-02T08:54:01+00:00",
-    "CCB Bélgica": "2027-01-02T08:54:01+00:00",
-    "Have I Been Pwned": "2027-01-02T08:54:01+00:00",
-    "brechas.es": "2027-01-02T08:54:01+00:00",
-    "INCIBE-CERT": "2027-01-02T08:54:01+00:00",
-    "INCIBE Ciudadanía": "2027-01-02T08:54:01+00:00",
-    "The Record": "2027-01-02T08:54:01+00:00",
-    "BleepingComputer": "2027-01-02T08:54:01+00:00",
-    "SecurityWeek": "2027-01-02T08:54:01+00:00"
+    "Xataka": "2027-01-02T10:46:00+00:00",
+    "RedesZone": "2027-01-02T10:46:00+00:00",
+    "Infosecurity Magazine": "2027-01-02T10:46:00+00:00",
+    "Security.NL": "2027-01-02T10:46:00+00:00",
+    "CCB Bélgica": "2027-01-02T10:46:00+00:00",
+    "Have I Been Pwned": "2027-01-02T10:46:00+00:00",
+    "brechas.es": "2027-01-02T10:46:00+00:00",
+    "INCIBE-CERT": "2027-01-02T10:46:00+00:00",
+    "INCIBE Ciudadanía": "2027-01-02T10:46:00+00:00",
+    "The Record": "2027-01-02T10:46:00+00:00",
+    "BleepingComputer": "2027-01-02T10:46:00+00:00",
+    "SecurityWeek": "2027-01-02T10:46:00+00:00"
   }
 }
