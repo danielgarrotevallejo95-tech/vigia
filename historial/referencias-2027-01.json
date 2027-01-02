@@ -123,5 +123,15 @@
   "fecha": "2027-01-01T09:09:00+00:00",
   "fuente": "Security.NL",
   "titulo": "Politie getroffen door datalek, stopt tijdelijk met verwerken van sollicitaties"
+ },
+ "https://www.security.nl/posting/968377/WoningNet+haalt+website+wegens+meerdere+cyberaanvallen+offline": {
+  "fecha": "2027-01-02T07:14:29+00:00",
+  "fuente": "Security.NL",
+  "titulo": "WoningNet haalt website wegens meerdere cyberaanvallen offline"
+ },
+ "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque": {
+  "fecha": "2027-01-02T07:21:00+00:00",
+  "fuente": "Xataka",
+  "titulo": "En Italia varios bancos han apagado su web y sus apps móviles hasta el lunes por miedo a un ciberataque"
  }
 }

@@ -9,6 +9,16 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://7news.com.au/news/cyber-security/chemist-warehouse-website-taken-offline-to-increase-security-concerns-as-wave-of-cyberattacks-hit-aussie-businesses-c-23357801": {
+  "fecha": "2027-01-02T08:05:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://aapnews.aap.com.au/news/chemist-warehouse-shuts-down-website-after-cyberattack": {
+  "fecha": "2027-01-02T08:05:07+00:00",
+  "codigo": 403,
+  "veces": 0
+ },
  "https://about.att.com/ecms/dam/snrdocs/pdf/2024/addressing-illegal-download.pdf": {
   "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 403,
@@ -144,6 +154,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/allianz-2027-01-01/": {
+  "fecha": "2027-01-02T08:05:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/alpinestars-2026-12-22/": {
   "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 200,
@@ -216,6 +231,11 @@
  },
  "https://brechas.es/brecha/coral-2026-12-29/": {
   "fecha": "2026-12-30T17:09:29+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/costaserra-2027-01-01/": {
+  "fecha": "2027-01-02T08:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -469,6 +489,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/mysterium-2027-01-01/": {
+  "fecha": "2027-01-02T08:05:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/nacex-2026-12-22/": {
   "fecha": "2027-01-02T04:56:23+00:00",
   "codigo": 200,
@@ -554,6 +579,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/qdivzero-2027-01-01/": {
+  "fecha": "2027-01-02T08:05:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/redes-2026-12-19/": {
   "fecha": "2027-01-01T01:20:03+00:00",
   "codigo": 200,
@@ -591,6 +621,11 @@
  },
  "https://brechas.es/brecha/shelly-2026-12-18/": {
   "fecha": "2027-01-01T05:09:33+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://brechas.es/brecha/sicnova-2027-01-01/": {
+  "fecha": "2027-01-02T08:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -684,6 +719,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://brechas.es/brecha/vivaticket-2026-12-31/": {
+  "fecha": "2027-01-02T08:05:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://brechas.es/brecha/wecity-2026-12-22/": {
   "fecha": "2026-12-31T01:10:18+00:00",
   "codigo": 200,
@@ -722,6 +762,11 @@
  "https://bx1.be/categories/news/une-cyberattaque-frappe-le-mr-les-donnees-de-membres-et-delus-se-retrouvent-en-ligne/": {
   "fecha": "2026-12-30T17:09:29+00:00",
   "codigo": 403,
+  "veces": 0
+ },
+ "https://cadenaser.com/andalucia/2027/01/01/un-incidente-de-ciberseguridad-provoca-devoluciones-masivas-y-venta-de-nuevas-entradas-para-los-espectaculos-de-fibes-radio-sevilla/": {
+  "fecha": "2027-01-02T08:05:07+00:00",
+  "codigo": 200,
   "veces": 0
  },
  "https://cadenaser.com/aragon/2026/12/29/el-ciberataque-a-la-dgt-paraliza-las-matriculaciones-y-en-pleno-cierre-del-ano-afecta-a-los-concesionarios-de-huesca-radio-huesca/": {
@@ -821,6 +866,11 @@
  },
  "https://corporate.marksandspencer.com/cyber-update": {
   "fecha": "2027-01-01T10:56:21+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1229": {
+  "fecha": "2027-01-02T08:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -984,6 +1034,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://fibes.es/evento/reza-sevilla/": {
+  "fecha": "2027-01-02T08:05:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://fixer.co.jp/news/2026/12/2026_1224_001_information/": {
   "fecha": "2027-01-01T07:26:10+00:00",
   "codigo": 200,
@@ -1006,6 +1061,11 @@
  },
  "https://frappe.io/blog/frappe-cloud/security-incident-23-12-2026": {
   "fecha": "2027-01-01T07:26:10+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://frenchbreaches.com/alertes/accor-piratage-reservations-hotels-donnees-clients-myd9jlrtvhazondlky": {
+  "fecha": "2027-01-02T08:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1081,6 +1141,11 @@
  },
  "https://frenchbreaches.com/alertes/seine-saint-denis-piratage-vol-donnees-aides-sociales-isoskele-la-poste-my0c40klgaetolz7nk": {
   "fecha": "2027-01-01T10:56:21+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://frenchbreaches.com/alertes/sellsy-cyberattaque-fuite-donnees-bancaires-facturation-clients-mydgq8prn9n7dauk2k8": {
+  "fecha": "2027-01-02T08:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1349,6 +1414,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://news.camden.gov.uk/security-incident-affecting-camden-online-accounts/": {
+  "fecha": "2027-01-02T08:05:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://news.landal.com/informatie-over-een-data-incident-bij-roompot-nu-onderdeel-van-landal": {
   "fecha": "2026-12-30T16:57:45+00:00",
   "codigo": 200,
@@ -1366,6 +1436,11 @@
  },
  "https://news.sbs.co.kr/amp/news.amp?news_id=N1008908323": {
   "fecha": "2026-12-31T02:59:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://newsroom.kuehne-nagel.com/statement-on-contained-unauthorised-third-party-data-access/": {
+  "fecha": "2027-01-02T08:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1474,6 +1549,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://scala-com.jp/news/2026/12-2/": {
+  "fecha": "2027-01-02T08:05:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://secure.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/files/DB-Year-to-Date-Report-2025.pdf#page=10": {
   "fecha": "2026-12-30T20:54:14+00:00",
   "codigo": 0,
@@ -1504,6 +1584,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://status.foxit.com/history/inci_EjaXR3OZucx42A": {
+  "fecha": "2027-01-02T08:05:07+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://status.w3.org/history": {
   "fecha": "2026-12-30T16:57:45+00:00",
   "codigo": 200,
@@ -1521,6 +1606,11 @@
  },
  "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html": {
   "fecha": "2027-01-02T02:56:00+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider": {
+  "fecha": "2027-01-02T08:05:07+00:00",
   "codigo": 200,
   "veces": 0
  },
