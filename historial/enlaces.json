@@ -1684,6 +1684,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://thingsboard.io/blog/thingsboard-cloud-security-incident/": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://tilda.tcd.ie/cyberattack-notification/": {
   "fecha": "2026-12-31T08:58:16+00:00",
   "codigo": 200,
@@ -1731,6 +1736,11 @@
  },
  "https://veja.abril.com.br/saude/conectesus-volta-a-funcionar-apos-13-dias-diz-ministerio-da-saude/": {
   "fecha": "2026-12-31T01:10:18+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://via.ritzau.dk/pressemeddelelse/15378145/foxit-provides-update-on-cybersecurity-incident-investigation-identifies-additional-affected-services?lang=en&publisherId=90456": {
+  "fecha": "2027-01-02T08:54:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1829,6 +1839,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.acn.cat/new/tresc-informa-dun-incident-de-seguretat-als-servidors-del-seu-web-tot-i-que-no-te-evidencia-que-shagin-extret-dades/texts": {
   "fecha": "2026-12-31T02:59:39+00:00",
   "codigo": 200,
@@ -1874,6 +1889,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.anicom-sompo.co.jp/news-release/2026/20261228/": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.aragondigital.es/articulo/zaragoza/ciberataque-colapsa-avanza-caida-app-deja-viajeros-poder-recargar-abonos/202612211115501029679.html": {
   "fecha": "2026-12-30T18:04:19+00:00",
   "codigo": 200,
@@ -1881,6 +1901,16 @@
  },
  "https://www.aragonhoy.es/vicepresidencia-presidencia-economia-justicia/consejos-direccion-general-consumidores-incidente-seguridad-endesa-103532": {
   "fecha": "2026-12-31T02:59:39+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.ardian.com/gaeinjeongbo-yuchul-ganeungseongeul-annaedeulibnida": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.ardian.com/sites/default/files/2026-12/Notice-to-Data-Subjects.pdf": {
+  "fecha": "2027-01-02T08:54:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -1896,6 +1926,11 @@
  },
  "https://www.atg.wa.gov/guitar-center-inc": {
   "fecha": "2027-01-01T22:46:28+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.au10tix.com/blog/security-incident-update/": {
+  "fecha": "2027-01-02T08:54:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2014,6 +2049,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.boursorama.com/bourse/actualites/incident-de-cybersecurite-chez-michelin-annonce-le-groupe-42f02b50f4f60b5a824f37f23d2b834e": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0": {
   "fecha": "2026-12-30T19:01:16+00:00",
   "codigo": 200,
@@ -2114,6 +2154,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.circlehealthgroup.co.uk/": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.city.fukushima.fukushima.jp/suido/important-info/21143.html": {
   "fecha": "2027-01-02T02:56:00+00:00",
   "codigo": 200,
@@ -2204,6 +2249,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.cyberattaque.org/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-exposees/": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.cyberattaque.org/cyberattaque-chez-funko-les-collectionneurs-de-figurines-pop-cibles/": {
   "fecha": "2026-12-31T08:58:16+00:00",
   "codigo": 200,
@@ -2236,6 +2286,11 @@
  },
  "https://www.cyberattaque.org/properstar-le-portail-immobilier-suisse-victime-de-deux-cyberattaques-en-moins-dun-mois/": {
   "fecha": "2026-12-31T17:03:53+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/": {
+  "fecha": "2027-01-02T08:54:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2444,6 +2499,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.golf.co.nz/?clubid=433": {
   "fecha": "2026-12-31T20:50:49+00:00",
   "codigo": 200,
@@ -2461,6 +2521,16 @@
  },
  "https://www.gov.za/news/media-statements/minister-pravin-gordhan-commends-transnet-restoring-full-ports-operations-29": {
   "fecha": "2026-12-31T15:00:05+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html": {
+  "fecha": "2027-01-02T08:54:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2649,6 +2719,11 @@
   "codigo": 200,
   "veces": 0
  },
+ "https://www.jcdecaux.com/security-incident-affecting-basware": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
  "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html": {
   "fecha": "2026-12-31T18:57:04+00:00",
   "codigo": 200,
@@ -2666,6 +2741,11 @@
  },
  "https://www.keepcool.fr/information-importante": {
   "fecha": "2027-01-01T08:59:09+00:00",
+  "codigo": 200,
+  "veces": 0
+ },
+ "https://www.kela.fi/ajankohtaista/kelan-sisaiseen-tietojarjestelmaan-tehty-tietomurto-henkiloston-tietoja-vaarantunut": {
+  "fecha": "2027-01-02T08:54:04+00:00",
   "codigo": 200,
   "veces": 0
  },
@@ -2842,6 +2922,11 @@
  "https://www.msig.com.sg/corporate-news/notice-cyber-incident-involving-healthcare-claims-service-provider": {
   "fecha": "2027-01-01T08:59:09+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.mysteriumvpn.com/terms-conditions-vpn": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 0,
   "veces": 0
  },
  "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740": {
@@ -3027,6 +3112,11 @@
  "https://www.rentenbank.de/presse/Cybervorfall-bei-Partner-Portal-der-Rentenbank/": {
   "fecha": "2027-01-01T08:59:09+00:00",
   "codigo": 200,
+  "veces": 0
+ },
+ "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/": {
+  "fecha": "2027-01-02T08:54:04+00:00",
+  "codigo": 401,
   "veces": 0
  },
  "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/": {
